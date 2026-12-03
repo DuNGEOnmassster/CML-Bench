@@ -1,0 +1,1488 @@
+{
+  "run_id": "cml-zh-aq-inventory-20261123",
+  "completed_at": "2026-11-23T05:03:16.432715+00:00",
+  "local_date": "2026-11-23 Asia/Shanghai",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "status": "audit_complete_no_admission",
+  "before": {
+    "checked_at": "2026-11-23T05:02:19.089930+00:00",
+    "counters": {
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "be0034730153568e188a9c1ce823e3261c49800f81fa5b09a5501b3c906d51d8",
+    "free_bytes": 445386506240,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-23T05:01:29.763093+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64014,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28908,
+        "processed_records": 21241,
+        "valid_segment_links": 664552,
+        "unique_segments_first_seen": 487014
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "after": {
+    "checked_at": "2026-11-23T05:02:19.793312+00:00",
+    "counters": {
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "be0034730153568e188a9c1ce823e3261c49800f81fa5b09a5501b3c906d51d8",
+    "free_bytes": 445386039296,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-23T05:01:29.763093+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64014,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28908,
+        "processed_records": 21241,
+        "valid_segment_links": 664552,
+        "unique_segments_first_seen": 487014
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "record_id": "gutenberg:25332",
+      "title": "阿Ｑ正傳",
+      "metadata": {
+        "record_id": "gutenberg:25332",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/25332",
+        "title": "阿Ｑ正傳",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/25332.txt",
+        "format": "gutenberg_text",
+        "sha256": "997442c1d041cc731d57bd164078a1dd6e98a5fe0eb9b6ec8b202edc3d0a5a38",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:25332",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:25332",
+        "catalog_release_date": "2008-05-05",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Lu, Xun, 1881-1936"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "25332",
+        "source_url": "https://www.gutenberg.org/ebooks/25332",
+        "story_family_id": null,
+        "subjects": "Chinese fiction -- 20th century",
+        "title": "阿Ｑ正傳",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/25332",
+      "asset_sha256": "997442c1d041cc731d57bd164078a1dd6e98a5fe0eb9b6ec8b202edc3d0a5a38",
+      "raw_bytes": 99898,
+      "header": "The Project Gutenberg eBook of 阿Ｑ正傳\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 阿Ｑ正傳\n\nAuthor: Xun Lu\n\n\n        \nRelease date: May 5, 2008 [eBook #25332]\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/25332\n\nCredits: Produced by Chi-Tang Lin\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 阿Ｑ正傳 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 733,
+      "lf_body_end": 27806,
+      "lf_body_sha256": "43a165d432b355aed1bac21fd718b2a17fac66afd271185d59b03d7dcecdf80d",
+      "full_body": "\n\n\n\n\nProduced by Chi-Tang Lin\n\n\n\n\n\n阿Ｑ正傳\n\n第一章　序\n\n　　我要給阿Ｑ做正傳﹐已經不止一兩年了。但一面要做﹐一面又往回想﹐這足見 我不是一個〈立言〉〔２〕的人﹐因為從來不朽之筆﹐須傳不朽之人﹐於是人以文傳﹐文以人傳──究竟誰靠誰傳﹐漸漸的不甚瞭然起來﹐而終於歸結到傳阿Ｑ﹐彷彿思想裡有鬼似的。\n\n　　然而要做這一篇速朽的文章﹐才下筆﹐便感到萬分的困難了。第一是文章的名目。孔子曰：“名不正則言不順”〔３〕。這原是應該極注意的。傳的名目很繁多 ﹕列傳﹐自傳﹐內傳〔４〕﹐外傳﹐別傳﹐家傳﹐小傳……﹐而可惜都不合。〈列傳〉麼﹐這一篇並非和許多闊人排在〈正史〉〔５〕裡﹔〈自傳〉麼﹐我又並非就是阿Ｑ。說是〈外傳〉﹐〈內傳〉在那裡呢﹖倘用〈內傳〉﹐阿Ｑ又決不是神仙。〈別傳〉呢﹐阿Ｑ實在未曾有大總統上諭宣付國史館立〈本傳〉〔６〕──雖說英國正史上並無〈博徒列傳〉﹐ 而文豪迭更司〔７〕也做過《博徒別傳》這一部書﹐但文豪則可﹐在我輩卻不可的。其次是〈家傳〉﹐則我既不知與阿Ｑ是否同宗﹐也未曾受他子孫的拜託﹔或〈小傳〉﹐則阿Ｑ又更無別的〈大傳〉了。總而言之﹐這一篇也便是〈本傳〉﹐但從我的文章著想﹐因為文體卑下﹐是“引車賣漿者流”所用的話〔８〕﹐所以不敢僭稱 ﹐便從不入三教九流的小說家〔９〕所謂“閒話休題言歸正傳”這一句套話裡﹐取出〈正傳〉兩個字來﹐作為名目﹐即使與古人所撰《書法正傳》〔１０〕的〈正傳〉字面上很相混﹐也顧不得了。\n\n\n　　第二﹐立傳的通例﹐開首大抵該是“某﹐字某﹐某地人也”﹐而我並不知道阿Ｑ姓什麼。有一回﹐他似乎是姓趙﹐但第二日便模糊了。那是趙太爺的兒子進了秀才的時候﹐鑼聲鏜鏜的報到村裡來﹐阿Ｑ正喝了兩碗黃酒﹐便手舞足蹈的說﹐這於他也很光采﹐因 為他和趙太爺原來是本家﹐細細的排起來他還比秀才長三輩呢。其時幾個旁聽人倒也肅然的有些起敬了。那知道第二天﹐地保便叫阿Ｑ到趙太爺家裡去﹔太爺一見﹐滿臉濺朱﹐喝道﹕“阿Ｑ﹐你這渾小子﹗你說我是你的本家麼﹖”\n\n　　阿Ｑ不開口。\n\n　　趙太爺愈看愈生氣了﹐搶進幾步說﹕“你敢胡說﹗我怎麼會有你這樣的本家﹖你姓趙麼﹖”\n\n　　阿Ｑ不開口﹐想往後退了﹔趙太爺跳過去﹐給了他一個嘴巴。\n\n　　“你怎麼會姓趙﹗──你那裡配姓趙﹗”\n\n　　阿Ｑ並沒有抗辯他確鑿姓趙﹐只用手摸著左頰﹐和地保退出去了﹔外面又被地保訓斥了一番﹐謝了地保二百文酒錢。知道的人都說阿Ｑ太荒唐﹐自己去招打﹔他大約未必姓趙﹐即使真姓趙﹐有趙太爺在這裡﹐也不該如此胡說的。此後便再沒有人提起他的氏族來﹐所以我終於不知道阿Ｑ究竟什麼姓。\n\n　　第三﹐我又不知道阿Ｑ的名字是怎麼寫的。他活著的時候﹐人都叫他阿Ｑｕｅｉ﹐死了以後﹐便沒有一個人再叫阿Ｑｕｅｉ了﹐那裡還會有〈著之竹帛〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔而他既沒有號──也許有號﹐只是沒有人知道他﹐──又未嘗散過生日征文的帖子﹕寫作阿桂﹐是武斷的。又倘若他有一位老兄或令弟叫阿富﹐那一定是阿貴了﹔而他又只是一個人﹕寫作阿貴﹐也沒有佐證的。其餘音Ｑｕｅｉ的偏僻字樣﹐更加湊不上了。先前﹐我也曾問過趙太爺的兒子茂才〔１２〕先生﹐誰料博雅如此公﹐竟也茫然﹐但據結論說﹐是因為陳獨秀辦了《新青年》提倡洋字〔１３〕﹐所以國粹淪亡﹐無可查攷了。我的最後的手段﹐只有託一個同鄉去查阿Ｑ犯事的案卷﹐八個月之後才有回信﹐說案卷裡並無與阿Ｑｕｅｉ的聲音相近的人。我雖不知道是真沒有﹐還是沒有查﹐然而也再沒有別的方法了。生怕注音字母還未通行﹐只好用了〈洋字〉﹐照英國流行的拼法寫他為阿Ｑｕｅｉ﹐略作阿Ｑ。這近於盲從《新青年》﹐自己也很抱歉﹐但茂才公尚且不知﹐我還有什麼好辦法呢。\n\n　　第四﹐是阿Ｑ的籍貫了。倘他姓趙﹐則據現在好稱郡望的老例﹐可以照《郡名百家姓》〔１４〕上的註解﹐說是“隴西天水人也”﹐但可惜這姓是不甚可靠的﹐ 因此籍貫也就有些決不定。他雖然多住未莊﹐然而也常常宿在別處﹐不能說是未莊人﹐即使說是“未莊人也”﹐也仍然有乖史法的。\n\n　　我所聊以自慰的﹐是還有一個〈阿〉字非常正確﹐絕無附會假借的缺點﹐頗可以就正於通人。至於其餘﹐卻都非淺學所能穿鑿﹐只希望有〈歷史癖與考據癖〉的胡適之〔１５〕先生的門人們﹐將來或者能夠尋出許多新端緒來﹐但是我這《阿Ｑ正傳》到那時 卻又怕早經消滅了。\n\n　　以上可以算是序。\n\n　　第二章　優　勝　記　略\n\n　　阿Ｑ不獨是姓名籍貫有些渺茫﹐連他先前的〈行狀〉〔１６〕也渺茫。因為未莊的人們之於阿Ｑ﹐只要他幫忙﹐只拿他玩笑﹐從來沒有留心他的〈行狀〉的。而阿Ｑ自己也不說﹐獨有和別人口角的時候﹐間或瞪著眼睛道﹕“我們先前──比你闊的多啦﹗你算是什麼東西﹗”阿Ｑ沒有家﹐住在未莊的土谷祠〔１７〕裡 ﹔也沒有固定的職業﹐只給人家做短工﹐割麥便割麥﹐舂米便舂米﹐撐船便撐船。工作略長久時﹐他也或住在臨時主人的家裡﹐但一完就走了。所以﹐人們忙碌的時候﹐也還記起阿Ｑ來﹐然而記起的是做工﹐並不是〈行狀〉﹔一閒空﹐連阿Ｑ都早忘卻﹐更不必說〈行狀〉了。只是有一回﹐有一個老頭子頌揚說﹕“阿Ｑ真能做﹗”這時阿Ｑ赤著膊﹐懶洋洋的瘦伶仃的正在他面前﹐別人也摸不著這話是真心還是譏笑﹐然而阿Ｑ很喜歡。\n\n　　阿Ｑ又很自尊﹐所有未莊的居民﹐全不在他眼睛裡﹐甚而至於對於兩位〈文童〉〔１８〕也有以為不值一笑的神情。夫文童者﹐將來恐怕要變秀才者也﹔趙太爺錢太爺大受居民的尊敬﹐除有錢之外﹐就因為都是文童的爹爹﹐而阿Ｑ在精神上獨不表格外的崇奉﹐他想﹕我的兒子會闊得多啦﹗加以進了幾回城﹐阿Ｑ自然更自負 ﹐然而他又很鄙薄城裡人﹐譬如用三尺長三寸寬的木板做成的凳子﹐未莊叫〈長凳〉﹐他也叫〈長凳〉﹐城裡人卻叫〈條凳〉﹐他想﹕這是錯的﹐可笑﹗油煎大頭魚 ﹐未莊都加上半寸長的蔥葉﹐城裡卻加上切細的蔥絲﹐他想﹕這也是錯的﹐可笑﹗然而未莊人真是不見世面的可笑的 鄉下人呵﹐他們沒有見過城裡的煎魚﹗\n\n　　阿Ｑ〈先前闊〉﹐見識高﹐而且〈真能做〉﹐本來幾乎是一個〈完人〉了﹐但可惜他體質上還有一些缺點。最惱人的是在他頭皮上﹐頗有幾處不知起於何時的癩瘡疤。這雖然也在他身上﹐而看阿Ｑ的意思﹐倒也似乎以為不足貴的﹐因為他諱說〈癩〉以及一切近於〈賴〉的音﹐後來推而廣之﹐〈光〉也諱﹐〈亮〉也諱﹐再後來﹐連〈燈〉〈燭〉都諱了。一犯諱﹐不問有心與無心﹐阿Ｑ便全疤通紅的發起怒來﹐估量了對手﹐口訥的他便罵﹐氣力小的他便打﹔然而不知怎麼一回事﹐總還是阿Ｑ吃虧的時候多。於是他漸漸的變換了方針﹐大抵改為怒目而視了。\n\n　　誰知道阿Ｑ採用怒目主義之後﹐未莊的閒人們便愈喜歡玩笑他。一見面﹐他們便假作吃驚的說﹕“噲﹐亮起來了。”\n\n　　阿Ｑ照例的發了怒﹐他怒目而視了。\n\n　　“原來有保險燈在這裡﹗”他們並不怕。\n\n　　阿Ｑ沒有法﹐祇得另外想出報復的話來﹕“你還不配……”這時候﹐又彷彿在他頭上的是一種高尚的光榮的癩頭瘡﹐並非平常的癩頭瘡了﹔但上文說過﹐阿Ｑ是有見識的﹐他立刻知道和〈犯忌〉有點抵觸﹐便不再往底下說。\n\n　　閒人還不完﹐只撩他﹐於是終而至於打。阿Ｑ在形式上打敗了﹐被人揪住黃辮子﹐在壁上碰了四五個響頭﹐閒人這才心滿意足的得勝的走了﹐阿Ｑ站了一刻﹐心裡想：“我總算被兒子打了﹐現在的世界真不像樣……”於是也心滿意足的得勝的走了。\n\n　　阿Ｑ想在心裡的﹐後來每每說出口來﹐所以凡有和阿Ｑ玩笑的人們﹐幾乎全知道他有這一種精神上的勝利法﹐此後每逢揪住他黃辮子的時候﹐人就先對他說﹕“阿Ｑ﹐這不是兒子打老子﹐是人打畜生。自己說﹕人打畜生﹗”\n\n　　阿Ｑ兩隻手都捏住了自己的辮根﹐歪著頭﹐說道﹕“打蟲豸﹐好不好﹖我是蟲豸──還不放麼﹖”\n\n　　但雖然是蟲豸﹐閒人也並不放﹐仍舊在就近什麼地方給他碰了五六個響頭﹐這才心滿意足的得勝的走了﹐他以為阿Ｑ這回可遭了瘟。然而不到十秒鐘﹐阿Ｑ也心滿意足的得勝的走了﹐他覺得他是第一個能夠自輕自賤的人﹐除了〈自輕自賤〉不算外﹐餘下的就是〈第一個〉。狀元〔１９〕不也是〈第一個〉麼﹖“你算是什麼東西”呢季孤\n\n　　阿Ｑ以如是等等妙法克服怨敵之後﹐便愉快的跑到酒店裡喝幾碗酒﹐又和別人調笑一通﹐口角一通﹐又得了勝﹐愉快的回到土谷祠﹐放倒頭睡著了。假使有錢﹐他便去押牌寶〔２０〕﹐一堆人蹲在地面上﹐阿Ｑ即汗流滿面的夾在這中間。聲音他最響﹕\n\n　　“青龍四百﹗”\n\n　　“咳開啦﹗”樁家揭開盒子蓋﹐也是汗流滿面的唱。“天門啦角回啦﹗人和穿堂空 在那裡啦﹗阿Ｑ的銅錢拿過來﹗”\n\n　　“穿堂一百──一百五十﹗”\n\n　　阿Ｑ的錢便在這樣的歌吟之下﹐漸漸的輸入別個汗流滿面的人物的腰間。他終於只好擠出堆外﹐站在後面看﹐替別人著急﹐一直到散場﹐然後戀戀的回到土谷祠﹐第二天﹐腫著眼睛去工作。\n\n　　但真所謂“塞翁失馬安知非福”〔２１〕罷﹐阿Ｑ不幸而贏了一回﹐他倒幾乎失敗了。\n\n　　這是未莊賽神〔２２〕的晚上。這晚上照例有一臺戲﹐戲臺左近﹐也照例有許多的賭攤。做戲的鑼鼓﹐在阿Ｑ耳朵裡彷彿在十里之外﹔他只聽得樁家的歌唱了。他贏而又贏﹐銅錢變成角洋﹐角洋變成大洋﹐大洋又成了疊。他興高采烈得非常﹕“天門兩塊﹗”\n\n　　他不知道誰和誰為什麼打起架來了。罵聲打聲腳步聲﹐昏頭昏腦的一大陣﹐他才爬起來﹐賭攤不見了﹐人們也不見了﹐身上有幾處很似乎有些痛﹐似乎也挨了幾拳幾腳似的﹐幾個人詫異的對他看。他如有所失的走進土谷祠﹐定一定神﹐知道他的一堆洋錢不見了。趕賽會的賭攤多不是本村人﹐還到那裡去尋根柢呢﹖\n\n　　很白很亮的一堆洋錢﹗而且是他的──現在不見了﹗說是算被兒子拿去了罷﹐總還是忽忽不樂﹔說自己是蟲豸罷﹐也還是忽忽不樂﹕他這回才有些感到失敗的苦痛了。\n\n　　但他立刻轉敗為勝了。他擎起右手﹐用力的在自己臉上連打了兩個嘴巴﹐熱剌剌的有些痛﹔打完之後﹐便心平氣和起來﹐似乎打的是自己﹐被打的是別一個自己﹐不久也就彷彿是自己打了別個一般﹐──雖然還有些熱剌剌﹐──心滿意足的得勝的躺下了。\n\n　　他睡著了。\n\n\n第三章　續優勝記略\n\n　　然而阿Ｑ雖然常優勝﹐卻直待蒙趙太爺打他嘴巴之後﹐這才出了名。\n\n　　他付過地保二百文酒錢﹐憤憤的躺下了﹐後來想﹕“現在的世界太不成話﹐兒子打老子……”於是忽而想到趙太爺的威風﹐而現在是他的兒子了﹐便自己也漸漸的得意起來﹐爬起身﹐唱著《小孤孀上墳》〔２３〕到酒店去。這時候﹐他又覺得趙太爺高人一等了。\n\n　　說也奇怪﹐從此之後﹐果然大家也彷彿格外尊敬他。這在阿Ｑ﹐或者以為因為他是趙太爺的父親﹐而其實也不然。未莊通例﹐倘如阿七打阿八﹐或者李四打張三 ﹐向來本不算一件事﹐必須與一位名人如趙太爺者相關﹐這才載上他們的口碑。一上口碑﹐則打的既有名﹐被打的也就託庇有了名。至於錯在阿Ｑ﹐那自然是不必說。所以者何﹖就因為趙太爺是不會錯的。但他既然錯﹐為什麼大家又彷佛格外尊敬他呢﹖這可難解﹐穿鑿起來說﹐或者因為阿Ｑ說是趙太爺的本家﹐雖然挨了打﹐ 大家也還怕有些真﹐總不如尊敬一些穩當。否則﹐也如孔廟裡的太牢〔２４〕一般﹐雖然與豬羊一樣﹐同是畜生﹐但既經聖人下箸﹐先儒們便不敢妄動了。\n\n　　阿Ｑ此後倒得意了許多年。\n\n　　有一年的春天﹐他醉醺醺的在街上走﹐在牆根的日光下﹐看見王胡在那裡赤著膊捉虱子﹐他忽然覺得身上也癢起來了。這王胡﹐又癩又胡﹐別人都叫他王癩胡﹐ 阿Ｑ卻刪去了一個癩字﹐然而非常渺視他。阿Ｑ的意思﹐以為癩是不足為奇的﹐只有這一部絡腮鬍子﹐實在太新奇﹐令人看不上眼。他於是並排坐下去了。倘是別的閒人們﹐阿Ｑ本不敢大意坐下去。但這王胡旁邊﹐他有什麼怕呢﹖老實說﹕他肯坐下去﹐簡直還是抬舉他。\n\n　　阿Ｑ也脫下破夾襖來﹐翻檢了一回﹐不知道因為新洗呢還是因為粗心﹐許多工夫﹐只捉到三四個。他看那王胡﹐卻是一個又一個﹐兩個又三個﹐只放在嘴裡畢畢剝剝的響。\n\n　　阿Ｑ最初是失望﹐後來卻不平了﹕看不上眼的王胡尚且那麼多﹐自己倒反這樣少﹐這是怎樣的大失體統的事呵﹗他很想尋一兩個大的﹐然而竟沒有﹐好容易才捉到一個中的﹐恨恨的塞在厚嘴唇裡﹐狠命一咬﹐劈的一聲﹐又不及王胡響。他癩瘡疤塊塊通紅了﹐將衣服摔在地上﹐吐一口唾沫﹐說﹕“這毛蟲﹗”\n\n　　“癩皮狗﹐你罵誰﹖”王胡輕蔑的抬起眼來說。\n\n　　阿Ｑ近來雖然比較的受人尊敬﹐自己也更高傲些﹐但和那些打慣的閒人們見面還膽怯﹐獨有這回卻非常武勇了。這樣滿臉鬍子的東西﹐也敢出言無狀麼﹖\n\n　　“誰認便罵誰﹗”他站起來﹐兩手叉在腰間說。\n\n　　“你的骨頭癢了麼﹖”王胡也站起來﹐披上衣服說。\n\n　　阿Ｑ以為他要逃了﹐搶進去就是一拳。這拳頭還未達到身上﹐已經被他抓住了﹐只一拉﹐阿Ｑ蹌蹌踉踉的跌進去﹐立刻又被王胡扭住了辮子﹐要拉到牆上照例去碰頭。“君子動口不動手﹗”阿Ｑ歪著頭說。\n\n　　王胡似乎不是君子﹐並不理會﹐一連給他碰了五下﹐又用力的一推﹐至於阿Ｑ跌出六尺多遠﹐這才滿足的去了。\n\n　　在阿Ｑ的記憶上﹐這大約要算是生平第一件的屈辱﹐因為王胡以絡腮鬍子的缺點﹐向來只被他奚落﹐從沒有奚落他﹐更不必說動手了。而他現在竟動手﹐很意外﹐難道真如市上所說﹐皇帝已經停了考〔２５〕﹐不要秀才和舉人了﹐因此趙家減了威風﹐因此他們也便小覷了他麼﹖\n\n　　阿Ｑ無可適從的站著。\n\n　　遠遠的走來了一個人﹐他的對頭又到了。這也是阿Ｑ最厭惡的一個人﹐就是錢太爺的大兒子。他先前跑上城裡去進洋學堂﹐不知怎麼又跑到東洋去了﹐半年之後他回到家裡來﹐腿也直了﹐辮子也不見了﹐他的母親大哭了十幾場﹐他的老婆跳了三回井。後來﹐他的母親到處說：“這辮子是被壞人灌醉了酒剪去的。本來可以做大官﹐現在只好等留長再說了。”然而阿Ｑ不肯信﹐偏稱他“假洋鬼子”﹐也叫作“裡通外國的人”﹐一見他﹐一定在肚子裡暗暗的咒罵。\n\n　　阿Ｑ尤其“深惡而痛絕之”的﹐是他的一條假辮子。辮子而至於假﹐就是沒有了做人的資格﹔他的老婆不跳第四回井﹐也不是好女人。\n\n　　這“假洋鬼子”近來了。\n\n　　“禿兒。驢……”阿Ｑ歷來本只在肚子裡罵﹐沒有出過聲﹐這回因為正氣忿﹐因為要報仇﹐便不由的輕輕的說出來了。\n\n　　不料這禿兒卻拿一支黃漆的棍子──就是阿Ｑ所謂哭喪棒〔２６〕──大踏步走了過來。阿Ｑ在這剎那﹐便知道大約要打了﹐趕緊抽緊筋骨﹐聳了肩膀等候著﹐果然﹐拍的一聲﹐似乎確鑿打在自己頭上了。\n\n　　“我說他﹗”阿Ｑ指著近旁的一個孩子﹐分辯說。拍﹗拍拍﹗\n\n　　在阿Ｑ的記憶上﹐這大約要算是生平第二件的屈辱。幸而拍拍的響了之後﹐於他倒似乎完結了一件事﹐反而覺得輕鬆些﹐而且〈忘卻〉這一件祖傳的寶貝也發生了效力﹐他慢慢的走﹐將到酒店門口﹐早已有些高興了。\n\n　　但對面走來了靜修庵裡的小尼姑。阿Ｑ便在平時﹐看見伊也一定要唾罵﹐而況在屈辱之後呢﹖他於是發生了回憶﹐又發生了敵愾了。\n\n　　“我不知道我今天為什麼這樣晦氣﹐原來就因為見了你﹗”他想。\n\n　　他迎上去﹐大聲的吐一口唾沫﹕“咳﹐呸﹗”\n\n　　小尼姑全不睬﹐低了頭只是走。阿Ｑ走近伊身旁﹐突然伸出手去摩著伊新剃的頭皮﹐呆笑著﹐說﹕“禿兒﹗快回去﹐和尚等著你……”\n\n　　“你怎麼動手動腳……”尼姑滿臉通紅的說﹐一面趕快走。\n\n　　酒店裡的人大笑了。阿Ｑ看見自己的勛業得了賞識﹐便愈加興高采烈起來﹕\n\n　　“和尚動得﹐我動不得﹖”他扭住伊的面頰。\n\n　　酒店裡的人大笑了。阿Ｑ更得意﹐而且為滿足那些賞鑒家起見﹐再用力的一擰﹐才放手。\n\n　　他這一戰﹐早忘卻了王胡﹐也忘卻了假洋鬼子﹐似乎對於今天的一切〈晦氣〉都報了仇﹔而且奇怪﹐又彷彿全身比拍拍的響了之後更輕鬆﹐飄飄然的似乎要飛去了。“這斷子絕孫的阿Ｑ﹗”遠遠地聽得小尼姑的帶哭的聲音。“哈哈哈﹗”阿Ｑ十分得意的笑。\n\n　　“哈哈哈﹗”酒店裡的人也九分得意的笑。\n\n\n第四章　戀愛的悲劇\n\n　　有人說﹕有些勝利者﹐願意敵手如虎﹐如鷹﹐他才感得勝利的歡喜﹔假使如羊﹐如小雞﹐他便反覺得勝利的無聊。又有些勝利者﹐當克服一切之後﹐看見死的死了﹐降的降了﹐“臣誠惶誠恐死罪死罪”﹐他於是沒有了敵人﹐沒有了對手﹐沒有了朋友﹐只有自己在上﹐一個﹐孤另另﹐悽涼﹐寂寞﹐便反而感到了勝利的悲哀。然而我們的阿Ｑ卻沒有這樣乏﹐他是永遠得意的﹕這或者也是中國精神文明冠於全球的一個證據了。\n\n　　看哪﹐他飄飄然的似乎要飛去了﹗\n\n　　然而這一次的勝利﹐卻又使他有些異樣。他飄飄然的飛了大半天﹐飄進土谷祠﹐照例應該躺下便打鼾。誰知道這一晚﹐他很不容易合眼﹐他覺得自己的大拇指和第二指有點古怪﹕彷彿比平常滑膩些。不知道是小尼姑的臉上有一點滑膩的東西粘在他指上﹐還 是他的指頭在小尼姑臉上磨得滑膩了﹖……\n\n　　“斷子絕孫的阿Ｑ﹗”\n\n　　阿Ｑ的耳朵裡又聽到這句話。他想﹕不錯﹐應該有一個女人﹐斷子絕孫便沒有人供一碗飯﹐……應該有一個女人。夫“不孝有三無後為大”〔２７〕﹐而“若敖之鬼餒而”〔２８〕﹐也是一件人生的大哀﹐所以他那思想﹐其實是樣樣合於聖經賢傳的﹐只可惜後來有些“不能收其放心”〔２９〕了。\n\n　　“女人﹐女人﹗……”他想。\n\n　　“……和尚動得……女人﹐女人﹗……女人\n﹗”他又想。\n\n　　我們不能知道這晚上阿Ｑ在什麼時候才打鼾。但大約他從此總覺得指頭有些滑膩﹐所以他從此總有些飄飄然﹔“女……”他想。\n\n　　即此一端﹐我們便可以知道女人是害人的東西。\n\n　　中國的男人﹐本來大半都可以做聖賢﹐可惜全被女人毀掉了。商是妲己〔３０〕鬧亡的﹔周是褒姒弄壞的﹔秦……雖然史無明文﹐我們也假定他因為女人﹐大約未必十分錯﹔而董卓可是的確給貂蟬害死了。\n\n　　阿Ｑ本來也是正人﹐我們雖然不知道他曾蒙什麼明師指授過﹐但他對於“男女之大防”〔３１〕卻歷來非常嚴﹔也很有排斥異端──如小尼姑及假洋鬼子之類 ──的正氣。他的學說是﹕凡尼姑﹐一定與和尚私通﹔一個女人在外面走﹐一定想引誘野男人﹔一男一女在那裡講話﹐一定要有勾當了。為懲治他們起見﹐所以他往往怒目而視﹐或者大聲說幾句〈誅心〉〔３２〕話﹐或者在冷僻處﹐便從後面擲一塊小石頭。\n\n　　誰知道他將到〈而立〉〔３３〕之年﹐竟被小尼姑害得飄飄然了。這飄飄然的精神﹐在禮教上是不應該有的﹐──所以女人真可惡﹐假使小尼姑的臉上不滑膩﹐ 阿Ｑ便不至於被蠱﹐又假使小尼姑的臉上蓋一層布﹐阿Ｑ便也不至於被蠱了﹐──他五六年前﹐曾在戲臺下的人叢中擰過一個女人的大腿﹐但因為隔一層褲﹐所以此後並不飄飄然﹐──而小尼姑並不然﹐這也足見異端之可惡。\n\n　　“女……”阿Ｑ想。\n\n　　他對於以為“一定想引誘野男人”的女人﹐時常留心看﹐然而伊並不對他笑。他對於和他講話的女人﹐也時常留心聽﹐然而伊又並不提起關於什麼勾當的話來。哦﹐這也是女人可惡之一節﹕伊們全都要裝〈假正經〉的。\n\n　　這一天﹐阿Ｑ在趙太爺家裡舂了一天米﹐吃過晚飯﹐便坐在廚房裡吸旱煙。倘在別家﹐吃過晚飯本可以回去的了﹐但趙府上晚飯早﹐雖說定例不准掌燈﹐一吃完便睡覺﹐然而偶然也有一些例外﹕其一﹐是趙大爺未進秀才的時候﹐准其點燈讀文章﹔其二﹐便是阿Ｑ來做短工的時候﹐准其點燈舂米。因為這一條例外﹐所以阿Ｑ在動手舂米之前﹐還坐在廚房裡吸旱煙。\n\n　　吳媽﹐是趙太爺家裡唯一的女僕﹐洗完了碗碟﹐也就在長凳上坐下了﹐而且和阿Ｑ談閒天﹕“太太兩天沒有吃飯哩﹐因為老爺要買一個小的……”“女人……吳媽……這小孤孀……”阿Ｑ想。\n\n　　“我們的少奶奶是八月裡要生孩子了……”\n\n　　“女人……”阿Ｑ想。\n\n　　阿Ｑ放下煙管﹐站了起來。\n\n　　“我們的少奶奶……”吳媽還嘮叨說。\n\n　　“我和你睏覺﹐我和你睏覺﹗”阿Ｑ忽然搶上去﹐對伊跪下了。\n\n　　一剎時中很寂然。\n\n　　“阿呀﹗”吳媽楞了一息﹐突然發抖﹐大叫著往外跑﹐且跑且嚷﹐似乎後來帶哭了。\n\n　　阿Ｑ對了牆壁跪著也發楞﹐於是兩手扶著空板凳﹐慢慢的站起來﹐彷彿覺得有些糟。他這時確也有些忐忑了﹐慌張的將煙管插在褲帶上﹐就想去舂米。蓬的一聲﹐頭上著了很粗的一下﹐他急忙迴轉身去﹐那秀才便拿了一支大竹杠站在他面前。\n\n　　“你反了﹐……你這……”\n\n　　大竹杠又向他劈下來了。阿Ｑ兩手去抱頭﹐拍的正打在指節上﹐這可很有一些痛。他衝出廚房門﹐彷彿背上又著了一下似的。\n\n　　“忘八蛋﹗”秀才在後面用了官話這樣罵。\n\n　　阿Ｑ奔入舂米場﹐一個人站著﹐還覺得指頭痛﹐還記得“忘八蛋”﹐因為這話是未莊的鄉下人從來不用﹐專是見過官府的闊人用的﹐所以格外怕﹐而印象也格外深。但這時﹐他那“女……”的思想卻也沒有了。而且打罵之後﹐似乎一件事也已經收束﹐倒反覺得一無窐礙似的﹐便動手去舂米。舂了一會﹐他熱起來了﹐又歇了手脫衣服。\n\n　　脫下衣服的時候﹐他聽得外面很熱鬧﹐阿Ｑ生平本來最愛看熱鬧﹐便即尋聲走出去了。尋聲漸漸的尋到趙太爺的內院裡﹐雖然在昏黃中﹐卻辨得出許多人﹐趙府一家連兩日不吃飯的太太也在內﹐還有間壁的鄒七嫂﹐真正本家的趙白眼﹐趙司晨。\n\n　　少奶奶正拖著吳媽走出下房來﹐一面說﹕“你到外面來﹐……不要躲在自己房裡想 ……”\n\n　　“誰不知道你正經﹐……短見是萬萬尋不得的。”鄒七嫂也從旁說。\n\n　　吳媽只是哭﹐夾些話﹐卻不甚聽得分明。\n\n　　阿Ｑ想﹕“哼﹐有趣﹐這小孤孀不知道鬧著什麼玩意兒了﹖”他想打聽﹐走近趙司晨的身邊。這時他猛然間看見趙大爺向他奔來﹐而且手裡捏著一支大竹杠。他看見這一支大竹杠﹐便猛然間悟到自己曾經被打﹐和這一場熱鬧似乎有點相關。他翻身便走﹐想逃回舂米場﹐不圖這支竹杠阻了他的去路﹐於是他又翻身便走﹐自然而然的走出後門﹐不多工夫﹐已在土谷祠內了。\n\n　　阿Ｑ坐了一會﹐皮膚有些起慄﹐他覺得冷了﹐因為雖在春季﹐而夜間頗有餘寒﹐尚不宜於赤膊。他也記得布衫留在趙家﹐但倘若去取﹐又深怕秀才的竹杠。然而地保進來了。\n\n　　“阿Ｑ﹐你的媽媽的﹗你連趙家的佣人都調戲起來﹐簡直是造反。害得我晚上沒有覺睡﹐你的媽媽的﹗……”\n\n　　如是云云的教訓了一通﹐阿Ｑ自然沒有話。臨末﹐因為在晚上﹐應該送地保加倍酒錢四百文﹐阿Ｑ正沒有現錢﹐便用一頂氈帽做抵押﹐並且訂定了五條件﹕\n一　明天用紅燭──要一斤重的──一對﹐香一封﹐到趙府上去賠罪。\n\n二　趙府上請道士祓除縊鬼﹐費用由阿Ｑ負擔。\n\n三　阿Ｑ從此不准踏進趙府的門檻。\n\n四　吳媽此後倘有不測﹐惟阿Ｑ是問。\n\n五阿Ｑ不准再去索取工錢和布衫。\n\n　　阿Ｑ自然都答應了﹐可惜沒有錢。幸而已經春天﹐棉被可以無用﹐便質了二千大錢﹐履行條約。赤膊磕頭之後﹐居然還剩幾文﹐他也不再贖氈帽﹐統統喝了酒了。但趙家也並不燒香點燭﹐因為太太拜佛的時候可以用﹐留著了。那破布衫是大半做了少奶奶八月間生下來的孩子的襯尿布﹐那小半破爛的便都做了吳媽的鞋底。\n\n\n第五章　生　計　問　題\n\n\n　　阿Ｑ禮畢之後﹐仍舊回到土谷祠﹐太陽下去了﹐漸漸覺得世上有些古怪。他仔細一想﹐終於省悟過來﹕其原因蓋在自己的赤膊。他記得破夾襖還在﹐便披在身上﹐躺倒了﹐待張開眼睛﹐原來太陽又已經照在西牆上頭了。他坐起 身﹐一面說道：“媽媽的……”\n\n　　他起來之後﹐也仍舊在街上逛﹐雖然不比赤膊之有切膚之痛﹐卻又漸漸的覺得世上有些古怪了。彷彿從這一天起﹐未莊的女人們忽然都怕了羞﹐伊們一見阿Ｑ走來﹐便個個躲進門裡去。甚而至於將近五十歲的鄒七嫂﹐也跟著別人亂鑽﹐而且將十一歲的女兒都叫進去了。阿Ｑ很以為奇﹐而且想﹕“這些東西忽然都學起小姐模樣來了。這娼婦們……”\n\n　　但他更覺得世上有些古怪﹐卻是許多日以後的事。其一﹐酒店不肯賒欠了﹔其二﹐ 管土谷祠的老頭子說些廢話﹐似乎叫他走﹔其三﹐他雖然記不清多少日﹐但確乎有許多日﹐沒有一個人來叫他做短工。酒店不賒﹐熬著也罷了﹔老頭子催他走﹐嚕囌一通也就算了﹔只是沒有人來叫他做短工﹐卻使阿Ｑ肚子餓﹕這委實是一件非常〈媽媽的〉的事情。\n\n\n　　阿Ｑ忍不下去了﹐他只好到老主顧的家裡去探問﹐──但獨不許踏進趙府的門檻﹐──然而情形也異樣﹕一定走出一個男人來﹐現了十分煩厭的相貌﹐像回覆乞丐一般的搖手道﹕\n\n　　“沒有沒有﹗你出去﹗”\n\n　　阿Ｑ愈覺得稀奇了。他想﹐這些人家向來少不了要幫忙﹐不至於現在忽然都無事﹐這總該有些蹊蹺在裡面了。他留心打聽﹐才知道他們有事都去叫小Ｄｏｎ〔３４〕。這 小Ｄ﹐是一個窮小子﹐又瘦又乏﹐在阿Ｑ的眼睛裡﹐位置是在王胡之下的﹐誰料這小子竟謀了他的飯碗去。所以阿Ｑ這一氣﹐更與平常不同﹐當氣憤憤的走著的時候﹐忽然將手一揚﹐喝道﹕“我手執鋼鞭將你打﹗〔３５〕……”\n\n　　幾天之後﹐他竟在錢府的照壁前遇見了小Ｄ。〈仇人相見份外眼明〉﹐阿Ｑ便迎上去﹐小Ｄ也站住了。\n\n　　“畜生﹗”阿Ｑ怒目而視的說﹐嘴角上飛出唾沫來。“我是蟲豸﹐好麼﹖……”小Ｄ說。\n\n　　這謙遜反使阿Ｑ更加憤怒起來﹐但他手裡沒有鋼鞭﹐於是祇得撲上去﹐伸手去拔小Ｄ的辮子。小Ｄ一手護住了自己的辮根﹐一手也來拔阿Ｑ的辮子﹐阿Ｑ便也將空著的一隻手護住了自己的辮根。從先前的阿Ｑ看來﹐小Ｄ本來是不足齒數的﹐但他近來挨了餓﹐又瘦又乏已經不下於小Ｄ﹐所以便成了勢均力敵的現象﹐四隻手拔著兩顆頭﹐都彎了腰﹐在錢家粉牆上映出一個藍色的虹形﹐至於半點鐘之久了。\n\n　　“好了﹐好了﹗”看的人們說﹐大約是解勸的。\n\n　　“好﹐好﹗”看的人們說﹐不知道是解勸﹐是頌揚﹐還是煽動。\n\n　　然而他們都不聽。阿Ｑ進三步﹐小Ｄ便退三步﹐都站著﹔小Ｄ進三步﹐阿Ｑ便退三步﹐又都站。大約半點鐘﹐──未莊少有自鳴鐘﹐所以很難說﹐或者二十分﹐──他 們的頭髮裡便都冒煙﹐額上便都流汗﹐阿Ｑ的手放鬆了﹐在同一瞬間﹐小Ｄ的手也正放鬆了﹐同時直起﹐同時退開﹐都擠出人叢去。\n\n　　“記著罷﹐媽媽的……”阿Ｑ回過頭去說。\n\n　　“媽媽的﹐記著罷……”﹐小Ｄ也回過頭來說。\n\n　　這一場〈龍虎鬥〉似乎並無勝敗﹐也不知道看的人可滿足﹐都沒有發什麼議論﹐而阿Ｑ卻仍然沒有人來叫他做短工。\n\n　　有一日很溫和﹐微風拂拂的頗有些夏意了﹐阿Ｑ卻覺得寒冷起來﹐但這還可擔當﹐第一倒是肚子餓。棉被﹐氈帽﹐布衫﹐早已沒有了﹐其次就賣了棉襖﹔現在有褲子﹐卻萬不可脫的﹔有破夾襖﹐又除了送人做鞋底之外﹐決定賣不出錢。他早想在路上拾得一注錢﹐但至今還沒有見﹔他想在自己的破屋裡忽然尋到一注錢﹐慌張的四顧﹐但屋內是空虛而且瞭然。於是他決計出門求食去了。\n\n　　他在路上走著要〈求食〉﹐看見熟識的酒店﹐看見熟識的饅頭﹐但他都走過了﹐不但沒有暫停﹐而且並不想要。他所求的不是這類東西了﹔他求的是什麼東西﹐他自己不知道。\n\n　　未莊本不是大村鎮﹐不多時便走盡了。村外多是水田﹐滿眼是新秧的嫩綠﹐夾著幾個圓形的活動的黑點﹐便是耕田的農夫。阿Ｑ並不賞鑒這田家樂﹐卻只是走﹐因為他直覺的知道這與他的〈求食〉之道是很遼遠的。但他終於走到靜修庵的牆外了。\n\n　　庵週圍也是水田﹐粉牆突出在新綠裡﹐後面的低土牆裡是菜園。阿Ｑ遲疑了一會﹐四面一看﹐並沒有人。他便爬上這矮牆去﹐扯著何首烏藤﹐但泥土仍然簌簌的掉﹐阿Ｑ的腳也索索的抖﹔終於攀著桑樹枝﹐跳到裡面了。裡面真是鬱鬱蔥蔥﹐但似乎並沒有黃酒饅頭﹐以及此外可吃的之類。靠西牆是竹叢﹐下面許多筍﹐只可惜都是並未煮熟的﹐還有油菜早經結子﹐芥菜已將開花﹐小白菜也很老了。\n\n　　阿Ｑ彷彿文童落第似的覺得很冤屈﹐他慢慢走近園門去﹐忽而非常驚喜了﹐這分明是一畦老蘿蔔。他於是蹲下便拔﹐而門口突然伸出一個很圓的頭來﹐又即縮回去了﹐這分明是小尼姑。小尼姑之流是阿Ｑ本來視若草芥的﹐但世事須〈退一步想〉﹐所以他便趕緊拔起四個蘿蔔﹐擰下青葉﹐兜在大襟裡。然而老尼姑已經出來了。\n\n　　“阿彌陀佛﹐阿Ｑ﹐你怎麼跳進園裡來偷蘿蔔﹗……阿呀﹐罪過呵﹐阿唷﹐阿彌陀佛﹗……”\n\n\n　　“我什麼時候跳進你的園裡來偷蘿蔔﹖”阿Ｑ且看且走的說。\n\n　　“現在……這不是﹖”老尼姑指著他的衣兜。\n\n　　“這是你的﹖你能叫得他答應你麼﹖你……”\n\n　　阿Ｑ沒有說完話﹐拔步便跑﹔追來的是一匹很肥大的黑狗。這本來在前門的﹐不知怎的到後園來了。黑狗哼而且追﹐已經要咬著阿Ｑ的腿﹐幸而從衣兜裡落下一個蘿蔔來﹐那狗給一嚇﹐略略一停﹐阿Ｑ已經爬上桑樹﹐跨到土牆﹐連人和蘿蔔都滾出牆外面了。只剩著黑狗還在對著桑樹嗥﹐老尼姑念佛。\n\n　　阿Ｑ怕尼姑又放出黑狗來﹐拾起蘿蔔便走﹐沿路又檢了幾塊小石頭﹐但黑狗卻並不再出現。阿Ｑ於是拋了石塊﹐一面走一面吃﹐而且想道﹐這裡也沒有什麼東西尋﹐不如進城去……\n\n　　待三個蘿蔔吃完時﹐他已經打定了進城的主意了。\n\n\n第六章　從中興到末路\n\n　　在未莊再看見阿Ｑ出現的時候﹐是剛過了這年的中秋。人們都驚異﹐說是阿Ｑ回來了﹐於是又回上去想道﹐他先前那裡去了呢﹖阿Ｑ前幾回的上城﹐大抵早就興高采烈的對人說﹐但這一次卻並不﹐所以也沒有一個人留心到。他或者也曾告訴過管土谷祠的老頭子﹐然而未莊老例﹐只有趙太爺錢太爺和秀才大爺上城才算一件事。假洋鬼子尚且不足數﹐何況是阿Ｑ﹕因此老頭子也就不替他宣傳﹐而未莊的社會上也就無從知道了。\n\n　　但阿Ｑ這回的回來﹐卻與先前大不同﹐確乎很值得驚異。天色將黑﹐他睡眼矇矓的在酒店門前出現了﹐他走近櫃檯﹐從腰間伸出手來﹐滿把是銀的和銅的﹐在櫃上一扔說：“現錢﹗打酒來﹗”穿的是新夾襖﹐看去腰間還掛著一個大搭連﹐沉鈿鈿的將褲帶墜成了很彎很彎的弧線。未莊老例﹐看見略有些醒目的人物﹐是與其慢也寧敬的﹐現在雖然明知道是阿Ｑ﹐但因為和破夾襖的阿Ｑ有些兩樣了﹐古人云：“士別三日便當刮目相待”〔３６〕﹐所以堂倌﹐掌櫃﹐酒客﹐路人﹐便自然顯出一種疑而且敬的形態來。掌櫃既先之以點頭﹐又繼之以談話﹕“阿Ｑ﹐你回來了﹗”\n\n　　“回來了。”\n\n　　“發財發財﹐你是──在……”\n\n　　“上城去了﹗”\n\n　　這一件新聞﹐第二天便傳遍了全未莊。人人都願意知道現錢和新夾襖的阿Ｑ的中興史﹐所以在酒店裡﹐茶館裡﹐廟檐下﹐便漸漸的探聽出來了。這結果﹐是阿Ｑ得了新敬畏。\n\n　　據阿Ｑ說﹐他是在舉人老爺家裡幫忙。這一節﹐聽的人都肅然了。這老爺本姓白﹐但因為合城裡只有他一個舉人﹐所以不必再冠姓﹐說起舉人來就是他。這也不獨在未莊是如此﹐便是一百里方圓之內也都如此﹐人們幾乎多以為他的姓名就叫舉人老爺的了。在這人的府上幫忙﹐那當然是可敬的。但據阿Ｑ又說﹐他卻不高興再幫忙了﹐因為這舉人老爺實在太〈媽媽的〉了。這一節﹐聽的人都嘆息而且快意﹐因為阿Ｑ本不配在舉人老爺家裡幫忙﹐而不幫忙是可惜的。\n\n　　據阿Ｑ說﹐他的回來﹐似乎也由於不滿意城裡人﹐這就在他們將長凳稱為條凳﹐而且煎魚用蔥絲﹐加以最近觀察所得的缺點﹐是女人的走路也扭得不很好。然而也偶有大可佩服的地方﹐即如未莊的鄉下人不過打三十二張的竹牌〔３７〕﹐只有假洋鬼子能夠叉〈麻醬〉﹐城裡卻連小烏龜子都叉得精熟的。什麼假洋鬼子﹐只要放在城裡的十幾歲的小烏龜子的手裡﹐也就立刻是〈小鬼見閻王〉。這一節﹐聽的人都赧然了。“你們可看見過殺頭麼﹖”阿Ｑ說：“咳﹐好看。殺革命黨。唉﹐好看好看﹐……”他搖搖頭﹐將唾沫飛在正對面的趙司晨的臉上。這一節﹐聽的人都凜然了。但阿Ｑ又四面一看﹐忽然揚起右手﹐照著伸長脖子聽得出神的王胡的後項窩上直劈下去道﹕\n\n　　“嚓﹗”\n\n　　王胡驚得一跳﹐同時電光石火似的趕快縮了頭﹐而聽的人又都悚然而且欣然了。從此王胡瘟頭瘟腦的許多日﹐並且再不敢走近阿Ｑ的身邊﹔別的人也一樣。\n\n　　阿Ｑ這時在未莊人眼睛裡的地位﹐雖不敢說超過趙太爺﹐但謂之差不多﹐大約也就沒有什麼語病的了。\n\n　　然而不多久﹐這阿Ｑ的大名忽又傳遍了未莊的閨中。雖然未莊只有錢趙兩姓是大屋﹐此外十之九都是淺閨﹐但閨中究竟是閨中﹐所以也算得一件神異。女人們見面時一定說﹐鄒七嫂在阿Ｑ那裡買了一條藍綢裙﹐舊固然是舊的﹐但只化了九角錢。還有趙白眼的母親﹐──一說是趙司晨的母親﹐待考﹐──也買了一件孩子穿的大紅洋紗衫﹐七成新﹐只用三百大錢九二串〔３８〕。於是伊們都眼巴巴的想見阿Ｑ﹐缺綢裙的想問他買綢裙﹐要洋紗衫的想問他買洋紗衫﹐不但見了不逃避﹐有時阿Ｑ已經走過了﹐也還要追上去叫住他﹐問道﹕“阿Ｑ﹐你還有綢裙麼﹖沒有﹖紗衫也要的﹐有罷﹖”\n\n　　後來這終於從淺閨傳進深閨裡去了。因為鄒七嫂得意之餘﹐將伊的綢裙請趙太太去鑒賞﹐趙太太又告訴了趙太爺而且著實恭維了一番。趙太爺便在晚飯桌上﹐和秀才大爺討論﹐以為阿Ｑ實在有些古怪﹐我們門窗應該小心些﹔但他的東西﹐不知道可還有什麼可買﹐也許有點好東西罷。加以趙太太也正想買一件價廉物美的皮背心。於是家族決議﹐便託鄒七嫂即刻去尋阿Ｑ﹐而且為此新闢了第三種的例外﹕這晚上也姑且特准點油燈。\n\n　　油燈幹了不少了﹐阿Ｑ還不到。趙府的全眷都很焦急﹐打著呵欠﹐或恨阿Ｑ太飄忽﹐或怨鄒七嫂不上緊。趙太太還怕他因為春天的條件不敢來﹐而趙太爺以為不足慮﹕因為這是〈我〉去叫他的。果然﹐到底趙太爺有見識﹐阿Ｑ終於跟著鄒七嫂進來了。\n\n　　“他只說沒有沒有﹐我說你自己當面說去﹐他還要說﹐我說……”鄒七嫂氣喘吁吁的走著說。\n\n　　“太爺﹗”阿Ｑ似笑非笑的叫了一聲﹐在檐下站住了。\n\n　　“阿Ｑ﹐聽說你在外面發財﹐”趙太爺踱開去﹐眼睛打量著他的全身﹐一面說。“那很好﹐那很好的。這個﹐……聽說你有些舊東西﹐……可以都拿來看一看﹐……這也並不是別的﹐因為我倒要……”\n\n　　“我對鄒七嫂說過了。都完了。”\n\n　　“完了﹖”趙太爺不覺失聲的說﹐“那裡會完得這樣快呢﹖”\n\n　　“那是朋友的﹐本來不多。他們買了些﹐……”\n\n　　“總該還有一點罷。”\n\n　　“現在﹐只剩了一張門幕了。”\n\n　　“就拿門幕來看看罷。”趙太太慌忙說。\n\n　　“那麼﹐明天拿來就是﹐”趙太爺卻不甚熱心了。“阿Ｑ﹐你以後有什麼東西的時 候﹐你儘先送來給我們看﹐……”\n\n　　“價錢決不會比別家出得少﹗”秀才說。秀才娘子忙一瞥阿Ｑ的臉﹐看他感動了沒有。\n\n　　“我要一件皮背心。”趙太太說。\n\n　　阿Ｑ雖然答應著﹐卻懶洋洋的出去了﹐也不知道他是否放在心上。這使趙太爺很失望﹐氣憤而且擔心﹐至於停止了打呵欠。秀才對於阿Ｑ的態度也很不平﹐於是說﹐這忘八蛋要提防﹐或者竟不如吩咐地保﹐不許他住在未莊。但趙太爺以為不然﹐說這也怕要結怨﹐況且做這路生意的大概是〈老鷹不吃窩下食〉﹐本村倒不必擔心的﹔只要自己夜裡警醒點就是了。秀才聽了這〈庭訓〉〔３９〕﹐非常之以為然﹐便即刻撤消了驅逐阿Ｑ的提議﹐而且叮囑鄒七嫂﹐請伊萬不要向人提起這一段話。\n\n　　但第二日﹐鄒七嫂便將那藍裙去染了皂﹐又將阿Ｑ可疑之點傳揚出去了﹐可是確沒有提起秀才要驅逐他這一節。然而這已經於阿Ｑ很不利。最先﹐地保尋上門了 ﹐取了他的門幕去﹐阿Ｑ說是趙太太要看的﹐而地保也不還﹐並且要議定每月的孝敬錢。其次﹐是村人對於他的敬畏忽而變相了﹐雖然還不敢來放肆﹐卻很有遠避的神情﹐而這神情和先前的防他來〈嚓〉的時候又不同﹐頗混著〈敬而遠之〉的分子了。\n\n　　只有一班閒人們卻還要尋根究底的去探阿Ｑ的底細。阿Ｑ也並不諱飾﹐傲然的說出他的經驗來。從此他們才知道﹐他不過是一個小腳色﹐不但不能上牆﹐並且不能進洞﹐只站在洞外接東西。有一夜﹐他剛纔接到一個包﹐正手再進去﹐不一會﹐只聽得裡面大嚷起來﹐他便趕緊跑﹐連夜爬出城﹐逃回未莊來了﹐從此不敢再去做。然而這故事卻於阿Ｑ更不利﹐村人對於阿Ｑ的〈敬而遠之〉者﹐本因為怕結怨﹐誰料他不過是一個不敢再偷的偷兒呢﹖這實在是〈斯亦不足畏也矣〉〔４０〕。\n\n　　第七章　革　　命\n\n　　宣統三年九月十四日〔４１〕──即阿Ｑ將搭連賣給趙白眼的這一天──三更四點﹐有一隻大烏篷船到了趙府上的河埠頭。這船從黑漆漆中蕩來﹐鄉下人睡得熟﹐都沒有知道﹔出去時將近黎明﹐卻很有幾個看見的了。據探頭探腦的調查來的結果﹐知道那竟是舉人老爺的船﹗\n\n　　那船便將大不安載給了未莊﹐不到正午﹐全村的人心就很搖動。船的使命﹐趙家本來是很秘密的﹐但茶坊酒肆裡卻都說﹐革命黨要進城﹐舉人老爺到我們鄉下來逃難了。惟有鄒七嫂不以為然﹐說那不過是幾口破衣箱﹐舉人老爺想來寄存的﹐卻已被趙太爺回覆轉去。其實舉人老爺和趙秀才素不相識﹐在理本不能有〈共患難〉的情誼﹐況且鄒七嫂又和趙家是鄰居﹐見聞較為切近﹐所以大概該是伊對的。\n\n　　然而謠言很旺盛﹐說舉人老爺雖然似乎沒有親到﹐卻有一封長信﹐和趙家排了〈轉折親〉。趙太爺肚裡一輪﹐覺得於他總不會有壞處﹐便將箱子留下了﹐現就塞在太太的床底下。至於革命黨﹐有的說是便在這一夜進了城﹐個個白盔白甲﹕穿著崇正皇帝的素〔４２〕。\n\n　　阿Ｑ的耳朵裡﹐本來早聽到過革命黨這一句話﹐今年又親眼見過殺掉革命黨。但他有一種不知從那裡來的意見﹐以為革命黨便是造反﹐造反便是與他為難﹐所以一向是〈深惡而痛絕之〉的。殊不料這卻使百里聞名的舉人老爺有這樣怕﹐於是他未免也有些〈神往〉了﹐況且未莊的一群鳥男女的慌張的神情﹐也使阿Ｑ更快意。\n\n　　“革命也好罷﹐”阿Ｑ想﹐“革這伙媽媽的的命﹐太可惡﹗太可恨﹗……便是我﹐也要投降革命黨了。”\n\n　　阿Ｑ近來用度窘﹐大約略略有些不平﹔加以午間喝了兩碗空肚酒﹐愈加醉得快﹐一面想一面走﹐便又飄飄然起來。不知怎麼一來﹐忽而似乎革命黨便是自己﹐未莊人卻都是他的俘虜了。他得意之餘﹐禁不住大聲的嚷道﹕「造反了﹗造反了﹗」\n\n　　未莊人都用了驚懼的眼光對他看。這一種可憐的眼光﹐是阿Ｑ從來沒有見過的﹐一見之下﹐又使他舒服得如六月裡喝了雪水。他更加高興的走而且喊道﹕「好﹐……我要什麼就是什麼﹐我歡喜誰就是誰。得得﹐鏘鏘﹗\n\n　　悔不該﹐酒醉錯斬了鄭賢弟﹐悔不該﹐呀呀呀……\n\n　　得得﹐鏘鏘﹐得﹐鏘令鏘﹗\n\n　　我手執鋼鞭將你打……」\n\n　　趙府上的兩位男人和兩個真本家﹐也正站在大門口論革命。阿Ｑ沒有見﹐昂了頭直 唱過去。\n\n　　「得得﹐……」\n\n　　「老Ｑ﹐」趙太爺怯怯的迎¨低聲的叫。\n\n　　「鏘鏘﹐」阿Ｑ料不到他的名字會和「老」字聯結起來﹐以為是一句別的話﹐與己無干﹔只是唱。「得﹐鏘﹐鏘令鏘﹐鏘﹗」「老Ｑ。」\n\n　　「悔不該……」\n\n　　「阿Ｑ﹗」秀才祇得直呼其名了。\n\n　　阿Ｑ這才站住﹐歪¨頭問道﹐「什麼﹖」\n\n　　「老Ｑ﹐……現在……」趙太爺卻又沒有話﹐「現在……發財麼﹖」\n\n　　「發財﹖自然。要什麼就是什麼……」\n\n　　「阿……Ｑ哥﹐像我們這樣窮朋友是不要緊的……」趙白眼惴惴的說﹐似乎想探革命黨的口風。\n\n　　「窮朋友﹖你總比我有錢。」阿Ｑ說¨自去了。\n\n　　大家都憮然﹐沒有話。趙太爺父子回家﹐晚上商量到點燈。趙白眼回家﹐便從腰間扯下搭連來﹐交給他女人藏在箱底裡。\n\n　　阿Ｑ飄飄然的飛了一通﹐回到土谷祠﹐酒已經醒透了。這晚上﹐管祠的老頭子也意外的和氣﹐請他喝茶﹔阿Ｑ便向他要了兩個餅﹐吃完之後﹐又要了一支點過的四兩燭和一個樹燭臺﹐點起來﹐獨自躺在自己的小屋裡。他說不出的新鮮而且高興﹐燭火像元夜似的閃閃的跳﹐他的思想也迸跳起來了﹕「造反﹖有趣﹐……來了一陣白盔白甲的革命黨﹐都拿¨板刀﹐鋼鞭﹐炸彈﹐洋炮﹐三尖兩刃刀﹐鉤鐮槍﹐走過土谷祠﹐叫道﹐『阿Ｑ﹗同去同去﹗』於是一同去。……」這時未莊的一夥鳥男女才好笑哩﹐跪下叫道﹐「阿Ｑ﹐饒命﹗」誰聽他﹗第一個該死的是小Ｄ和趙太爺﹐還有秀才﹐ 還有假洋鬼子﹐… …留幾條麼﹖王胡本來還可留﹐但也不要了。……\n\n　　「東西﹐……直走進去打開箱子來﹕元寶﹐洋錢﹐洋紗衫﹐……秀才娘子的一張寧式床〔４３〕先搬到土谷祠﹐此外便擺了錢家的桌椅﹐──或者也就用趙家的罷。自己是不動手的了﹐叫小Ｄ來搬﹐要搬得快﹐搬得不快打嘴巴。……」趙司晨的妹子真丑。 鄒七嫂的女兒過幾年再說。假洋鬼子的老婆會和沒有辮子的男人睡覺﹐嚇﹐不是好東西﹗秀才的老婆是眼胞上有疤的。……吳媽長久不見了﹐不知道在那裡﹐──可惜腳太大。\n\n　　阿Ｑ沒有想得十分停當﹐已經發了鼾聲﹐四兩燭還只點去了小半寸﹐紅焰焰的光照 ¨他張開的嘴。\n\n　　「荷荷﹗」阿Ｑ忽而大叫起來﹐抬了頭倉皇的四顧﹐待到看見四兩燭﹐卻又倒頭睡 去了。\n\n　　第二天他起得很遲﹐走出街上看時﹐樣樣都照舊。他也仍然肚餓﹐他想¨﹐想不起什麼來﹔但他忽而似乎有了主意了﹐慢慢的跨開步﹐有意無意的走到靜修庵。\n\n　　庵和春天時節一樣靜﹐白的牆壁和漆黑的門。他想了一想﹐前去打門﹐一隻狗在裡面叫。他急急拾了幾塊斷磚﹐再上去較為用力的打﹐打到黑門上生出許多麻點的時候﹐ 才聽得有人來開門。\n\n　　阿Ｑ連忙捏好磚頭﹐擺開馬步﹐準備和黑狗來開戰。但庵門只開了一條縫﹐並無黑狗從中衝出﹐望進去只有一個老尼姑。\n\n　　「你又來什麼事﹖」伊大吃一驚的說。\n\n　　「革命了……你知道﹖……」阿Ｑ說得很含胡。\n\n　　「革命革命﹐革過一革的﹐……你們要革得我們怎麼樣呢﹖」老尼姑兩眼通紅的說。\n\n　　「什麼﹖……」阿Ｑ詫異了。\n\n　　「你不知道﹐他們已經來革過了﹗」\n\n　　「誰﹖……」阿Ｑ更其詫異了。\n\n　　「那秀才和洋鬼子﹗」\n\n　　阿Ｑ很出意外﹐不由的一錯愕﹔老尼姑見他失了銳氣﹐便飛速的關了門﹐阿Ｑ再推時﹐牢不可開﹐再打時﹐沒有回答了。\n\n　　那還是上午的事。趙秀才消息靈﹐一知道革命黨已在夜間進城﹐便將辮子盤在頂上﹐ 一早去拜訪那歷來也不相能的錢洋鬼子。這是「咸與維新」〔４４〕的時候了﹐所以他們便談得很投機﹐立刻成了情投意合的同志﹐也相約去革命。他們想而又想﹐才想出靜修庵裡有一塊「皇帝萬歲萬萬歲」的龍牌﹐是應該趕緊革掉的﹐於是又立刻同到庵裡去革命。因為老尼姑來阻擋﹐說了三句話﹐他們便將伊當作滿政府﹐在頭上很給了不少的棍子和栗鑿。尼姑待他們走後﹐定了神來檢點﹐龍牌固然已經碎在地上了﹐而且又不見了觀音娘娘座前的一個宣德爐〔４５〕。\n\n　　這事阿Ｑ後來才知道。他頗悔自己睡¨﹐但也深怪他們不來招呼他。他又退一步想道﹕「難道他們還沒有知道我已經投降了革命黨麼﹖」\n\n\n第八章　不　准　革　命\n\n\n　　未 莊的人心日見其安靜了。據傳來的消息﹐知道革命黨雖然進了城﹐倒還沒有什麼大異樣。知縣大老爺還是原官﹐不過改稱了什麼﹐而且舉人老爺也做了什麼──這些名目﹐未莊人都說不明白──官﹐帶兵的也還是先前的老把總〔４６〕。只有一件可怕的事是另有幾個不好的革命黨夾在裡面搗亂﹐第二天便動手剪辮子﹐聽說那鄰村的航船七斤便¨了道兒﹐弄得不像人樣子了。但這卻還不算大恐怖﹐因為未莊人本來少上城﹐即使偶有想進城的﹐也就立刻變了計﹐碰不¨這危險。阿Ｑ本也想進城去尋他的老朋友﹐一得這消息﹐也祇得作罷了。\n\n　　但未莊也不能說是無改革。幾天之後﹐將辮子盤在頂上的逐漸增加起來了﹐早經說過﹐最先自然是茂才公﹐其次便是趙司晨和趙白眼﹐後來是阿Ｑ。倘在夏天﹐大家將辮子盤在頭頂上或者打一個結﹐本不算什麼稀奇事﹐但現在是暮秋﹐所以這「秋行夏令」 的情形﹐在盤辮家不能不說是萬分的英斷﹐而在未莊也不能說無關於改革了。\n\n　　趙司晨腦後空蕩蕩的走來﹐看見的人大嚷說﹐「革命黨來了﹗」\n\n　　阿Ｑ聽到了很羨慕。他雖然早知道秀才盤辮的大新聞﹐但總沒有想到自己可以照樣做﹐現在看見趙司晨也如此﹐才有了學樣的意思﹐定下實行的決心。他用一支竹筷將辮子盤在頭頂上﹐遲疑多時﹐這才放膽的走去。\n\n　　他在街上走﹐人也看他﹐然而不說什麼話﹐阿Ｑ當初很不快﹐後來便很不平。他近來很容易鬧脾氣了﹔其實他的生活﹐倒也並不比造反之前反艱難﹐人見他也客氣﹐店鋪也不說要現錢。而阿Ｑ總覺得自己太失意﹕既然革了命﹐不應該只是這樣的。況且有一回看見小Ｄ﹐愈使他氣破肚皮了。\n\n　　小Ｄ也將辮子盤在頭頂上了﹐而且也居然用一支竹筷。阿Ｑ萬料不到他也敢這樣做﹐ 自己也決不准他這樣做﹗小Ｄ是什麼東西呢﹖他很想即刻揪住他﹐拗斷他的竹筷﹐放下他的辮子﹐並且批他幾個嘴巴﹐聊且懲罰他忘了生辰八字﹐也敢來做革命黨的罪。但他 終於饒放了﹐單是怒目而視的吐一口唾沫道「呸﹗」\n\n　　這幾日裡﹐進城去的只有一個假洋鬼子。趙秀才本也想靠¨寄存箱子的淵源﹐親身去拜訪舉人老爺的﹐但因為有剪辮的危險﹐所以也就中止了。他寫了一封「黃傘格」〔 ４７〕的信﹐託假洋鬼子帶上城﹐而且託他給自己紹介紹介﹐去進自由黨。假洋鬼子回來時﹐向秀才討還了四塊洋錢﹐秀才便有一塊銀桃子掛在大襟上了﹔未莊人都驚服﹐說這是柿油黨的頂子〔４８〕﹐抵得一個翰林〔４９〕﹔趙太爺因此也驟然大闊﹐遠過於 他兒子初雋秀才的時候﹐所以目空一切﹐見了阿Ｑ﹐也就很有些不放在眼裡了。阿Ｑ正在不平﹐又時時刻刻感¨冷落﹐一聽得這銀桃子的傳說﹐他立即悟出自己之所以冷落的原因了﹕要革命﹐單說投降﹐是不行的﹔盤上辮子﹐也不行的﹔第一¨仍然要和革命黨 去結識。他生平所知道的革命黨只有兩個﹐城裡的一個早已「嚓」的殺掉了﹐現在只剩了一個假洋鬼子。他除卻趕緊去和假洋鬼子商量之外﹐再沒有別的道路了。\n\n　　錢府的大門正開¨﹐阿Ｑ便怯怯的□進去。他一到裡面﹐很吃了驚﹐只見假洋鬼子正站在院子的中央﹐一身烏黑的大約是洋衣﹐身上也掛¨一塊銀桃子﹐手裡是阿Ｑ曾經領教過的棍子﹐已經留到一尺多長的辮子都拆開了披在肩背上﹐蓬頭散髮的像一個劉海仙 〔５０〕。對面挺直的站¨趙白眼和三個閒人﹐正在必恭必敬的聽說話。\n\n　　阿Ｑ輕輕的走近了﹐站在趙白眼的背後﹐心裡想招呼﹐卻不知道怎麼說才好﹕叫他假洋鬼子固然是不行的了﹐洋人也不妥﹐革命黨也不妥﹐或者就應該叫洋先生了罷。\n\n　　洋先生卻沒有見他﹐因為白¨眼睛講得正起勁﹕「我是性急的﹐所以我們見面﹐我總是說﹕洪哥〔５１〕﹗我們動手罷﹗他卻總說道Ｎｏ〔５２〕﹗──這是洋話﹐你們不懂的。否則早已成功了。然而這正是他做事小心的地方。他再三再四的請我上湖北﹐ 我還沒有肯。誰願意在這小縣城裡做事情。……」\n\n　　「唔﹐……這個……」阿Ｑ候他略停﹐終於用十二分的勇氣開口了﹐但不知道因為 什麼﹐又並不叫他洋先生。\n\n　　聽¨說話的四個人都吃驚的回顧他。洋先生也才看見﹕「什麼﹖」\n\n　　「我……」\n\n　　「出去﹗」\n\n　　「我要投……」\n\n　　「滾出去﹗」洋先生揚起哭喪棒來了。\n\n　　趙白眼和閒人們便都吆喝道﹕「先生叫你滾出去﹐你還不聽麼﹗」\n\n　　阿Ｑ將手向頭上一遮﹐不自覺的逃出門外﹔洋先生倒也沒有追。他快跑了六十多步﹐ 這才慢慢的走﹐於是心裡便湧起了懮愁﹕洋先生不准他革命﹐他再沒有別的路﹔從此決不能望有白盔白甲的人來叫他﹐他所有的抱負﹐志嚮﹐希望﹐前程﹐全被一筆勾銷了。 至於閒人們傳揚開去﹐給小Ｄ王胡等輩笑話﹐倒是還在其次的事。\n\n　　他似乎從來沒有經驗過這樣的無聊。他對於自己的盤辮子﹐彷彿也覺得無意味﹐要侮蔑﹔為報仇起見﹐很想立刻放下辮子來﹐但也沒有竟放。他游到夜間﹐賒了兩碗酒﹐ 喝下肚去﹐漸漸的高興起來了﹐思想裡才又出現白盔白甲的碎片。\n\n　　有一天﹐他照例的混到夜深﹐待酒店要關門﹐才踱回土谷祠去。\n\n　　拍﹐吧﹗\n\n　　他忽而聽得一種異樣的聲音﹐又不是爆竹。阿Ｑ本來是愛看熱鬧﹐愛管閒事的﹐便在暗中直尋過去。似乎前面有些腳步聲﹔他正聽﹐猛然間一個人從對面逃來了。阿Ｑ一看見﹐便趕緊翻身跟¨逃。那人轉彎﹐阿Ｑ也轉彎﹐既轉彎﹐那人站住了﹐阿Ｑ也站住。 他看後面並無什麼﹐看那人便是小Ｄ。「什麼﹖」阿Ｑ不平起來了。\n\n　　「趙……趙家遭搶了﹗」小Ｄ氣喘吁吁的說。\n\n　　阿Ｑ的心怦怦的跳了。小Ｄ說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐但是不分明﹐他還想上前﹐兩只腳卻沒有動。\n\n　　這一夜沒有月﹐未莊在黑暗裡很寂靜﹐寂靜到像羲皇〔５３〕時候一般太平。阿Ｑ站¨看到自己發煩﹐也似乎還是先前一樣﹐在那裡來來往往的搬﹐箱子抬出了 ﹐器具抬出了﹐秀才娘子的寧式床也抬出了﹐……抬得他自己有些不信他的眼睛了。但他決計不再上前﹐卻回到自己的祠裡去了。\n\n　　土谷祠裡更漆黑﹔他關好大門﹐摸進自己的屋子裡。他躺了好一會﹐這才定了神﹐ 而且發出關於自己的思想來﹕白盔白甲的人明明到了﹐並不來打招呼﹐搬了許多好東西﹐ 又沒有自己的份﹐──這全是假洋鬼子可惡﹐不准我造反﹐否則﹐這次何至於沒有我的 份呢﹖阿Ｑ越想越氣﹐終於禁不住滿心痛恨起來﹐毒毒的點一點頭﹕「不准我造反﹐只 准你造反﹖媽媽的假洋鬼子﹐──好﹐你造反﹗造反是殺頭的罪名呵﹐我總要告一狀﹐ 看你抓進縣裡去殺頭﹐──滿門抄斬﹐──嚓﹗嚓﹗」\n\n　　第九章　大　團　圓\n\n　　趙家遭搶之後﹐未莊人大抵很快意而且恐慌﹐阿Ｑ也很快意而且恐慌。但四天之後﹐阿Ｑ在半夜裡忽被抓進縣城裡去了。那時恰是暗夜﹐一隊兵﹐一隊團丁﹐一隊警察﹐五個偵探﹐悄悄地到了未莊﹐乘昏暗圍住土谷祠﹐正對門架好機關槍﹔然而阿Ｑ不衝出。許多時沒有動靜﹐把總焦急起來了﹐懸了二十千的賞﹐才有兩個團丁冒了險﹐口止俞垣進去﹐裡應外合﹐一擁而入﹐將阿Ｑ抓出來﹔直待擒出祠外面的機關槍左近﹐他才有些清醒了。\n\n　　到進城﹐已經是正午﹐阿Ｑ見自己被攙進一所破衙門﹐轉了五六個彎﹐便推在一間小屋裡。他剛剛一蹌踉﹐那用整株的木料做成的柵欄門便跟¨他的腳跟闔上了﹐其餘的三面都是牆壁﹐仔細看時﹐屋角上還有兩個人。\n\n　　阿Ｑ雖然有些忐忑﹐卻並不很苦悶﹐因為他那土谷祠裡的臥室﹐也並沒有比這間屋子更高明。那兩個也彷彿是鄉下人﹐漸漸和他兜搭起來了﹐一個說是舉人老爺要追他祖父欠下來的陳租﹐一個不知道為了什麼事。他們問阿Ｑ﹐阿Ｑ爽利的答道﹐「因為我想造反。」\n\n　　他下半天便又被抓出柵欄門去了﹐到得大堂﹐上面坐¨一個滿頭剃得精光的老頭子。 阿Ｑ疑心他和尚﹐但看見下面站¨一排兵﹐兩旁又站¨十幾個長衫人物﹐也有滿頭剃 得精光像這老頭子的﹐也有將一尺來長的頭髮披在背後像那假洋鬼子的﹐都是一臉橫肉﹐ 怒目而視的看他﹔他便知道這人一定有些來歷﹐膝關節立刻自然而然的寬鬆﹐便跪了下去了。「站¨說﹗不要跪﹗」長衫人物都吆喝說。\n\n　　阿Ｑ雖然似乎懂得﹐但總覺得站不住﹐身不由己的蹲了下去﹐而且終於趁勢改為跪下了。\n\n　　「奴隸性﹗……」長衫人物又鄙夷似的說﹐但也沒有叫他起來。\n\n　　「你從實招來罷﹐免得吃苦。我早都知道了。招了可以放你。」那光頭的老頭子看 定了阿Ｑ的臉﹐沉靜的清楚的說。「招罷﹗」長衫人物也大聲說。\n\n　　「我本來要……來投……」阿Ｑ胡里胡塗的想了一通﹐這才斷斷續續的說。\n\n　　「那麼﹐為什麼不來的呢﹖」老頭子和氣的問。\n\n　　「假洋鬼子不准我﹗」\n\n　　「胡說﹗此刻說﹐也遲了。現在你的同黨在那裡﹖」「什麼﹖……」\n\n　　「那一晚打劫趙家的一夥人。」\n\n　　「他們沒有來叫我。他們自己搬走了。」阿Ｑ提起來便憤憤。\n\n　　「走到那裡去了呢﹖說出來便放你了。」老頭子更和氣了。「我不知道﹐……他們沒有來叫我……」\n\n　　然而老頭子使了一個眼色﹐阿Ｑ便又被抓進柵欄門裡了。他第二次抓出柵欄門﹐是第二天的上午。\n\n　　大堂的情形都照舊。上面仍然坐¨光頭的老頭子﹐阿Ｑ也仍然下了跪。\n\n　　老頭子和氣的問道﹐「你還有什麼話說麼﹖」\n\n　　阿Ｑ一想﹐沒有話﹐便回答說﹐「沒有。」\n\n　　於是一個長衫人物拿了一張紙﹐並一支筆送到阿Ｑ的面前﹐要將筆塞在他手裡。阿Ｑ這時很吃驚﹐幾乎「魂飛魄散」了﹕因為他的手和筆相關﹐這回是初次。他正不知怎樣拿﹔那人卻又指¨一處地方教他畫花押。\n\n　　「我……我……不認得字。」阿Ｑ一把抓住了筆﹐惶恐而且慚愧的說。\n\n　　「那麼﹐便宜你﹐畫一個圓圈﹗」\n\n　　阿Ｑ要畫圓圈了﹐那手捏¨筆卻只是抖。於是那人替他將紙鋪在地上﹐阿Ｑ伏下去﹐ 使盡了平生的力畫圓圈。他生怕被人笑話﹐立志要畫得圓﹐但這可惡的筆不但很沉重﹐ 並且不聽話﹐剛剛一抖一抖的幾乎要合縫﹐卻又向外一聳﹐畫成瓜子模樣了。\n\n　　阿Ｑ正羞愧自己畫得不圓﹐那人卻不計較﹐早已掣了紙筆去﹐許多人又將他第二次 抓進柵欄門。\n\n\n　　他第二次進了柵欄﹐倒也並不十分懊惱。他以為人生天地之間﹐大約本來有時要抓進抓出﹐有時要在紙上畫圓圈的﹐惟有圈而不圓﹐卻是他「行狀」上的一個污點。但不多時也就釋然了﹐他想﹕孫子才畫得很圓的圓圈呢。於是他睡¨了。\n\n　　然而這一夜﹐舉人老爺反而不能睡﹕他和把總嘔了氣了。舉人老爺主張第一要追贓﹐ 把總主張第一要示眾。把總近來很不將舉人老爺放在眼裡了﹐拍案打凳的說道﹐「懲一儆百﹗你看﹐我做革命黨還不上二十天﹐搶案就是十幾件﹐全不破案﹐我的面子在那裡﹖ 破了案﹐你又來迂。不成﹗這是我管的﹗」舉人老爺窘急了﹐然而還堅持﹐說是倘若不追贓﹐他便立刻辭了幫辦民政的職務。而把總卻道﹐「請便罷﹗」於是舉人老爺在這一夜竟沒有睡﹐但幸而第二天倒也沒有辭。\n\n　　阿Ｑ第三次抓出柵欄門的時候﹐便是舉人老爺睡不¨的那一夜的明天的上午了。他到了大堂﹐上面還坐¨照例的光頭老頭子﹔阿Ｑ也照例的下了跪。\n\n　　老頭子很和氣的問道﹐「你還有什麼話麼﹖」\n\n　　阿Ｑ一想﹐沒有話﹐便回答說﹐「沒有。」\n\n　　許多長衫和短衫人物﹐忽然給他穿上一件洋布的白背心﹐上面有些黑字。阿Ｑ很氣苦﹕因為這很像是帶孝﹐而帶孝是晦氣的。然而同時他的兩手反縛了﹐同時又被一直抓出衙門外去了。\n\n　　阿Ｑ被抬上了一輛沒有篷的車﹐幾個短衣人物也和他同坐在一處。這車立刻走動了﹐ 前面是一班背¨洋炮的兵們和團丁﹐兩旁是許多張¨嘴的看客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐大約本來有時也未免要殺頭的。\n\n　　他還認得路﹐於是有些詫異了﹕怎麼不向¨法場走呢﹖他不知道這是在游街﹐在示眾。但即使知道也一樣﹐他不過便以為人生天地間﹐大約本來有時也未免要游街要示眾罷了。\n\n　　他省悟了﹐這是繞到法場去的路﹐這一定是「嚓」的去殺頭。他惘惘的向左右看﹐ 全跟¨馬蟻似的人﹐而在無意中﹐卻在路旁的人叢中發見了一個吳媽。很久違﹐伊原來在城裡做工了。阿Ｑ忽然很羞愧自己沒志氣﹕竟沒有唱幾句戲。他的思想彷佛旋風似的 在腦裡一迴旋﹕《小孤孀上墳》欠堂皇﹐《龍虎斗》裡的「悔不該……」也太乏﹐還是「手執鋼鞭將你打」罷。他同時想將手一揚﹐才記得這兩手原來都捆¨﹐於是「手執鋼鞭」也不唱了。\n\n　　「過了二十年又是一個……」阿Ｑ在百忙中﹐「無師自通」的說出半句從來不說的話。\n\n　　「好﹗﹗﹗」從人叢裡﹐便發出豺狼的嗥叫一般的聲音來。\n\n　　車子不住的前行﹐阿Ｑ在喝采聲中﹐輪轉眼睛去看吳媽﹐似乎伊一向並沒有見他﹐ 卻只是出神的看¨兵們背上的洋炮。阿Ｑ於是再看那些喝采的人們。\n\n　　這剎那中﹐他的思想又彷彿旋風似的在腦裡一迴旋了。四年之前﹐他曾在山腳下遇見一隻餓狼﹐永是不近不遠的跟定他﹐要吃他的肉。他那時嚇得幾乎要死﹐幸而手裡有一柄斫柴刀﹐才得仗這壯了膽﹐支持到未莊﹔可是永遠記得那狼眼睛﹐又凶又怯﹐閃閃的像兩顆鬼火﹐似乎遠遠的來穿透了他的皮肉。而這回他又看見從來沒有見過的更可怕的眼睛了﹐又鈍又鋒利﹐不但已經咀嚼了他的話﹐並且還要咀嚼他皮肉以外的東西﹐永是不遠不近的跟他走。\n\n　　這些眼睛們似乎連成一氣﹐已經在那裡咬他的靈魂。「救命﹐……」\n\n　　然而阿Ｑ沒有說。他早就兩眼發黑﹐耳朵裡嗡的一聲﹐覺得全身彷彿微塵似的迸散了。\n\n　　至於當時的影響﹐最大的倒反在舉人老爺﹐因為終於沒有追贓﹐他全家都號*G了。其次是趙府﹐非特秀才因為上城去報官﹐被不好的革命黨剪了辮子﹐而且又破費了二十千的賞錢﹐所以全家也號□□了。從這一天以來﹐他們便漸漸的都發生了遺老的氣味。\n\n　　至於輿論﹐在未莊是無異議﹐自然都說阿Ｑ壞﹐被槍斃便是他的壞的證據﹔不壞又何至於被槍斃呢﹖而城裡的輿論卻不佳﹐他們多半不滿足﹐以為槍斃並無殺頭這般好看 ﹔而且那是怎樣的一個可笑的死囚呵﹐游了那麼久的街﹐竟沒有唱一句戲﹕他們白跟一趟了。\n\n　　一九二一年十二月。\n\n　　〔１〕　本篇最初分章發表於北京《晨報副刊》﹐自一九二一年十二月四日起至一 九二二年二月十二日止﹐每週或隔週刊登一次﹐署名巴人。\n\n　　作者在一九二五年曾為這篇小說的俄文譯本寫過一篇短序﹐後收在《集外集》中﹔ 一九二六年又寫過《阿Ｑ正傳的成因》一文﹐收在《華蓋集續編》中﹐都可參看。\n\n　　〔２〕　「立言」　我國古代所謂「三不朽」之一。《左傳》襄公二十四年載魯國大夫叔孫豹的話﹕「太上有立德﹐其次有立功﹐其次有立言﹐雖久不廢﹐此之謂不朽。」\n\n　　〔３〕　「名不正則言不順」　語見《論語‧子路》。\n\n　　〔４〕　內傳　小說體傳記 的一種。作者在一九三一年三月三日給《阿Ｑ正傳》日譯者山上正義的校釋中說﹕「昔日道士寫仙人的事多以『內傳』題名。」\n\n　　〔５〕　「正史」　封建時代由官方撰修或認可的史書。清代乾隆時規定自《史記》 至《明史》歷代二十四部紀傳體史書為「正史」。\n\n　　「正史」中的「列傳」部份﹐一般都是著名人物的傳記。\n\n　　〔６〕　宣付國史館立「本傳」　舊時效忠於統治階級的重要人物或所謂名人﹐死後由政府明令褒揚﹐令文末常有「宣付國史館立傳」的話。歷代編纂史書的機構﹐名稱不一﹐清代叫國史館。辛亥革命後﹐北洋軍閥及國民黨政府都曾沿用這一名稱。\n\n　　〔７〕　迭更司（Ｃ﹒Ｄｉｃｋｅｎｓ﹐１８１２─１８７０）　通譯狄更斯﹐英國小說家。著有《大衛‧科波菲爾》﹑《雙城記》等。《博徒別傳》原名《勞特奈‧斯 吞》﹐英國小說家柯南‧道爾（１８５９─１９３０）著﹐陳大澄等譯﹐是商務印書館出版的《說部叢書》之一。魯迅在一九二六年八月八日致韋素園信中曾說﹕「《博徒別傳》是Ｒｏｄｎｅｙ　Ｓｔｏｎｅ的譯名﹐但是Ｃ﹒Ｄｏｙｌｅ做的。《阿Ｑ正傳》中說是迭更司作﹐乃是我誤記。」\n\n　　〔８〕　「引車賣漿者流」　這是當時林琴南攻擊白話文的用語。參看本卷第１９０頁注〔２７〕。一九三一年三月三日作者給日本山上正義的校釋中說﹕ 「『引車賣漿』﹐即拉車賣豆腐漿之謂﹐系指蔡元培氏之父。那時﹐蔡元培氏為北京大學校長﹐亦系主張白話者之一﹐故亦受到攻擊之矢。」\n\n　　〔９〕　不入三教九流的小說家　三教﹐指儒教﹑佛教﹑道教﹔九流﹐即九家。《 漢書‧藝文志》中分古代諸子為十家﹕儒家﹑道家﹑陰陽家﹑法家﹑名家﹑墨家﹑縱橫家﹑雜家﹑農家﹑小說家﹐並說﹕「諸子十家﹐其可觀者九家而已。」「小說家者流﹐ 蓋出於稗官。街談巷語﹐道聽途說者之所造也。……是以君子弗為也。」\n\n　　〔１０〕　《書法正傳》　一部關於書法的書﹐清代馮武著﹐共十卷。這裡的「正傳」是「正確的傳授」的意思。\n\n　　〔１１〕　「著之竹帛」　語出《呂氏春秋‧仲春紀》﹕「著乎竹帛﹐傳乎後世。」 竹﹐竹簡﹔帛﹐絹綢。我國古代未發明造紙前曾用來書寫文字。\n\n　　〔１２〕　茂才　即秀才。東漢時﹐因為避光武帝劉秀的名諱﹐改秀才為茂才﹔後來有時也沿用作秀才的別稱。\n\n　　〔１３〕　陳獨秀辦了《新青年》提倡洋字　指一九一八年前後錢玄同等人在《新青年》雜誌上開展關於廢除漢字﹑改用羅馬字母拼音的討論一事。一九三一年三月三日 作者在給山上正義的校釋中說﹕「主張使用羅馬字母的是錢玄同﹐這裡說是陳獨秀﹐系茂才公之誤。」\n\n　　〔１４〕　《郡名百家姓》　《百家姓》是以前學塾所用的識字課本之一﹐宋初人編纂。為便於誦讀﹐將姓氏連綴為四言韻語。《郡名百家姓》則在每一姓上 都附註郡（古代地方區域的名稱）名﹐表示某姓望族曾居古代某地﹐如趙為「天水」﹑ 錢為「彭城」之類。\n\n　　〔１５〕　胡適之　即胡適。他在一九二○年七月所作《〈水滸傳 〉考證》中自稱「有歷史癖與考據癖」。\n\n　　〔１６〕　「行狀」　原指封建時代記述死者世系﹑籍貫﹑生卒﹑事跡的文字﹐一般由其家屬撰寫。這裡泛指經歷。\n\n　　〔１７〕　土谷祠　即土地廟。土谷﹐指土地神和五穀神。\n\n　　〔１８〕　「文童」　 也稱「童生」﹐指科舉時代習舉業而尚未考取秀才的人。\n\n　　〔１９〕　狀元　科舉時代﹐經皇帝殿試取中的第一名進士叫狀元。\n\n　　〔２０〕　押牌寶　一種賭博。賭局中為主的人叫「樁家」﹔下文的「青龍」﹑「天門」﹑「穿堂」 等都是押牌寶的用語﹐指押賭注的位置﹔「四百」﹑「一百五十」是押賭注的錢數。\n\n　　〔２１〕　「塞翁失馬安知非福」　據《淮南子‧人間訓》﹕「近塞上之人有善術者﹐馬無故亡胡中﹐人皆吊之。其父曰﹕此何遽不能為福乎﹖居數月﹐其馬將胡駿馬而歸﹐人皆賀之。其父曰﹕此何遽不能為禍乎﹖家富馬良﹐其子好騎﹐墮而折髀﹐人皆吊之。其父曰﹕此何遽不能為福乎﹖居一年﹐胡人大入塞﹐丁壯者控弦而戰﹐塞上之人死者十九﹐此獨以跛之故﹐父子相保。故福之為禍﹐禍之為福﹐化不可極﹐深不可測也。」\n\n　　〔２２〕　賽神　即迎神賽會﹐參看本卷第３３７頁注〔３〕。\n\n　　〔２３〕　《小孤孀上墳》　當時流行的一出紹興地方戲。\n\n　　〔２４〕　太牢　按古代祭禮﹐原指牛﹑羊﹑ 豕三牲﹐但後來單稱牛為太牢。\n\n　　〔２５〕　皇帝已經停了考　光緒三十一年（１９０５）﹐清政府下令自丙午科起﹐ 廢止科舉考試。\n\n　　〔２６〕　哭喪棒　舊時在為父母送殯時﹐兒子須手拄「孝杖」﹐以表示悲痛難支。 阿Ｑ因厭惡假洋鬼子﹐所以把他的手杖咒為「哭喪棒」。\n\n　　〔２７〕　「不孝有三無後為大」　語見《孟子‧離婁》。參看本卷第１４３頁注 〔２２〕。\n\n　　〔２８〕　「若敖之鬼餒而」　語出《左傳》宣公四年﹕楚國令君子良（若敖氏） 的兒子越椒長相兇惡﹐子良的哥哥子文認為越椒長大後會招致滅族之禍﹐要子良殺死他。 子良沒有依從。子文臨死時說﹕「鬼猶求食﹐若敖氏之鬼不其餒而。」意思是若敖氏以後沒有子孫供飯﹐鬼魂都要挨餓了。而﹐語尾助詞。\n\n　　〔２９〕　「不能收其放心」　《尚書‧畢命》﹕「雖收放心﹐閒之維艱。」放心﹐ 心無約束的意思。\n\n　　〔３０〕　妲己　殷紂王的妃子。下文的褒姒是周幽王的妃子。《史記》中有商因妲己而亡﹐周因褒姒而衰的記載。貂蟬是《三國演義》中王允家的一個歌妓﹐書中有呂布為爭奪她而殺死董卓的故事。作者在這裡是諷刺那種把歷史上亡國敗家的原因都歸罪於婦女的觀點。\n\n　　〔３１〕　「男女之大防」　指封建禮教對男女之間所規定的嚴格界限﹐如「男子居外﹐女子居內」（《禮記‧內則》）﹐「男女授受不親」（《孟子‧離婁》） ﹐等等。\n\n　　〔３２〕　「誅心」　猶「誅意」。《後漢書‧霍□傳》﹕「《春秋》之義﹐原情 定過﹐赦事誅意。」誅心﹑誅意﹐指不問實際情形如何而主觀地推究別人的居心。\n\n　　〔３３〕　「而立」　語出《論語‧為政》﹕「三十而立」。原是孔丘說他三十歲 在學問上有所自立的話﹐後來就常用「而立」代指三十歲。\n\n　　〔３４〕　小Ｄｏｎ　即小同。作者在《且介亭雜文‧寄〈戲〉週刊編者信》中說﹕「他叫『小同』﹐大起來﹐和阿Ｑ一樣。」\n\n　　〔３５〕　「我手執鋼鞭將你打﹗」　這一句及下文的「悔不該﹐酒醉錯斬了鄭賢弟」﹐都是當時紹興地方戲《龍虎斗》中的唱詞。這齣戲演的是宋太祖趙匡胤 和呼延贊交戰的故事。鄭賢弟﹐指趙匡胤部下猛將鄭子明。\n\n　　〔３６〕　「士別三日便當刮目相待」　語出《三國誌‧吳書‧呂蒙傳》裴松之注﹕ 「士別三日﹐即更刮目相待。」刮目﹐拭目的意思。\n\n　　〔３７〕　三十二張的竹牌　一種賭具。即牙牌或骨牌﹐用象牙或獸骨所制﹐簡陋的就用竹製成。下文的「麻醬」指麻雀牌﹐俗稱麻將﹐也是一種賭具。阿Ｑ把「麻將」訛為「麻醬」。\n\n　　〔３８〕　三百大錢九二串　即「三百大錢﹐以九十二文作為一百」（見《華蓋集 續編‧阿Ｑ正傳的成因》）。舊時我國用的銅錢﹐中有方孔﹐可用繩子串在一起﹐每千枚（或每枚「當十」的大錢一百枚）為一串﹐稱作一吊﹐但實際上常不足數。\n\n　　〔３９〕　「庭訓」　《論語‧季氏》載﹕孔丘「嘗獨立﹐鯉（按即孔丘的兒子） 趨而過庭」﹐孔丘要他學「詩」﹑學「禮」。後來就常有人稱父親的教訓為「庭訓」或 「過庭之訓」。\n\n　　〔４０〕　「斯亦不足畏也矣」　語見《論語‧子罕》。\n\n　　〔４１〕　宣統三年九月十四日　這一天是公元一九一一年十一月四日﹐辛亥革命武昌起義後的第二十五天。據 《中國革命記》第三冊（一九一一年上海自由社編印）記載﹕辛亥九月十四日杭州府為民軍佔領﹐紹興府即日宣佈光復。\n\n　　〔４２〕　穿¨崇正皇帝的素　崇正﹐作品中人物對崇禎的訛稱。崇禎是明思宗（ 朱由檢）的年號。明亡於清﹐後來有些農民起義的部隊﹐常用「反清復明」的口號來反對清朝統治﹐因此直到清末還有人認為革命軍起義是替崇禎皇帝報仇。\n\n　　〔４３〕　寧式床　浙江寧波一帶製作的一種比較講究的床。\n\n　　〔４４〕　「咸與維新」　語見《尚書‧胤征》。參看本卷第２７８頁注〔９〕。\n\n　　〔４５〕　宣德爐　明宣 宗宣德年間（１４２６─１４３５）製造的一種比較名貴的小型銅香爐﹐爐底有「大明 宣德年制」字樣。\n\n　　〔４６〕　把總　清代最下一級的武官。\n\n　　〔４７〕　「黃傘格」　一種寫信格式。在八行豎寫的信紙上﹐每行都有頌揚或表示敬意的語句﹐這些語句都抬頭寫﹐但不寫到底﹐近中央處的一行寫受信人的名號﹐更加抬高一格﹐下面的字也多一些﹐這一行便矗立於兩旁的短行之間﹐看起來像一把黃傘的傘柄。黃傘是封建時代高貴的儀仗之一﹐故這種寫法稱「黃傘格」。這樣的信表示對於對方的恭敬。\n\n　　〔４８〕　柿油黨的頂子　柿油黨是「自由黨」的諧音﹐作者在《華蓋集續編‧阿Ｑ正傳的成因》中說﹕「『柿油黨』……原是『自由黨』﹐鄉下人不能懂﹐便訛成他們能懂的『柿油黨』了。」頂子是清代官員帽頂上表示官階的帽珠。這裡是未莊人把自由黨的徽章比作官員的「頂子」。\n\n　　〔４９〕　翰林　唐代以來皇帝的文學侍從的名稱。明﹑清時代凡進士選入翰林院供職者通稱翰林﹐擔任編修國史﹑起草文件等工作﹐是一種名望較高的文職官銜。\n\n　　〔５０〕　劉海仙　指五代時的劉海蟾。相傳他在終南山修道成仙。流行於民間的他的畫像﹐一般都是披¨長髮﹐前額覆有短髮。\n\n　　〔５１〕　洪哥　大概指黎元洪。他原任清朝新軍第二十一混成協的協統（相當於以後的旅長）﹐一九一一年武昌起義時﹐被拉出來擔任革命軍的鄂軍都督。他並未參與武昌起義的籌劃。\n\n　　〔５２〕　Ｎｏ　英語﹕「不」的意思。\n\n　　〔５３〕　羲皇　指伏羲氏。傳說中我國上古時代的帝王。他的時代過去曾被形容為太平盛世。\n\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "c9551ea40c92239808875db9c9e93cdd1b71bbd7e545483faedd025a619c840f",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Nine-chapter fictional narrative: village labourer AQ, spiritual victories, failed revolution participation, arrest and execution; not historical or scholarly prose.",
+        "boundary": "Chapters one through nine in order. Narrative ends with spectators complaining about the execution. Following 53 numbered editorial notes are distinct from fiction; all are inside PG START/END.",
+        "reasons": [
+          "post_start_producer_credit_in_body",
+          "53_editorial_notes_included_in_body",
+          "unresolved_white_square_diaeresis_and_asterisk_G_corruption_require_scan_collation"
+        ]
+      },
+      "completeness_review": "All nine chapter headings, opening/closing, transition to 53 notes and samples every 1500 LF-body chars reviewed. Structural and full-byte evidence retained; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 13,
+      "historical_first_contribution": 13,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 1,
+      "stored_bibliographic_links": 0,
+      "stored_question_mark_phrase_links": 0,
+      "chapter_headings": [
+        {
+          "lf_body_offset": 41,
+          "text": "第一章　序"
+        },
+        {
+          "lf_body_offset": 1877,
+          "text": "　　第二章　優　勝　記　略"
+        },
+        {
+          "lf_body_offset": 4167,
+          "text": "第三章　續優勝記略"
+        },
+        {
+          "lf_body_offset": 6503,
+          "text": "第四章　戀愛的悲劇"
+        },
+        {
+          "lf_body_offset": 9315,
+          "text": "第五章　生　計　問　題"
+        },
+        {
+          "lf_body_offset": 11669,
+          "text": "第六章　從中興到末路"
+        },
+        {
+          "lf_body_offset": 14483,
+          "text": "　　第七章　革　　命"
+        },
+        {
+          "lf_body_offset": 17084,
+          "text": "第八章　不　准　革　命"
+        },
+        {
+          "lf_body_offset": 19776,
+          "text": "　　第九章　大　團　圓"
+        }
+      ],
+      "editorial_notes": [
+        {
+          "lf_body_offset": 22833,
+          "text": "\n　　〔１〕　本篇最初分章發表於北京《晨報副刊》﹐自一九二一年十二月四日起至一 九二二年二月十二日止﹐每週或隔週刊登一次﹐署名巴人。"
+        },
+        {
+          "lf_body_offset": 22977,
+          "text": "\n　　〔２〕　「立言」　我國古代所謂「三不朽」之一。《左傳》襄公二十四年載魯國大夫叔孫豹的話﹕「太上有立德﹐其次有立功﹐其次有立言﹐雖久不廢﹐此之謂不朽。」"
+        },
+        {
+          "lf_body_offset": 23056,
+          "text": "\n　　〔３〕　「名不正則言不順」　語見《論語‧子路》。"
+        },
+        {
+          "lf_body_offset": 23084,
+          "text": "\n　　〔４〕　內傳　小說體傳記 的一種。作者在一九三一年三月三日給《阿Ｑ正傳》日譯者山上正義的校釋中說﹕「昔日道士寫仙人的事多以『內傳』題名。」"
+        },
+        {
+          "lf_body_offset": 23157,
+          "text": "\n　　〔５〕　「正史」　封建時代由官方撰修或認可的史書。清代乾隆時規定自《史記》 至《明史》歷代二十四部紀傳體史書為「正史」。"
+        },
+        {
+          "lf_body_offset": 23250,
+          "text": "\n　　〔６〕　宣付國史館立「本傳」　舊時效忠於統治階級的重要人物或所謂名人﹐死後由政府明令褒揚﹐令文末常有「宣付國史館立傳」的話。歷代編纂史書的機構﹐名稱不一﹐清代叫國史館。辛亥革命後﹐北洋軍閥及國民黨政府都曾沿用這一名稱。"
+        },
+        {
+          "lf_body_offset": 23363,
+          "text": "\n　　〔７〕　迭更司（Ｃ﹒Ｄｉｃｋｅｎｓ﹐１８１２─１８７０）　通譯狄更斯﹐英國小說家。著有《大衛‧科波菲爾》﹑《雙城記》等。《博徒別傳》原名《勞特奈‧斯 吞》﹐英國小說家柯南‧道爾（１８５９─１９３０）著﹐陳大澄等譯﹐是商務印書館出版的《說部叢書》之一。魯迅在一九二六年八月八日致韋素園信中曾說﹕「《博徒別傳》是Ｒｏｄｎｅｙ　Ｓｔｏｎｅ的譯名﹐但是Ｃ﹒Ｄｏｙｌｅ做的。《阿Ｑ正傳》中說是迭更司作﹐乃是我誤記。」"
+        },
+        {
+          "lf_body_offset": 23570,
+          "text": "\n　　〔８〕　「引車賣漿者流」　這是當時林琴南攻擊白話文的用語。參看本卷第１９０頁注〔２７〕。一九三一年三月三日作者給日本山上正義的校釋中說﹕ 「『引車賣漿』﹐即拉車賣豆腐漿之謂﹐系指蔡元培氏之父。那時﹐蔡元培氏為北京大學校長﹐亦系主張白話者之一﹐故亦受到攻擊之矢。」"
+        },
+        {
+          "lf_body_offset": 23705,
+          "text": "\n　　〔９〕　不入三教九流的小說家　三教﹐指儒教﹑佛教﹑道教﹔九流﹐即九家。《 漢書‧藝文志》中分古代諸子為十家﹕儒家﹑道家﹑陰陽家﹑法家﹑名家﹑墨家﹑縱橫家﹑雜家﹑農家﹑小說家﹐並說﹕「諸子十家﹐其可觀者九家而已。」「小說家者流﹐ 蓋出於稗官。街談巷語﹐道聽途說者之所造也。……是以君子弗為也。」"
+        },
+        {
+          "lf_body_offset": 23855,
+          "text": "\n　　〔１０〕　《書法正傳》　一部關於書法的書﹐清代馮武著﹐共十卷。這裡的「正傳」是「正確的傳授」的意思。"
+        },
+        {
+          "lf_body_offset": 23909,
+          "text": "\n　　〔１１〕　「著之竹帛」　語出《呂氏春秋‧仲春紀》﹕「著乎竹帛﹐傳乎後世。」 竹﹐竹簡﹔帛﹐絹綢。我國古代未發明造紙前曾用來書寫文字。"
+        },
+        {
+          "lf_body_offset": 23979,
+          "text": "\n　　〔１２〕　茂才　即秀才。東漢時﹐因為避光武帝劉秀的名諱﹐改秀才為茂才﹔後來有時也沿用作秀才的別稱。"
+        },
+        {
+          "lf_body_offset": 24032,
+          "text": "\n　　〔１３〕　陳獨秀辦了《新青年》提倡洋字　指一九一八年前後錢玄同等人在《新青年》雜誌上開展關於廢除漢字﹑改用羅馬字母拼音的討論一事。一九三一年三月三日 作者在給山上正義的校釋中說﹕「主張使用羅馬字母的是錢玄同﹐這裡說是陳獨秀﹐系茂才公之誤。」"
+        },
+        {
+          "lf_body_offset": 24156,
+          "text": "\n　　〔１４〕　《郡名百家姓》　《百家姓》是以前學塾所用的識字課本之一﹐宋初人編纂。為便於誦讀﹐將姓氏連綴為四言韻語。《郡名百家姓》則在每一姓上 都附註郡（古代地方區域的名稱）名﹐表示某姓望族曾居古代某地﹐如趙為「天水」﹑ 錢為「彭城」之類。"
+        },
+        {
+          "lf_body_offset": 24278,
+          "text": "\n　　〔１５〕　胡適之　即胡適。他在一九二○年七月所作《〈水滸傳 〉考證》中自稱「有歷史癖與考據癖」。"
+        },
+        {
+          "lf_body_offset": 24330,
+          "text": "\n　　〔１６〕　「行狀」　原指封建時代記述死者世系﹑籍貫﹑生卒﹑事跡的文字﹐一般由其家屬撰寫。這裡泛指經歷。"
+        },
+        {
+          "lf_body_offset": 24385,
+          "text": "\n　　〔１７〕　土谷祠　即土地廟。土谷﹐指土地神和五穀神。"
+        },
+        {
+          "lf_body_offset": 24415,
+          "text": "\n　　〔１８〕　「文童」　 也稱「童生」﹐指科舉時代習舉業而尚未考取秀才的人。"
+        },
+        {
+          "lf_body_offset": 24455,
+          "text": "\n　　〔１９〕　狀元　科舉時代﹐經皇帝殿試取中的第一名進士叫狀元。"
+        },
+        {
+          "lf_body_offset": 24489,
+          "text": "\n　　〔２０〕　押牌寶　一種賭博。賭局中為主的人叫「樁家」﹔下文的「青龍」﹑「天門」﹑「穿堂」 等都是押牌寶的用語﹐指押賭注的位置﹔「四百」﹑「一百五十」是押賭注的錢數。"
+        },
+        {
+          "lf_body_offset": 24575,
+          "text": "\n　　〔２１〕　「塞翁失馬安知非福」　據《淮南子‧人間訓》﹕「近塞上之人有善術者﹐馬無故亡胡中﹐人皆吊之。其父曰﹕此何遽不能為福乎﹖居數月﹐其馬將胡駿馬而歸﹐人皆賀之。其父曰﹕此何遽不能為禍乎﹖家富馬良﹐其子好騎﹐墮而折髀﹐人皆吊之。其父曰﹕此何遽不能為福乎﹖居一年﹐胡人大入塞﹐丁壯者控弦而戰﹐塞上之人死者十九﹐此獨以跛之故﹐父子相保。故福之為禍﹐禍之為福﹐化不可極﹐深不可測也。」"
+        },
+        {
+          "lf_body_offset": 24768,
+          "text": "\n　　〔２２〕　賽神　即迎神賽會﹐參看本卷第３３７頁注〔３〕。"
+        },
+        {
+          "lf_body_offset": 24800,
+          "text": "\n　　〔２３〕　《小孤孀上墳》　當時流行的一出紹興地方戲。"
+        },
+        {
+          "lf_body_offset": 24830,
+          "text": "\n　　〔２４〕　太牢　按古代祭禮﹐原指牛﹑羊﹑ 豕三牲﹐但後來單稱牛為太牢。"
+        },
+        {
+          "lf_body_offset": 24869,
+          "text": "\n　　〔２５〕　皇帝已經停了考　光緒三十一年（１９０５）﹐清政府下令自丙午科起﹐ 廢止科舉考試。"
+        },
+        {
+          "lf_body_offset": 24918,
+          "text": "\n　　〔２６〕　哭喪棒　舊時在為父母送殯時﹐兒子須手拄「孝杖」﹐以表示悲痛難支。 阿Ｑ因厭惡假洋鬼子﹐所以把他的手杖咒為「哭喪棒」。"
+        },
+        {
+          "lf_body_offset": 24985,
+          "text": "\n　　〔２７〕　「不孝有三無後為大」　語見《孟子‧離婁》。參看本卷第１４３頁注 〔２２〕。"
+        },
+        {
+          "lf_body_offset": 25031,
+          "text": "\n　　〔２８〕　「若敖之鬼餒而」　語出《左傳》宣公四年﹕楚國令君子良（若敖氏） 的兒子越椒長相兇惡﹐子良的哥哥子文認為越椒長大後會招致滅族之禍﹐要子良殺死他。 子良沒有依從。子文臨死時說﹕「鬼猶求食﹐若敖氏之鬼不其餒而。」意思是若敖氏以後沒有子孫供飯﹐鬼魂都要挨餓了。而﹐語尾助詞。"
+        },
+        {
+          "lf_body_offset": 25173,
+          "text": "\n　　〔２９〕　「不能收其放心」　《尚書‧畢命》﹕「雖收放心﹐閒之維艱。」放心﹐ 心無約束的意思。"
+        },
+        {
+          "lf_body_offset": 25223,
+          "text": "\n　　〔３０〕　妲己　殷紂王的妃子。下文的褒姒是周幽王的妃子。《史記》中有商因妲己而亡﹐周因褒姒而衰的記載。貂蟬是《三國演義》中王允家的一個歌妓﹐書中有呂布為爭奪她而殺死董卓的故事。作者在這裡是諷刺那種把歷史上亡國敗家的原因都歸罪於婦女的觀點。"
+        },
+        {
+          "lf_body_offset": 25346,
+          "text": "\n　　〔３１〕　「男女之大防」　指封建禮教對男女之間所規定的嚴格界限﹐如「男子居外﹐女子居內」（《禮記‧內則》）﹐「男女授受不親」（《孟子‧離婁》） ﹐等等。"
+        },
+        {
+          "lf_body_offset": 25426,
+          "text": "\n　　〔３２〕　「誅心」　猶「誅意」。《後漢書‧霍□傳》﹕「《春秋》之義﹐原情 定過﹐赦事誅意。」誅心﹑誅意﹐指不問實際情形如何而主觀地推究別人的居心。"
+        },
+        {
+          "lf_body_offset": 25503,
+          "text": "\n　　〔３３〕　「而立」　語出《論語‧為政》﹕「三十而立」。原是孔丘說他三十歲 在學問上有所自立的話﹐後來就常用「而立」代指三十歲。"
+        },
+        {
+          "lf_body_offset": 25570,
+          "text": "\n　　〔３４〕　小Ｄｏｎ　即小同。作者在《且介亭雜文‧寄〈戲〉週刊編者信》中說﹕「他叫『小同』﹐大起來﹐和阿Ｑ一樣。」"
+        },
+        {
+          "lf_body_offset": 25630,
+          "text": "\n　　〔３５〕　「我手執鋼鞭將你打﹗」　這一句及下文的「悔不該﹐酒醉錯斬了鄭賢弟」﹐都是當時紹興地方戲《龍虎斗》中的唱詞。這齣戲演的是宋太祖趙匡胤 和呼延贊交戰的故事。鄭賢弟﹐指趙匡胤部下猛將鄭子明。"
+        },
+        {
+          "lf_body_offset": 25731,
+          "text": "\n　　〔３６〕　「士別三日便當刮目相待」　語出《三國誌‧吳書‧呂蒙傳》裴松之注﹕ 「士別三日﹐即更刮目相待。」刮目﹐拭目的意思。"
+        },
+        {
+          "lf_body_offset": 25796,
+          "text": "\n　　〔３７〕　三十二張的竹牌　一種賭具。即牙牌或骨牌﹐用象牙或獸骨所制﹐簡陋的就用竹製成。下文的「麻醬」指麻雀牌﹐俗稱麻將﹐也是一種賭具。阿Ｑ把「麻將」訛為「麻醬」。"
+        },
+        {
+          "lf_body_offset": 25881,
+          "text": "\n　　〔３８〕　三百大錢九二串　即「三百大錢﹐以九十二文作為一百」（見《華蓋集 續編‧阿Ｑ正傳的成因》）。舊時我國用的銅錢﹐中有方孔﹐可用繩子串在一起﹐每千枚（或每枚「當十」的大錢一百枚）為一串﹐稱作一吊﹐但實際上常不足數。"
+        },
+        {
+          "lf_body_offset": 25994,
+          "text": "\n　　〔３９〕　「庭訓」　《論語‧季氏》載﹕孔丘「嘗獨立﹐鯉（按即孔丘的兒子） 趨而過庭」﹐孔丘要他學「詩」﹑學「禮」。後來就常有人稱父親的教訓為「庭訓」或 「過庭之訓」。"
+        },
+        {
+          "lf_body_offset": 26081,
+          "text": "\n　　〔４０〕　「斯亦不足畏也矣」　語見《論語‧子罕》。"
+        },
+        {
+          "lf_body_offset": 26110,
+          "text": "\n　　〔４１〕　宣統三年九月十四日　這一天是公元一九一一年十一月四日﹐辛亥革命武昌起義後的第二十五天。據 《中國革命記》第三冊（一九一一年上海自由社編印）記載﹕辛亥九月十四日杭州府為民軍佔領﹐紹興府即日宣佈光復。"
+        },
+        {
+          "lf_body_offset": 26217,
+          "text": "\n　　〔４２〕　穿¨崇正皇帝的素　崇正﹐作品中人物對崇禎的訛稱。崇禎是明思宗（ 朱由檢）的年號。明亡於清﹐後來有些農民起義的部隊﹐常用「反清復明」的口號來反對清朝統治﹐因此直到清末還有人認為革命軍起義是替崇禎皇帝報仇。"
+        },
+        {
+          "lf_body_offset": 26327,
+          "text": "\n　　〔４３〕　寧式床　浙江寧波一帶製作的一種比較講究的床。"
+        },
+        {
+          "lf_body_offset": 26358,
+          "text": "\n　　〔４４〕　「咸與維新」　語見《尚書‧胤征》。參看本卷第２７８頁注〔９〕。"
+        },
+        {
+          "lf_body_offset": 26398,
+          "text": "\n　　〔４５〕　宣德爐　明宣 宗宣德年間（１４２６─１４３５）製造的一種比較名貴的小型銅香爐﹐爐底有「大明 宣德年制」字樣。"
+        },
+        {
+          "lf_body_offset": 26461,
+          "text": "\n　　〔４６〕　把總　清代最下一級的武官。"
+        },
+        {
+          "lf_body_offset": 26483,
+          "text": "\n　　〔４７〕　「黃傘格」　一種寫信格式。在八行豎寫的信紙上﹐每行都有頌揚或表示敬意的語句﹐這些語句都抬頭寫﹐但不寫到底﹐近中央處的一行寫受信人的名號﹐更加抬高一格﹐下面的字也多一些﹐這一行便矗立於兩旁的短行之間﹐看起來像一把黃傘的傘柄。黃傘是封建時代高貴的儀仗之一﹐故這種寫法稱「黃傘格」。這樣的信表示對於對方的恭敬。"
+        },
+        {
+          "lf_body_offset": 26644,
+          "text": "\n　　〔４８〕　柿油黨的頂子　柿油黨是「自由黨」的諧音﹐作者在《華蓋集續編‧阿Ｑ正傳的成因》中說﹕「『柿油黨』……原是『自由黨』﹐鄉下人不能懂﹐便訛成他們能懂的『柿油黨』了。」頂子是清代官員帽頂上表示官階的帽珠。這裡是未莊人把自由黨的徽章比作官員的「頂子」。"
+        },
+        {
+          "lf_body_offset": 26774,
+          "text": "\n　　〔４９〕　翰林　唐代以來皇帝的文學侍從的名稱。明﹑清時代凡進士選入翰林院供職者通稱翰林﹐擔任編修國史﹑起草文件等工作﹐是一種名望較高的文職官銜。"
+        },
+        {
+          "lf_body_offset": 26850,
+          "text": "\n　　〔５０〕　劉海仙　指五代時的劉海蟾。相傳他在終南山修道成仙。流行於民間的他的畫像﹐一般都是披¨長髮﹐前額覆有短髮。"
+        },
+        {
+          "lf_body_offset": 26911,
+          "text": "\n　　〔５１〕　洪哥　大概指黎元洪。他原任清朝新軍第二十一混成協的協統（相當於以後的旅長）﹐一九一一年武昌起義時﹐被拉出來擔任革命軍的鄂軍都督。他並未參與武昌起義的籌劃。"
+        },
+        {
+          "lf_body_offset": 26997,
+          "text": "\n　　〔５２〕　Ｎｏ　英語﹕「不」的意思。"
+        },
+        {
+          "lf_body_offset": 27019,
+          "text": "\n　　〔５３〕　羲皇　指伏羲氏。傳說中我國上古時代的帝王。他的時代過去曾被形容為太平盛世。"
+        }
+      ],
+      "corruption_contexts": [
+        {
+          "lf_body_offset": 1203,
+          "text": "著之竹帛〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是"
+        },
+        {
+          "lf_body_offset": 1204,
+          "text": "之竹帛〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿"
+        },
+        {
+          "lf_body_offset": 1205,
+          "text": "竹帛〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂"
+        },
+        {
+          "lf_body_offset": 1206,
+          "text": "帛〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了"
+        },
+        {
+          "lf_body_offset": 1207,
+          "text": "〉〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔"
+        },
+        {
+          "lf_body_offset": 1208,
+          "text": "〔１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔而"
+        },
+        {
+          "lf_body_offset": 1209,
+          "text": "１１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔而他"
+        },
+        {
+          "lf_body_offset": 1210,
+          "text": "１〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔而他既"
+        },
+        {
+          "lf_body_offset": 1211,
+          "text": "〕的事。若論〈著之竹帛〉﹐這篇文章要算第一次﹐所以先遇著了這第一個難關。我□□□□□□□□□阿Ｑｕｅｉ﹐阿桂還是阿貴呢﹖倘使他號叫月亭﹐或者在八月間做過生日﹐那一定是阿桂了﹔而他既沒"
+        },
+        {
+          "lf_body_offset": 15452,
+          "text": "革命。阿Ｑ沒有見﹐昂了頭直 唱過去。\n\n　　「得得﹐……」\n\n　　「老Ｑ﹐」趙太爺怯怯的迎¨低聲的叫。\n\n　　「鏘鏘﹐」阿Ｑ料不到他的名字會和「老」字聯結起來﹐以為是一句別的話﹐與己"
+        },
+        {
+          "lf_body_offset": 15564,
+          "text": "Ｑ。」\n\n　　「悔不該……」\n\n　　「阿Ｑ﹗」秀才祇得直呼其名了。\n\n　　阿Ｑ這才站住﹐歪¨頭問道﹐「什麼﹖」\n\n　　「老Ｑ﹐……現在……」趙太爺卻又沒有話﹐「現在……發財麼﹖」\n\n"
+        },
+        {
+          "lf_body_offset": 15695,
+          "text": "要緊的……」趙白眼惴惴的說﹐似乎想探革命黨的口風。\n\n　　「窮朋友﹖你總比我有錢。」阿Ｑ說¨自去了。\n\n　　大家都憮然﹐沒有話。趙太爺父子回家﹐晚上商量到點燈。趙白眼回家﹐便從腰間扯"
+        },
+        {
+          "lf_body_offset": 15915,
+          "text": "像元夜似的閃閃的跳﹐他的思想也迸跳起來了﹕「造反﹖有趣﹐……來了一陣白盔白甲的革命黨﹐都拿¨板刀﹐鋼鞭﹐炸彈﹐洋炮﹐三尖兩刃刀﹐鉤鐮槍﹐走過土谷祠﹐叫道﹐『阿Ｑ﹗同去同去﹗』於是一同"
+        },
+        {
+          "lf_body_offset": 16284,
+          "text": "腳太大。\n\n　　阿Ｑ沒有想得十分停當﹐已經發了鼾聲﹐四兩燭還只點去了小半寸﹐紅焰焰的光照 ¨他張開的嘴。\n\n　　「荷荷﹗」阿Ｑ忽而大叫起來﹐抬了頭倉皇的四顧﹐待到看見四兩燭﹐卻又倒頭"
+        },
+        {
+          "lf_body_offset": 16370,
+          "text": "﹐卻又倒頭睡 去了。\n\n　　第二天他起得很遲﹐走出街上看時﹐樣樣都照舊。他也仍然肚餓﹐他想¨﹐想不起什麼來﹔但他忽而似乎有了主意了﹐慢慢的跨開步﹐有意無意的走到靜修庵。\n\n　　庵和春"
+        },
+        {
+          "lf_body_offset": 17037,
+          "text": "了﹐而且又不見了觀音娘娘座前的一個宣德爐〔４５〕。\n\n　　這事阿Ｑ後來才知道。他頗悔自己睡¨﹐但也深怪他們不來招呼他。他又退一步想道﹕「難道他們還沒有知道我已經投降了革命黨麼﹖」\n\n"
+        },
+        {
+          "lf_body_offset": 17253,
+          "text": "一件可怕的事是另有幾個不好的革命黨夾在裡面搗亂﹐第二天便動手剪辮子﹐聽說那鄰村的航船七斤便¨了道兒﹐弄得不像人樣子了。但這卻還不算大恐怖﹐因為未莊人本來少上城﹐即使偶有想進城的﹐也就"
+        },
+        {
+          "lf_body_offset": 17307,
+          "text": "人樣子了。但這卻還不算大恐怖﹐因為未莊人本來少上城﹐即使偶有想進城的﹐也就立刻變了計﹐碰不¨這危險。阿Ｑ本也想進城去尋他的老朋友﹐一得這消息﹐也祇得作罷了。\n\n　　但未莊也不能說是無"
+        },
+        {
+          "lf_body_offset": 17923,
+          "text": "是怒目而視的吐一口唾沫道「呸﹗」\n\n　　這幾日裡﹐進城去的只有一個假洋鬼子。趙秀才本也想靠¨寄存箱子的淵源﹐親身去拜訪舉人老爺的﹐但因為有剪辮的危險﹐所以也就中止了。他寫了一封「黃傘"
+        },
+        {
+          "lf_body_offset": 18136,
+          "text": "初雋秀才的時候﹐所以目空一切﹐見了阿Ｑ﹐也就很有些不放在眼裡了。阿Ｑ正在不平﹐又時時刻刻感¨冷落﹐一聽得這銀桃子的傳說﹐他立即悟出自己之所以冷落的原因了﹕要革命﹐單說投降﹐是不行的﹔"
+        },
+        {
+          "lf_body_offset": 18194,
+          "text": "說﹐他立即悟出自己之所以冷落的原因了﹕要革命﹐單說投降﹐是不行的﹔盤上辮子﹐也不行的﹔第一¨仍然要和革命黨 去結識。他生平所知道的革命黨只有兩個﹐城裡的一個早已「嚓」的殺掉了﹐現在只"
+        },
+        {
+          "lf_body_offset": 18285,
+          "text": "剩了一個假洋鬼子。他除卻趕緊去和假洋鬼子商量之外﹐再沒有別的道路了。\n\n　　錢府的大門正開¨﹐阿Ｑ便怯怯的□進去。他一到裡面﹐很吃了驚﹐只見假洋鬼子正站在院子的中央﹐一身烏黑的大約是"
+        },
+        {
+          "lf_body_offset": 18293,
+          "text": "。他除卻趕緊去和假洋鬼子商量之外﹐再沒有別的道路了。\n\n　　錢府的大門正開¨﹐阿Ｑ便怯怯的□進去。他一到裡面﹐很吃了驚﹐只見假洋鬼子正站在院子的中央﹐一身烏黑的大約是洋衣﹐身上也掛¨"
+        },
+        {
+          "lf_body_offset": 18338,
+          "text": "□進去。他一到裡面﹐很吃了驚﹐只見假洋鬼子正站在院子的中央﹐一身烏黑的大約是洋衣﹐身上也掛¨一塊銀桃子﹐手裡是阿Ｑ曾經領教過的棍子﹐已經留到一尺多長的辮子都拆開了披在肩背上﹐蓬頭散髮"
+        },
+        {
+          "lf_body_offset": 18403,
+          "text": "﹐已經留到一尺多長的辮子都拆開了披在肩背上﹐蓬頭散髮的像一個劉海仙 〔５０〕。對面挺直的站¨趙白眼和三個閒人﹐正在必恭必敬的聽說話。\n\n　　阿Ｑ輕輕的走近了﹐站在趙白眼的背後﹐心裡想"
+        },
+        {
+          "lf_body_offset": 18517,
+          "text": "行的了﹐洋人也不妥﹐革命黨也不妥﹐或者就應該叫洋先生了罷。\n\n　　洋先生卻沒有見他﹐因為白¨眼睛講得正起勁﹕「我是性急的﹐所以我們見面﹐我總是說﹕洪哥〔５１〕﹗我們動手罷﹗他卻總說道"
+        },
+        {
+          "lf_body_offset": 18698,
+          "text": "」阿Ｑ候他略停﹐終於用十二分的勇氣開口了﹐但不知道因為 什麼﹐又並不叫他洋先生。\n\n　　聽¨說話的四個人都吃驚的回顧他。洋先生也才看見﹕「什麼﹖」\n\n　　「我……」\n\n　　「出去﹗」"
+        },
+        {
+          "lf_body_offset": 19192,
+          "text": "中直尋過去。似乎前面有些腳步聲﹔他正聽﹐猛然間一個人從對面逃來了。阿Ｑ一看見﹐便趕緊翻身跟¨逃。那人轉彎﹐阿Ｑ也轉彎﹐既轉彎﹐那人站住了﹐阿Ｑ也站住。 他看後面並無什麼﹐看那人便是小"
+        },
+        {
+          "lf_body_offset": 19334,
+          "text": "了。小Ｄ說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐"
+        },
+        {
+          "lf_body_offset": 19335,
+          "text": "。小Ｄ說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器"
+        },
+        {
+          "lf_body_offset": 19336,
+          "text": "小Ｄ說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具"
+        },
+        {
+          "lf_body_offset": 19337,
+          "text": "Ｄ說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬"
+        },
+        {
+          "lf_body_offset": 19338,
+          "text": "說了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出"
+        },
+        {
+          "lf_body_offset": 19339,
+          "text": "了便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了"
+        },
+        {
+          "lf_body_offset": 19340,
+          "text": "便走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐"
+        },
+        {
+          "lf_body_offset": 19341,
+          "text": "走﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀"
+        },
+        {
+          "lf_body_offset": 19342,
+          "text": "﹔阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才"
+        },
+        {
+          "lf_body_offset": 19343,
+          "text": "阿Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘"
+        },
+        {
+          "lf_body_offset": 19344,
+          "text": "Ｑ卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子"
+        },
+        {
+          "lf_body_offset": 19345,
+          "text": "卻逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的"
+        },
+        {
+          "lf_body_offset": 19346,
+          "text": "逃而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧"
+        },
+        {
+          "lf_body_offset": 19347,
+          "text": "而又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式"
+        },
+        {
+          "lf_body_offset": 19348,
+          "text": "又停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床"
+        },
+        {
+          "lf_body_offset": 19349,
+          "text": "停的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也"
+        },
+        {
+          "lf_body_offset": 19350,
+          "text": "的兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬"
+        },
+        {
+          "lf_body_offset": 19351,
+          "text": "兩三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出"
+        },
+        {
+          "lf_body_offset": 19352,
+          "text": "三回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 "
+        },
+        {
+          "lf_body_offset": 19353,
+          "text": "回。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了"
+        },
+        {
+          "lf_body_offset": 19354,
+          "text": "。但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐"
+        },
+        {
+          "lf_body_offset": 19355,
+          "text": "但他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐但"
+        },
+        {
+          "lf_body_offset": 19356,
+          "text": "他究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐但是"
+        },
+        {
+          "lf_body_offset": 19357,
+          "text": "究竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐但是不"
+        },
+        {
+          "lf_body_offset": 19358,
+          "text": "竟是做過 「這路生意」的人﹐格外膽大﹐於是□□□□□□□□□□□□□□□□□□□□□□□□□似乎許多白盔白甲的人﹐絡繹的將箱子抬出了﹐器具抬出了﹐秀才娘子的寧式床也抬出 了﹐但是不分"
+        },
+        {
+          "lf_body_offset": 19461,
+          "text": "沒有動。\n\n　　這一夜沒有月﹐未莊在黑暗裡很寂靜﹐寂靜到像羲皇〔５３〕時候一般太平。阿Ｑ站¨看到自己發煩﹐也似乎還是先前一樣﹐在那裡來來往往的搬﹐箱子抬出了 ﹐器具抬出了﹐秀才娘子的"
+        },
+        {
+          "lf_body_offset": 20050,
+          "text": "進一所破衙門﹐轉了五六個彎﹐便推在一間小屋裡。他剛剛一蹌踉﹐那用整株的木料做成的柵欄門便跟¨他的腳跟闔上了﹐其餘的三面都是牆壁﹐仔細看時﹐屋角上還有兩個人。\n\n　　阿Ｑ雖然有些忐忑﹐"
+        },
+        {
+          "lf_body_offset": 20230,
+          "text": "﹐阿Ｑ爽利的答道﹐「因為我想造反。」\n\n　　他下半天便又被抓出柵欄門去了﹐到得大堂﹐上面坐¨一個滿頭剃得精光的老頭子。 阿Ｑ疑心他和尚﹐但看見下面站¨一排兵﹐兩旁又站¨十幾個長衫人物"
+        },
+        {
+          "lf_body_offset": 20259,
+          "text": "抓出柵欄門去了﹐到得大堂﹐上面坐¨一個滿頭剃得精光的老頭子。 阿Ｑ疑心他和尚﹐但看見下面站¨一排兵﹐兩旁又站¨十幾個長衫人物﹐也有滿頭剃 得精光像這老頭子的﹐也有將一尺來長的頭髮披在"
+        },
+        {
+          "lf_body_offset": 20268,
+          "text": "得大堂﹐上面坐¨一個滿頭剃得精光的老頭子。 阿Ｑ疑心他和尚﹐但看見下面站¨一排兵﹐兩旁又站¨十幾個長衫人物﹐也有滿頭剃 得精光像這老頭子的﹐也有將一尺來長的頭髮披在背後像那假洋鬼子的"
+        },
+        {
+          "lf_body_offset": 20366,
+          "text": "﹐ 怒目而視的看他﹔他便知道這人一定有些來歷﹐膝關節立刻自然而然的寬鬆﹐便跪了下去了。「站¨說﹗不要跪﹗」長衫人物都吆喝說。\n\n　　阿Ｑ雖然似乎懂得﹐但總覺得站不住﹐身不由己的蹲了下"
+        },
+        {
+          "lf_body_offset": 20800,
+          "text": "被抓進柵欄門裡了。他第二次抓出柵欄門﹐是第二天的上午。\n\n　　大堂的情形都照舊。上面仍然坐¨光頭的老頭子﹐阿Ｑ也仍然下了跪。\n\n　　老頭子和氣的問道﹐「你還有什麼話說麼﹖」\n\n　　阿"
+        },
+        {
+          "lf_body_offset": 20950,
+          "text": "這時很吃驚﹐幾乎「魂飛魄散」了﹕因為他的手和筆相關﹐這回是初次。他正不知怎樣拿﹔那人卻又指¨一處地方教他畫花押。\n\n　　「我……我……不認得字。」阿Ｑ一把抓住了筆﹐惶恐而且慚愧的說。"
+        },
+        {
+          "lf_body_offset": 21030,
+          "text": "筆﹐惶恐而且慚愧的說。\n\n　　「那麼﹐便宜你﹐畫一個圓圈﹗」\n\n　　阿Ｑ要畫圓圈了﹐那手捏¨筆卻只是抖。於是那人替他將紙鋪在地上﹐阿Ｑ伏下去﹐ 使盡了平生的力畫圓圈。他生怕被人笑話﹐"
+        },
+        {
+          "lf_body_offset": 21283,
+          "text": "圓﹐卻是他「行狀」上的一個污點。但不多時也就釋然了﹐他想﹕孫子才畫得很圓的圓圈呢。於是他睡¨了。\n\n　　然而這一夜﹐舉人老爺反而不能睡﹕他和把總嘔了氣了。舉人老爺主張第一要追贓﹐ 把"
+        },
+        {
+          "lf_body_offset": 21526,
+          "text": "一夜竟沒有睡﹐但幸而第二天倒也沒有辭。\n\n　　阿Ｑ第三次抓出柵欄門的時候﹐便是舉人老爺睡不¨的那一夜的明天的上午了。他到了大堂﹐上面還坐¨照例的光頭老頭子﹔阿Ｑ也照例的下了跪。\n\n　"
+        },
+        {
+          "lf_body_offset": 21549,
+          "text": "阿Ｑ第三次抓出柵欄門的時候﹐便是舉人老爺睡不¨的那一夜的明天的上午了。他到了大堂﹐上面還坐¨照例的光頭老頭子﹔阿Ｑ也照例的下了跪。\n\n　　老頭子很和氣的問道﹐「你還有什麼話麼﹖」\n\n"
+        },
+        {
+          "lf_body_offset": 21749,
+          "text": "　阿Ｑ被抬上了一輛沒有篷的車﹐幾個短衣人物也和他同坐在一處。這車立刻走動了﹐ 前面是一班背¨洋炮的兵們和團丁﹐兩旁是許多張¨嘴的看客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是"
+        },
+        {
+          "lf_body_offset": 21765,
+          "text": "個短衣人物也和他同坐在一處。這車立刻走動了﹐ 前面是一班背¨洋炮的兵們和團丁﹐兩旁是許多張¨嘴的看客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵"
+        },
+        {
+          "lf_body_offset": 21812,
+          "text": "的看客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得"
+        },
+        {
+          "lf_body_offset": 21813,
+          "text": "看客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人"
+        },
+        {
+          "lf_body_offset": 21814,
+          "text": "客﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生"
+        },
+        {
+          "lf_body_offset": 21815,
+          "text": "﹐後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天"
+        },
+        {
+          "lf_body_offset": 21816,
+          "text": "後面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地"
+        },
+        {
+          "lf_body_offset": 21817,
+          "text": "面怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 "
+        },
+        {
+          "lf_body_offset": 21818,
+          "text": "怎樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間"
+        },
+        {
+          "lf_body_offset": 21819,
+          "text": "樣﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐"
+        },
+        {
+          "lf_body_offset": 21820,
+          "text": "﹐阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐大"
+        },
+        {
+          "lf_body_offset": 21821,
+          "text": "阿Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐大約"
+        },
+        {
+          "lf_body_offset": 21822,
+          "text": "Ｑ沒有見。 但他突然覺到了﹕這豈不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐大約本"
+        },
+        {
+          "lf_body_offset": 21838,
+          "text": "不是去殺頭麼﹖他一急﹐兩眼發黑﹐耳朵裡□□□□□□□□□□□ 然而他又沒有全發昏﹐有時雖然¨急﹐有時卻也泰然﹔他意思之間﹐似乎覺得人生天地 間﹐大約本來有時也未免要殺頭的。\n\n　　他"
+        },
+        {
+          "lf_body_offset": 21901,
+          "text": "覺得人生天地 間﹐大約本來有時也未免要殺頭的。\n\n　　他還認得路﹐於是有些詫異了﹕怎麼不向¨法場走呢﹖他不知道這是在游街﹐在示眾。但即使知道也一樣﹐他不過便以為人生天地間﹐大約本來有"
+        },
+        {
+          "lf_body_offset": 22003,
+          "text": "了。\n\n　　他省悟了﹐這是繞到法場去的路﹐這一定是「嚓」的去殺頭。他惘惘的向左右看﹐ 全跟¨馬蟻似的人﹐而在無意中﹐卻在路旁的人叢中發見了一個吳媽。很久違﹐伊原來在城裡做工了。阿Ｑ忽"
+        },
+        {
+          "lf_body_offset": 22146,
+          "text": "裡的「悔不該……」也太乏﹐還是「手執鋼鞭將你打」罷。他同時想將手一揚﹐才記得這兩手原來都捆¨﹐於是「手執鋼鞭」也不唱了。\n\n　　「過了二十年又是一個……」阿Ｑ在百忙中﹐「無師自通」的"
+        },
+        {
+          "lf_body_offset": 22281,
+          "text": "　車子不住的前行﹐阿Ｑ在喝采聲中﹐輪轉眼睛去看吳媽﹐似乎伊一向並沒有見他﹐ 卻只是出神的看¨兵們背上的洋炮。阿Ｑ於是再看那些喝采的人們。\n\n　　這剎那中﹐他的思想又彷彿旋風似的在腦裡"
+        },
+        {
+          "lf_body_offset": 22619,
+          "text": "微塵似的迸散了。\n\n　　至於當時的影響﹐最大的倒反在舉人老爺﹐因為終於沒有追贓﹐他全家都號*G了。其次是趙府﹐非特秀才因為上城去報官﹐被不好的革命黨剪了辮子﹐而且又破費了二十千的賞錢"
+        },
+        {
+          "lf_body_offset": 22672,
+          "text": "府﹐非特秀才因為上城去報官﹐被不好的革命黨剪了辮子﹐而且又破費了二十千的賞錢﹐所以全家也號□□了。從這一天以來﹐他們便漸漸的都發生了遺老的氣味。\n\n　　至於輿論﹐在未莊是無異議﹐自然"
+        },
+        {
+          "lf_body_offset": 22673,
+          "text": "﹐非特秀才因為上城去報官﹐被不好的革命黨剪了辮子﹐而且又破費了二十千的賞錢﹐所以全家也號□□了。從這一天以來﹐他們便漸漸的都發生了遺老的氣味。\n\n　　至於輿論﹐在未莊是無異議﹐自然都"
+        },
+        {
+          "lf_body_offset": 25451,
+          "text": "授受不親」（《孟子‧離婁》） ﹐等等。\n\n　　〔３２〕　「誅心」　猶「誅意」。《後漢書‧霍□傳》﹕「《春秋》之義﹐原情 定過﹐赦事誅意。」誅心﹑誅意﹐指不問實際情形如何而主觀地推究別"
+        },
+        {
+          "lf_body_offset": 26226,
+          "text": "自由社編印）記載﹕辛亥九月十四日杭州府為民軍佔領﹐紹興府即日宣佈光復。\n\n　　〔４２〕　穿¨崇正皇帝的素　崇正﹐作品中人物對崇禎的訛稱。崇禎是明思宗（ 朱由檢）的年號。明亡於清﹐後來"
+        },
+        {
+          "lf_body_offset": 26899,
+          "text": "５０〕　劉海仙　指五代時的劉海蟾。相傳他在終南山修道成仙。流行於民間的他的畫像﹐一般都是披¨長髮﹐前額覆有短髮。\n\n　　〔５１〕　洪哥　大概指黎元洪。他原任清朝新軍第二十一混成協的協"
+        }
+      ],
+      "stored_editorial_note_links": 2,
+      "stored_corruption_links": 7,
+      "stored_any_identified_defect_links": 7,
+      "body_samples": [
+        {
+          "lf_body_offset": 0,
+          "text": "\n\n\n\n\nProduced by Chi-Tang Lin\n\n\n\n\n\n阿Ｑ正傳\n\n第一章　序\n\n　　我要給阿Ｑ做正傳﹐已經不止一兩年了。但一面要做﹐一面又往回想﹐這足見 我不是一個〈立言〉〔２〕的人﹐因為從來不朽之筆﹐須傳不朽之人﹐於是人以文傳﹐文以人傳──究竟誰靠誰傳﹐漸漸的不甚瞭然起來﹐而終於歸結到傳阿Ｑ﹐彷彿思想裡有鬼似的。\n\n　　然而要做這一篇速朽的"
+        },
+        {
+          "lf_body_offset": 1500,
+          "text": "知道是真沒有﹐還是沒有查﹐然而也再沒有別的方法了。生怕注音字母還未通行﹐只好用了〈洋字〉﹐照英國流行的拼法寫他為阿Ｑｕｅｉ﹐略作阿Ｑ。這近於盲從《新青年》﹐自己也很抱歉﹐但茂才公尚且不知﹐我還有什麼好辦法呢。\n\n　　第四﹐是阿Ｑ的籍貫了。倘他姓趙﹐則據現在好稱郡望的老例﹐可以照《郡名百家姓》〔１４〕上的註解﹐說是“隴西天水人也”﹐但可惜這姓是不甚可靠的﹐ 因"
+        },
+        {
+          "lf_body_offset": 3000,
+          "text": "子﹐在壁上碰了四五個響頭﹐閒人這才心滿意足的得勝的走了﹐阿Ｑ站了一刻﹐心裡想：“我總算被兒子打了﹐現在的世界真不像樣……”於是也心滿意足的得勝的走了。\n\n　　阿Ｑ想在心裡的﹐後來每每說出口來﹐所以凡有和阿Ｑ玩笑的人們﹐幾乎全知道他有這一種精神上的勝利法﹐此後每逢揪住他黃辮子的時候﹐人就先對他說﹕“阿Ｑ﹐這不是兒子打老子﹐是人打畜生。自己說﹕人打畜生﹗”\n\n　"
+        },
+        {
+          "lf_body_offset": 4500,
+          "text": "為什麼大家又彷佛格外尊敬他呢﹖這可難解﹐穿鑿起來說﹐或者因為阿Ｑ說是趙太爺的本家﹐雖然挨了打﹐ 大家也還怕有些真﹐總不如尊敬一些穩當。否則﹐也如孔廟裡的太牢〔２４〕一般﹐雖然與豬羊一樣﹐同是畜生﹐但既經聖人下箸﹐先儒們便不敢妄動了。\n\n　　阿Ｑ此後倒得意了許多年。\n\n　　有一年的春天﹐他醉醺醺的在街上走﹐在牆根的日光下﹐看見王胡在那裡赤著膊捉虱子﹐他忽然覺得"
+        },
+        {
+          "lf_body_offset": 6000,
+          "text": "些﹐而且〈忘卻〉這一件祖傳的寶貝也發生了效力﹐他慢慢的走﹐將到酒店門口﹐早已有些高興了。\n\n　　但對面走來了靜修庵裡的小尼姑。阿Ｑ便在平時﹐看見伊也一定要唾罵﹐而況在屈辱之後呢﹖他於是發生了回憶﹐又發生了敵愾了。\n\n　　“我不知道我今天為什麼這樣晦氣﹐原來就因為見了你﹗”他想。\n\n　　他迎上去﹐大聲的吐一口唾沫﹕“咳﹐呸﹗”\n\n　　小尼姑全不睬﹐低了頭只是走"
+        },
+        {
+          "lf_body_offset": 7500,
+          "text": "被蠱﹐又假使小尼姑的臉上蓋一層布﹐阿Ｑ便也不至於被蠱了﹐──他五六年前﹐曾在戲臺下的人叢中擰過一個女人的大腿﹐但因為隔一層褲﹐所以此後並不飄飄然﹐──而小尼姑並不然﹐這也足見異端之可惡。\n\n　　“女……”阿Ｑ想。\n\n　　他對於以為“一定想引誘野男人”的女人﹐時常留心看﹐然而伊並不對他笑。他對於和他講話的女人﹐也時常留心聽﹐然而伊又並不提起關於什麼勾當的話來。"
+        },
+        {
+          "lf_body_offset": 9000,
+          "text": "﹐阿Ｑ自然沒有話。臨末﹐因為在晚上﹐應該送地保加倍酒錢四百文﹐阿Ｑ正沒有現錢﹐便用一頂氈帽做抵押﹐並且訂定了五條件﹕\n一　明天用紅燭──要一斤重的──一對﹐香一封﹐到趙府上去賠罪。\n\n二　趙府上請道士祓除縊鬼﹐費用由阿Ｑ負擔。\n\n三　阿Ｑ從此不准踏進趙府的門檻。\n\n四　吳媽此後倘有不測﹐惟阿Ｑ是問。\n\n五阿Ｑ不准再去索取工錢和布衫。\n\n　　阿Ｑ自然都答應了﹐"
+        },
+        {
+          "lf_body_offset": 10500,
+          "text": "去。\n\n　　“記著罷﹐媽媽的……”阿Ｑ回過頭去說。\n\n　　“媽媽的﹐記著罷……”﹐小Ｄ也回過頭來說。\n\n　　這一場〈龍虎鬥〉似乎並無勝敗﹐也不知道看的人可滿足﹐都沒有發什麼議論﹐而阿Ｑ卻仍然沒有人來叫他做短工。\n\n　　有一日很溫和﹐微風拂拂的頗有些夏意了﹐阿Ｑ卻覺得寒冷起來﹐但這還可擔當﹐第一倒是肚子餓。棉被﹐氈帽﹐布衫﹐早已沒有了﹐其次就賣了棉襖﹔現在有褲"
+        },
+        {
+          "lf_body_offset": 12000,
+          "text": "﹐看見略有些醒目的人物﹐是與其慢也寧敬的﹐現在雖然明知道是阿Ｑ﹐但因為和破夾襖的阿Ｑ有些兩樣了﹐古人云：“士別三日便當刮目相待”〔３６〕﹐所以堂倌﹐掌櫃﹐酒客﹐路人﹐便自然顯出一種疑而且敬的形態來。掌櫃既先之以點頭﹐又繼之以談話﹕“阿Ｑ﹐你回來了﹗”\n\n　　“回來了。”\n\n　　“發財發財﹐你是──在……”\n\n　　“上城去了﹗”\n\n　　這一件新聞﹐第二天便傳遍"
+        },
+        {
+          "lf_body_offset": 13500,
+          "text": "爺﹗”阿Ｑ似笑非笑的叫了一聲﹐在檐下站住了。\n\n　　“阿Ｑ﹐聽說你在外面發財﹐”趙太爺踱開去﹐眼睛打量著他的全身﹐一面說。“那很好﹐那很好的。這個﹐……聽說你有些舊東西﹐……可以都拿來看一看﹐……這也並不是別的﹐因為我倒要……”\n\n　　“我對鄒七嫂說過了。都完了。”\n\n　　“完了﹖”趙太爺不覺失聲的說﹐“那裡會完得這樣快呢﹖”\n\n　　“那是朋友的﹐本來不多。"
+        },
+        {
+          "lf_body_offset": 15000,
+          "text": "絕之〉的。殊不料這卻使百里聞名的舉人老爺有這樣怕﹐於是他未免也有些〈神往〉了﹐況且未莊的一群鳥男女的慌張的神情﹐也使阿Ｑ更快意。\n\n　　“革命也好罷﹐”阿Ｑ想﹐“革這伙媽媽的的命﹐太可惡﹗太可恨﹗……便是我﹐也要投降革命黨了。”\n\n　　阿Ｑ近來用度窘﹐大約略略有些不平﹔加以午間喝了兩碗空肚酒﹐愈加醉得快﹐一面想一面走﹐便又飄飄然起來。不知怎麼一來﹐忽而似乎革"
+        },
+        {
+          "lf_body_offset": 16500,
+          "text": "　阿Ｑ連忙捏好磚頭﹐擺開馬步﹐準備和黑狗來開戰。但庵門只開了一條縫﹐並無黑狗從中衝出﹐望進去只有一個老尼姑。\n\n　　「你又來什麼事﹖」伊大吃一驚的說。\n\n　　「革命了……你知道﹖……」阿Ｑ說得很含胡。\n\n　　「革命革命﹐革過一革的﹐……你們要革得我們怎麼樣呢﹖」老尼姑兩眼通紅的說。\n\n　　「什麼﹖……」阿Ｑ詫異了。\n\n　　「你不知道﹐他們已經來革過了﹗」\n\n"
+        },
+        {
+          "lf_body_offset": 18000,
+          "text": "去進自由黨。假洋鬼子回來時﹐向秀才討還了四塊洋錢﹐秀才便有一塊銀桃子掛在大襟上了﹔未莊人都驚服﹐說這是柿油黨的頂子〔４８〕﹐抵得一個翰林〔４９〕﹔趙太爺因此也驟然大闊﹐遠過於 他兒子初雋秀才的時候﹐所以目空一切﹐見了阿Ｑ﹐也就很有些不放在眼裡了。阿Ｑ正在不平﹐又時時刻刻感¨冷落﹐一聽得這銀桃子的傳說﹐他立即悟出自己之所以冷落的原因了﹕要革命﹐單說投降﹐是不行"
+        },
+        {
+          "lf_body_offset": 19500,
+          "text": "了﹐秀才娘子的寧式床也抬出了﹐……抬得他自己有些不信他的眼睛了。但他決計不再上前﹐卻回到自己的祠裡去了。\n\n　　土谷祠裡更漆黑﹔他關好大門﹐摸進自己的屋子裡。他躺了好一會﹐這才定了神﹐ 而且發出關於自己的思想來﹕白盔白甲的人明明到了﹐並不來打招呼﹐搬了許多好東西﹐ 又沒有自己的份﹐──這全是假洋鬼子可惡﹐不准我造反﹐否則﹐這次何至於沒有我的 份呢﹖阿Ｑ越想越"
+        },
+        {
+          "lf_body_offset": 21000,
+          "text": "「那麼﹐便宜你﹐畫一個圓圈﹗」\n\n　　阿Ｑ要畫圓圈了﹐那手捏¨筆卻只是抖。於是那人替他將紙鋪在地上﹐阿Ｑ伏下去﹐ 使盡了平生的力畫圓圈。他生怕被人笑話﹐立志要畫得圓﹐但這可惡的筆不但很沉重﹐ 並且不聽話﹐剛剛一抖一抖的幾乎要合縫﹐卻又向外一聳﹐畫成瓜子模樣了。\n\n　　阿Ｑ正羞愧自己畫得不圓﹐那人卻不計較﹐早已掣了紙筆去﹐許多人又將他第二次 抓進柵欄門。\n\n\n"
+        },
+        {
+          "lf_body_offset": 22500,
+          "text": "近的跟他走。\n\n　　這些眼睛們似乎連成一氣﹐已經在那裡咬他的靈魂。「救命﹐……」\n\n　　然而阿Ｑ沒有說。他早就兩眼發黑﹐耳朵裡嗡的一聲﹐覺得全身彷彿微塵似的迸散了。\n\n　　至於當時的影響﹐最大的倒反在舉人老爺﹐因為終於沒有追贓﹐他全家都號*G了。其次是趙府﹐非特秀才因為上城去報官﹐被不好的革命黨剪了辮子﹐而且又破費了二十千的賞錢﹐所以全家也號□□了。從這一天"
+        },
+        {
+          "lf_body_offset": 24000,
+          "text": "避光武帝劉秀的名諱﹐改秀才為茂才﹔後來有時也沿用作秀才的別稱。\n\n　　〔１３〕　陳獨秀辦了《新青年》提倡洋字　指一九一八年前後錢玄同等人在《新青年》雜誌上開展關於廢除漢字﹑改用羅馬字母拼音的討論一事。一九三一年三月三日 作者在給山上正義的校釋中說﹕「主張使用羅馬字母的是錢玄同﹐這裡說是陳獨秀﹐系茂才公之誤。」\n\n　　〔１４〕　《郡名百家姓》　《百家姓》是以前"
+        },
+        {
+          "lf_body_offset": 25500,
+          "text": "心。\n\n　　〔３３〕　「而立」　語出《論語‧為政》﹕「三十而立」。原是孔丘說他三十歲 在學問上有所自立的話﹐後來就常用「而立」代指三十歲。\n\n　　〔３４〕　小Ｄｏｎ　即小同。作者在《且介亭雜文‧寄〈戲〉週刊編者信》中說﹕「他叫『小同』﹐大起來﹐和阿Ｑ一樣。」\n\n　　〔３５〕　「我手執鋼鞭將你打﹗」　這一句及下文的「悔不該﹐酒醉錯斬了鄭賢弟」﹐都是當時紹興地方"
+        },
+        {
+          "lf_body_offset": 27000,
+          "text": "〔５２〕　Ｎｏ　英語﹕「不」的意思。\n\n　　〔５３〕　羲皇　指伏羲氏。傳說中我國上古時代的帝王。他的時代過去曾被形容為太平盛世。\n\n\n\n\n\n\n\n\n"
+        }
+      ],
+      "question_mark_contexts": [],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_producer_credit_in_body",
+        "53_editorial_notes_included_in_body",
+        "unresolved_white_square_diaeresis_and_asterisk_G_corruption_require_scan_collation"
+      ],
+      "stored_defect_associations_exact": [
+        {
+          "ordinal": 0,
+          "reasons": [
+            "producer_credit",
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "reasons": [
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 8,
+          "reasons": [
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "reasons": [
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "reasons": [
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "reasons": [
+            "editorial_note_block",
+            "unresolved_corruption"
+          ]
+        },
+        {
+          "ordinal": 12,
+          "reasons": [
+            "editorial_note_block",
+            "unresolved_corruption"
+          ]
+        }
+      ]
+    }
+  ],
+  "isolated_replay": [
+    {
+      "record_id": "gutenberg:25332",
+      "state": "complete",
+      "valid_segments": 13,
+      "new_segments": 13,
+      "release_ready": 0
+    }
+  ],
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "production_queue_modified": false,
+  "production_code_modified": false,
+  "worker_restart_required": false,
+  "catalog_refresh": [
+    {
+      "checked_at": "2026-11-23T05:02:18.989599+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    }
+  ],
+  "official_web_checks": {
+    "checked_at": "2026-11-23T05:02:20.148783+00:00",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+      "https://www.gutenberg.org/help/mirroring.html",
+      "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+    ],
+    "result": "All three official URLs returned HTTP503 in web.open. Direct CSV urllib DNS failed separately. Catalog delta unknown; no alternate mirror used."
+  },
+  "per_language_verified": true,
+  "language_count": 42,
+  "language_note": "Versions and associations, not independent works; multilingual associations cannot be added as globally unique segments.",
+  "benchmark_ready_segments": 0,
+  "verification": {
+    "source_hashes": true,
+    "source_span_exact_nonoverlap_complete_blocks": true,
+    "isolated_idempotent": true,
+    "isolated_integrity_check": "ok",
+    "length_500_2400": true,
+    "tests": {
+      "full": 89,
+      "catalog": 9,
+      "relevant_overlapping": 9,
+      "distinct_total": 98,
+      "result": "passed",
+      "logs": [
+        "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261123-aq/full-tests.log",
+        "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261123-aq/catalog-tests.log",
+        "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261123-aq/relevant-tests.log"
+      ]
+    }
+  },
+  "refusal_scope": "Replay reproduces existing defects only; no production deletion, resegmentation or re-enqueue.",
+  "next_action": "Next route zh. Obtain scan-backed rights and edition evidence; versioned extraction fixes require real regressions and safe worker restart. Initial Wikisource three remain unsupported and unadmitted.",
+  "worker_observation": {
+    "pid_from_status": 31515,
+    "phase": "waiting_for_candidates",
+    "status_updated_at": "2026-11-23T05:01:29.763093+00:00",
+    "ps_check": "sandbox denied; no independent process-liveness claim",
+    "implementation_unchanged": true,
+    "restart_required": false
+  },
+  "final_readonly_counters": {
+    "validated_research_segments": 6122294,
+    "benchmark_ready_segments": 0
+  },
+  "remaining_to_target": 3877706,
+  "script_sha256": {
+    "audit.py": "e6f428068b3d276222454275a2c6a420cb0a8eb0c4860cd4e50f7038c1446f34",
+    "finalize.py": "e3e04122acbf2121037c056b40c6be1512aa6fb952fbd619b008e840dcd74d22"
+  }
+}

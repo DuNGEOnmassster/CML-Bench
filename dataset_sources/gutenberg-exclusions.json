@@ -1,0 +1,41 @@
+{
+  "gutenberg:23838": {
+    "expected_file_sha256": "7ff982c145de6724aee126b8f37d5304071055299a628ca295abfcd55286b497",
+    "reason": "此檔案標題為《楊家將》，所收正文卻始於《古文觀止》卷一《鄭伯克段于鄢》，末尾為同治六年的書信；本版本無法作為《楊家將》小說正文。",
+    "category": "title_body_mismatch",
+    "evidence_urls": [
+      "https://www.gutenberg.org/ebooks/23838",
+      "https://www.gutenberg.org/cache/epub/23838/pg23838-images.html",
+      "https://gutenberg.pglaf.org/cache/epub/23838/pg23838.rdf"
+    ]
+  },
+  "gutenberg:54567": {
+    "expected_file_sha256": "9c0adc7f1a2910ea38ed29e4e641061ebd3bfc411fa920e213497e0b57510122",
+    "reason": "此版本的文字混有錯碼、替代字元和私用字元，唯一曾入庫的選段亦已損壞。可查同書另一版本 Project Gutenberg 24099。",
+    "category": "corrupted_text",
+    "evidence_urls": [
+      "https://www.gutenberg.org/ebooks/54567",
+      "https://www.gutenberg.org/cache/epub/54567/pg54567-images.html",
+      "https://gutenberg.pglaf.org/cache/epub/54567/pg54567.rdf"
+    ]
+  },
+  "gutenberg:25559": {
+    "expected_file_sha256": "6d11c37512817cbea6fe1965392eb5e3ed133164b8a37601e5835bb6bed05ad3",
+    "reason": "魯迅《中國小說史略》是研究小說的講義與文學史，作者在〈題記〉說明其講稿來源。此版本列為文學史資料。",
+    "category": "literary_history",
+    "evidence_urls": [
+      "https://www.gutenberg.org/ebooks/25559",
+      "https://www.gutenberg.org/cache/epub/25559/pg25559-images.html",
+      "https://gutenberg.pglaf.org/cache/epub/25559/pg25559.rdf"
+    ]
+  },
+  "gutenberg:25543": {
+    "expected_file_sha256": "49e008c92c5f82d2627fbaa3690a6b62b0dfa23b76abd1e9f98c90819db5efca",
+    "category": "title_body_mismatch",
+    "reason": "本檔案書目題為《蜃樓志》，實際正文是《連城璧》。卷一為〈譚楚玉戲裡傳情　劉藐姑曲終死節〉，卷二〈老星家戲改八字　窮皂隸陡發萬金〉。本檔保留作書目，勿作為《蜃樓志》的正文或選段。",
+    "evidence_urls": [
+      "https://www.gutenberg.org/ebooks/25543",
+      "https://ctext.org/wiki.pl?chapter=772946"
+    ]
+  }
+}

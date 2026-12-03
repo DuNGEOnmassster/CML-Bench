@@ -179,3 +179,7 @@ cython_debug/
 
 # Download caches, local licensed assets and prepared full-text corpora.
 dataset_sources/work/
+dataset_sources/explorer/public/data/
+dataset_sources/explorer/dist/
+dataset_sources/explorer/node_modules/
+

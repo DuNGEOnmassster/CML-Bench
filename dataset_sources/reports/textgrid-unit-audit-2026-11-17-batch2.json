@@ -1,0 +1,341 @@
+{
+  "run_started_at": "2026-11-17T04:05:55.650640+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 469961199616,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-17T04:05:41.704261+00:00",
+    "pid": 32599,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122178,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64005,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-17T04:07:25.700189+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261117-batch2-qx5_7j2k",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1117",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1117",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/2d75392d9257601bdedd76c6232781b02ce9df5c852c6648b369d52e31eb9efc.xml",
+      "sha256": "2d68320848833f38b53a6c40d5845c646c114564affba3b365b8412de278a585",
+      "bytes": 120389,
+      "xml_id": "tg1117",
+      "title": "Satyros oder der vergötterte Waldteufel",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "0788aa911174f4527f35c248a64f5c2864416eb25a819c184a06e4a7e6f354b4",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Satyros oder der vergötterte Waldteufel",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1125",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1125",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/3e3d9927f84e72e24215ae7d14e928d7f15c1c6d227826f832e55f69cecaf909.xml",
+      "sha256": "8ea4eae55b52adddef59cdf06bad96cdb9fece8e1b0fd4df5dbf1fa6dbbb8c76",
+      "bytes": 139661,
+      "xml_id": "tg1125",
+      "title": "Das Jahrmarktsfest zu Plundersweilern",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "ca712df85f437e4e222159cb62736e7196847a9c0f29581cb5e57440327a4025",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Das Jahrmarktsfest zu Plundersweilern",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1117",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Satyros oder der vergötterte Waldteufel",
+      "front_title_genre": "Johann Wolfgang Goethe Satyros oder Der vergötterte Waldteufel Drama",
+      "parts": [
+        "1. Akt",
+        "2. Akt",
+        "3. Akt",
+        "4. Akt",
+        "5. Akt"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Akt",
+          "opening": "1. Akt Erster Akt EINSIEDLER. Ihr denkt, ihr Herrn, ich bin allein, Weil ich nicht mag in Städten sein. Ihr irrt euch, liebe Herren mein! Ich hab mich nicht hierher begeben, Weil sie in Städten so ruchlos leben Und alle wandeln nach ihrem Trieb, Der Schmeichler, Heuchler und der Dieb: Das hätt mich immerfort ergetzt, Wollten sie nur nicht sein hochgeschätzt; Bestehlen und bescheißen mich, wie die Raben, Und noch dazu Reverenzen haben! Ihrer langw",
+          "middle": "t mir an einem Tag, So ärgert mich der Streich fürwahr; Doch leb ich noch am End vom Jahr Wo mancher Bärwolf ist schon tot Aus Ängsten vor der Hungersnot. Man hört von ferne heulen. U! U! Au! Au! Weh! Weh! Ai! Ai! EINSIEDLER. Welch ein erbärmlich Wehgeschrei! Muß eine verwundte Besti' sein. SATYROS. O weh, mein Rücken! o weh, mein Bein! EINSIEDLER. Gut Freund, was ist Euch Leids geschehn? SATYROS. Dumme Frag! Ihr könnt's ja sehn. Ich bin gestürzt",
+          "closing": ". Drum eilt Euch, wieder zu genesen. SATYROS. Was blast Ihr da so in die Hand? EINSIEDLER. Seid Ihr nicht mit der Kunst bekannt? Ich hauch die Fingerspitzen warm. SATYROS. Ihr seid doch auch verteufelt arm. EINSIEDLER. Nein, Herr! ich bin gewaltig reich; Meinem eignen Mangel helf ich gleich. Wollt Ihr von Supp und Kraut nicht was? SATYROS. Das warm Geschlapp, was soll mir das? EINSIEDLER. So legt Euch denn einmal zur Ruh, Bringt ein paar Stund' mit Schlafen zu. Will sehen, ob ich nicht etwan Für Euren Gaum was finden kann. Ende des ersten Akts."
+        },
+        {
+          "part": "2. Akt",
+          "opening": "2. Akt Zweiter Akt SATYROS erwachend. Das ist eine Hunde-Lagerstätt! Ein's Missetäters Folterbett! Aufliegen hab ich tan mein' Rücken, Und die Unzahl verfluchter Mücken! Bin kommen in ein garstig Loch. In meiner Höhl da lebt man doch; Hat Wein im wohlgeschnitzten Krug Und fette Milch und Käs genug. – Kann doch wohl wieder den Fuß betreten? – Da ist dem Kerl sein Platz zu beten. Es tut mir in den Augen weh, Wenn ich dem Narren seinen Herrgott seh.",
+          "middle": "s mir die Trän' in die Augen träten, Als öffnen meines Herzens Schrein Einem Schnitzbildlein, Querhölzelein. Mir geht in der Welt nichts über mich: Denn Gott ist Gott, und ich bin ich. Ich denk, ich schleiche so hinaus; Der Teufel hol den Herrn vom Haus! Könnt ich nicht etwa brauchen was? Das Leinwand nu wär so ein Spaß. Die Maidels laufen so vor mir; Ich denk, ich bind's so etwa für. Seinen Herrgott will ich runter reißen Und draußen in den Gieß",
+          "closing": "ren seinen Herrgott seh. Wollt lieber eine Zwiebel anbeten, Bis mir die Trän' in die Augen träten, Als öffnen meines Herzens Schrein Einem Schnitzbildlein, Querhölzelein. Mir geht in der Welt nichts über mich: Denn Gott ist Gott, und ich bin ich. Ich denk, ich schleiche so hinaus; Der Teufel hol den Herrn vom Haus! Könnt ich nicht etwa brauchen was? Das Leinwand nu wär so ein Spaß. Die Maidels laufen so vor mir; Ich denk, ich bind's so etwa für. Seinen Herrgott will ich runter reißen Und draußen in den Gießbach schmeißen. Ende des zweiten Akts."
+        },
+        {
+          "part": "3. Akt",
+          "opening": "3. Akt Dritter Akt SATYROS. Ich bin doch müd; 's ist höllisch schwül. Der Brunn, der ist so schattenkühl. Hier hat mir einen Königsthron Der Rasen ja bereitet schon; Und die Lüftelein laden mich all Wie lose Buhlen ohne Zahl. Natur ist rings so liebebang; Ich will dich letzen mit Flöt und Sang. Zwei Mägdlein mit Wasserkrügen. ARSINOE. Hör, wie's daher so lieblich schallt! Es kömmt vom Brunn oder aus 'm Wald. PSYCHE. Es ist kein Knab von unsrer Fl",
+          "middle": "t', Nun aber stirbt's in Seligkeit. SATYROS. Du hast nie gewußt, wo mit hin? PSYCHE. Nie – als seitdem ich bei dir bin. SATYROS. Es war so ahnungsvoll und schwer, Dann wieder ängstlich arm und leer; Es trieb dich oft in Wald hinaus, Dort Bangigkeit zu atmen aus; Und wollustvolle Tränen flossen, Und heil'ge Schmerzen sich ergossen, Und um dich Himmel und Erd verging? PSYCHE. O Herr! du weißest alle Ding'. Und aller Seligkeit Wahntraumbild Fühl ich",
+          "closing": "des Drucks Gehäufter Kleinigkeiten, frei Wie Wolken, fühlt, was Leben sei! Stehn auf seinen Füßen, Der Erde genießen, Nicht kränklich erwählen, Mit Bereiten sich quälen; Der Baum wird zum Zelte, Zum Teppich das Gras, Und rohe Kastanien Ein herrlicher Fraß! DAS VOLK. Rohe Kastanien! O hätten wir's schon! SATYROS. Was hält euch zurücke Vom himmlischen Glücke? Was hält euch davon? DAS VOLK. Rohe Kastanien! Jupiters Sohn! SATYROS. Folgt mir, ihr Werten! Herren der Erden! Alle gesellt! DAS VOLK. Rohe Kastanien! Unser die Welt! Ende des dritten Akts."
+        },
+        {
+          "part": "4. Akt",
+          "opening": "4. Akt Vierter Akt Im Wald. Satyros, Hermes, Psyche, Arsinoe, das Volk sitzen in einem Kreise, alle gekauert wie die Eichhörnchen, haben Kastanien in den Händen und nagen daran. HERMES für sich. Sackerment! ich habe schon Von der neuen Religion Eine verfluchte Indigestion! SATYROS. Und bereitet zu dem tiefen Gang Aller Erkenntnis, horchet meinem Gesang! Vernehmt, wie im Unding Alles durcheinanderging; Im verschloßnen Haß die Elemente tosend, Und ",
+          "middle": "dig! EIN ANDRER. Wundertätig Und herrlich! DAS VOLK. Nimm dies Opfer an! EINER. Die Finsternis ist vergangen. DAS VOLK. Nimm dies Opfer an! EINER. Der Tag bricht herein. DAS VOLK. Wir sind dein! Gott, dein! ganz dein! Der Einsiedler kommt durch den Wald gerade auf de Satyros zu. EINSIEDLER. Ah, saubrer Gast! find ich dich hier, Du ungezogen schändlich Tier! SATYROS. Mit wem sprichst du? EINSIEDLER. Mit dir. Wer hat bestohlen mich undankbar? Meine",
+          "closing": "RMES. Unseliger, kein Wort! Bringt ihn an einen sichern Ort! Geht, verschließt ihn in meine Wohnung. Sie führen den Einsiedler ab. DAS VOLK. Sterben soll er! HERMES. Er verdient keine Schonung. Und zu versühnen den himmlischen Geist, Der uns sich so gnädig und liebreich erweist, Wollen wir ihm unsern Tempel weihn Und mit dem blutigen Opfer erfreun. DAS VOLK. Wohl! Wohl! HERMES. Zur Gottheit Füßen Den Frevel zu büßen. DAS VOLK. Das Verbrechen Zu rächen, Zu tilgen den Spott. ALLE. Zernichtet die Lästrer, Verherrlichet Gott! Ende des vierten Akts."
+        },
+        {
+          "part": "5. Akt",
+          "opening": "5. Akt Fünfter Akt Wohnung des Hermes. Eudora, Hermes' Frau. Der Einsiedler. EUDORA. Nimm, guter Mann! dies Brot und Milch von mir, Es ist das letzte. EINSIEDLER. Weib! ich danke dir. Und weine nicht; laß mich in Ruhe scheiden, Dies Herz ist wohl gewöhnt, zu leiden, Allein zu leiden, männiglich. Dein Mitleid überwältigt mich. EUDORA. Ich bin betrübt, wie Blutdurst meinen Mann, Das ganze Volk der Schwindel fassen kann! EINSIEDLER. Sie glauben. Laß",
+          "middle": "ein. DAS VOLK. O Edelmut! Es fließe sein Blut! SATYROS. Ich geh ins Heiligtum hinein; Und keiner soll sich unterstehn, Bei Lebensstraf, mir nachzugehn! EINSIEDLER für sich. Weh mir! Ihr Götter, wollet bei mir stehn! Satyros ab. EINSIEDLER. Mein Leben ist in euren Händen, Ich bin nicht unbereitet, es zu enden. Ich habe schon seit manchen langen Tagen Nicht genossen, nur das Leben so ausgetragen. Es mag! Mich hält der tränenvolle Blick Des Freundes",
+          "closing": "end. HERMES. Es ist nicht möglich! Satyros läßt Eudoren los. EUDORA. Da seht ihr euren Gott! VOLK. Ein Tier! ein Tier! SATYROS. Von euch Schurken keinen Spott! Ich tät euch Eseln eine Ehr an, Wie mein Vater Jupiter vor mir getan; Wollt eure dummen Köpf belehren Und euren Weibern die Mücken wehren, Die ihr nicht gedenkt ihnen zu vertreiben; So mögt ihr denn im Dreck bekleiben. Ich zieh meine Hand von euch ab, Lasse zu edlern Sterblichen mich herab. HERMES. Geh! wir begehren deiner nit. Satyros ab. EINSIEDLER. Es geht doch wohl eine Jungfrau mit."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Akt Erster Akt EINSIEDLER. Ihr denkt, ihr Herrn, ich bin allein, Weil ich nicht mag in Städten sein. Ihr irrt euch, liebe Herren mein! Ich hab mich nicht hierher begeben, Weil sie in Städten so ruchlos leben Und alle wandeln nach ihrem Trieb, Der Schmeichler, Heuchler und der Dieb: Das hätt mich immerfort ergetzt, Wollten sie nur nicht sein hochgeschätzt; Bestehlen und bescheißen mich, wie die Raben, Und noch dazu Reverenzen haben! Ihrer langweiligen Narrheit satt, Bin herausgezogen in Gottes Stadt, Wo's freilich auch geht drüber und drunter Und geht desungeacht nicht unter. Ich seh im Frühling ohne Zahl Blüten und Knospen durch Berg und Tal, Wie alles drängt und alles treibt, Kein Pläckl",
+      "closing": "iger als den Stein der Weisen. Komm von der Menge Nur einen Schritt in diese Gänge. Sie wollen gehn. DAS VOLK. Verwegner, keinen Schritt! PSYCHE. Ins Heiligtum! Und, Hermes, du gehst mit? Vergissest des Gottes Gebot? VOLK. Auf! Auf! Des Frevlers Blut und Tod. Sie reißen den Einsiedler zum Altare. Einer dringt dem Hermes das Messer auf. EUDORA inwendig. Hülfe! Hülfe! DAS VOLK. Welche Stimme? HERMES. Das ist mein Weib! EINSIEDLER. Gebietet eurem Grimme Einen Augenblick! EUDORA inwendig. Hülfe, Hermes! Hülfe! HERMES. Mein Weib! Götter, mein Weib! Er stößt die Türen des Heiligtums auf. Man sieht Eudora, sich gegen des Satyros Umarmungen verteidigend. HERMES. Es ist nicht möglich! Satyros läßt Eudoren los. EUDORA. Da seht ihr euren Gott! VOLK. Ein Tier! ein Tier! SATYROS. Von euch Schurken keinen Spott! Ich tät euch Eseln eine Ehr an, Wie mein Vater Jupiter vor mir getan; Wollt eure dummen Köpf belehren Und euren Weibern die Mücken wehren, Die ihr nicht gedenkt ihnen zu vertreiben; So mögt ihr denn im Dreck bekleiben. Ich zieh meine Hand von euch ab, Lasse zu edlern Sterblichen mich herab. HERMES. Geh! wir begehren deiner nit. Satyros ab. EINSIEDLER. Es geht doch wohl eine Jungfrau mit.",
+      "edition_metadata": "Satyros oder der vergötterte Waldteufel Goethe, Johann Wolfgang: Element 01009 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Entstanden 1773. Erstdruck in Werke, Stuttgart und Tübingen (Cotta) 1817. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 165- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "For Satyros all five consecutive acts and their opening/middle/closing checked; for Jahrmarktsfest one continuous play checked every 3000 source characters, plus opening/middle/closing. Every ordered atomic dialogue line, speaker and stage direction retained exactly once. Completeness assessed for the provider editions, not critical-edition certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Satyros, five-act Drama. Header: composed 1773, first print Werke, Stuttgart/Tübingen Cotta 1817. Berliner Ausgabe edited Siegfried Seidel, Aufbau 1960ff.",
+      "speech_count": 169,
+      "verse_line_count": 499,
+      "stage_element_count": 37,
+      "narrative_review": "A hermit shelters the wounded Satyros, who steals and claims godhood before villagers. His cult demands the hermit as sacrifice; Eudora calls for help and Hermes exposes Satyros assaulting her. The discredited impostor leaves and the hermit closes the play. Five acts are theatrical fiction, not independent poems or historical records.",
+      "completeness_phrase_review": "No fragment/unfinished/missing-text warning in selected headers/fronts; no provider gap/damage/unclear, notes, noteAnchor, footnotes or figures. Structural division labels and matching printed headings are retained as source markup, not separately counted works.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 709
+    },
+    {
+      "xml_id": "tg1125",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Das Jahrmarktsfest zu Plundersweilern",
+      "front_title_genre": "Johann Wolfgang Goethe Das Jahrmarktsfest zu Plundersweilern Ein Schönbartspiel [Zweite Fassung]",
+      "parts": [
+        "[Stücktext]"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "[Stücktext]",
+          "opening": "[Stücktext] [Stücktext] MARKTSCHREIER. Werd's rühmen und preisen weit und breit, Daß Plundersweilern dieser Zeit Ein so hochgelahrter Doktor ziert, Der seine Kollegen nicht schikaniert. Habt Dank für den Erlaubnisschein! Hoffe, Ihr werdet zugegen sein, Wenn wir heut abend auf allen vieren Das liebe Publikum amüsieren. Ich hoff, es soll Euch wohl behagen; Geht's nicht vom Herzen, so geht's vom Magen. DOKTOR. Herr Bruder, Gott geb Euch seinen Segen",
+          "middle": "segnet: Wir schicken unser Heer und feiern jeden Sieg Und sitzen ruhig hier, als wär da drauß' kein Krieg. HAMAN. Ein Aufruhr, angeflammt in wenig Augenblicken, Ist eben auch so bald durch Klugheit zu ersticken; Allein durch Rat und Geld nährt sich Rebellion; Vereint bestürmen sie, es wankt zuletzt der Thron. AHASVERUS. Der kann ganz sicher stehn, solang als ich drauf sitze! Man weiß, wie da herab ich gar erschrecklich blitze; Die Stuten sind von",
+          "closing": "unser Herr Gott leide? Orgelum, orgelei! Dudeldumdei! Fährt da die Sündflut rein, Wie sie gottserbärmlick schrein! All, all ersaufen schwer, Is gar keine Rettung mehr! Orgelum:,: Guck Sie, in vollem Schuß Fliegt daher Merkurius, Macht ein End all dieser Not; Dank sei dir, lieber Herre Gott! Orgelum, orgelei! Dudeldumdei! DOKTOR. Ja, da wären wir geborgen! FRÄULEIN. Empfehlen uns. AMTMANN. Sie kommen doch wieder morgen? GOUVERNANTE. Man hat an einmal satt. DOKTOR. Jeder Tag seine eigne Plage hat. SCHATTENSPIELMANN. Orgelum, orgelei! Dudeldumdei!"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "[Stücktext] [Stücktext] MARKTSCHREIER. Werd's rühmen und preisen weit und breit, Daß Plundersweilern dieser Zeit Ein so hochgelahrter Doktor ziert, Der seine Kollegen nicht schikaniert. Habt Dank für den Erlaubnisschein! Hoffe, Ihr werdet zugegen sein, Wenn wir heut abend auf allen vieren Das liebe Publikum amüsieren. Ich hoff, es soll Euch wohl behagen; Geht's nicht vom Herzen, so geht's vom Magen. DOKTOR. Herr Bruder, Gott geb Euch seinen Segen, Unzählbar, in Schnupftuchs-Hagelregen. Den Profit kann ich Euch wohl gönnen; Weiß, was im Grunde wir alle können. Läßt sich die Krankheit nicht kurieren, Muß man sie eben mit Hoffnung schmieren. Die Kranken sind wie Schwamm und Zunder; Ein neuer Ar",
+      "closing": "rgelum:,: Sprach Sie Gott: »'s werd Licht!« Wie's hell da reinbricht! Wie sie all durkeinandergehn, Die Element' alle vier! In sechs Tag' alles gemacht is, Sonn, Mond, Stern, Baum und Tier. Orgelum, orgelei! Dudeldumdei! Seh Sie Adam in die Paradies, Seh Sie Eva, hat sie die Schlang verführt. Nausgejagt, Mit Dorn und Disteln, Geburtsschmerzen geplagt, O weh! Orgelum:,: Hat sie die Welt vermehrt Mit viel gottlose Leut, Waren so fromm vorher! Habe gesunge, gebett! Glaube mehr an keine Gott, Is e Schand und e Spott! Seh Sie die Ritter und Damen, Wie sie zusammenkamen, Sich begeh, sich begatte In alle grüne Schatte, Uf alle grüne Heide: Kann das unser Herr Gott leide? Orgelum, orgelei! Dudeldumdei! Fährt da die Sündflut rein, Wie sie gottserbärmlick schrein! All, all ersaufen schwer, Is gar keine Rettung mehr! Orgelum:,: Guck Sie, in vollem Schuß Fliegt daher Merkurius, Macht ein End all dieser Not; Dank sei dir, lieber Herre Gott! Orgelum, orgelei! Dudeldumdei! DOKTOR. Ja, da wären wir geborgen! FRÄULEIN. Empfehlen uns. AMTMANN. Sie kommen doch wieder morgen? GOUVERNANTE. Man hat an einmal satt. DOKTOR. Jeder Tag seine eigne Plage hat. SCHATTENSPIELMANN. Orgelum, orgelei! Dudeldumdei!",
+      "edition_metadata": "Das Jahrmarktsfest zu Plundersweilern Goethe, Johann Wolfgang: Element 01011 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Zweite Fassung. Entstanden 1773 und 1778. Erstdruck dieser Fassung in: Schriften, Leipzig (Göschen) 1789. Uraufführung am 20.10.1778 in Ettersburg. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 124- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "For Satyros all five consecutive acts and their opening/middle/closing checked; for Jahrmarktsfest one continuous play checked every 3000 source characters, plus opening/middle/closing. Every ordered atomic dialogue line, speaker and stage direction retained exactly once. Completeness assessed for the provider editions, not critical-edition certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Jahrmarktsfest, Schönbartspiel, second version composed 1773/1778, first print Schriften Leipzig Göschen 1789, premiered Ettersburg 1778-10-20. Berliner Ausgabe edited Siegfried Seidel, Aufbau 1960ff. The fictional Esther play within the fair and its interruptions stay inside this one stage play; no religious/nonfiction or separate-work assertion.",
+      "speech_count": 177,
+      "verse_line_count": 641,
+      "stage_element_count": 35,
+      "narrative_review": "A market crier negotiates performance with the doctor; a fair gathers tradespeople and visitors. The embedded satirical Esther/Haman/Ahasverus dialogue alternates with quack sales pitches and audience interruptions; a shadow show leads to the visitors departing and the final refrain. One complete provider second-version carnival play; the play-within-play interruptions are authored dramatic action, not missing source chapters.",
+      "completeness_phrase_review": "No fragment/unfinished/missing-text warning in selected headers/fronts; no provider gap/damage/unclear, notes, noteAnchor, footnotes or figures. Structural division labels and matching printed headings are retained as source markup, not separately counted works.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 853
+    }
+  ],
+  "refused_candidates": [
+    {
+      "id": "tg1285",
+      "title": "Die Aufgeregten",
+      "decision": "refused_entire_unit",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "header": "Die Aufgeregten Goethe, Johann Wolfgang: Element 01024 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Begonnen 1793, unvollendet. Erstdruck in: Werke, Stuttgart u. Tübingen (Cotta) 1817. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 168- Hamburg drama",
+      "reason": "Header explicitly says Begonnen 1793, unvollendet. Act 3 contains author completion outline; act 5 mostly outline rather than completed dramatic text. Five labelled acts do not certify completeness.",
+      "scope": "No derivation and no queue publication. All prior refusals remain valid."
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-17",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open on 2026-11-17, confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Satyros oder der vergötterte Waldteufel",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Satyros oder der vergötterte Waldteufel von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      },
+      {
+        "title": "Das Jahrmarktsfest zu Plundersweilern",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Das Jahrmarktsfest zu Plundersweilern von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at_utc": "2026-11-17T04:07:08.176539+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "tool": "web.open",
+    "result": "Official README retrieved; lines 55-61 fixed v2 text archive and work-boundary limitations; lines 80-81 known conversion defects; lines 85-99 provider license, attribution and underlying text assertions. Item headers independently retain CC BY 3.0 DE.",
+    "saved_html": "Reused 2026-11-07 HTML with unchanged SHA; no fresh HTML acquisition claimed.",
+    "release_review": "Underlying edition/editorial/jurisdiction review remains pending. route=review, release_ready=false."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1117",
+      "title": "Satyros oder der vergötterte Waldteufel",
+      "source_internal_new_segments": 10,
+      "quality_rejections": {},
+      "source_block_count": 719
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1125",
+      "title": "Das Jahrmarktsfest zu Plundersweilern",
+      "source_internal_new_segments": 14,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 855
+    }
+  ],
+  "temporary_validated_research_segments": 24,
+  "existing_global_exact_overlap_at_audit": 15,
+  "potential_new_global_segments_at_audit": 9,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122178,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-17T04:08:05.309745+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "28203b82aa276627ed10234f13d632748d80fe0cc06e7725d3377158384da4c5",
+  "queue_sha256_after": "abae0372f9699d2d713173d61a7e54efbc7b00340b6036d24c802fe9596190cd",
+  "queue_bytes_before": 71371049,
+  "queue_bytes_after": 71376156,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "b3c2bc53ee7e18d5da82906abf3ea9d0a2c0bde272be327de344bd5784b5585d",
+      "full-tests.log": "2d127b19562216735615a86e27f847a50c8fa453d21b3bd145090658413c3821"
+    }
+  },
+  "free_bytes_at_publication": 469955383296,
+  "source_manifest_receipt_count_after": 40,
+  "live_import_verified_at": "2026-11-17T04:10:01.756065+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1117",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 8,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1125",
+      "state": "complete",
+      "valid_segments": 14,
+      "new_segments": 1,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122187,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 9,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "2793fceea0c09d779b3c9086c53959689d220fed65ddf3e5e435001ed8957b80",
+    "publish_batch.py": "3f145c89e9381abdbaf516b5d2b4950ab639e077a599d491d5ff09bd575bae59",
+    "finalize_batch.py": "3a18cf7b61441bfaca2582957dde7dc80435dca16a14e5d9102067ae9b15b8cd"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-17T04:10:01.756652+00:00",
+  "free_bytes_after_run": 469959110656
+}

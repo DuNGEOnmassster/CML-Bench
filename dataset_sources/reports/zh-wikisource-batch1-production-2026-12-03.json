@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T06:31:32.761217+00:00",
+  "run_id": "zh-wikisource-editions-batch1-2026-12-03-run25",
+  "baseline_global_segments": 6245994,
+  "after_global_segments": 6246926,
+  "net_new_global_segments": 932,
+  "benchmark_ready_segments": 0,
+  "target_segments": 10000000,
+  "remaining_segments": 3753074,
+  "primary_zh": {
+    "records": 786,
+    "processed_records": 779,
+    "valid_segment_links": 42027,
+    "unique_segments_first_seen": 41208
+  },
+  "zh_wikisource_editions_summary": {
+    "complete": 46,
+    "stage_plays": 41,
+    "novels": 5,
+    "failed_acquisition": [
+      {
+        "slug": "beiyouji",
+        "title": "北遊記",
+        "reason": "no_toc_subpages"
+      }
+    ],
+    "total_valid_segments": 932,
+    "total_new_unique_segments": 932
+  },
+  "reconciliation": {
+    "count_segments": 6246926,
+    "sum_record_new_segments": 6246926,
+    "counters": {
+      "validated_research_segments": 6246926,
+      "benchmark_ready_segments": 0
+    },
+    "segment_stats_validated": 6246926
+  },
+  "editions": [
+    {
+      "record_id": "zh_wikisource_editions:bayiji@01662726b022",
+      "state": "complete",
+      "valid_segments": 20,
+      "new_segments": 20,
+      "title": "八義記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:chenzhou-tiaomi@d1952f6888d3",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "包待制陳州糶米",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:dongsuqin@a8bdbfa47595",
+      "state": "complete",
+      "valid_segments": 7,
+      "new_segments": 7,
+      "title": "凍蘇秦衣錦還鄉",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:dongtanglao@24d9ac47b9a7",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "東堂老勸破家子弟",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:dujiaoniu@b95718fa52ed",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "title": "劉千病打獨角牛",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:fengxue-yuqiaoji@31c638a07809",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "朱太守風雪漁樵記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:fengyulan@28fc2ae1aad3",
+      "state": "complete",
+      "valid_segments": 8,
+      "new_segments": 8,
+      "title": "馮玉蘭夜月泣江舟",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:gejiang-douzhi@dbd3aab722b4",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "兩軍師隔江鬥智",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hehanshan@2ac97dab76d2",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "相國寺公孫合汗衫",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hetong-wenzi@463107891b91",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "title": "包龍圖智賺合同文字",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:houtinghua@c267294cfc41",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "包待制智勘後庭花",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:huanghelou@4dba5493c169",
+      "state": "complete",
+      "valid_segments": 8,
+      "new_segments": 8,
+      "title": "劉玄德醉走黃鶴樓",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hudie-meng@23f44ee053dd",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "title": "包待制三勘蝴蝶夢",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:huilanji@f52280973078",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "包待制智賺灰欄記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hulanhe-zhuan@7f9a0bbfed77",
+      "state": "complete",
+      "valid_segments": 51,
+      "new_segments": 51,
+      "title": "呼蘭河傳",
+      "kind": "novel"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hulaoguan-sanzhan-lubu@32cd4aba52d9",
+      "state": "complete",
+      "valid_segments": 13,
+      "new_segments": 13,
+      "title": "虎牢關三戰呂布",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:hutoupai@9ba0df7fe4a8",
+      "state": "complete",
+      "valid_segments": 6,
+      "new_segments": 6,
+      "title": "便宜行事虎頭牌",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:jiangsangshen@7a88bf229cda",
+      "state": "complete",
+      "valid_segments": 13,
+      "new_segments": 13,
+      "title": "降桑椹蔡順奉母",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:jingde-bufolao@0b8239820248",
+      "state": "complete",
+      "valid_segments": 4,
+      "new_segments": 4,
+      "title": "功臣宴敬德不伏老",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:kanqiannu@6b3b61f396e5",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "看錢奴買冤家債主",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:lianhuanji@e41ac0893834",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "錦雲堂暗定連環計",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:liuhong-jiabi@79b07622ef48",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "施仁義劉弘嫁婢",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:luzhailang@49522e0784fd",
+      "state": "complete",
+      "valid_segments": 6,
+      "new_segments": 6,
+      "title": "包待制智斬魯齋郎",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:mianchihui@81c4f48664ba",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "保成公徑赴澠池會",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:pangjuan-malingdao@f120474103aa",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "龐涓夜走馬陵道",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:peidu-huandai@1abaf81abcfa",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "山神廟裴度還帶",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:qianjinji@c42aa6ffcae5",
+      "state": "complete",
+      "valid_segments": 33,
+      "new_segments": 33,
+      "title": "千金記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:renziji@97176ba84596",
+      "state": "complete",
+      "valid_segments": 8,
+      "new_segments": 8,
+      "title": "布袋和尚忍字記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:sanyuanji@65684dceb461",
+      "state": "complete",
+      "valid_segments": 21,
+      "new_segments": 21,
+      "title": "三元記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:shengjinge@532cb81b3e42",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "包待制智賺生金閣",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:shengsichang@c808b99ca6d9",
+      "state": "complete",
+      "valid_segments": 28,
+      "new_segments": 28,
+      "title": "生死場",
+      "kind": "novel"
+    },
+    {
+      "record_id": "zh_wikisource_editions:shihouji@aa1aed690d7e",
+      "state": "complete",
+      "valid_segments": 22,
+      "new_segments": 22,
+      "title": "獅吼記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:sixiji@2af44b086e16",
+      "state": "complete",
+      "valid_segments": 22,
+      "new_segments": 22,
+      "title": "四喜記",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:suomojing@2206e3f76fd5",
+      "state": "complete",
+      "valid_segments": 4,
+      "new_segments": 4,
+      "title": "二郎神醉射鎖魔鏡",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:taohuanv-zhougong@0a92a35c8db0",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "桃花女破法嫁周公",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:wudaishi-yanyi@976d19769a45",
+      "state": "complete",
+      "valid_segments": 168,
+      "new_segments": 168,
+      "title": "五代史演義",
+      "kind": "novel"
+    },
+    {
+      "record_id": "zh_wikisource_editions:wuhouyan@b261e2f391ba",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "劉夫人慶賞五侯宴",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:wuru-taoyuan@6932ba43f007",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "title": "劉晨阮肇誤入桃源",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:wuyuan-chuixiao@83b03858a1b6",
+      "state": "complete",
+      "valid_segments": 8,
+      "new_segments": 8,
+      "title": "說鱄諸伍員吹簫",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:xiangyanghui@5c2c3f56d348",
+      "state": "complete",
+      "valid_segments": 7,
+      "new_segments": 7,
+      "title": "劉玄德獨赴襄陽會",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:yingliezhuan@602e173cb4cd",
+      "state": "complete",
+      "valid_segments": 101,
+      "new_segments": 101,
+      "title": "英烈傳",
+      "kind": "novel"
+    },
+    {
+      "record_id": "zh_wikisource_editions:yiqiao-jinlv@3b1f34b2b233",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 10,
+      "title": "張子房圯橋進履",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:yuanshi-yanyi@b69f9eaebddf",
+      "state": "complete",
+      "valid_segments": 148,
+      "new_segments": 148,
+      "title": "元史演義",
+      "kind": "novel"
+    },
+    {
+      "record_id": "zh_wikisource_editions:zhangxie-zhuangyuan@bfb13c06580f",
+      "state": "complete",
+      "valid_segments": 26,
+      "new_segments": 26,
+      "title": "張協狀元",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:zhaoshi-guer@1b9d86c0b4da",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 9,
+      "title": "冤報冤趙氏孤兒",
+      "kind": "stage_play"
+    },
+    {
+      "record_id": "zh_wikisource_editions:zoumeixiang@10c1d0b4f052",
+      "state": "complete",
+      "valid_segments": 11,
+      "new_segments": 11,
+      "title": "㑳梅香騙翰林風月",
+      "kind": "stage_play"
+    }
+  ]
+}

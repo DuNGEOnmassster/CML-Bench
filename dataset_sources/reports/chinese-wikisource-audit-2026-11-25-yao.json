@@ -1,0 +1,839 @@
+{
+  "run_id": "cml-zh-wikisource-yao-20261125",
+  "completed_at": "2026-11-25T08:41:12.708281+00:00",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "fallback_reason": null,
+  "status": "audit_complete_refused_no_admission",
+  "snapshot_audit": {
+    "title": "藥",
+    "author": "魯迅",
+    "kind": "prose_fiction",
+    "language": "zh",
+    "work_revision": 2523886,
+    "index_title": "Index:魯迅全集01 (1948).pdf",
+    "index_revision": 7912162,
+    "scan_url": "https://commons.wikimedia.org/wiki/File:魯迅全集01_(1948).pdf",
+    "ranges": [
+      [
+        "魯迅全集01_(1948).pdf",
+        319,
+        331
+      ]
+    ],
+    "pages": [
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/319",
+        "revision": 2571423,
+        "source_content_sha256": "1783d254a6660bf8be5359dfd4ba8581b0fad7385aaa4d8b5e9e49da32b35456",
+        "raw_source_templates": [
+          "left",
+          "專"
+        ],
+        "raw_source_noinclude_openings": 3,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F319&oldid=2571423",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 64,
+        "templates": [],
+        "structural_tags": [],
+        "opening": "",
+        "closing": "",
+        "parser": "refused",
+        "reason": "empty_page_body"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/320",
+        "revision": 2571424,
+        "source_content_sha256": "dc042e7284a0f1d4c0c18565cc490d05c5248f3b85436a69da12b0e52a201bbb",
+        "raw_source_templates": [
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F320&oldid=2571424",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 547,
+        "templates": [
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "的響，接着便是一通咳嗽。{{专名号|老栓}}候他平靜下去，纔低低的叫道：『{{专名号|小栓}}……你不要起來。……店麽？你娘會安排的。』\n\n{{专名号|老栓}}聽得兒子不再說話，料他安心睡了；便出了門，走到街上。街上黑沈沈的一無所有，只有一條灰白的路，看得分明。燈光照着他的兩脚，一前一後的走。有時也遇到幾隻狗，可是一隻也沒有叫。天氣比屋子裏冷得多了；{{专名号|老栓}}倒覺爽快，彷彿一旦變了少年，得了神通，有給人生命的本領似的，跨步格外高遠。而且路也愈走愈分明，天也愈走愈亮了。\n\n{{专名号|老",
+        "closing": "天也愈走愈亮了。\n\n{{专名号|老栓}}正在專心走路，忽然喫了一驚，遠遠裏看見一條丁字街，明明白白橫着。他便退了幾步，尋到一家關着門的鋪子，蹩進簷下，靠門立住了。好一會，身上覺得有些發冷。\n\n『哼，老頭子。』\n\n『倒高興。……』\n\n{{专名号|老栓}}又喫一驚，睜眼看時，幾個人從他面前過去了。一個還回頭看他，樣子不甚分明，但很像久餓的人見了食物一般，眼裏閃出一種攫取的光。{{专名号|老栓}}看看燈籠，已經熄了。按一按衣袋，硬硬的還在。仰起頭兩面一望，只見許多古怪的人，三三兩兩，鬼似的在那里徘徊；",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/321",
+        "revision": 2571454,
+        "source_content_sha256": "7c1e72e7c54eff8c6d393ff9a68afdeb76ac005d100342104af1add3572a06a9",
+        "raw_source_templates": [
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F321&oldid=2571454",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 524,
+        "templates": [
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "定睛再看，卻也看不出什麽別的奇怪。\n\n沒有多久，又見幾個兵，在那邊走動；衣服前後的一個大白圓圈，遠地裏也看得淸楚，走過面前的，並且看出號衣上暗紅色的鑲邊。——一陣腳步聲響，一眨眼，已經擁過了一大簇人。那三三兩兩的人，也忽然合作一堆，潮一般向前趕；將到丁字街口，便突然立住，簇成一個半圓。\n\n{{专名号|老栓}}也向那邊看，卻只見一堆人的後背；頸項都伸得很長，彷彿許多鴨，被無形的手揑住了的，向上提着。靜了一會，似乎有點聲音，便又動搖起來，轟的一聲，都向後退；一直散到{{专名号|老栓}}立着的地方，幾",
+        "closing": "音，便又動搖起來，轟的一聲，都向後退；一直散到{{专名号|老栓}}立着的地方，幾乎將他擠倒了。\n\n『喂！一手交錢，一手交貨！』一個渾身黑色的人，站在{{专名号|老栓}}面前，眼光正像兩把刀。刺得{{专名号|老栓}}縮小了一半。那人一隻大手，向他攤着；一隻手卻撮着一個鮮紅的饅頭，那紅的還是一點一點的往下滴。\n\n{{专名号|老栓}}慌忙摸出洋錢，扯抖的想交給他，卻又不敢去接他的東西。那人便焦急起來，嚷道，『怕什麽？怎的不拿！』{{专名号|老栓}}還躊躇着；黑的人便搶過燈籠，一把扯下紙罩，裹了饅頭，塞",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/322",
+        "revision": 2571427,
+        "source_content_sha256": "7be0c7ecd0b65450d94dc298404e0fb9af00dd7991265108f61d2f59e1b2af9a",
+        "raw_source_templates": [
+          "nop",
+          "专名号",
+          "校"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F322&oldid=2571427",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 467,
+        "templates": [
+          "nop",
+          "专名号",
+          "校"
+        ],
+        "structural_tags": [],
+        "opening": "與{{专名号|老栓}}；一手抓過洋錢，揑一揑，轉身去了。嘴裏哼着說：『這老東西……。』\n\n『這給誰治病的呀？』{{专名号|老栓}}也似乎聽得有人問他，但他並不答應；他的精神，現在只在一個包上，彷彿抱着一個十世單傳的嬰兒，別的事情，都已置之度外了。他現在要將這包裏的新的生命，移植到他家裏，收穫許多幸福。太陽也出來了；在他面前，顯出一條大道，直到他家中，後面也照見丁字{{校|有|街}}頭破匾上『古口亭口』這四個黯淡的金字。\n\n==二==\n\n{{专名号|老栓}}走到家，店面早經收拾乾淨，一排一排的茶桌",
+        "closing": "也出來了；在他面前，顯出一條大道，直到他家中，後面也照見丁字{{校|有|街}}頭破匾上『古口亭口』這四個黯淡的金字。\n\n==二==\n\n{{专名号|老栓}}走到家，店面早經收拾乾淨，一排一排的茶桌，滑溜溜的發光。但是沒有客人；只有{{专名号|小栓}}坐在裏排的桌前喫飯，大粒的汗，從額上滾下，夾襖也貼住了脊心，兩塊肩胛骨高高凸出，印成一個陽文的『八』字。{{专名号|老栓}}見這樣子，不免皺一皺展開的眉心。他的女人，從竈下急急走出，睜着眼睛，嘴脣有些發抖。\n\n『得了麽？』\n\n『得了。』\n{{nop}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/323",
+        "revision": 2571453,
+        "source_content_sha256": "6d67473c233098b946fa9b1e7c681eb7c4d140b8c524e6ec10dbb4865e6948f1",
+        "raw_source_templates": [
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F323&oldid=2571453",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 568,
+        "templates": [
+          "专名号"
+        ],
+        "structural_tags": [
+          "br"
+        ],
+        "opening": "<!-- 此段格式見索引頁的討論頁。-->兩個人一齊走進竈下，商量了一會；{{专名号|華大媽}}便出去了，不多時，拏着一片老荷葉回來，攤在桌上。{{专名号|老栓}}也打開燈籠罩，用荷葉重新包了那紅的饅頭。{{专名号|小栓}}也喫完飯，他的母親慌忙說：——<br>『{{专名号|小栓}}——你坐着，不要到這裏來。』<br>一面整頓了竈火，{{专名号|老栓}}便把一個碧綠的包，一個紅紅白白的破燈籠，一同塞在竈裏，一陣紅黑的火燄過去時，店屋裏散滿了一種奇怪的香味。\n\n『好香！你們喫什麽點心呀？』這是{{",
+        "closing": "駝背五少爺}}到了。這人每天總在茶館裏過日，來得最早，去得最遲，此時恰恰蹩到臨街的壁角的桌邊，便坐下問話，然而沒有人答應他。『炒米粥麽？』仍然沒有人應。{{专名号|老栓}}匆匆走出，給他泡上茶。\n\n『{{专名号|小栓}}進來罷！』{{专名号|華大媽}}叫{{专名号|小栓}}進了裏面的屋子，中間放好一條凳，{{专名号|小栓}}坐了。他的母親端過一碟烏黑的圓東西，輕輕說：——\n\n『喫下去罷，——病便好了。』\n\n{{专名号|小栓}}撮起這黑東西，看了一會，似乎拏着自己的性命一般，心裏說不出的奇怪。十分",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/324",
+        "revision": 2571455,
+        "source_content_sha256": "ecbf7f4766d54fdf0815bd96da2013f74a139e4c68c8b917547aa251aaae9966",
+        "raw_source_templates": [
+          "nop",
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F324&oldid=2571455",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 391,
+        "templates": [
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "小心的拗開了，焦皮裏面竄出一道白氣，白氣散了，是兩半個白麵的饅頭。——不多工夫，已經全在肚裏了，卻全忘了什麽味；面前只剩下一張空盤。他的旁邊，一面立着他的父親，一面立着他的母親，兩人的眼光，都彷彿要在他身裏注進什麽又要取出什麽似的；便禁不住心跳起來，按着胸膛，又是一陣咳嗽。\n\n『睡一會罷，——便好了。』\n\n{{专名号|小栓}}依他母親的話，咳着睡了。{{专名号|華大媽}}候他喘氣平靜，纔輕輕的給他蓋上了滿幅補釘的夾被。\n\n==三==\n\n店裏坐着許多人，{{专名号|老栓}}也忙了，提着大銅壺，一趟",
+        "closing": "父親，一面立着他的母親，兩人的眼光，都彷彿要在他身裏注進什麽又要取出什麽似的；便禁不住心跳起來，按着胸膛，又是一陣咳嗽。\n\n『睡一會罷，——便好了。』\n\n{{专名号|小栓}}依他母親的話，咳着睡了。{{专名号|華大媽}}候他喘氣平靜，纔輕輕的給他蓋上了滿幅補釘的夾被。\n\n==三==\n\n店裏坐着許多人，{{专名号|老栓}}也忙了，提着大銅壺，一趟一趟的給客人沖茶；兩個眼眶，都圍着一圈黑線。\n\n『{{专名号|老栓}}，你有些不舒服麽？——你生病麽？』一個花白鬍子的人說。\n\n『沒有。』\n{{nop}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/325",
+        "revision": 2571436,
+        "source_content_sha256": "eaad5c17039e4abe035d39170327b313e076d6bc1b36164e8b2277423e3fd956",
+        "raw_source_templates": [
+          "nop",
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F325&oldid=2571436",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 590,
+        "templates": [
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "『沒有？——我想笑嘻嘻的，原也不像……』花白鬍子便取消了自己的話。\n\n『{{专名号|老栓}}只是忙。要是他的兒子……』{{专名号|駝背五少爺}}話還未完，突然闖進了一個滿臉橫肉的人，被一件玄色布衫，散着紐釦，用很寬的玄色腰帶，胡亂綑在腰間。剛進門，便對{{专名号|老栓}}嚷道：——\n\n『喫了麽？好了麽？{{专名号|老栓}}，就是運氣了你！你運氣，要不是我信息靈。……』\n\n{{专名号|老栓}}一手提了茶壺，一手恭恭敬敬的垂着；笑嘻嘻的聽。滿座的人，也都恭恭敬敬的聽。{{专名号|華大媽}}也黑着眼眶",
+        "closing": "老栓}}便去沖了水。\n\n『這是包好！這是與衆不同的。你想，趁熱的拏來，趁熱喫下。』橫肉的人只是嚷。\n\n『眞的呢，要沒有{{专名号|康大叔}}照顧，怎麽會這樣……』{{专名号|華大媽}}也很感激的謝他。\n\n『包好，包好！這樣的趁熱喫下。這樣的人血饅頭，什麽癆病都包好！』\n\n{{专名号|華大媽}}聽到『癆病』這兩個字，變了一點臉色，似乎有些不高興；但又立刻堆上笑，搭赸着走開了。這{{专名号|康大叔}}卻沒有覺察，仍然提高了喉嚨只是嚷，嚷得裏面睡着的{{专名号|小栓}}也合夥咳嗽起來。\n{{nop}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/326",
+        "revision": 2571440,
+        "source_content_sha256": "0348f7f54fa92cf3bb4ae7eadcae83a595a5c5b6722d510019b1159012b8d63a",
+        "raw_source_templates": [
+          "nop",
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F326&oldid=2571440",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 635,
+        "templates": [
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "『原來你家{{专名号|小栓}}碰到了這樣的好運氣了。這病自然一定全好；怪不得{{专名号|老栓}}整天的笑着呢。』花白鬍子一面說，一面走到{{专名号|康大叔}}面前，低聲下氣的問道，『{{专名号|康大叔}}——聽說今天結果的一個犯人，便是{{专名号|夏}}家的孩子，那是誰的孩子？究竟是什麽事？』\n\n『誰的？不就是{{专名号|夏四奶奶}}的兒子麽？那個小傢伙！』{{专名号|康大叔}}見衆人都聳起耳朵聽他，便格外高興，橫肉塊塊飽綻，越發大聲說，『這小東西不要命，不要就是了。我可是這一回一點沒有得到好處",
+        "closing": "兩雪白的銀子，獨自落腰包，一文不花。』\n\n{{专名号|小栓}}慢慢的從小屋子走出，兩手按了胸口，不住的咳嗽；走到竈下，盛出一碗冷飯，泡上熱水，坐下便喫。{{专名号|華大媽}}跟着他走，輕輕的問道，『{{专名号|小栓}}你好些麽？——你仍舊只是肚餓？……』\n\n『包好，包好！』{{专名号|康大叔}}瞥了{{专名号|小栓}}一眼，仍然回過臉，對衆人說，『{{专名号|夏三爺}}眞是乖角兒，要是他不先吿官，連他滿門抄斬。現在怎樣？銀子！——這小東西也眞不成東西！關在牢裏，還要勸牢頭造反。』\n{{nop}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/327",
+        "revision": 2571441,
+        "source_content_sha256": "77cbd9189888deb7e6bc321e7ddf61e6dd1724d12f0fefcd613a23ef3cb6cd9c",
+        "raw_source_templates": [
+          "nop",
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F327&oldid=2571441",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 525,
+        "templates": [
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "『阿呀，那還了得。』坐在後排的一個二十多歲的人，很現出氣憤模樣。\n\n『你要曉得{{专名号|紅眼睛阿義}}是去盤盤底細的，他卻和他攀談了。他說：這{{专名号|大淸}}的天下是我們大家的。你想：這是人話麽？{{专名号|紅眼睛}}原知道他家裏只有一個老娘，可是沒有料到他竟會那麽窮，搾不出一點油水，已經氣破肚皮了。他還要老虎頭上搔癢，便給他兩個嘴巴！』\n\n『{{专名号|義哥}}是一手好拳棒，這兩下，一定够他受用了。』壁角的{{专名号|駝背}}忽然高興起來。\n\n『他這賤骨頭打不怕，還要說可憐可憐哩。』\n\n",
+        "closing": "专名号|駝背}}忽然高興起來。\n\n『他這賤骨頭打不怕，還要說可憐可憐哩。』\n\n花白鬍子的人說，『打了這種東西，有什麽可憐呢？』\n\n{{专名号|康大叔}}顯出看他不上的樣子，冷笑着說，『你沒有聽淸我的話；看他神氣，是說{{专名号|阿義}}可憐哩！』\n\n聽着的人的眼光，忽然有些板滯；話也停頓了，{{专名号|小栓}}已經喫完飯，喫得滿身流汗，頭上都冒出蒸氣來。\n\n『{{专名号|阿義}}可憐——瘋話，簡直是發了瘋了。』花白鬍子恍然大悟似的說。\n\n『發了瘋了。』二十多歲的人也恍然大悟的說。\n{{nop}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/328",
+        "revision": 2571445,
+        "source_content_sha256": "5f5baf503b85a707394145f59feeb6e0cc611498d763db76bdc693f632ad5f13",
+        "raw_source_templates": [
+          "专名号",
+          "校"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F328&oldid=2571445",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 463,
+        "templates": [
+          "专名号",
+          "校"
+        ],
+        "structural_tags": [],
+        "opening": "店裏的坐客，便又現出活氣，談笑起來。{{专名号|小栓}}也趁着熱鬧，拚命咳嗽；{{专名号|康大叔}}走上前，拍他肩膀說：——\n\n『包好！{{专名号|小栓}}——你不要這麽咳。包好！』\n\n『瘋了。』{{专名号|駝背五少爺}}點着頭說。\n\n==四==\n西關外靠着城根的地面，本是一塊官地；中間歪歪斜斜一條細路，是貪走便道的人，用鞋底造成的，但卻成了自然的界限。路的左邊，都埋着死刑和{{校|瘦|瘐}}斃的人，右邊是窮人的叢塚。兩面都已埋到層層疊疊，宛然闊人家裏祝壽時候的饅頭。\n\n這一年的淸明，分外寒冷；",
+        "closing": "條細路，是貪走便道的人，用鞋底造成的，但卻成了自然的界限。路的左邊，都埋着死刑和{{校|瘦|瘐}}斃的人，右邊是窮人的叢塚。兩面都已埋到層層疊疊，宛然闊人家裏祝壽時候的饅頭。\n\n這一年的淸明，分外寒冷；楊柳纔吐出半粒米大的新芽。天明未久，{{专名号|華大媽}}已在右邊的一坐新墳前面，排出四碟菜，一碗飯，哭了一場。化過紙，呆呆的坐在地上；彷彿等候什麽似的，但自己也說不出等候什麽。微風起來，吹動他短髮，確乎比去年白得多了。\n\n小路上又來了一個女人，也是半白頭髮，襤褸的衣裙；提一個破舊的朱漆圓籃，外挂",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/329",
+        "revision": 2571448,
+        "source_content_sha256": "17009027564be2d68c312f85a5d3e855107df71d8013ea59b556b6ebce2f0138",
+        "raw_source_templates": [
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F329&oldid=2571448",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 561,
+        "templates": [
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "一串紙錠，三步一歇的走。忽然見{{专名号|華大媽}}坐在地上看他，便有些躊躇，慘白的臉上，現出些羞愧的顏色；但終于硬着頭皮，走到左邊的一坐墳前，放下了籃子。\n\n那墳與{{专名号|小栓}}的墳，一字兒排着，中間只隔一條小路。{{专名号|華大媽}}看他排好四碟菜，一碗飯，立着哭了一通，化過紙錠；心裏暗暗地想，『這墳裏的也是兒子了。』那老女人徘徊觀望了一回，忽然手脚有些發抖，蹌蹌踉踉退下幾步，瞪着眼只是發怔。\n\n{{专名号|華大媽}}見這樣子，生怕他傷心到快要發狂了；便忍不住立起身，跨過小路，低聲對他",
+        "closing": "聲對他說，『你這位老奶奶不要傷心了，——我們還是回去罷。』\n\n那人點一點頭，眼睛仍然向上瞪着；也低聲吃吃的說道，『你看。——看這是什麽呢？』\n\n{{专名号|華大媽}}跟了他指頭看去，眼光便到了前面的墳，這墳上草根還沒有全合，露出一塊一塊的黃土，煞是難看。再往上仔細看時，卻不覺也喫一驚；——分明有一圈紅白的花，圍着那尖圓的墳頂。\n\n他們的眼睛都已老花多年了，但望這紅白的花，卻還能明白看見。花也不很多，圓圓的排成一個圈，不很精神，倒也整齊。{{专名号|華大媽}}忙看他兒子和別人的墳，卻只有不怕冷的幾",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/330",
+        "revision": 2571449,
+        "source_content_sha256": "dfda6e7cd1243f3d88c532f8bdac68873e64e2fe2ee629425fb69bee23b22a38",
+        "raw_source_templates": [
+          "专名号"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F330&oldid=2571449",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 530,
+        "templates": [
+          "专名号"
+        ],
+        "structural_tags": [],
+        "opening": "點靑白小花，零星開着；便覺得心裏忽然感到一種不足和空虛，不願意根究。那老女人又走近幾步，細看了一遍，自言自語的說，『這沒有根，不像自己開的！這地方有誰來呢？孩子不會來玩；——親戚本家早不來了。——這是怎麽一回事呢？』他想了又想，忽又流下淚來，大聲說道：——\n\n『{{专名号|瑜兒}}，他們都寃枉了你，你還是忘不了，傷心不過，今天特意顯點靈，要我知道麽？』他四面一看，只見一隻烏鴉，站在一株沒有葉的樹上，便接着說，『我知道了。——{{专名号|瑜兒}}，可憐他們坑了你，他們將來總有報應，天都知道；你閉了",
+        "closing": "专名号|瑜兒}}，可憐他們坑了你，他們將來總有報應，天都知道；你閉了眼睛就是了。——你如果眞在這裏，聽到我的話，——便教這烏鴉飛上你的墳頂，給我看罷。』\n\n微風早經停息了；枯草支支直立，有如銅絲。一絲發抖的聲音，在空氣中愈顫愈細，細到沒有，周圍便都是死一般靜。兩人站在枯草叢裏，仰面看那烏鴉；那烏鴉也在筆直的樹枝間，縮着頭，鐵鑄一般站着。\n\n許多的工夫過去了；上墳的人漸漸增多，幾個老的小的，在土墳間出沒。\n\n{{专名号|華大媽}}不知怎的，似乎卸下了一挑重擔，便想到要走；一面勸着說，『我們還是回去",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/331",
+        "revision": 2571620,
+        "source_content_sha256": "e60bd309008007314933d9abf0bc3d09e1c4970a760eb94fba3c88790065b1c0",
+        "raw_source_templates": [
+          "right"
+        ],
+        "raw_source_noinclude_openings": 2,
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F331&oldid=2571620",
+        "quality": 4,
+        "raw_body_start": 64,
+        "raw_body_end": 244,
+        "templates": [
+          "right"
+        ],
+        "structural_tags": [
+          "small"
+        ],
+        "opening": "罷。』\n\n那老女人歎一口氣，無精打采的收起飯菜；又遲疑了一刻，終于慢慢地走了。嘴裏自言自語的說，『這是怎麽一回事呢？……』\n\n他們走不上二三十步遠，忽聽得背後『啞——』的一聲大叫；兩個人都竦然的回過頭，只見那烏鴉張開兩翅，一挫身，直向着遠處的天空，箭也似的飛去了。\n\n{{right|offset=3em|<small>（一九一九年四月。）</small>}}",
+        "closing": "罷。』\n\n那老女人歎一口氣，無精打采的收起飯菜；又遲疑了一刻，終于慢慢地走了。嘴裏自言自語的說，『這是怎麽一回事呢？……』\n\n他們走不上二三十步遠，忽聽得背後『啞——』的一聲大叫；兩個人都竦然的回過頭，只見那烏鴉張開兩翅，一挫身，直向着遠處的天空，箭也似的飛去了。\n\n{{right|offset=3em|<small>（一九一九年四月。）</small>}}",
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      }
+    ],
+    "requests": [
+      {
+        "file": "work.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2523886",
+        "sha256": "59f79c38745ddc4526d38193321857ae679eb5c9ba7e83b0bab1346f4023e56c",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.297440+00:00"
+      },
+      {
+        "file": "index-discovery.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&titles=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+        "sha256": "324f753e9519780efef740a00bc3bd3e04b6f53b7ec510ae9e61ff0c7a6ee790",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.297969+00:00"
+      },
+      {
+        "file": "index.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=7912162",
+        "sha256": "324f753e9519780efef740a00bc3bd3e04b6f53b7ec510ae9e61ff0c7a6ee790",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.298201+00:00"
+      },
+      {
+        "file": "pages-discovery.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F319%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F320%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F321%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F322%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F323%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F324%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F325%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F326%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F327%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F328%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F329%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F330%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F331",
+        "sha256": "10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.299563+00:00"
+      },
+      {
+        "file": "page-00000.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571423",
+        "sha256": "1c64be3749ab336cc92550c49064afab2e2c17723900b525a51d2bab248aa20f",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.299780+00:00"
+      },
+      {
+        "file": "page-00001.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571424",
+        "sha256": "25c903912897505b2f3cce3b914e9757bbba4f170b91fa2ff2a77c23c81826b2",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.300457+00:00"
+      },
+      {
+        "file": "page-00002.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571454",
+        "sha256": "d927c12a7f298c1464a5c604d5b5e265c579ed10b9479d8e7c37e6abd0536751",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.300924+00:00"
+      },
+      {
+        "file": "page-00003.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571427",
+        "sha256": "662286b814f433f4217239a685ac90c5e9234ef4c4ae3f793aa610bc84b3b3e5",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.301395+00:00"
+      },
+      {
+        "file": "page-00004.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571453",
+        "sha256": "19a73ecb7733df51f502c3a2c0464d059630632a22e4277d4d3c7b7ada17d24b",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.301826+00:00"
+      },
+      {
+        "file": "page-00005.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571455",
+        "sha256": "3b46ad54fd021eff7fd18c42d8733d308341de267a4a80dd85bb0d14e18c3368",
+        "provenance": "saved_original_api_response",
+        "verified_at": "2026-11-25T08:40:10.302254+00:00"
+      },
+      {
+        "file": "page-00006.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571436",
+        "sha256": "073c9fe49f5cf4c531de4664ec301a75acee8dd6eeaacd69ba5126ed5d74c3d7",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.302651+00:00"
+      },
+      {
+        "file": "page-00007.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571440",
+        "sha256": "feeb664ec24628aa9aeb2db4d9aa2213441adc65d1d7591d6cf8eff923b5fd37",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.303065+00:00"
+      },
+      {
+        "file": "page-00008.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571441",
+        "sha256": "9514a2df3b5d4f49813e47324b6ab7a8b239cdbdd8d999b6bd26b26b9069ee14",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.303514+00:00"
+      },
+      {
+        "file": "page-00009.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571445",
+        "sha256": "a95e990bf0cdd0d93f9f8365651ac0f21aca4218e5bfdfc265330c2b0d0b0f47",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.304002+00:00"
+      },
+      {
+        "file": "page-00010.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571448",
+        "sha256": "cc06b5344b2fd33d5acdf2a4178d52eedb430cba0bc24cda8841ba885e89e90a",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.304482+00:00"
+      },
+      {
+        "file": "page-00011.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571449",
+        "sha256": "b928fc6f3707ac6d74f4590d798cadd634803ea233f37d590e14575e598d74f9",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.305074+00:00"
+      },
+      {
+        "file": "page-00012.json",
+        "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&maxlag=5&revids=2571620",
+        "sha256": "df44534adfbbfb21cf853332cb6758d5b8fa0421f96d5ea98eebd00f6714938f",
+        "provenance": "offline_projection_of_pages_discovery_sha256:10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+        "verified_at": "2026-11-25T08:40:10.305620+00:00"
+      }
+    ],
+    "refused_pages": 13,
+    "decision": "refuse_entire_work_unsupported_markup",
+    "queued": false,
+    "route": "review",
+    "release_ready": false,
+    "rights_review": "Work page rights assertions preserved as raw evidence, not independently certified. Original edition, compilation, contribution attribution and jurisdiction review pending.",
+    "completeness_review": "Pinned work transclusion and all 13 page revisions saved in exact order; missing individual HTTP responses are explicitly labeled offline projections of the saved official batch API response. No pages skipped. Scan-image collation and boundary inclusion semantics remain unverified. Page319 is NOT empty: the v1 wrapper regex misassigns the narrative after an extra noinclude pair, leading to empty_page_body refusal.",
+    "identity_review": "One scanned short-story edition candidate; no independent-work or new-segment claim. Cross-source story identity pending.",
+    "production_parser_changed": false,
+    "derived_tei": null,
+    "completed_at": "2026-11-25T08:40:10.305961+00:00"
+  },
+  "before": {
+    "checked_at": "2026-11-25T08:38:30.488860+00:00",
+    "counters": {
+      "validated_research_segments": 6122295,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "4f70d57918e9b54989216c316e7665ac3c47fe26a6113a3f9a3952d95de10fdb",
+    "free_bytes": 482311122944,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+      "chinese_audit.py": "d4f452d4dd39eca83a202673f54464761f206ff1ea2ed652db4dac3ad73c8071",
+      "routing.py": "e10ae9c57bcf241ee4eb15e28daf57899ae0700c4dcd141b1df3d9535a237807"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-25T07:49:31.769243+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122295,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64015,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    }
+  },
+  "after": {
+    "counters": {
+      "validated_research_segments": 6122295,
+      "benchmark_ready_segments": 0
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-25T07:49:31.769243+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122295,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64015,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "free_bytes": 480320634880,
+    "database_inode": 52246959
+  },
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "remaining_to_target": 3877705,
+  "per_language": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28909,
+      "processed_records": 21242,
+      "valid_segment_links": 664568,
+      "unique_segments_first_seen": 487015
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "primary_zh_versions": 179,
+  "language_note": "Version records and associations, not independent works; multilingual associations cannot be summed as global distinct segments. Inventory has 180 records including bilingual metadata; primary zh versions=179.",
+  "catalog_refresh": {
+    "checked_at": "2026-11-25T08:41:12.708395+00:00",
+    "new_catalog_delta": null,
+    "web_checks": {
+      "https://www.gutenberg.org/ebooks/offline_catalogs.html": "HTTP503",
+      "https://www.gutenberg.org/help/mirroring.html": "HTTP503",
+      "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv": "HTTP503"
+    },
+    "mirror_used": null
+  },
+  "network_note": "Sandbox direct API DNS failed; authorized network fetch succeeded. Later individual-page request returned HTTP429; no further requests made. All 13 fixed page contents were already present in the saved official batch response; missing individual responses saved as explicitly labeled offline projections. No claim of fresh HTTP fetch for projections.",
+  "tests": {
+    "full": {
+      "count": 89,
+      "sha256": "1f3dce8537ab87449d32689c2d085d0720d193364e6eba6fb2e9686fe3d0778b",
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261125-yao/full-tests.log"
+    },
+    "catalog": {
+      "count": 9,
+      "sha256": "f62ffc805a009152ce514df5c427bee5224e9330ebff63697b05c34ea4327fc0",
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261125-yao/catalog-tests.log"
+    },
+    "real-snapshot": {
+      "count": 3,
+      "sha256": "df75bbc746a69db521f2ead085466392c1ee4002684d83b5d8eb3f40a58ab6d5",
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261125-yao/real-snapshot-tests.log"
+    }
+  },
+  "distinct_tests": 101,
+  "e2e_note": "Full suite includes isolated synthetic Wikisource catalog/bootstrap/worker/SQLite dedup integration. Real refused work has no derived TEI, admission plan, receipt or queue entry; not claimed as successful ingestion.",
+  "production_queue_modified": false,
+  "production_implementation_modified": false,
+  "worker_restart_required": false,
+  "route": "review",
+  "release_ready": false,
+  "benchmark_ready_segments": 0,
+  "historical_refusals": "狂人日记/孔乙己/故乡 remain unsupported and not admitted; no historical refusal bypassed.",
+  "next_action": "Next route other; for Chinese parser work, preserve nested noinclude boundaries and pin template dependencies including 校; do not replace or drop uncertain text.",
+  "evidence_files": {
+    "baseline.json": "5292e6d0801ae65cb192b7e1dbabb399b4b9fa8b240ba9b7285ac40c1ad0005a",
+    "catalog-tests.log": "f62ffc805a009152ce514df5c427bee5224e9330ebff63697b05c34ea4327fc0",
+    "discovery-work.json": "59f79c38745ddc4526d38193321857ae679eb5c9ba7e83b0bab1346f4023e56c",
+    "fetch_audit.py": "854be38c524a520d23b5851335898298fbb16ceff034a5710c2328a785fe5cf7",
+    "finalize.py": "6aa797573b4a018a4708381deb88aeceb63f01714b66d05ef3a4cd012b07ee78",
+    "full-tests.log": "1f3dce8537ab87449d32689c2d085d0720d193364e6eba6fb2e9686fe3d0778b",
+    "index-discovery.json": "324f753e9519780efef740a00bc3bd3e04b6f53b7ec510ae9e61ff0c7a6ee790",
+    "index.json": "324f753e9519780efef740a00bc3bd3e04b6f53b7ec510ae9e61ff0c7a6ee790",
+    "inventory.json": "828d23d37c93b8a1e4804cf791e988e7de8cdaf5bba1062df0513ba70e29ba4b",
+    "page-00000.json": "1c64be3749ab336cc92550c49064afab2e2c17723900b525a51d2bab248aa20f",
+    "page-00001.json": "25c903912897505b2f3cce3b914e9757bbba4f170b91fa2ff2a77c23c81826b2",
+    "page-00002.json": "d927c12a7f298c1464a5c604d5b5e265c579ed10b9479d8e7c37e6abd0536751",
+    "page-00003.json": "662286b814f433f4217239a685ac90c5e9234ef4c4ae3f793aa610bc84b3b3e5",
+    "page-00004.json": "19a73ecb7733df51f502c3a2c0464d059630632a22e4277d4d3c7b7ada17d24b",
+    "page-00005.json": "3b46ad54fd021eff7fd18c42d8733d308341de267a4a80dd85bb0d14e18c3368",
+    "page-00006.json": "073c9fe49f5cf4c531de4664ec301a75acee8dd6eeaacd69ba5126ed5d74c3d7",
+    "page-00007.json": "feeb664ec24628aa9aeb2db4d9aa2213441adc65d1d7591d6cf8eff923b5fd37",
+    "page-00008.json": "9514a2df3b5d4f49813e47324b6ab7a8b239cdbdd8d999b6bd26b26b9069ee14",
+    "page-00009.json": "a95e990bf0cdd0d93f9f8365651ac0f21aca4218e5bfdfc265330c2b0d0b0f47",
+    "page-00010.json": "cc06b5344b2fd33d5acdf2a4178d52eedb430cba0bc24cda8841ba885e89e90a",
+    "page-00011.json": "b928fc6f3707ac6d74f4590d798cadd634803ea233f37d590e14575e598d74f9",
+    "page-00012.json": "df44534adfbbfb21cf853332cb6758d5b8fa0421f96d5ea98eebd00f6714938f",
+    "pages-discovery.json": "10a70da735d7049fe56148548b41d5eaaeffa7b89226feece6a4b6015d2b105b",
+    "partial-audit.json": "7be16afe58d175c3db3877e55acc0e910c6fce9bf22b1abe1944932fa4d7a04c",
+    "real-snapshot-tests.log": "df75bbc746a69db521f2ead085466392c1ee4002684d83b5d8eb3f40a58ab6d5",
+    "snapshot-audit.json": "322524a468947a82f6b2f937348f9b930c67beddecf83bad3fb0f148c20d2be8",
+    "test_real_snapshot.py": "8cf360af1c3337496c5cf8bb137604e109b06e10a99046cc6a88add72e710dd2",
+    "work.json": "59f79c38745ddc4526d38193321857ae679eb5c9ba7e83b0bab1346f4023e56c"
+  }
+}

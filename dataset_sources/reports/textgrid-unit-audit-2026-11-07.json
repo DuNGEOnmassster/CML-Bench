@@ -1,0 +1,171 @@
+{
+  "time": "2026-11-07T00:08:14.241825+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "receipt_count": 3,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1160",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1160",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/03866746d8031a0bd1ed748489dedbb695d731a8fab2dca63f87591455fdb44a.xml",
+      "sha256": "8214e21150f68a11383c918f331ef4a8044b72a00c35142790bfc4d64a197d8f",
+      "bytes": 414523,
+      "xml_id": "tg1160",
+      "title": "Egmont",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "5e1bb5052795033f8f6363cb4058ecd009300f8453bc31fe9925b146d02670e8",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Egmont",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1167",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1167",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/2050337d7c94daaffa808f284e7414b3867bfa7466d4fb39895e0e3178b8eb27.xml",
+      "sha256": "bd5d90fea6aa3ae2ad2ba7ad4934dea40514e02352d583f660f2a190aea1ac8f",
+      "bytes": 410885,
+      "xml_id": "tg1167",
+      "title": "Iphigenie auf Tauris",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "bead097c45ceadd6770df22e526199dd1e270cd30c3f2d0cff9111e21f6b0808",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Iphigenie auf Tauris",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1194",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1194",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/82031c7061faf49b6cd55a7fee04f92667eb6e48f5dccd2728a8f20fced750e6.xml",
+      "sha256": "97df1c1fecc506b54ec1d3d15cf2d495ccd00cec88a502bd788284730e62180a",
+      "bytes": 637767,
+      "xml_id": "tg1194",
+      "title": "Torquato Tasso",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "c92e478002e1bbbfe13e02e5086ac1953cde3d0282f57d0ca9da35cca377420f",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Torquato Tasso",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "bootstrap": {
+    "queued": 3,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 3
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1160",
+      "title": "Egmont",
+      "validated_research_segments": 76
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1167",
+      "title": "Iphigenie auf Tauris",
+      "validated_research_segments": 48
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1194",
+      "title": "Torquato Tasso",
+      "validated_research_segments": 78
+    }
+  ],
+  "temporary_validated_research_segments": 202,
+  "existing_global_exact_overlap_at_audit": 105,
+  "potential_new_global_segments_at_audit": 97,
+  "benchmark_ready_segments": 0,
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_verified": true,
+  "no_independent_work_count_claim": true,
+  "published_at": "2026-11-07T00:08:54.737089+00:00",
+  "full_tests_passed": 89,
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "9b9b771eb67c40ad1aa5ee697d92c7a89d44fec4b0bd1a03efd54e1b9cf995b1",
+  "live_counters_before_publication": {
+    "validated_research_segments": 5761000,
+    "benchmark_ready_segments": 0
+  },
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "pending_live_import_verification": false,
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261107-p6pibc41",
+  "selection_review": {
+    "selected_titles": [
+      "Egmont",
+      "Iphigenie auf Tauris",
+      "Torquato Tasso"
+    ],
+    "basis": "Exact provider work:yes TEI units in Dramen; checked per-unit title, collection path, CC BY 3.0 DE availability, beginning/end and speech/stage structure. Source and serialized worker blocks match exactly. Research versions, not independent works or certified complete critical editions.",
+    "rights_evidence": "https://textgridrep.de/browse/47bv7.0",
+    "rights_checked_on": "2026-11-07",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE markup; underlying text jurisdiction review pending."
+  },
+  "priority_inventory_review": {
+    "dta_dibilit_eligible_already_queued": 1700,
+    "dta_nschatz_already_queued": 70,
+    "perseus_eligible_already_queued": 98,
+    "perseus_excluded_without_item_license": 47,
+    "standardebooks_strict_spine_already_queued": 1065,
+    "textgrid_oversize_units_before": 208,
+    "textgrid_oversize_units_newly_extracted": 3,
+    "excluded_common_pile_bronze": true,
+    "tcp_unreviewed_mixed_genre_not_admitted": true
+  },
+  "live_import_verified_at": "2026-11-07T00:17:39.039178+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1160",
+      "state": "pending",
+      "new_segments": 0
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1167",
+      "state": "pending",
+      "new_segments": 0
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1194",
+      "state": "pending",
+      "new_segments": 0
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 5761102,
+    "benchmark_ready_segments": 0
+  }
+}

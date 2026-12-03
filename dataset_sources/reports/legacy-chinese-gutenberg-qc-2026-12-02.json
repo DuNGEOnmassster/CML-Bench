@@ -1,0 +1,343 @@
+{
+  "scope": "Exact frozen worker assets for the three named legacy versions. Broader checks screen 206 prior exhibit decisions and cached official RDF descriptions; classification of all other editions is not implied.",
+  "prior_global_distinct_all_languages": 6146539,
+  "exclusive_distinct_to_quarantine": 187,
+  "surviving_global_after_these_three_only": 6146352,
+  "previously_public_bodies_removed": 0,
+  "previous_release_ready_removed": 0,
+  "source": "Project Gutenberg",
+  "metrics": "Association and global impact confirmed separately by replaying exact normalized worker digests and checking all segment owners in the pre-change database.",
+  "original_owner_snapshot": "dataset_sources/work/legacy-zh-qc-20261202/historical-production-links.json",
+  "original_owner_snapshot_sha256": "7bfc672c607c798361f6c74bbc2be87afe20b9cf7bec69fcf1e8efeaffa7dc65",
+  "remote_package_receipts": "dataset_sources/work/legacy-zh-qc-20261202/remote-receipts.json",
+  "worker_cutoff": {
+    "min_chars": 500,
+    "max_chars": 2400
+  },
+  "production_state_at_verification": {
+    "gutenberg:23838": [
+      "rejected",
+      0,
+      0
+    ],
+    "gutenberg:54567": [
+      "rejected",
+      0,
+      0
+    ],
+    "gutenberg:25559": [
+      "rejected",
+      0,
+      0
+    ]
+  },
+  "records": [
+    {
+      "record_id": "gutenberg:23838",
+      "title": "楊家將",
+      "catalogue_author": "Xiong, Damu, active 16th century / Wu, Ming Shi [Editor]",
+      "excluded_sha256": "7ff982c145de6724aee126b8f37d5304071055299a628ca295abfcd55286b497",
+      "prior_category": "prose_fiction",
+      "original_rdf_file": "dataset_sources/work/gutenberg-zh-dashboard-rights-20261202/23838.rdf",
+      "official_rdf_sha256": "74567003d2a9a66a482e2f3bbcc1f0498bb52d768578508cfa84db6caabd8d7a",
+      "official_subjects": [
+        "China -- History -- Song dynasty, 960-1279 -- Fiction",
+        "PL"
+      ],
+      "prior_public_body_eligible": false,
+      "fixed_source_qc_eligible": false,
+      "usable_previously_indexed_links": 0,
+      "historical_associations": 90,
+      "independent_replayed_hashes": 90,
+      "unique_to_record": 90,
+      "shared_with_others": 0,
+      "prior_benchmark_ready": 0,
+      "expected_file_sha256": "7ff982c145de6724aee126b8f37d5304071055299a628ca295abfcd55286b497",
+      "reason": "此檔案標題為《楊家將》，所收正文卻始於《古文觀止》卷一《鄭伯克段于鄢》，末尾為同治六年的書信；本版本無法作為《楊家將》小說正文。",
+      "category": "title_body_mismatch",
+      "evidence_urls": [
+        "https://www.gutenberg.org/ebooks/23838",
+        "https://www.gutenberg.org/cache/epub/23838/pg23838-images.html",
+        "https://gutenberg.pglaf.org/cache/epub/23838/pg23838.rdf"
+      ],
+      "quality": "cat_title_differs_from_entire_anthology",
+      "body_evidence": [
+        "古文觀止",
+        "卷一‧鄭伯克段于鄢",
+        "附錄B‧致沅弟書",
+        "同治六年正月初三日"
+      ],
+      "treatment": "Keep the original catalogue reference and explain the mismatch. Catalogued author's attribution cannot transfer to the anthology. Exact workers are excluded under the named novel.",
+      "independent_editions": [
+        {
+          "record_id": "gutenberg:23842",
+          "title": "楊家將",
+          "worker_state": "complete",
+          "edition_associations": 77,
+          "first_contributions": 77
+        },
+        {
+          "record_id": "gutenberg:27082",
+          "title": "楊家將演義",
+          "worker_state": "complete",
+          "edition_associations": 67,
+          "first_contributions": 67
+        }
+      ]
+    },
+    {
+      "record_id": "gutenberg:25559",
+      "title": "中國小說史略",
+      "catalogue_author": "Lu, Xun, 1881-1936",
+      "excluded_sha256": "6d11c37512817cbea6fe1965392eb5e3ed133164b8a37601e5835bb6bed05ad3",
+      "prior_category": "prose_fiction",
+      "original_rdf_file": "dataset_sources/work/gutenberg-zh-dashboard-rights-20261202/25559.rdf",
+      "official_rdf_sha256": "7b4023b94f85e1a5593d03376581a33e3842707b862582cb522947f977cd5d6e",
+      "official_subjects": [
+        "Chinese fiction -- History and criticism",
+        "PL"
+      ],
+      "prior_public_body_eligible": false,
+      "fixed_source_qc_eligible": false,
+      "usable_previously_indexed_links": 0,
+      "historical_associations": 96,
+      "independent_replayed_hashes": 96,
+      "unique_to_record": 96,
+      "shared_with_others": 0,
+      "prior_benchmark_ready": 0,
+      "expected_file_sha256": "6d11c37512817cbea6fe1965392eb5e3ed133164b8a37601e5835bb6bed05ad3",
+      "reason": "魯迅《中國小說史略》是研究小說的講義與文學史，作者在〈題記〉說明其講稿來源。此版本列為文學史資料。",
+      "category": "literary_history",
+      "evidence_urls": [
+        "https://www.gutenberg.org/ebooks/25559",
+        "https://www.gutenberg.org/cache/epub/25559/pg25559-images.html",
+        "https://gutenberg.pglaf.org/cache/epub/25559/pg25559.rdf"
+      ],
+      "quality": "valid_readable_scholarship_outside_fiction_or_drama",
+      "body_evidence": [
+        "題記",
+        "回憶講小說史時",
+        "中國小說的歷史的變遷"
+      ],
+      "treatment": "Preserve as literary-history reference. Exclude the prose-fiction label for this version. Examples and quotations in lectures are unsegregated and are not independently attributable benchmark records.",
+      "prior_audit": "dataset_sources/reports/chinese-inventory-audit-2026-11-20-cml.json",
+      "independent_editions": []
+    },
+    {
+      "record_id": "gutenberg:54567",
+      "title": "二十年目睹之怪現狀",
+      "catalogue_author": "Wu, Jianren, 1866-1910",
+      "excluded_sha256": "9c0adc7f1a2910ea38ed29e4e641061ebd3bfc411fa920e213497e0b57510122",
+      "prior_category": "prose_fiction",
+      "original_rdf_file": "dataset_sources/work/gutenberg-zh-dashboard-rights-20261202/54567.rdf",
+      "official_rdf_sha256": "ba97ec216307135ae25ae98011e1b7327f2f6a1e77929e86b2b04259defdf4ea",
+      "official_subjects": [
+        "Chinese fiction -- Qing dynasty, 1644-1912",
+        "Short stories, Chinese",
+        "PL"
+      ],
+      "prior_public_body_eligible": false,
+      "fixed_source_qc_eligible": false,
+      "usable_previously_indexed_links": 0,
+      "historical_associations": 1,
+      "independent_replayed_hashes": 1,
+      "unique_to_record": 1,
+      "shared_with_others": 0,
+      "prior_benchmark_ready": 0,
+      "expected_file_sha256": "9c0adc7f1a2910ea38ed29e4e641061ebd3bfc411fa920e213497e0b57510122",
+      "reason": "此版本的文字混有錯碼、替代字元和私用字元，唯一曾入庫的選段亦已損壞。可查同書另一版本 Project Gutenberg 24099。",
+      "category": "corrupted_text",
+      "evidence_urls": [
+        "https://www.gutenberg.org/ebooks/54567",
+        "https://www.gutenberg.org/cache/epub/54567/pg54567-images.html",
+        "https://gutenberg.pglaf.org/cache/epub/54567/pg54567.rdf"
+      ],
+      "quality": "packaged_text_and_only_stored_segment_are_mojibake",
+      "body_evidence": [
+        "第一回",
+        "楔子"
+      ],
+      "treatment": "Keep the catalogue entry. Route readers to separate verified readable edition 24099. A repaired transcript needs its own immutable-source and edition review.",
+      "independent_editions": [
+        {
+          "record_id": "gutenberg:24099",
+          "title": "二十年目睹之怪現狀",
+          "worker_state": "complete",
+          "edition_associations": 232,
+          "first_contributions": 232
+        },
+        {
+          "record_id": "openguji:d59f2mpra0ow-default@a1210387bb79",
+          "title": "二十年目睹之怪現狀",
+          "worker_state": "complete",
+          "edition_associations": 253,
+          "first_contributions": 252
+        }
+      ],
+      "only_old_stored_segment": {
+        "sha256": "0bd00013e60ef2441319f2da7f2977da849c0c7680219177362a7b0965d50250",
+        "length_codepoints": 2382,
+        "replacement_chars": 0,
+        "private_use": 71,
+        "hangul_syllables": 151,
+        "corruption_excerpt_codepoints": [
+          "U+0A0D",
+          "U+624E",
+          "U+0C97",
+          "U+19FF",
+          "U+8290",
+          "U+5559",
+          "U+FD4F",
+          "U+0180",
+          "U+9790",
+          "U+BA5F",
+          "U+024E",
+          "U+3030"
+        ]
+      },
+      "upstream_cross_format": {
+        "54567.txt": {
+          "remote": {
+            "url": "https://gutenberg.pglaf.org/cache/epub/54567/pg54567.txt",
+            "bytes": 784528,
+            "sha256": "9c0adc7f1a2910ea38ed29e4e641061ebd3bfc411fa920e213497e0b57510122",
+            "stored_complete": true,
+            "range_etag": "\"6ad907f2-bf890\"",
+            "validated_spans": [
+              [
+                0,
+                784527,
+                784528
+              ]
+            ]
+          },
+          "length_codepoints": 283354,
+          "replacement_chars": 59,
+          "private_use": 8219,
+          "hangul_syllables": 13625
+        },
+        "54567.html": {
+          "remote": {
+            "url": "https://gutenberg.pglaf.org/cache/epub/54567/pg54567-images.html",
+            "bytes": 791847,
+            "sha256": "8c157d60a2a99a4c0a313ff89db9adcb9b898cefa3cdb0a84b606cfe9c615bd0",
+            "content_length": "791847"
+          },
+          "length_codepoints": 289139,
+          "replacement_chars": 59,
+          "private_use": 8219,
+          "hangul_syllables": 13625
+        },
+        "54567-0.txt": {
+          "remote": {
+            "url": "https://gutenberg.pglaf.org/5/4/5/6/54567/54567-0.txt",
+            "bytes": 764303,
+            "sha256": "7328a8294a225dd91bf804b2bfc825ec893e50c5888fac7e802e7f1587642e62",
+            "content_length": "764303"
+          },
+          "length_codepoints": 262289,
+          "replacement_chars": 59,
+          "private_use": 8219,
+          "hangul_syllables": 13625
+        },
+        "54567.epub": {
+          "remote": {
+            "url": "https://gutenberg.pglaf.org/cache/epub/54567/pg54567-images-3.epub",
+            "bytes": 504385,
+            "sha256": "600abe5c06b01c732aa0fef12b4a7516f90ecf806becee021f3b342da6e7162b",
+            "stored_complete": true,
+            "range_etag": "\"6ad907f6-7b241\"",
+            "validated_spans": [
+              [
+                0,
+                491257,
+                504385
+              ],
+              [
+                491258,
+                504384,
+                504385
+              ]
+            ]
+          },
+          "length_codepoints": 286633,
+          "replacement_chars": 59,
+          "private_use": 8219,
+          "hangul_syllables": 13625
+        }
+      },
+      "shared_corrupt_chapter_opening_sha256": "e357d77ea888a50fea69cf6d79a6b3359ca374e3673c551f94f5faf06ef41d14"
+    }
+  ],
+  "adjacent_followup": {
+    "gutenberg:24162": {
+      "title": "二刻拍案惊奇",
+      "worker_category": "prose_fiction",
+      "edition_associations": 164,
+      "existing_note": "Body terminates mid-sentence. Separate PG 26729 is an alternative edition.",
+      "public_body_eligible": false,
+      "decision": "Preserve literary spans pending extent/genre/attribution review. No whole-edition exclusion from the literary research metric on this evidence."
+    },
+    "gutenberg:24234": {
+      "title": "桃花扇",
+      "worker_category": "stage_play",
+      "edition_associations": 15,
+      "existing_note": "Body begins as chapters of a narrative retelling rather than the attributed original drama; adapter not established.",
+      "public_body_eligible": false,
+      "decision": "Preserve literary spans pending extent/genre/attribution review. No whole-edition exclusion from the literary research metric on this evidence."
+    },
+    "gutenberg:26877": {
+      "title": "珍珠舶",
+      "worker_category": "prose_fiction",
+      "edition_associations": 37,
+      "existing_note": "Ends with explicit original-text lacuna.",
+      "public_body_eligible": false,
+      "decision": "Preserve literary spans pending extent/genre/attribution review. No whole-edition exclusion from the literary research metric on this evidence."
+    },
+    "gutenberg:27104": {
+      "title": "歸蓮夢",
+      "worker_category": "prose_fiction",
+      "edition_associations": 45,
+      "existing_note": "Transcriber reports extensive illegibility and missing text.",
+      "public_body_eligible": false,
+      "decision": "Preserve literary spans pending extent/genre/attribution review. No whole-edition exclusion from the literary research metric on this evidence."
+    }
+  },
+  "compared_legacy_rdf_count": 206,
+  "explicit_history_and_criticism_subject": [
+    "gutenberg:25559"
+  ],
+  "observed_stats_at_verification": {
+    "updated_at": "2026-12-01T17:42:25.914532+00:00",
+    "distinct_all_languages": 6146352,
+    "zh": {
+      "records": 444,
+      "processed_records": 439,
+      "valid_segment_links": 39972,
+      "unique_segments_first_seen": 39240
+    }
+  },
+  "files_changed_in_live_site_by_audit": false,
+  "correction_recovery": {
+    "rollback_artifacts": {
+      "gutenberg:23838": "dataset_sources/work/pipeline/genre-corrections/7ff982c145de6724aee126b8f37d5304071055299a628ca295abfcd55286b497.json",
+      "gutenberg:54567": "dataset_sources/work/pipeline/genre-corrections/9c0adc7f1a2910ea38ed29e4e641061ebd3bfc411fa920e213497e0b57510122.json",
+      "gutenberg:25559": "dataset_sources/work/pipeline/genre-corrections/6d11c37512817cbea6fe1965392eb5e3ed133164b8a37601e5835bb6bed05ad3.json"
+    },
+    "production_operator_verification": {
+      "repository_test_suite": "93 passed",
+      "correction_reapply": {
+        "gutenberg:23838": {
+          "already_applied": true
+        },
+        "gutenberg:54567": {
+          "already_applied": true
+        },
+        "gutenberg:25559": {
+          "already_applied": true
+        }
+      },
+      "reported_by": "production operator"
+    }
+  }
+}

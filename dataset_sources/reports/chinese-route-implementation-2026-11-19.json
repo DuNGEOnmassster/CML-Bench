@@ -1,0 +1,91 @@
+{
+  "completed_at": "2026-11-19T01:57:17.816797+00:00",
+  "kind": "chinese_route_implementation_and_refused_three_work_pilot",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-route-20261119",
+  "new_global_segments": 0,
+  "new_queue_records": 0,
+  "validated_research_segments": 6122209,
+  "benchmark_ready_segments": 0,
+  "pilot_report": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-route-20261119/pilot-audit.json",
+  "legacy_chinese_versions": 179,
+  "chinese_statistics": {
+    "records": 179,
+    "processed_records": 179,
+    "valid_segment_links": 15809,
+    "unique_segments_first_seen": 15211
+  },
+  "tests": {
+    "full": 89,
+    "related": 18,
+    "distinct": 98
+  },
+  "worker_pid_before": 32599,
+  "worker_pid_after": 31515,
+  "worker_gracefully_restarted": true,
+  "production_database_inode_unchanged": true,
+  "queue_bytes_unchanged": true,
+  "production_counters_unchanged": true,
+  "sqlite_schema_migration": false,
+  "free_bytes": 467532791808,
+  "routing_completion": {
+    "run_id": "chinese-route-implementation-20261119",
+    "preferred_language": "zh",
+    "actual_language": "zh",
+    "evidence": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-route-20261119/pilot-audit.json",
+    "fallback_reason": null,
+    "completed_at": "2026-11-19T01:54:06.995377+00:00"
+  },
+  "next_route": {
+    "completed_runs": 1,
+    "cycle_position": 1,
+    "preferred_language": "zh"
+  },
+  "automation_updated_preserving_schedule": true,
+  "limitations": [
+    "Wikisource v1 rejects templates, onlyinclude/section and partial ranges; all three pilot works refused, no real Wikisource corpus admission claimed.",
+    "Legacy179 Chinese versions inventoried, individual literary identity/completeness review remains pending.",
+    "Existing static frontend details payload causes >500kB bundle warning; not introduced by language totals.",
+    "Official Gutenberg bulk CSV returned HTTP503; latest Chinese delta is unknown, not zero."
+  ],
+  "implementation_sha256": {
+    "dataset_sources/wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+    "dataset_sources/routing.py": "e10ae9c57bcf241ee4eb15e28daf57899ae0700c4dcd141b1df3d9535a237807",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+    "dataset_sources/chinese_audit.py": "d4f452d4dd39eca83a202673f54464761f206ff1ea2ed652db4dac3ad73c8071"
+  },
+  "gutenberg_audit": {
+    "report": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-route-20261119/gutenberg-chinese-audit.json",
+    "versions_including_bilingual": 180,
+    "integrity_failures": 0,
+    "genre_and_complete_work_review": "pending; metadata and boundaries retained for review"
+  },
+  "catalog_refresh": {
+    "checked_at": "2026-11-19T01:56:01.359285+00:00",
+    "status": "refused_network_or_catalog_failure",
+    "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+    "error": "HTTP Error 503: Service Unavailable",
+    "new_candidate_count": null,
+    "queue_modified": false
+  },
+  "frontend_qa": {
+    "url": "http://127.0.0.1:8787/",
+    "title": "CML Literary Atlas",
+    "chinese": "中文\t179\t15,809\t15,211",
+    "selected": "selected",
+    "errors": [],
+    "mobileHorizontalOverflow": false,
+    "browserPlugin": "Absent: browser skill not listed; reused installed Playwright and Chromium",
+    "screenshots": [
+      "/tmp/cml-chinese-desktop.png",
+      "/tmp/cml-chinese-filtered.png",
+      "/tmp/cml-chinese-mobile.png"
+    ]
+  },
+  "test_logs_sha256": {
+    "relevant-tests.log": "de0f93a80395fc556006914c9d991db35a42baad58c74560c5c6acf430fd31dd",
+    "full-tests.log": "55ffe99375c5ac0d2ded996661c90c0975feccb46c8213a58e20189bb79d25cb"
+  }
+}

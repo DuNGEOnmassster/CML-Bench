@@ -1,0 +1,973 @@
+{
+  "run_started_at": "2026-11-16T03:53:00.813907+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 474320379904,
+  "time": "2026-11-16T03:56:02.907703+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261116-2bqwg2z5",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1314",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1314",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/1f8516725c5cfc84895017e37475eb8ec7e10b4cfb3217417be70f900c5b36b0.xml",
+      "sha256": "61f706e5aba3059533d18bd1023137e1d57f1bd72ebc348cf79b31de1769aa0d",
+      "bytes": 236413,
+      "xml_id": "tg1314",
+      "title": "Des Epimenides Erwachen",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "267969e8c1eac5316069771b8268db029dca2a9d912a92b22f69a3c7ca57d62a",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Des Epimenides Erwachen",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1314",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Des Epimenides Erwachen",
+      "front_title_genre": "Johann Wolfgang Goethe Des Epimenides Erwachen Ein Festspiel",
+      "parts": [
+        "[Motto]",
+        "1. Akt",
+        "2. Akt"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "tg1315.2",
+          "opening": "Den Frieden kann das Wollen nicht bereiten: Wer alles will, will sich vor allen mächtig; Indem er siegt, lehrt er die andern streiten, Bedenkend macht er seinen Feind bedächtig. So wachsen Kraft und List nach allen Seiten, Der Weltkreis ruht von Ungeheuern trächtig, Und der Geburten zahlenlose Plage Droht jeden Tag als mit dem jüngsten Tage. Der Dichter sucht das Schicksal zu entbinden, Das, wogenhaft und schrecklich ungestaltet, Nicht Maß, noch ",
+          "middle": "Dichter sucht das Schicksal zu entbinden, Das, wogenhaft und schrecklich ungestaltet, Nicht Maß, noch Ziel, noch Richte weiß zu finden Und brausend webt, zerstört und knirschend waltet. Da faßt die Kunst, in liebendem Entzünden, Der Masse Wust; die ist sogleich entfaltet Durch Mitverdienst gemeinsamen Erregens, Gesang und Rede, sinnigen Bewegens.",
+          "closing": "acht er seinen Feind bedächtig. So wachsen Kraft und List nach allen Seiten, Der Weltkreis ruht von Ungeheuern trächtig, Und der Geburten zahlenlose Plage Droht jeden Tag als mit dem jüngsten Tage. Der Dichter sucht das Schicksal zu entbinden, Das, wogenhaft und schrecklich ungestaltet, Nicht Maß, noch Ziel, noch Richte weiß zu finden Und brausend webt, zerstört und knirschend waltet. Da faßt die Kunst, in liebendem Entzünden, Der Masse Wust; die ist sogleich entfaltet Durch Mitverdienst gemeinsamen Erregens, Gesang und Rede, sinnigen Bewegens."
+        },
+        {
+          "part": "tg1317.2",
+          "opening": "Erster Auftritt DIE MUSE zwei Genien, der eine an einem Thyrsus Leier, Masken, geschriebene Rolle trophäenartig tragend, der andere einen Sternenkreis um sich her. In tiefe Sklaverei lag ich gebunden, Und mir gefiel der Starrheit Eigensinn; Ein jedes Licht der Freiheit war verschwunden, Die Fesseln selbst, sie schienen mir Gewinn: Da nahte sich, in holden Frühlingsstunden, Ein Glanzbild; gleich entzückt – so wie ich bin – Seh' ich es weit und bre",
+          "middle": "besser, Die eine Schale sinkt, die andre steigt, Das Unglück mindert sich, das Glück wird größer, So auf den Schultern trägt man beide leicht! Da leere das Geschick die beiden Fässer, Der Segen trifft, wenn Fluch uns nie erreicht; Wir sind für stets dem guten Geist zuteile, Der böse selbst, er wirkt zu unserm Heile. So ging es mir! Mög' es euch so ergehen, Daß aller Haß sich augenblicks entfernte Und, wo wir noch ein dunkles Wölkchen sehen. Sich ",
+          "closing": "abgehen wollte; die Kinder ziehen voran und sind schon in der Kulisse, sie aber ist noch auf dem Theater, wenn Epimenides erscheint; dann spricht sie folgende Stanze, geht ab, und jener kommt die Stufen herab. MUSE. Und diesen lass' ich euch an meiner Stelle, Der, früher schon geheimnisvoll belehrt, Als Mann der Weisheit unversiegter Quelle Und ihrem Schaun sich treulich zugekehrt, Nun freigesinnt, beinah zur Götterhelle Die wunderbarsten Bilder euch erklärt; Doch laßt vorher die wildesten Gestalten In eigensinn'ger Kraft zerstörend walten. Ab."
+        },
+        {
+          "part": "tg1318.2",
+          "opening": "Zweiter Auftritt EPIMENIDES. Uralten Waldes majestätische Kronen, Schroffglatter Felsenwände Spiegelflächen Im Schein der Abendsonne zu betrachten – Erreget Geist und Herz zu der Natur Erhabnen Gipfeln, ja zu Gott hinan. Auch schau' ich gern der Menschenhände Werk, Woher des Meisters Hochgedanke strahlt; Und dieser Pfeiler, dieser Säulen Pracht Umwandl' ich sinnend, wo sich alles fügte, Wo alles trägt und alles wird getragen! So freut mich auch, ",
+          "middle": "in edles Volk Mit seinem Herrscher, die im Einklang sich Zusammenwirkend fügen, für den Tag, Ja für Jahrhunderte, wenn es gelingt. Und so begrüß' ich froh die Morgensonne, Begrüße gleicherweis' die scheidende. Dann wend' ich meinen Blick den Sternen zu, Und dort wie hier ist Einklang der Bewegung. Der Jugend Nachtgefährt' ist Leidenschaft, Ein wildes Feuer leuchtet ihrem Pfad; Der Greis hingegen wacht mit hellem Sinn, Und sein Gemüt verschließt d",
+          "closing": " wo sich alles fügte, Wo alles trägt und alles wird getragen! So freut mich auch, zu sehn ein edles Volk Mit seinem Herrscher, die im Einklang sich Zusammenwirkend fügen, für den Tag, Ja für Jahrhunderte, wenn es gelingt. Und so begrüß' ich froh die Morgensonne, Begrüße gleicherweis' die scheidende. Dann wend' ich meinen Blick den Sternen zu, Und dort wie hier ist Einklang der Bewegung. Der Jugend Nachtgefährt' ist Leidenschaft, Ein wildes Feuer leuchtet ihrem Pfad; Der Greis hingegen wacht mit hellem Sinn, Und sein Gemüt verschließt das Ewige."
+        },
+        {
+          "part": "tg1319.2",
+          "opening": "Dritter Auftritt GENIEN treten rasch auf und stellen sich ihm zu beiden Seiten. Wandelt der Mond und bewegt sich der Stern, Junge wie Alte, sie schlafen so gern; Leuchtet die Sonne nach löblichem Brauch, Junge wie Alte, sie schlafen wohl auch. EPIMENIDES. Ein heitres Lied, ihr Kinder; doch voll Sinn. Ich kenn' euch wohl! Sobald ihr scherzend kommt, Dann ist es Ernst, und wenn ihr ernstlich sprecht, Vermut' ich Schalkheit. Schlafen, meint ihr, sch",
+          "middle": "; Was aber künftig ist, bleibt mir verborgen. Soll ich vielleicht nun schlafen, sagt mir an, Daß ich zugleich auch Künftiges gewahre? GENIEN. Wärest du fieberhaft, wärest du krank, Wüßtest dem Schlafe du herzlichen Dank; Zeiten, sie werden so fieberhaft sein, Laden die Götter zum Schlafen dich ein. EPIMENIDES. Zum Schlafen? jetzt? – Ein sehr bedeutend Wort. Zwei euresgleichen sind's, wo nicht ihr selbst, Sind Zwillingsbrüder, einer Schlaf genannt",
+          "closing": " wendet und wie man es nimmt, Alles geschieht, was die Götter bestimmt! Laß nur den Sonnen, den Monden den Lauf, Kommen wir zeitig und wecken dich auf. Epimenides steigt, begleitet von den Knaben, die Stufen hinan, und als die Vorhänge sich öffnen, sieht man ein prächtiges Lager, über demselben eine wohlerleuchtende Lampe. Er besteigt es; man sieht ihn sich niederlegen und einschlafen. Sobald der Weise ruht, schließen die Knaben zwei eherne Pfortenflügel, auf welchen man den Schlaf und Tod, nach antiker Weise, vorgestellt sieht. Fernes Donnern."
+        },
+        {
+          "part": "tg1320.2",
+          "opening": "Vierter Auftritt HEERESZUG im Kostüm der sämtlichen Völker, welche von den Römern zuerst bezwungen und dann als Bundesgenossen gegen die übrige Welt gebraucht worden. Der Ruf des Herrn Der Herrn ertönt; Wir folgen gern, Wir sind's gewöhnt; Geboren sind Wir all' zum Streit, Wie Schall und Wind Zum Weg bereit. Wir ziehn, wir ziehn Und sagen's nicht, Wohin? wohin? Wir fragen's nicht; Und Schwert und Spieß, Wir tragen's fern, Und jens und dies, Wir w",
+          "middle": "gewöhnt; Geboren sind Wir all' zum Streit, Wie Schall und Wind Zum Weg bereit. Wir ziehn, wir ziehn Und sagen's nicht, Wohin? wohin? Wir fragen's nicht; Und Schwert und Spieß, Wir tragen's fern, Und jens und dies, Wir wagen's gern.",
+          "closing": "Vierter Auftritt HEERESZUG im Kostüm der sämtlichen Völker, welche von den Römern zuerst bezwungen und dann als Bundesgenossen gegen die übrige Welt gebraucht worden. Der Ruf des Herrn Der Herrn ertönt; Wir folgen gern, Wir sind's gewöhnt; Geboren sind Wir all' zum Streit, Wie Schall und Wind Zum Weg bereit. Wir ziehn, wir ziehn Und sagen's nicht, Wohin? wohin? Wir fragen's nicht; Und Schwert und Spieß, Wir tragen's fern, Und jens und dies, Wir wagen's gern."
+        },
+        {
+          "part": "tg1321.2",
+          "opening": "Fünfter Auftritt DÄMON DES KRIEGS sehr schnell auftretend. Mit Staunen seh' ich euch, mit Freude, Der ich euch schuf, bewundr' euch heute: Ihr zieht mich an, ihr zieht mich fort, Mich muß ich unter euch vergessen: Mein einzig Streben sei immerfort, An eurem Eifer mich zu messen. Des Höchsten bin ich mir bewußt, Dem Wunderbarsten widm' ich mich mit Lust: Denn wer Gefahr und Tod nicht scheut, Ist Herr der Erde, Herr der Geister; Was auch sich gegen",
+          "middle": "erde Finsternis! – Ein brennend Meer Soll allen Horizont umrauchen Und sich der Sterne zitternd Heer Im Blute meiner Flammen tauchen. Die höchste Stunde bricht herein, Wir wollen ihre Gunst erfassen: Gleich unter dieser Ahnung Schein Entfaltet euch, gedrängte Massen; Vom Berg ins Land, flußab ans Meer Verbreite dich, unüberwindlich Heer! Und wenn der Erdkreis überzogen Kaum noch den Atem heben mag, Demütig seine Herrn bewirtet Am Ufer schließet m",
+          "closing": "umgürtet, Umgürtet ihr die kühnen Wogen: So Nacht für Nacht, so Tag für Tag; Nur keine Worte – Schlag auf Schlag! HEERESZUG sich entfernend. So geht es kühn Zur Welt hinein; Was wir beziehn, Wird unser sein: Will einer das, Verwehren wir's; Hat einer was, Verzehren wir's. Hat einer gnug Und will noch mehr, Der wilde Zug Macht alles leer. Da sackt man auf, Und brennt das Haus, Da packt man auf Und rennt heraus. So zieht vom Ort Mit festem Schritt Der Erste fort Den Zweiten mit; Wenn Wahn und Bahn Der Beste brach, Kommt an und an Der Letzte nach."
+        },
+        {
+          "part": "tg1322.2",
+          "opening": "Sechster Auftritt DÄMONEN DER LIST treten, in verschiedenen Gestalten, von derselben Seite, nach welcher das Kriegsheer abzieht, auf, schlingen sich durch die Kolonne durch, welche, in ihrem raschen Schritt gehindert, langsamer abzieht. Wenn unser Sang Gefällig lockt, Der Siegesdrang, Er schwankt und stockt; Wenn unser Zug Sich krümmt und schlingt, Der Waffen Flug Wird selbst bedingt. Nur alle mit Dahin! dahin! Nur Schritt vor Schritt, Gelassen k",
+          "middle": "ird selbst bedingt. Nur alle mit Dahin! dahin! Nur Schritt vor Schritt, Gelassen kühn. Wie's steht und fällt, Ihr tretet ein; Geschwind die Welt Wird euer sein. Wenn der Kriegszug das Theater verlassen hat, haben die Neuangekommenen dasselbe schon völlig eingenommen, und indem der Dämon des Kriegs den Seinigen folgen will, treten ihm die Dämonen der List in den Weg.",
+          "closing": "hrem raschen Schritt gehindert, langsamer abzieht. Wenn unser Sang Gefällig lockt, Der Siegesdrang, Er schwankt und stockt; Wenn unser Zug Sich krümmt und schlingt, Der Waffen Flug Wird selbst bedingt. Nur alle mit Dahin! dahin! Nur Schritt vor Schritt, Gelassen kühn. Wie's steht und fällt, Ihr tretet ein; Geschwind die Welt Wird euer sein. Wenn der Kriegszug das Theater verlassen hat, haben die Neuangekommenen dasselbe schon völlig eingenommen, und indem der Dämon des Kriegs den Seinigen folgen will, treten ihm die Dämonen der List in den Weg."
+        },
+        {
+          "part": "tg1323.2",
+          "opening": "Siebenter Auftritt Dämonen der List. ALLE. Halt ein! Du rennst in dein Verderben! DÄMON DES KRIEGS. Wer also spricht, der müsse sterben. PFAFFE. Erkenn' ich doch, daß du unsterblich bist; Doch auch unsterblich ist die Pfaffenlist. DÄMON DES KRIEGS. So sprecht! JURIST. Fürwahr, dein ungezähmter Mut Läßt sich durch Güte nicht erbitten. Du wirst mit einem Meer von Blut Den ganzen Erdkreis überschütten. DIPLOMAT. Doch wandl' ich dir nicht still voran",
+          "middle": " Folge höhlt, So töt' ich endlich das Gefühl. DIPLOMAT. Du eilst uns vor, wir folgen still, Und mußt uns noch am Ende schätzen: Denn wer der List sich wohl noch fügen will, Wird der Gewalt sich widersetzen. DÄMON DES KRIEGS. Verweilet ihr, ich eile fort! Der Abschluß, der ist meine Sache. Du wirkest hier, du wirkest dort, Und wenn ich nicht ein Ende mache, So hat ein jeder noch ein Wort. Ich löse rasch mit einem Male Die größten Zweifel Angesicht",
+          "closing": "Denn wer der List sich wohl noch fügen will, Wird der Gewalt sich widersetzen. DÄMON DES KRIEGS. Verweilet ihr, ich eile fort! Der Abschluß, der ist meine Sache. Du wirkest hier, du wirkest dort, Und wenn ich nicht ein Ende mache, So hat ein jeder noch ein Wort. Ich löse rasch mit einem Male Die größten Zweifel Angesichts: So legte Brennus in die Schale Das Schwert statt goldenen Gewichts. Du magst nur dein Gewerbe treiben, In dem dich niemand übertrifft; Ich kann nur mit dem Schwerte schreiben, Mit blut'gen Zügen, meine Schrift. Geht rasch ab."
+        },
+        {
+          "part": "tg1324.2",
+          "opening": "Achter Auftritt Dämonen der List. PFAFFE. Der Kriegesgott, er wüte jetzt, Und ihr umgarnt ihn doch zuletzt. DIPLOMAT. Zertret' er goldner Saaten Halme Mit flügelschnellem Siegeslauf, Allein wenn ich sie nicht zermalme, Gleich richten sie sich wieder auf. DAME. Die Geister macht er nie zu Sklaven; Durch offne Rache, harte Strafen Macht er sie nur der Freiheit reif. HOFMANN. Doch alles, was wir je ersonnen, Und alles, was wir je begonnen, Gelinge n",
+          "middle": " so betrüg' ich alle Welt. Euch dien' es allen zum Bescheide: Ich spiele doppelte Person Erst komm' ich an in diesem Kleide, In diesem mach' ich mich davon. Zeigt sich als böser Geist, versinkt, eine Flamme schlägt empor. DIPLOMAT. Und nun beginnet gleich – das herrliche Gebäude, Der Augen Lust, des Geistes Freude, Im Wege steht es mir vor allen; Durch eure Künste soll es fallen. HOFMANN. Leise müßt ihr das vollbringen, Die gelinde Macht ist groß",
+          "closing": "zelfasern, wie sie dringen, Sprengen wohl die Felsen los. CHOR. Leise müßt ihr das vollbringen, Die geheime Macht ist groß. HOFMANN. Und so löset still die Fugen An dem herrlichen Palast; Und die Pfeiler, wie sie trugen, Stürzen durch die eigne Last. In das Feste sucht zu dringen Ungewaltsam, ohne Stoß. CHOR. Leise müßt ihr das vollbringen, Die geheime Macht ist groß. Während dieses letzten Chors verteilen sich die Dämonen an alle Kulissen, nur der Hofmann bleibt in der Mitte, die übrigen sind mit dem letzten Laute auf einmal alle verschwunden."
+        },
+        {
+          "part": "tg1325.2",
+          "opening": "Neunter Auftritt Dämon als Hofmann allein. Lauschend. Ich trete sacht, ich halte Puls und Oden Ich fühle sie wohl, doch hör' ich sie nicht; Es zittert unter mir der Boden; Ich fürchte selbst, er schwankt und bricht: Er entfernt sich von der einen Seite. Die mächtig riesenhaften Quadern, Sie scheinen unter sich zu hadern; Er entfernt sich von der andern Seite. Die schlanken Säulenschäfte zittern, Die schönen Glieder, die in Liebesbanden Einträchti",
+          "middle": "ebesbanden Einträchtig sich zusammenfanden, Jahrhunderte als Eins bestanden Erdbeben scheinen sie zu wittern, Bei dringender Gefahr und Not, Die einem wie dem andern droht, Sich gegenseitig zu erbittern. Er tritt in die Mitte, argwöhnisch gegen beide Seiten. Ein Wink, ein Hauch den Bau zugrunde stößt, Wo sich von selbst das Feste löst. In dem Augenblicke bricht alles zusammen. Er steht in schweigender, umsichtiger Betrachtung.",
+          "closing": "ch zu hadern; Er entfernt sich von der andern Seite. Die schlanken Säulenschäfte zittern, Die schönen Glieder, die in Liebesbanden Einträchtig sich zusammenfanden, Jahrhunderte als Eins bestanden Erdbeben scheinen sie zu wittern, Bei dringender Gefahr und Not, Die einem wie dem andern droht, Sich gegenseitig zu erbittern. Er tritt in die Mitte, argwöhnisch gegen beide Seiten. Ein Wink, ein Hauch den Bau zugrunde stößt, Wo sich von selbst das Feste löst. In dem Augenblicke bricht alles zusammen. Er steht in schweigender, umsichtiger Betrachtung."
+        },
+        {
+          "part": "tg1326.2",
+          "opening": "Zehnter Auftritt DÄMON DER UNTERDRÜCKUNG tritt auf, im Kostüm eines orientalischen Despoten. DÄMON DER LIST ehrerbietig. Mein Fürst! mein Herrscher, so allein? DÄMON DER UNTERDRÜCKUNG. Da, wo ich bin, da soll kein andrer sein. DÄMON DER LIST. Auch die nicht, die dir angehören? DÄMON DER UNTERDRÜCKUNG. Ich werde niemals dir verwehren, Zu schaun mein fürstlich Angesicht; Doch weiß ich wohl, du liebst mich nicht. Dein Vielbemühn, was hilft es dir? D",
+          "middle": "n, dir allein! Was Großes auch die Welt gesehn, Für deinen Zepter ist's geschehn; Was Himmel zeugte, Hölle fand, Ergossen über Meer und Land, Es kommt zuletzt in deine Hand. DÄMON DER UNTERDRÜCKUNG. Sehr wohl! Die Mühe mir verkürzen, Das ist dein edelster Beruf: Denn was die Freiheit langsam schuf, Es kann nicht schnell zusammenstürzen, Nicht auf der Kriegsposaune Ruf; Doch hast du klug den Boden untergraben, So stürzt das alles Blitz vor Blitz. ",
+          "closing": "ter ist's geschehn; Was Himmel zeugte, Hölle fand, Ergossen über Meer und Land, Es kommt zuletzt in deine Hand. DÄMON DER UNTERDRÜCKUNG. Sehr wohl! Die Mühe mir verkürzen, Das ist dein edelster Beruf: Denn was die Freiheit langsam schuf, Es kann nicht schnell zusammenstürzen, Nicht auf der Kriegsposaune Ruf; Doch hast du klug den Boden untergraben, So stürzt das alles Blitz vor Blitz. Da kann ich meinen stummen Sitz In sel'gen Wüsteneien haben. Du hast getan, wie ich gedacht. Ich will nun sehn, was du vollbracht. Verliert sich unter die Ruinen."
+        },
+        {
+          "part": "tg1327.2",
+          "opening": "Eilfter Auftritt DÄMON DER LIST zuversichtlich. Ja, gehe nur und sieh dich um! In unsrer Schöpfung magst du wohnen. Du findest alles still und stumm, Denkst du in Sicherheit zu thronen. Ihr brüstet euch, ihr unteren Dämonen; So mögt ihr wüten, mögt auch ruhn, Ich deut' euch beides heimlich an. Da mag denn jener immer tun Und dieser glauben, es sei getan. Ich aber wirke schleichend immerzu, Um beide nächstens zu erschrecken: Dich Kriegesgott bring",
+          "middle": " Ich aber wirke schleichend immerzu, Um beide nächstens zu erschrecken: Dich Kriegesgott bring' ich zur Ruh, Dich Sklavenfürsten will ich wecken. Zu dringen und zu weichen, Das ist die größte Kunst, Und so zu überschleichen Das Glück und seine Gunst. Die Wege, die sie gehen, Sie sind nach meinem Sinn; Der Übermut soll gestehen, Daß ich allmächtig bin. Ab.",
+          "closing": "Sicherheit zu thronen. Ihr brüstet euch, ihr unteren Dämonen; So mögt ihr wüten, mögt auch ruhn, Ich deut' euch beides heimlich an. Da mag denn jener immer tun Und dieser glauben, es sei getan. Ich aber wirke schleichend immerzu, Um beide nächstens zu erschrecken: Dich Kriegesgott bring' ich zur Ruh, Dich Sklavenfürsten will ich wecken. Zu dringen und zu weichen, Das ist die größte Kunst, Und so zu überschleichen Das Glück und seine Gunst. Die Wege, die sie gehen, Sie sind nach meinem Sinn; Der Übermut soll gestehen, Daß ich allmächtig bin. Ab."
+        },
+        {
+          "part": "tg1328.2",
+          "opening": "Zwölfter Auftritt DÄMON DER UNTERDRÜCKUNG aus den Ruinen hervortretend. Es ist noch allzu frisch, man könnt' es wieder bauen; Die graue Zeit, wirkend ein neues Grauen Verwittrung, Staub und Regenschlick –, Mit Moos und Wildnis düstre sie die Räume. Nun wachst empor, ehrwürd'ge Bäume! Und zeiget dem erstaunten Blick Ein längst veraltetes, verschwundenes Geschick, Begraben auf ewig jedes Glück. Während dieser Arie begrünet sich die Ruine nach und n",
+          "middle": "liche Gedanken, Sich die Büsche, sich die Ranken Als Jahrhunderte zumal. So sei die Welt denn einsam! aber mir, Dem Herrscher, ziemt es nicht, daß er allein: Mit Männern mag er nicht verkehren, Eunuchen sollen Männern wehren, Und halb umgeben wird er sein; Nun aber sollen schöne Frauen Mit Taubenblick mir in die Augen schauen, Mit Pfauenwedeln luftig wehen, Gemeßnen Schrittes mich umgehen, Mich liebenswürdig all' umsehnen, Und ganze Scharen mir a",
+          "closing": " Ranken Als Jahrhunderte zumal. So sei die Welt denn einsam! aber mir, Dem Herrscher, ziemt es nicht, daß er allein: Mit Männern mag er nicht verkehren, Eunuchen sollen Männern wehren, Und halb umgeben wird er sein; Nun aber sollen schöne Frauen Mit Taubenblick mir in die Augen schauen, Mit Pfauenwedeln luftig wehen, Gemeßnen Schrittes mich umgehen, Mich liebenswürdig all' umsehnen, Und ganze Scharen mir allein. Das Paradies, es tritt herein! Er ruht im Überfluß gebettet, Und jene, die sich glücklich wähnen, Sie sind bewacht, sie sind gekettet."
+        },
+        {
+          "part": "tg1329.2",
+          "opening": "Dreizehnter Auftritt LIEBE ungesehen, aus der Ferne. Ja, ich schweife schon im Weiten Dieser Wildnis leicht und froh: Denn der Liebe sind die Zeiten Alle gleich und immer so. DÄMON DER UNTERDRÜCKUNG, Wie? was hör' ich da von weiten? Ist noch eine Seele froh? Ich vernichte Zeit auf Zeiten, Und sie sind noch immer so! – Melodie jenes Gesangs, durch blasende Instrumente. Der Dämon zeigt indessen Gebärden der Überraschung und Rührung. Doch dein Busen",
+          "middle": "ade leicht und froh: Denn der Liebe sind die Zeiten Alle gleich und immer so. DÄMON DER UNTERDRÜCKUNG. O, wie kommt sie da von weiten, Ohne Furcht und immer froh! LIEBE. Denn der Liebe sind die Zeiten Immer gleich und immer so. DÄMON DER UNTERDRÜCKUNG zu ihr tretend. Wen suchst du denn? Du suchest wen! Ich dächte doch, du mußt ihn kennen. LIEBE. Ich suche wohl – es ist so schön! Und weiter weiß ich nichts zu nennen. DÄMON DER UNTERDRÜCKUNG anstän",
+          "closing": "NTERDRÜCKUNG. O, wie kommt sie da von weiten, Ohne Furcht und immer froh! LIEBE. Denn der Liebe sind die Zeiten Immer gleich und immer so. DÄMON DER UNTERDRÜCKUNG zu ihr tretend. Wen suchst du denn? Du suchest wen! Ich dächte doch, du mußt ihn kennen. LIEBE. Ich suche wohl – es ist so schön! Und weiter weiß ich nichts zu nennen. DÄMON DER UNTERDRÜCKUNG anständig zudringlich, gehalten und scherzhaft. Nun, o nenne mir den Lieben, Dem entgegen man so eilt. LIEBE. Ja, es ist, es ist das Lieben, Das im Herzen still verweilt! Der Dämon entfernt sich."
+        },
+        {
+          "part": "tg1330.2",
+          "opening": "Vierzehnter Auftritt Glaube hat die Schwester am Gesang erkannt, kommt eilig herbei, wirft sich ihr an die Brust. Liebe fährt in ihrem heitern Gesange noch eine Zeitlang fort, bis Glaube sich leidenschaftlich losreißt und abwärts tritt. GLAUBE. O liebste Schwester! Kannst du mich Und meine Leiden so empfangen? Ich irre trostlos, suche dich, An deinem Herzen auszubangen; Nun flieh' ich leider, wie ich kam, Mich abgestoßen muß ich fühlen: Wer teilt",
+          "middle": " für euch und mich gesegnet, Er sei bezeichnet immerdar! Ja, dieser Stunde jedes von uns gedenke! Kleine Dämonen mit Juwelen. Verschmähet nicht die wenigen Geschenke Aus meiner Hand, verehrtes Paar. Die Liebe liebkosend und ihr Armbänder anlegend. Hände, meiner Augen Weide, O wie drück' und küss' ich sie! Nimm das köstlichste Geschmeide, Trag es und vergiß mich nie! Den Glauben liebkosend und ihr einen köstlichen Gürtel oder vielmehr Brustschmuck",
+          "closing": " Beßre wird euch nie erscheinen! Sie fahren von ihm weg, werfen sich an den Seiten nieder; Liebe liegt ringend, Glaube still. DÄMON DER UNTERDRÜCKUNG. So hab' ich euch dahin gebracht, Beim hellsten Tag in tiefste Nacht. Getrennt wie sie gefesselt sind, Ist Liebe töricht, Glaube blind. Allein die Hoffnung schweift noch immer frei – Mein Zauber winke sie herbei! Ich bin schon oft ihr listig nachgezogen, Doch wandelbar wie Regenbogen, Setzt sie den Fuß bald da, bald dort, bald hier; Und hab' ich diese nicht betrogen, Was hilft das andre alles mir!"
+        },
+        {
+          "part": "tg1331.2",
+          "opening": "Funfzehnter Auftritt Hoffnung erscheint auf der Ruine linker Hand des Zuschauers, bewaffnet mit Helm, Schild und Speer. DÄMON DER UNTERDRÜCKUNG. Sie kommt! sie ist's! – Ich will sie kirren: 's ist auch ein Mädchenhaupt, ich will's verwirren. Sie sieht mich, bleibt gelassen stehn, Sie soll mir diesmal nicht entgehn. Sanft teilnehmend. Im Gedränge hier auf Erden Kann nicht jeder, was er will; Was nicht ist, es kann noch werden, Hüte dich und bleibe",
+          "middle": "und aus dem Grauen Muß ich voran lebendig Kräft'ge schauen; Fürwahr, es drängt sich Brust an Brust Voll Lebensmacht und Kampfeslust; Die Häupter in den Wolken sind gekrönt, Die Füße schlangenartig ausgedehnt, Verschlungen schlingend, Mit sich selber ringend, Doch alle klappernd nur auf mich gespitzt. Die breite Wolke senkt sich, eine Wolke Lebendig tausendfach, vom ganzen Volke, Von allen Edlen schwer; sie sinkt, sie drückt, Sie beugt mich nieder",
+          "closing": "nz nahe, zu knien. Die Hoffnung nimmt ihre ruhige Stellung wieder an. Er ermannt sich. Aufgeregte Höllenbilder, Zeigt euch wild und immer wilder, Und ihr fechtet mich nicht an! Euer Wanken, euer Weben Sind Gedanken; sollt' ich beben Vor dem selbstgeschaffnen Wahn? Euer Lasten, euer Streben, Ihr Verhaßten, ist kein Leben; Eure Häupter, eure Kronen Sind nur Schatten, trübe Luft. Doch ich wittre Grabesduft: Unten schein' ich mir zu wohnen, Und schon modert mir die Gruft. Er entflieht mit Grauen. Hoffnung ist nicht mehr zu sehen. Der Vorhang fällt."
+        },
+        {
+          "part": "tg1333.2",
+          "opening": "Erster Auftritt LIEBE erhebt sich nach einiger Zeit, wie abwesend, wo nicht wahnsinnig. Sag', wie ist dir denn zumalen? Was beengt dir so das Herz? Was ich fühle, sind nicht Qualen, Was ich leide, ist nicht Schmerz. Ob ich gleich den Namen höre, Liebe, so hieß ich immerfort; Es ist, als ob ich gar nicht wäre, Liebe, 's ist ein leeres Wort. GLAUBE die indessen aufgestanden, aber nicht sicher auf ihren Füßen steht. Wankt der Felsen unter mir, Der m",
+          "middle": "nde, Doch der Fuß bewegt sich noch; Wenn ich, ach, dorthin mich wende, Schüttl' ich ab das schwere Joch. GLAUBE wie jene, nur etwas rascher und lebhafter. Will ich mich vom Ort bewegen, Wird vielleicht der Busen frei. Sieht die Schwester herankommen. O, die Schwester! Welch ein Segen! Ja, die Gute kommt herbei. Indem sie gegeneinander die Arme ausstrecken, sehen sie sich so weit entfernt, daß sie sich nicht berühren können. LIEBE. Gott! ich kann ",
+          "closing": "frei. Sieht die Schwester herankommen. O, die Schwester! Welch ein Segen! Ja, die Gute kommt herbei. Indem sie gegeneinander die Arme ausstrecken, sehen sie sich so weit entfernt, daß sie sich nicht berühren können. LIEBE. Gott! ich kann dich nicht erreichen, Ach, von dir steh' ich gebannt! Indem sie an ihren vorigen Platz eilig zurückkehrt. GLAUBE. Gibt's ein Elend solchesgleichen! Die noch gezögert und sich hin und wieder umgesehen hat, stürmt auch nach ihrer Seite. Nein! die Welt hat's nicht gekannt. Beide werfen sich an ihrer Stelle nieder."
+        },
+        {
+          "part": "tg1334.2",
+          "opening": "Zweiter Auftritt HOFFNUNG welche indessen oben erschienen und heruntergetreten ist. Ich höre jammern, höre klagen – In Banden meine Schwestern? Wie, O wie sie ringen, wie sie zagen! Vernehmt mein Wort, es fehlet nie. Ihr zeigt mir freilich eure Ketten, Getrauet nicht, mich anzuschaun; Doch bin ich, hoff' euch zu erretten – Erhebt euch, kommt, mir zu vertraun!",
+          "middle": "! Vernehmt mein Wort, es fehlet nie. Ihr zeigt mir freilich eure Ketten, Getrauet nicht, mich anzuschaun; Doch bin ich, hoff' euch zu erretten – Erhebt euch, kommt, mir zu vertraun!",
+          "closing": "Zweiter Auftritt HOFFNUNG welche indessen oben erschienen und heruntergetreten ist. Ich höre jammern, höre klagen – In Banden meine Schwestern? Wie, O wie sie ringen, wie sie zagen! Vernehmt mein Wort, es fehlet nie. Ihr zeigt mir freilich eure Ketten, Getrauet nicht, mich anzuschaun; Doch bin ich, hoff' euch zu erretten – Erhebt euch, kommt, mir zu vertraun!"
+        },
+        {
+          "part": "tg1335.2",
+          "opening": "Dritter Auftritt GENIEN herbeieilend. Immer sind wir noch im Lande, Hier und dort mit raschem Lauf. Sie nehmen die Ketten ab, zugleich mit dem Schmuck. Erstlich lösen wir die Bande – Richte du sie wieder auf! Denn uns Genien gegeben Ward gewiß ein schönes Teil; Euer eigenes Bestreben Wirke nun das eigne Heil. Sie entfernen sich. HOFFNUNG zu den wegeilenden Genien. Nehmt Gotteslohn, ihr süßen Brüder! Sie hebt erst den Glauben auf und bringt ihn ge",
+          "middle": "ich sogar als Asche sammeln, So müssen sie noch meinen Namen stammeln. Und nun vernehmt! – Wie einst in Grabeshöhlen Ein frommes Volk geheim sich flüchtete Und allen Drang der himmlisch reinen Seelen Nach oben voll Vertrauen richtete, Nicht unterließ, auf höchsten Schutz zu zählen, Und auszudauern sich verpflichtete: So hat die Tugend still ein Reich gegründet Und sich, zu Schutz und Trutz, geheim verbündet. Im Tiefsten hohl, das Erdreich untergr",
+          "closing": "jestätisch häßlichen Gestalten Und mit den holden überreifen Gaben Der Oberfläche nach Belieben schalten Doch wird der Boden gleich zusammenstürzen Und jenes Reich des Übermuts verkürzen. Von Osten rollt, Lauinen gleich, herüber Der Schnee- und Eisball, wälzt sich groß und größer, Er schmilzt, und nah und näher stürzt vorüber Das alles überschwemmende Gewässer: So strömt's nach Westen, dann zum Süd hinüber Die Welt sieht sich zerstört – und fühlt sich besser: Vom Ozean, vom Belt her kommt uns Rettung; So wirkt das All in glücklicher Verkettung."
+        },
+        {
+          "part": "tg1336.2",
+          "opening": "Vierter Auftritt GENIEN den drei Schwestern Kronen darreichend. Und so bestärkt euch, Königinnen! Ihr seid es, obschon jetzt gebeugt. Ihr müßt noch alles Glück gewinnen: Vom Himmel seid ihr uns gezeugt; Zum Himmel werdet ihr euch heben Die Sterblichen, sie sehn's entzückt Und glorreich über Welten schweben, Die ihr auf ewig nun beglückt. Doch was dem Abgrund kühn entstiegen, Kann durch ein ehernes Geschick Den halben Weltkreis übersiegen, Zum Abg",
+          "middle": "ückt es rufen: Mit Überzeugung, laut. Freiheit! Gemäßigter. Freiheit! Von allen Enden Echo. Freiheit! LIEBE. Kommt, zu sehn, was unsre frommen Guten Schwestern unternommen, Die mit Seufzen sich bereiten Auf die blutig wilden Zeiten. GLAUBE. Denn der Liebe Hilf' und Laben Wird den schönsten Segen haben, Und im Glauben überwinden Sie die Furcht, die sie empfinden. GENIUS I. Ihr werdet eure Kraft beweisen, Bereitet still den jüngsten Tag. GENIUS II.",
+          "closing": "en, Und im Glauben überwinden Sie die Furcht, die sie empfinden. GENIUS I. Ihr werdet eure Kraft beweisen, Bereitet still den jüngsten Tag. GENIUS II. Denn jenes Haupt von Stahl und Eisen Zermalmt zuletzt ein Donnerschlag. Die sämtlichen fünfe, unter musikalischer Begleitung, kehren sich um und gehen nach dem Grunde. Die Hoffnung besteigt die Ruinen links des Zuschauers, Glaube und Liebe die Ruinen rechts; die Knaben besteigen die Treppen und stellen sich an die Pforten. Sie begrüßen sich alle untereinander nochmals zum Abschied. Es wird Nacht."
+        },
+        {
+          "part": "tg1337.2",
+          "opening": "Fünfter Auftritt UNSICHTBARES CHOR. Sterne versanken und Monden in Blut. Aber nun wittert und lichtet es gut: Sonne, sie nahet dem himmlischen Thron, Lieber, sie kommen und wecken dich schon. Die Genien eröffnen die Pforten, indem sie sich dahinter verstecken und lauschen. Epimenides ruht noch, wie er eingeschlafen; die Lampe brennt. Er erwacht, regt sich, steht auf, tritt unter die Türe, gibt seine Verwunderung zu erkennen, tritt wankend die Stu",
+          "middle": "er verstecken und lauschen. Epimenides ruht noch, wie er eingeschlafen; die Lampe brennt. Er erwacht, regt sich, steht auf, tritt unter die Türe, gibt seine Verwunderung zu erkennen, tritt wankend die Stufen herunter, ungewiß, wo er sich befinde.",
+          "closing": "Fünfter Auftritt UNSICHTBARES CHOR. Sterne versanken und Monden in Blut. Aber nun wittert und lichtet es gut: Sonne, sie nahet dem himmlischen Thron, Lieber, sie kommen und wecken dich schon. Die Genien eröffnen die Pforten, indem sie sich dahinter verstecken und lauschen. Epimenides ruht noch, wie er eingeschlafen; die Lampe brennt. Er erwacht, regt sich, steht auf, tritt unter die Türe, gibt seine Verwunderung zu erkennen, tritt wankend die Stufen herunter, ungewiß, wo er sich befinde."
+        },
+        {
+          "part": "tg1338.2",
+          "opening": "Sechster Auftritt EPIMENIDES. Und welch Erwachen! wunderbar genug! Die Pforten öffnen sich bei düstrer Nacht. Täuscht mich der Genien sonst so treuer Dienst? Kein Stern am Himmel? Es erscheint ein Komet, ungeheuer. Welch ein furchtbar Zeichen Erschreckt den Blick mit Rutenfeuerschein! Wo bin ich denn? – In eine Wüstenei, Von Fels und Baum beschränkt, bin ich begraben. Wie war es sonst! als mir die Flügeltüren Beim ersten Morgenlicht von Geisterha",
+          "middle": "mir Des Freudentages hellste Sonne schien; Ist alles doch in Schutt und Graus versunken. Sie deuten, und leiten ihn nach der andern Seite. Noch weiter? Nein, ihr Guten, nein, ach nein! Ich glaub' es auch, es ist die alte Stätte; Doch während meines Schlafes hat ein Gott Die Erd' erschüttert, daß Ruinen hier Sich aufeinander türmen, durch ein Wunder Der Bäume, der Gesträuche Trieb beschleunigt. So ist es hin, was alles ich gebaut Und was mit mir v",
+          "closing": ". Komm! wir wollen dir versprechen Rettung aus dem tiefsten Schmerz Pfeiler, Säulen kann man brechen, Aber nicht ein freies Herz: Denn es lebt ein ewig Leben, Es ist selbst der ganze Mann, In ihm wirken Lust und Streben, Die man nicht zermalmen kann. EPIMENIDES wehmütig. O sprecht! o helft! mein Knie, es trägt mich kaum: Ihr wollt euch bittern Spott erlauben? GENIEN. Komm mit! den Ohren ist's ein Traum; Den Augen selbst wirst du nicht glauben. Es wird auf einmal Tag. Von ferne kriegerische Musik. Epimenides und die Genien stehen vor der Pforte."
+        },
+        {
+          "part": "tg1339.2",
+          "opening": "Siebenter Auftritt Die kriegerische Musik kommt näher. Die Hoffnung, den Jugendfürsten an der Seite, führt über die Ruinen, da wo sie abgegangen ist, ein Heer herein, welches die verschiedenen neuern, zu diesem Kriege verbündeten Völker bezeichnet. CHOR. Brüder, auf! die Welt zu befreien! Kometen winken, die Stund' ist groß. Alle Gewebe der Tyranneien Haut entzwei und reißt euch los! Hinan! – Vorwärts – hinan! Und das Werk, es werde getan! So ers",
+          "middle": "egen, heißt es, oder fallen Ist, was alle Völker schuf. Hinan! – Vorwärts – hinan! Und das Werk, es wäre getan. HOFFNUNG. Noch ist vieles zu erfüllen, Noch ist manches nicht vorbei; Doch wir alle, durch den Willen Sind wir schon von Banden frei. CHOR. Hinan! – Vorwärts – hinan! Und das große, das Werk sei getan. JUGENDFÜRST. Auch die Alten und die Greisen Werden nicht im Rate ruhn; Denn es ist um den Stein der Weisen, Es ist um das All zu tun. Hi",
+          "closing": " die Greisen Werden nicht im Rate ruhn; Denn es ist um den Stein der Weisen, Es ist um das All zu tun. Hinan! – Vorwärts – hinan! Und das Werk, es war schon getan. CHOR. Denn so einer »Vorwärts« rufet, Gleich sind alle hinterdrein, Und so geht es, abgestufet, Stark und schwach und groß und klein. Hinan! – Vorwärts – hinan! Und das große, das Werk ist getan. Und wo eh' wir sie nun erfassen, In den Sturz, in die Flucht sie hinein! Ja, in ungeheuren Massen Stürzen wir schon hinterdrein. Hinan! – Vorwärts – hinan! Und das alles, das Werk ist getan."
+        },
+        {
+          "part": "tg1340.2",
+          "opening": "Achter Auftritt Glaube und Liebe mit den Frauen und Landbewohnern an der andern Seite. CHOR. Und wir kommen Mit Verlangen, Wir, die Frommen, Zu empfangen Sie, die Braven, Sie mit Kränzen Zu umschlingen. Und mit Hymnen Zu umsingen, Zu erheben Jene Braven, Die da schlafen, Die gegeben Höhrem Leben. LANDBEWOHNER aller Alter und Stände. Und die wir zurückgeblieben, Eurer Kraft uns anvertraut, Haben unsren kühnen Lieben Haus und Hof und Feld gebaut; U",
+          "middle": "Lang' genießt es und mit Lust. SÄMTLICHE CHÖRE. Und mit den wichtigsten Geschäften Verherrlicht heut' den großen Tag, Zusammen all' mit vollen Kräften Erhebt den Bau, der niederlag: Strebt an – Glück auf – Strebt an! Nur zu! und schon regt sich's hinan. Und schon der Pfeiler, der gespalten, Er hebt gefüget sich empor, Und Säulenreihen, sie entfalten Der schlanken Stämme Zierd' und Flor. Strebt an – Glück auf – Strebt an! Es steht, und das Werk is",
+          "closing": "et, Lang' genießt es und mit Lust. SÄMTLICHE CHÖRE. Und mit den wichtigsten Geschäften Verherrlicht heut' den großen Tag, Zusammen all' mit vollen Kräften Erhebt den Bau, der niederlag: Strebt an – Glück auf – Strebt an! Nur zu! und schon regt sich's hinan. Und schon der Pfeiler, der gespalten, Er hebt gefüget sich empor, Und Säulenreihen, sie entfalten Der schlanken Stämme Zierd' und Flor. Strebt an – Glück auf – Strebt an! Es steht, und das Werk ist getan. Indessen sind die Ruinen wieder aufgerichtet. Ein Teil der Vegetation bleibt und ziert."
+        },
+        {
+          "part": "tg1341.2",
+          "opening": "Neunter Auftritt Epimenides mit zwei Priestern. EPIMENIDES nach oben. Wie selig euer Freund gewesen, Der diese Nacht des Jammers überschlief, Ich konnt's an den Ruinen lesen, Ihr Götter, ich empfind' es tief! Zu den Umstehenden. Doch schäm' ich mich der Ruhestunden; Mit euch zu leiden, war Gewinn: Denn für den Schmerz, den ihr empfunden, Seid ihr auch größer, als ich bin. PRIESTER. Tadle nicht der Götter Willen, Wenn du manches Jahr gewannst: Sie",
+          "middle": " nach mancher Jahre Grauen, Das schöne Licht, das wir vergnüglich schauen. LIEBE. Begrüßet ihn mit liebevollen Blicken, Der liebevoll bei seinem Volk verweilt, Der treuen Seinen neubelebt Entzücken Mit offnem holden Vaterherzen teilt. Der Edle hat mit Edlen sich verbündet, Da jauchzte kühn die treue Schar; Und wo die Liebe wirkt und gründet, Da wird die Kraft der Tugend offenbar, Das Glück ist sicher und geründet. HOFFNUNG. Ich will gestehn den E",
+          "closing": "nne statt der Duldung Hohn: So wollt' ich es dem hohen Paare geben, Von dessen Blick beseelt wir alle leben. EPIMENIDES. Die Tugenden, die hier ein kräftig Wirken Und in unendlichen Bezirken Sich herrlich tausendfach gezeigt, Den höchsten Zweck mit Blitzesflug erreicht, Sie helfen uns die größten Tage feiern. Nur eine, die mit treuer Hand Die Schwestern fest und zart verband, Abseits, verhüllt bescheiden stand, Die Einigkeit muß ich entschleiern. Er führt eine bisher verborgen gebliebene Verschleierte hervor und schlägt ihr den Schleier zurück."
+        },
+        {
+          "part": "tg1342.2",
+          "opening": "Zehnter Auftritt DIE EINIGKEIT. Der Geist, der alle Welten schafft, Durch mich belehrt er seine Teuren: »Von der Gefahr, der ungeheuren, Errettet nur gesamte Kraft.« Das, was ich lehre, scheint so leicht, Und fast unmöglich zu erfüllen: »Nachgiebigkeit bei großem Willen.« Nun ist des Wortes Ziel erreicht, Den höchsten Wunsch seh' ich erfüllen. JUGENDFÜRST. Ja, alle Kronen seh' ich neu geschmückt Mit eignem Gold, mit Feindes Beute; Ihr habt das Vo",
+          "middle": "frommes Hoffen Nach Wundertaten eingetroffen; Schön ist's, dem Höchsten sich vertraun. Er lehrte mich das Gegenwärt'ge kennen; Nun aber soll mein Blick entbrennen, In fremde Zeiten auszuschaun. PRIESTER. Und nun soll Geist und Herz entbrennen, Vergangnes fühlen, Zukunft schaun. CHOR. So rissen wir uns ringsherum Von fremden Banden los. Nun sind wir Deutsche wiederum, Nun sind wir wieder groß. So waren wir und sind es auch Das edelste Geschlecht, ",
+          "closing": "ist schon groß und reich; Zusammen haltet euren Wert, Und euch ist niemand gleich. Gedenkt unendlicher Gefahr, Des wohlvergoßnen Bluts, Und freuet euch von Jahr zu Jahr Des unschätzbaren Guts. Die große Stadt, am großen Tag, Die unsre sollte sein – Nach ungeheurem Doppelschlag Zum zweitenmal hinein! Nun töne laut: Der Herr ist da! Von Sternen glänzt die Nacht. Er hat, damit uns Heil geschah, Gestritten und gewacht. Für alle, die ihm angestammt, Für uns war es getan, Und wie's von Berg zu Bergen flammt, Entzücken flamm' hinan! Der Vorhang fällt."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "[Motto] Den Frieden kann das Wollen nicht bereiten: Wer alles will, will sich vor allen mächtig; Indem er siegt, lehrt er die andern streiten, Bedenkend macht er seinen Feind bedächtig. So wachsen Kraft und List nach allen Seiten, Der Weltkreis ruht von Ungeheuern trächtig, Und der Geburten zahlenlose Plage Droht jeden Tag als mit dem jüngsten Tage. Der Dichter sucht das Schicksal zu entbinden, Das, wogenhaft und schrecklich ungestaltet, Nicht Maß, noch Ziel, noch Richte weiß zu finden Und brausend webt, zerstört und knirschend waltet. Da faßt die Kunst, in liebendem Entzünden, Der Masse Wust; die ist sogleich entfaltet Durch Mitverdienst gemeinsamen Erregens, Gesang und Rede, sinnigen Beweg",
+      "closing": "fen Nach Wundertaten eingetroffen; Schön ist's, dem Höchsten sich vertraun. Er lehrte mich das Gegenwärt'ge kennen; Nun aber soll mein Blick entbrennen, In fremde Zeiten auszuschaun. PRIESTER. Und nun soll Geist und Herz entbrennen, Vergangnes fühlen, Zukunft schaun. CHOR. So rissen wir uns ringsherum Von fremden Banden los. Nun sind wir Deutsche wiederum, Nun sind wir wieder groß. So waren wir und sind es auch Das edelste Geschlecht, Von biederm Sinn und reinem Hauch Und in der Taten Recht. Und Fürst und Volk und Volk und Fürst Sind alle frisch und neu! Wie du dich nun empfinden wirst Nach eignem Sinne frei. Wer dann das Innere begehrt, Der ist schon groß und reich; Zusammen haltet euren Wert, Und euch ist niemand gleich. Gedenkt unendlicher Gefahr, Des wohlvergoßnen Bluts, Und freuet euch von Jahr zu Jahr Des unschätzbaren Guts. Die große Stadt, am großen Tag, Die unsre sollte sein – Nach ungeheurem Doppelschlag Zum zweitenmal hinein! Nun töne laut: Der Herr ist da! Von Sternen glänzt die Nacht. Er hat, damit uns Heil geschah, Gestritten und gewacht. Für alle, die ihm angestammt, Für uns war es getan, Und wie's von Berg zu Bergen flammt, Entzücken flamm' hinan! Der Vorhang fällt.",
+      "edition_metadata": "Des Epimenides Erwachen Goethe, Johann Wolfgang: Element 01025 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erstdruck: Berlin (Duncker u. Humblot) 1815. Uraufführung am 30.3.1815 in Berlin. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 366- Hamburg drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Both acts (15+10 scenes) sequentially verified, each scene opening/middle/closing sampled, 16-line motto retained. All ordered atomic dialogue, speakers, lines and stage directions checked for exact once coverage; provider edition completeness, not critical-edition certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Two-act allegorical Festspiel; first print Berlin, Duncker u. Humblot 1815; premiere Berlin 1815-03-30. Hamburger Ausgabe edited by Erich Trunz, Christian Wegener 1948 ff., page concordance mixed 1959/1960 edition. All metadata preserved; editorial contribution and jurisdiction release rights pending.",
+      "speech_count": 114,
+      "verse_line_count": 975,
+      "stage_element_count": 106,
+      "narrative_review": "Allegorical theatrical fiction: Epimenides sleeps while War, Cunning and Oppression destroy civic harmony; Faith and Love are bound, Hope and the Genii bring release, Epimenides awakens, ruins are rebuilt and Unity is revealed before the final curtain. Political commemorative chorus, mythic characters and opening literary motto are kept inside this single staged Festspiel; not counted as poems, sermons or historical records.",
+      "completeness_phrase_review": "No fragment/missing-text warning in header/front, no provider gap/damage/unclear or apparatus markers. Dialogue fehlt/fehlen refers to characters needs and absence, not source omission notices.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 1227
+    }
+  ],
+  "refused_candidates": [
+    {
+      "id": "tg1482",
+      "path": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor",
+      "header": "Clovis Dardentor Verne, Jules: Element 00047 [2012/04/19 at 05:25:02] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek • Clovis Dardentor Jules Verne: Clovis Dardentor. Bekannte und unbekannte Welten. Abenteuerliche Reisen von Julius Verne, Band LXX, Wien, Pest, Leipzig: A. Hartleben, 1897. Verne, Jules 5- Leipzig prose",
+      "front": "Jules Verne Clovis Dardentor",
+      "text_children": [
+        "{http://www.tei-c.org/ns/1.0}front",
+        "{http://www.tei-c.org/ns/1.0}body"
+      ],
+      "source_member_sha256": "c3265a0f0761c9cf9eade0286013037064c957596bbc32b2d4337ec407a9b7ce",
+      "chars": 419113,
+      "tag_counts": {
+        "body": 1,
+        "div": 66,
+        "desc": 16,
+        "title": 16,
+        "head": 34,
+        "pb": 228,
+        "p": 2072,
+        "lb": 89,
+        "figure": 44,
+        "graphic": 44,
+        "ab": 44,
+        "ref": 6,
+        "anchor": 6,
+        "ptr": 3,
+        "hi": 22,
+        "note": 3,
+        "closer": 1,
+        "seg": 1
+      },
+      "div_types": {
+        "null": 32,
+        "text": 16,
+        "h4": 16,
+        "footnotes": 2
+      },
+      "opening": "1. Capitel Erstes Capitel. In dem die Hauptperson dieser Geschichte dem Leser nicht vorgestellt wird. Als Beide den Bahnhof von Cette – nach Ankunft mit einem Zuge Paris-Mittelländisches Meer – verließen, wendete sich Marcel Lornans an Jean Taconnat mit den Worten: »Was beginnen wir nun hier bis zur Abfahrt des Dampfers? – Nichts, antwortete Jean Taconnat. – Wenn man sich aber auf den »Reiseführer« verlassen kann, ist Cette eine merkwürdige Stadt, zwar nicht von hohem Alter, denn sie wurde erst nach Erbauung ihres Hafens, des Auslaufs vom Canal von Languedoc, den man Ludwig XIV. verdankt, gegründet... – Und das war vielleicht das Allerklügste, was Ludwig XIV. während seiner ganzen Regierungszeit gethan hat! fiel Jean Taconnat ein. Der Große König hat jedenfalls geahnt, daß wir uns hier am 27. April 1885 einschiffen würden. – Sei doch einmal ernsthaft, Jean, und vergiß nicht, daß Südfrank",
+      "closing": "Erscheinen eines neuen Gerichts, das der Speisezettel nicht anführte.« Patrice begann einige Unruhe zu empfinden. »Oh, oh!... Noch ein neues Gericht! sagte Herr Eustache Oriental, mit der Zunge schnalzend. – Ich brauche Ihnen, fuhr Dardentor fort, unsre reizende Louise nicht vorzustellen, die deren vortreffliche Mutter mir zu adoptieren gestattet hat und die, während sie ihre Tochter bleibt, auch hiermit die meinige geworden ist....« Einstimmiger lauter Beifall und auch einige Thränen in den weiblichen Augen der Zuhörerschaft. »Mit Zustimmung ihrer Mutter bringe ich also unsre Louise zum Dessert dar, wie ein Gericht von der Tafelrunde der Götter....« Enttäuscht setzte Herr Oriental die Zunge wieder in Ruhe. »Doch wem? werden Sie fragen, liebe Freunde... Einem unsrer Tischgenossen... hier dem wackeren Marcel Lornans, der damit mein Sohn wird... – Und ich? konnte sich Jean Taconnat nicht enthalten, dazwischen zu rufen. – Du wirst mein Neffe, Bürschchen! Doch nun, Musik! Bum, bum!... Piff, paff! Alles Hochzeitsfeuerwerk heraus, daß Alles in Scherben geht!« Patrice hatte sich das Gesicht mit der Serviette verhüllt. Brauchen wir noch hinzuzufügen, daß Marcel Lornans in der nächstfolgenden Woche feierlichst mit Louise Elissane getraut wurde, und daß weder sein Name noch der Jean Taconnat's jemals in der Stammrolle der Siebenten Afrikanischen Jäger zu lesen war?... Doch, wird der freundliche Leser sagen, das endigt ja wie ein Vaudeville? Zugegeben, was ist diese Erzählung auch anders, als ein Vaudeville ohne Couplets mit der unumgänglichen Heirat beim Fallen des Vorhangs?... Ende.",
+      "chapters": [
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/1. Capitel",
+          "type": null,
+          "chars": 28143,
+          "opening": "1. Capitel Erstes Capitel. In dem die Hauptperson dieser Geschichte dem Leser nicht vorgestellt wird. Als Beide den Bahnhof von Cette – nach Ankunft mit einem Zuge Paris-Mittelländisches Meer – verließen, wendete sich Marcel Lornans an Jean Taconnat mit den Worten: »Was beginnen wir nun hier bis zur Abfahrt des Dampfers? – Nichts, antwortete Jean Taconnat. – Wenn man sich aber auf den »Reiseführer« verlassen kann, ist Cette eine merkwürdige Stadt",
+          "middle": " Mutter stieß er das nämliche »Ah!« hervor, und als Beide ihm sagten: »Wir werden dort einige Wochen bei Madame Elissane und ihrer Tochter wohnen, die Du bei ihrem letzten Aufenthalt in Perpignan kennen gelernt hast,« antwortete er wiederum: »Ah!« – Dieses Ausrufswort dient gewöhnlich als Ausdruck der Freude oder des Schmerzes, der Bewunderung oder",
+          "closing": "dem der »Argeles« sich gewendet, dampfte er mitten in die Durchfahrt ein, wobei ihm eine Menge Leute, die sich theils auf dem Hafendamme, theils um den Molo Saint-Louis drängten, noch Abschiedsgrüße zuwinkten. Dann fiel er leicht nach Backbord hin ab, um einer Goelette auszuweichen, die eben ins Bassin eingelaufen war. Nach Passierung der Durchfahrt endlich ließ der Kapitän Bugarach so steuern, daß er im Norden vom Wellenbrecher vorüberfuhr und das Cap von Cette mit halber Dampfkraft umschiffte."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/2. Capitel",
+          "type": null,
+          "chars": 26831,
+          "opening": "2. Capitel Zweites Capitel. Worin dem Leser die Hauptperson dieser Erzählung wirklich vorgestellt wird. »Da wären wir nun unterwegs, sagte Marcel Lornans, unterwegs nach... – Dem Unbekannten, ergänzte Jean Taconnat die Worte des Freundes, nach dem Unbekannten, das man durchstöbern muß, um etwas Neues zu finden, hat Beaudelair gesagt. – Nach dem Unbekannten, Jean?... Hoffst Du dem bei einer einfachen Fahrt von Frankreich nach Afrika, auf einer Rei",
+          "middle": "ineswegs unangenehm. Sie verrichteten ihren Dienst mit Eifer und gutem Humor, waren vortreffliche Soldaten, die von ihren Vorgesetzten belobt, von ihren Kameraden geliebt wurden, und wären sie von Kindheit auf mehr darauf hingewiesen worden, hätten sie sich wohl nicht ungern dem Kriegshandwerk gänzlich gewidmet. Während ihres Urlaubs hatten sie zwa",
+          "closing": ", von dem die Lazzaroni allein das Geheimniß zu besitzen scheinen. Einige Secunden darauf schwang sich der Nachkömmling, dem sein Diener mit einer großen Reisetasche folgte, über die Schanzkleidung, sprang auf das Verdeck und grüßte lächelnd und sich gewandt verbeugend nach allen Seiten. Dann trat er auf Herrn Désirandelle zu, der schon im Begriff war, ihm Vorwürfe zu machen. »Na... da wären wir ja, dickes Papachen!« rief er und klatschte dem Männchen freundschaftlich auf den wohlgenährten Leib."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/3. Capitel",
+          "type": null,
+          "chars": 23031,
+          "opening": "3. Capitel Drittes Capitel. Worin der liebenswürdige Held der Geschichte anfängt, sich in den Vordergrund zu stellen. Herr Dardentor – mit dem Vornamen Clovis – erblickte das Licht der Welt fünfundvierzig Jahre vor Anfang dieser Erzählung am Loge-Platz Nr. 4 im alten Ruscino, das früher die Hauptstadt von Roussillon war und heute der Hauptort der Ostpyrenäen ist, in dem berühmten und hochpatriotischen Perpignan. Der Typus Clovis Dardentor's ist i",
+          "middle": " sah er sich einst im Genuß von zwölftausend Francs Rente. Das ist ja schon etwas; Herr und Frau Désirandelle hatten aber von einer weit rentenreicheren Zukunft ihres Sohnes geträumt. Sie kannten nämlich jene Familie Elissane, die vor ihrer Uebersiedlung nach Algerien in Perpignan gewohnt hatte. Frau Elissane, die Witwe eines frühern Kaufmanns und ",
+          "closing": "ühlten sich aber nicht versucht, ihre Plätze am gemeinsamen Tische wieder einzunehmen, obgleich der Dampfer wieder einen ruhigeren und, sagen wir, ehrbareren Gang angenommen hatte. Das bis auf einige ausgewählte Tischgäste reducierte Diner konnte also unter den günstigsten Verhältnissen fortgesetzt werden, ohne daß sich jemand um die Unglücklichen bekümmerte, die aus dem Speisesalon vertrieben waren und jetzt auf dem Verdeck ebenso verschiedne, wie beklagenswerthe Stellungen und Lagen einnahmen."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/4. Capitel",
+          "type": null,
+          "chars": 25636,
+          "opening": "4. Capitel Viertes Capitel. Worin Clovis Dardentor Dinge ausspricht, die sich Jean Taconnat zunutze zu machen gedenkt. »Welche Lücken an unserm Tische, lieber Kapitän, rief Clovis Dardentor, während der Restaurateur das Herumgehen der Schüsseln überwachte, ohne dabei seine gewohnte Würde abzulegen. – Vielleicht ist zu erwarten, daß die Lücken sich noch vermehren, wenn wir noch gröbere See bekommen, bemerkte Marcel Lornans. – Gröbere?... Ein Meer ",
+          "middle": "et, lieber Kapitän? – Nein. – Und Sie, Doctor? – Auch nicht! – Aber Sie, meine Herrn? – Keineswegs, antwortete Marcel Lornans, doch in unserm Alter ist das nicht zu verwundern. – Schön, und wenn Sie Alle nicht verheiratet sind, warum wollen Sie denn, daß ich es wäre? – Einfach, damit Sie eine Familie hätten, belehrte ihn Jean Taconnat. – Und mit de",
+          "closing": ".. – Du und ich... oder auch Du oder ich. – Du bist toll, Jean! – Ueber Nacht kommt Rath, Marcel, und den Rath, der mir da zu Theil geworden sein wird, den sollst Du morgen erfahren!« Fußnoten 1 Im Original ein im Deutschen nicht wieder zu gebendes Wortspiel, da »la noce« »ein lustiges Zechgelage«, doch auch »die Hochzeit« bedeutet. Der Uebers. 2 Im Original ein im Deutschen nicht wieder zu gebendes Wortspiel, da »la noce« »ein lustiges Zechgelage«, doch auch »die Hochzeit« bedeutet. Der Uebers."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/5. Capitel",
+          "type": null,
+          "chars": 29283,
+          "opening": "5. Capitel Fünftes Capitel. Worin Patrice wiederholt findet, daß seinem Herrn zuweilen das vornehme Auftreten abgeht. Am nächsten Morgen um acht Uhr war noch niemand auf dem Oberdeck sichtbar. Der Zustand des Meeres verschuldete es jedoch keineswegs, daß die Passagiere so lange in ihren Cabinen blieben. Die kurze Dünung des Mittelmeers brachte kaum ein schwaches Schwanken des »Argeles« hervor. Der friedlichen Nacht sollte ein herrlicher Tag folge",
+          "middle": "nt.« In der That sah die, Clovis Dardentor im Nacken sitzende, baskische Kappe nicht grade vornehm aus. »Meine Mütze gefällt Dir also nicht, Patrice?... – So wenig, wie die wollne Joppe, in die sich der Herr wohl in der Vorstellung gesteckt hat, daß man auf einer Seereise auch wie ein Seemann aussehen müsse. – Da hast Du völlig recht! – Wäre ich vo",
+          "closing": "chutz des Landes ruhigeres Wasser, was eine Anzahl Passagiere aus ihren Cabinen hervorlockte. Der Dampfer glitt bald an dem gefährlichen Felsen von Dragonera vorüber, auf dem ein Leuchtthurm steht, und lief dann in die enge Wasserstraße von Friou mit ihren steinichten, schroffen Uferwänden ein. Hierauf wurde das Cap Calanguera an Backbord passiert und der »Argeles« dampfte in den Eingang zur Bai von Palma ein, wo er an deren Molo vorbeifahrend sich an dem von Neugierigen besetzten Kai festlegte."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/6. Capitel",
+          "type": null,
+          "chars": 25738,
+          "opening": "6. Capitel Sechstes Capitel. Worin die vielfachen Vorkommnisse dieser Erzählung in der Stadt Palma ihre Fortsetzung finden. Wenn es ein Stück Erde giebt, das man gründlich kennen kann, ohne es je besucht zu haben, so ist es die herrliche Gruppe der Balearen. Gewiß verdient sie es, die Touristen anzulocken, die es nicht zu bedauern haben, von einer Insel zur andern gefahren zu sein, selbst wenn die blauen Wellen des Mittelmeeres sich im Zorn auch ",
+          "middle": "ungsmauer längs des Meeres hinziehen. Einige Häuser hier zeigten die malerischen Formen der maurischen Architektur, was sich daraus erklärte, daß Mauren vierhundert Jahre lang auf der Insel wohnten. Durch die halboffnen Thüren erblickte man die innern Höfe, die Spatios mit den leichten Colonnaden, den traditionellen Ziehbrunnen mit seiner eleganten",
+          "closing": "der Nachmittagssonne begossnen Platzes schmücken. Durch die weite Thoröffnung erblickt man die grünende Landschaft, durchschnitten von einer Straße, die sich nach dem Terreno hin senkt und dann zum Schlosse von Bellver führt. Fußnoten 1 Ludwig Salvator von Oesterreich, Neffe des Kaisers und letzter Bruder Ferdinands IV., Großherzogs von Toscana, dessen Bruder, als er sich unter dem Namen Johann Orth dem Seewesen widmete, von einer Fahrt nach den Meeren Südamerikas nicht wieder zurückgekehrt ist."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/7. Capitel",
+          "type": null,
+          "chars": 28642,
+          "opening": "7. Capitel Siebentes Capitel. Worin Clovis Dardentor vom Schlosse Bellver schneller zurückkehrt, als er dahingekommen war. Es war jetzt halb fünf Uhr, also noch genügend Zeit, den Ausflug bis zu jenem Castillo auszudehnen, dessen bevorzugte Lage der Führer gerühmt hatte, sein Innres zu besuchen und die Plattform seines Hauptthurms zu ersteigen, um einen Blick über das Küstenland der Bai von Palma zu genießen. Zu Wagen kann man binnen vierzig Minu",
+          "middle": "e u. s. w.... freilich lauter Phantasiebezeichnungen, die aber für die Wunder dieser großen unterirdischen Welt ganz passend erscheinen. Und was soll man von Miramar sagen, von dem unvergleichlichen Besitzthum des Erzherzogs Ludwig Salvator, von den tausendjährigen Wäldern, deren alten Bestand der gelehrte und kunstliebende Fürst sorgsam erhalten l",
+          "closing": "ließ den Hafen von Palma, ohne daß der Kapitän Bugarach seinen Passagieren gestattet hatte, sich den ganzen Abend in der majorcanischen Hauptstadt aufzuhalten. Deshalb war es Clovis Dardentor nicht vergönnt, die Stimmen der hiesigen »Serenos« und ihre Abendgesänge zu vernehmen, so wenig wie die Refrains der »Habaneras« und der nationalen »Jotas«, die mit den melodiösen Tönen von Guitarren begleitet werden und von denen die Patios (Höfe) der balearischen Häuser bis zum frühen Morgen widerklingen."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/8. Capitel",
+          "type": null,
+          "chars": 23385,
+          "opening": "8. Capitel Achtes Capitel. Worin die Familie Désirandelle mit der Familie Elissane in Berührung kommt. »Heute warten wir mit dem Essen bis acht Uhr, sagte Frau Elissane; Herr und Frau Désirandelle mit ihrem Sohne und wahrscheinlich jener Herr Dardentor, das macht vier Gedecke. – Ganz recht, Madame, antwortete das Zimmermädchen. – Unsre Freunde werden sehr der Erholung bedürfen, Manuela, und ich fürchte, die arme Frau Désirandelle wird von der ans",
+          "middle": "zwei, für den alten Freund Dardentor ab?« Wenn Patrice etwa gehofft hatte, daß sein Herr bei diesem Wiedersehen sich als Mann von Welt zeigen würde, so mußte er durch solche Vertraulichkeiten sich freilich grausam enttäuscht sehen. Er zog sich also in gerechtem Unwillen in dem Augenblicke zurück, wo die Lippen Clovis Dardentor's auf die dürren Wang",
+          "closing": "ie lange? – Für wenigstens vierzehn Tage. Was zum Kuckuck, wenn man sich für's ganze Leben eintragen läßt, kann man sich doch erst vierzehn Tage schöner Freiheit zusprechen... – Meinetwegen, vierzehn Tage, Jean, und wenn Du bis dahin keinen Vater in der Person des Herrn Dardentor beschafft hast... – Ich oder Du, Marcel... – Oder ich... mag sein... dann setzen wir die Soldatenmütze auf. – Einverstanden, Marcel! – Bist dahin bleibst Du aber lustig, Jean? – Lustig, wie der ausgelassenste Buchfink!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/9. Capitel",
+          "type": null,
+          "chars": 36223,
+          "opening": "9. Capitel Neuntes Capitel. Worin die vierzehntägige Frist für Marcel Lornans wie für Jean Taconnat erfolglos verstreicht. Ein Haushahn kann beim ersten Morgengrauen nicht fideler sein als Jean Taconnat, als er aus seinem Bette sprang und Marcel Lornans mit seinem Trällern weckte. Vierzehn Tage... er hatte ja vierzehn Tage vor sich, um jenen braven Mann und doppelten Millionär zu ihrem Adoptivvater umzuwandeln. Uebrigens war es gewiß, daß Clovis ",
+          "middle": "ter zu sein? – Ach Herr Dardentor, Herr Dardentor!« rief Jean Taconnat mit einer Stimme, die gar vieles verrieth. Der ganze Tag wurde angewendet, die Stadt zu durchstreifen. Das Touristentrio besuchte deren vornehmste Promenaden, die mit schönen Blumen besetzte Turiner-Allee, den Boulevard Oudinot mit seiner Doppelreihe von Bella-ombra, den Carrièr",
+          "closing": "l für mein Rettungswerk vierzehn Tage bewilligen wollte? – Ja, Jean... weil hier... in Oran... die Stadt ist so friedlich... da könntest Du keinen Erfolg erzielen. Auf so einer Rundreise aber... wer weiß... da kann irgend etwas vorkommen... – He, Marcel, es wäre ja möglich. Feuer... Wasser... vorzüglich ein Kampf... Und auf diese Idee bist Du nur verfallen, um mir keine Gelegenheit entschlüpfen zu lassen?... – Einzig deshalb! versicherte Marcel Lornans. – Spaßvogel Du!« antwortete Jean Taconnat."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/10. Capitel",
+          "type": null,
+          "chars": 32163,
+          "opening": "10. Capitel Zehntes Capitel. Worin sich auf der Eisenbahn von Oran nach Saïda eine erste und ernsthafte Gelegenheit bietet. Die von der Gesellschaft der Algerischen Eisenbahnen angekündigte Rundreise fand bei den oranischen Touristen ungetheilten Beifall. Die Leute freuten sich unbändig auf diese Fahrt von sechshundertfünfzig Kilometern durch die Provinz, d. h. dreihundert im Waggon und dreihundertfünfzig im Wagen oder mit andern Beförderungsmitt",
+          "middle": " wohl kaum allzusehr interessierten, und den beiden Vettern, die jetzt, wahrscheinlich von Nebelwolken der Zukunft umhüllt, nichts klar sahen, Landstücke von ganz überraschender Fruchtbarkeit und prächtige Weinanpflanzungen, die den vereinzelt aufragenden Bergstock bedecken, an den sich, wie an eine Art leicht zu vertheidigender Festung, das Städtc",
+          "closing": "en, um Marcel Lornans zu retten. »O, Herr Dardentor! murmelte dieser mit dankerfüllter Stimme. – Schon gut, schon gut! wehrte ihm der Perpignaneser. Glauben Sie denn, ich hätte Sie wie einen Truthahn braten lassen? Ihr Freund Jean und Sie hätten für mich gewiß dasselbe gethan... – Ganz gewiß! rief Jean Taconnat. Doch diesmal... diesmal... sind Sie es gewesen, der... und das ist ein ganz ander Ding!« Heimlich flüsterte er aber seinem Vetter ins Ohr: »Entschieden... auch nicht ein Fünkchen Glück!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/11. Capitel",
+          "type": null,
+          "chars": 21456,
+          "opening": "11. Capitel Elftes Capitel. Ein Capitel, das nur auf das nächste vorbereitet. Endlich war die Stunde gekommen, wo die verschiedenen Elemente der Gruppe Dardentor zu einer Karawane zusammenwachsen sollten. Von Saïda bis Sidi-bel-Abbès gab es keine Bahnlinie mehr, keine Beförderung in Wagen, die von der fauchenden Locomotive gezogen wurden. Einfache Fahr- und Reitwege traten nun an die Stelle der Geleise. Dreihundertfünfzig Kilometer waren von hier",
+          "middle": "... die Nase futsch... der Kopf zum Kuckuck, und dazu die Unmöglichkeit, gegen die Brutalität der Geschosse von zehn Centimetern und auch von geringerem Durchmesser Einspruch zu erheben!« Da Marcel Lornans ihn einmal so im Zuge sah, verzichtete er darauf, ihn zu unterbrechen, und wartete, bis er den Hahn am Mundstück seiner Scherze selbst schließen",
+          "closing": "onnte doch Marcel Lornans seine Activseite durch einen glücklichen Eintrag bereichern... hatte er doch Gelegenheit gefunden, sich mit Louise Elissane zu unterhalten, sich für ihre Bemühungen zu bedanken... »Ach, Herr Lornans, hatte das junge Mädchen geantwortet, als ich Sie so leblos, kaum athmend da liegen sah, fürchtete ich, daß... Nein, diese Minuten werd' ich niemals vergessen!« Offenbar bezeichneten diese Worte weit mehr, als der »gewaltige Schreck«, von dem Herr Dardentor gesprochen hatte."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/12. Capitel",
+          "type": null,
+          "chars": 26407,
+          "opening": "12. Capitel Zwölftes Capitel. Worin die Karawane Saida verläßt und in Daya ankommt. Am nächsten Tage, eine Stunde vor dem Aufbruche, wartete das Personal und das Material der Karawane am Bahnhofe auf das Eintreffen der Touristen. Der Anführer Derivas ertheilte die letzten Befehle. Der Araber Moktani sattelte sein Pferd. Drei offne Wagen und ein Proviantwagen, die auf dem Platze vor dem Bahnhofe standen und worauf die Kutscher schon Platz genommen",
+          "middle": "Béni-Méniarin vom Djafra-ben-Djafour scheidet. Die Passage eines Nebenarmes des Hounet, der die Oueds der nördlichen Gegend speist, ging ohne Schwierigkeit von statten. Dasselbe wiederholte sich einige Kilometer weiterhin beim Fénouan, dessen Quellen aus dem dichten Unterholz des Waldes von Chéraga hervortreten. Die Gespanne kamen dabei kaum bis zu",
+          "closing": " ist. den ich bei einem Angriffe dieser Art zu retten suchen würde... – Sapperment... das ist stark!« stieß Jean Taconnat hervor. Als er sich dann niedergelegt hatte und ein gewisses Brüllen in der Umgebung des Fleckens vernahm, rief er: »Still geschwiegen, dummes Viehzeug, das den ganzen schönen Tag verschläft!« Und ehe er die Augen schloß. setzte er noch hinzu: »Es steht also im Schicksalsbuch geschrieben, daß ich nicht der Sohn... nicht einmal der Enkel des vortrefflichen Mannes werden soll!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/13. Capitel",
+          "type": null,
+          "chars": 23259,
+          "opening": "13. Capitel Dreizehntes Capitel. Worin Jean Taconnat's Dankbarkeit und Enttäuschung sich zu gleichen Theilen mischen. Daya, das alte Sidi-bel-Kheradji der Araber – jetzt eine von einer Mauer mit Schießscharten und von vier Bastionen vertheidigte Stadt – beherrscht hier den Zugang nach den Hochebnen Orans. Um den Touristen von der Anstrengung der beiden vorhergegangenen Tage ausreichende Erholung zu gönnen, war an diesem Platze eine Rast von vieru",
+          "middle": "n, die ihn gegen die brennenden Strahlen geschützt hätte. »Alle Teufel, rief er, dieser wandelnde Ofen, der von einem Ende des Horizonts bis zum andern hinkriecht, ist aber auch bis zur Weißgluth erhitzt. Der versengt Einem ja ganz das Oberstübchen! Man frühstückte aus dem Proviant des Lastwagens. (S. 190.) – Den Kopf... wenn ich bitten darf!« verb",
+          "closing": "sem zu danken, sagte er: »Das ist eben mein Unglück!« Diese Antwort wurde natürlich von niemand, außer von Freund Marcel, richtig verstanden. Hinter einem Baumdickicht, wenige Schritte vom Ufer, wohin ihnen Patrice aus ihren Reisetaschen einen andern Anzug gebracht hatte, kleideten sich Clovis Dardentor und Jean Taconnat vom Kopf bis zu den Füßen um. Nach kurzem Halt setzte sich die Karawane wieder in Bewegung und halb neun Uhr abends hatte sie die lange Strecke bis El-Gor glücklich hinter sich."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/14. Capitel",
+          "type": null,
+          "chars": 26687,
+          "opening": "14. Capitel Vierzehntes Capitel. Worin Tlemcen nicht so eingehend, wie es das verdient, besucht wird. Sebdou, der Hauptort eines Kreises, ein gemischtes Gemeinwesen mit sechzehntausend Einwohnern – darunter kaum einige Dutzend Franzosen – liegt inmitten einer Gegend mit herrlichen Landschaften, ausnehmend gesundem Klima und unvergleichlich fruchtbarem Boden. Man sagt selbst, es sei das Tafraoua der Eingebornen gewesen. Jean Taconnat bekümmerte si",
+          "middle": "hab' es einmal versprochen, Agathokles und Louise zusammen zu schmieden, und die Heirat muß zustande kommen! – So sehr ich bedauere, mich mit dem Herrn in Widerspruch zu befinden, muß ich doch dabei beharren, die suchen in meiner Weise zu sehen. – Beharre nur... und blase ein Lied auf der Clarinette dazu! – Eines, das die Leute beschuldigt, blind z",
+          "closing": "des Herrn Dardentor nur durch ein Lächeln danken, während in der Gruppe der Désirandelle's der eine Theil den Mund verzog und der andre mit den Schultern zuckte. Das Gesicht Louisens heiterte sich auf, ein Blitz der Befriedigung leuchtete aus ihren Augen und sie sagte: »Ich danke Ihnen, Herr Dardentor! Gestatten Sie, daß ich Sie umarme? – Sapperment, deshalb hatt' ich sie eben gekauft!... Ein Kuß für ein Paar Babuschen!« Und freudigen Herzens schloß das junge Mädchen Herrn Dardentor in die Arme."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/15. Capitel",
+          "type": null,
+          "chars": 26105,
+          "opening": "15. Capitel Fünfzehntes Capitel. Worin eine der drei vom Civilgesetzbuch vorgesehenen Bedingungen erfüllt wird. Im Grunde war es nun vielleicht an der Zeit, die von der Algerischen Eisenbahngesellschaft so umsichtig organisierte Reise zu beendigen, die so vielversprechend angefangen hatte und jetzt – wenigstens für die Gruppe Dardentor – so schlecht abzulaufen drohte. Beim Aufbruche von Tlemcen war die Karawane auf die Hälfte zusammengeschmolzen.",
+          "middle": "r Oriental. – Jawohl, zum Beispiel, wenn unser Führer sich verirrt hätte... wenn wir, Dank Ihren vielfachen Messungen der Sonnenhöhe, auf Ihre Beobachtungen hätten zurückgreifen müssen, um den richtigen Weg wieder zu finden... – Ich hätte die Sonnenhöhe gemessen!... – Ohne Zweifel... am Tage... oder die Sternenhöhe in der Nacht. Sie wissen doch, di",
+          "closing": "rloren hätte! Mit Erlaubniß Ihrer Frau Mutter wär' es nun, da Sie den im Artikel 345 des Civilgesetzbuches vorgeschriebenen Bedingungen entsprechen, mein lebhaftester Wunsch, Sie zu adoptieren... – Herr Dardentor... rief Frau Elissane, ich bin ganz bestürzt über Ihren Vorschlag... – Keine Widerrede, unterbrach sie der Perpignaneser, denn wenn Sie nicht zustimmen... – Nun, wenn ich nicht zustimme... – Heirate ich Sie, verehrte Frau, und da wird Fräulein Louise ganz von selbst doch meine Tochter!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/16. Capitel",
+          "type": null,
+          "chars": 16109,
+          "opening": "16. Capitel Sechzehntes Capitel. Worin eine den Wünschen des Herrn Dardentor entsprechende Lösung diesen Roman abschließt. Am nächsten Morgen um neun Uhr entführte der Zug von Sidi-bel-Abbès den Bruchtheil der Karawane, der nach vierzehntägiger Reise nach seinem Ausgangspunkte zurückkehren sollte. Dieser Bruchtheil umfaßte Herrn Dardentor, Frau und Fräulein Elissane, das Désirandelle'sche Ehepaar und dessen Sohn Agathokles, ferner Jean Taconnat u",
+          "middle": "n Pariser jetzt in der Abnahme, der Ostpyrenäer schien sich gar nicht zu erinnern, daß er sie, erst jeden einzeln, aus den rauschenden Fluthen und den züngelnden Flammen, und einmal beide zugleich bei dem Kampfe mit den Raubthieren gerettet hatte. »Mein lieber Marcel, äußerte deshalb eines schönen Morgens Jean Taconnat, wir müssen nun zu einem Ents",
+          "closing": " mit der Serviette verhüllt. Brauchen wir noch hinzuzufügen, daß Marcel Lornans in der nächstfolgenden Woche feierlichst mit Louise Elissane getraut wurde, und daß weder sein Name noch der Jean Taconnat's jemals in der Stammrolle der Siebenten Afrikanischen Jäger zu lesen war?... Doch, wird der freundliche Leser sagen, das endigt ja wie ein Vaudeville? Zugegeben, was ist diese Erzählung auch anders, als ein Vaudeville ohne Couplets mit der unumgänglichen Heirat beim Fallen des Vorhangs?... Ende."
+        }
+      ],
+      "figures": [
+        "Der Hafen von Cette und der Berg Saint-Clair.",
+        "»Was wünschen Sie?« (S. 18.)",
+        "Der »Argeles« dampfte mitten in die Durchfahrt ein. (S. 21.)",
+        "»Ja, wer weiß?« antwortete Jean Tacounat. (S. 22.)",
+        "Dardentor schwang sich über die Schanzkleidung. (S. 35.)",
+        "Ihrem Dampfer juckte es wohl in den Gliedern. (S. 38.)",
+        "Agathokles kam auch heran. (S. 43.)",
+        "So und so viele andre folgten ihm. (S. 45.)",
+        "»Ihr Wohlsein, meine Herrn!« (S. 54.)",
+        "Man athmete die reine, sanft bewegte Seeluft. (S. 62.)",
+        "Der Diener stand unbeweglich neben dem Ueberbau der Maschine. (S. 68.)",
+        "Herr Désirandelle streckte sich auf den Polsterbänken des Salons aus. (S. 74.)",
+        "Der Dampfer lief in die enge Wasserstraße von Friou ein. (S. 78.)",
+        "»Wir machen unsern Ausflug mit Ihnen.« (S. 82)",
+        "Eine Art braunes Mäntelchen gab ihm ein recht gutes Aussehen. (S. 83.)",
+        "Clovis Dardentor konnte hier einige Einkäufe machen (S. 93.)",
+        "Niemals mochte er so höckrige Olivenbäume gesehen haben. (S. 98)",
+        "Die Maulthiere bäumen sich auf. (S. 103.)",
+        "Jetzt polterten die Räder schon auf der Treppe. (S. 107.)",
+        "»Amen!« antwortete eine helltönende Stimme. (S. 108.)",
+        "Oran. - Der Hafen.",
+        "Agathokles wich, ohne ein Wort zu sprechen, wieder zurück. (S. 116.)",
+        "Der frühere Industrielle zeigte dafür das größte Interesse (S. 127.)",
+        "Die Moschee des Pascha in Oran. (S. 134.)",
+        "Die beiden jungen Leute konnten einige neuere Compositionen vortragen (S. 135.)",
+        "Der Spaziergang wurde bis zum Negerdorf ausgedehnt. (S. 139.)",
+        "»Ah,« rief sie mit einem gelinden Aufschrei. (S. 149.)",
+        "Dardentor kaufte schwarze Burnusse, bekannt unter dem Namen »Zerdanis«. (S. 156.)",
+        "Clovis Dardentor hatte nicht gezögert, durch die Flammen zu dringen. (S. 158.)",
+        "»Da ist er!.. Da ist er!« rief Clovis Dardentor. (S. 165.)",
+        "Der Perpignaneser begrüßte seine Reisegefährten. (S. 175.)",
+        "Weiter ging es längs des Waldes von Djeffra-Cheraga hin. (S. 176.)",
+        ".Es war unrecht von Ihnen, die beiden Pariser mitzubringen!« (S. 183.)",
+        "Man frühstückte aus dem Proviant des Lastwagens. (S. 190.)",
+        "»Ein Affe wäre nicht heruntergefallen...« (S. 194.)",
+        "Er stürzte sich vom Rücken seines Mehari in den Sar. (S. 198.)",
+        "Die Umkreisung von Mansourah.",
+        "Hier und da finden sich zahlreiche Reste arabischer Architektur. (S. 212.)",
+        "Der rauschende Wasserfall von El-Ourit. (S. 212.)",
+        "Es war ein Löwe und eine Löwin. (S. 224.)",
+        "Als noch ein Schuß krachte... (S. 227.)",
+        "»Mit einem solchen Menschen ist nichts anzufangen.« (S. 228)",
+        "Sie waren enttäuscht, wüthend... (S. 236.)",
+        "»Du wirst mein Neffe, Bürschchen! (S. 237.)"
+      ],
+      "notes": [
+        "1 Im Original ein im Deutschen nicht wieder zu gebendes Wortspiel, da »la noce« »ein lustiges Zechgelage«, doch auch »die Hochzeit« bedeutet. Der Uebers.",
+        "2 Im Original ein im Deutschen nicht wieder zu gebendes Wortspiel, da »la noce« »ein lustiges Zechgelage«, doch auch »die Hochzeit« bedeutet. Der Uebers.",
+        "1 Ludwig Salvator von Oesterreich, Neffe des Kaisers und letzter Bruder Ferdinands IV., Großherzogs von Toscana, dessen Bruder, als er sich unter dem Namen Johann Orth dem Seewesen widmete, von einer Fahrt nach den Meeren Südamerikas nicht wieder zurückgekehrt ist."
+      ],
+      "note_anchor_worker_leak_evidence": [
+        {
+          "reference_xml": "<ns0:ref xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" type=\"noteAnchor\" target=\"#tg1486.2.179\">\n                                    <ns0:anchor xml:id=\"tg1486.2.51.1\" n=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/4. Capitel#Fußnote_1\" />\n                                    <ns0:ptr cRef=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/4. Capitel#Fußnoten_1\" />\n                                    <ns0:hi rend=\"superscript\" xml:id=\"tg1486.2.51.2.1\">1</ns0:hi>\n                                 </ns0:ref> mitgemacht?",
+          "paragraph_xml_id": "tg1486.2.51",
+          "actual_worker_block": [
+            {
+              "locator": "body/div[3]/div[1]/div[0]/p[50]",
+              "text": "»Sie hätten also niemals eine flotte Zecherei 1 mitgemacht?",
+              "type": "source_text",
+              "speaker": null
+            }
+          ]
+        },
+        {
+          "reference_xml": "<ns0:ref xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" type=\"noteAnchor\" target=\"#tg1486.2.182\">\n                                    <ns0:anchor xml:id=\"tg1486.2.52.1\" n=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/4. Capitel#Fußnote_2\" />\n                                    <ns0:ptr cRef=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/4. Capitel#Fußnoten_2\" />\n                                    <ns0:hi rend=\"superscript\" xml:id=\"tg1486.2.52.2.1\">2</ns0:hi>\n                                 </ns0:ref> habe!«",
+          "paragraph_xml_id": "tg1486.2.52",
+          "actual_worker_block": [
+            {
+              "locator": "body/div[3]/div[1]/div[0]/p[51]",
+              "text": "– Nein... weil ich mich niemals verheiratet 2 habe!«",
+              "type": "source_text",
+              "speaker": null
+            }
+          ]
+        },
+        {
+          "reference_xml": "<ns0:ref xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" type=\"noteAnchor\" target=\"#tg1488.2.121\">\n                                    <ns0:anchor xml:id=\"tg1488.2.4.1\" n=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/6. Capitel#Fußnote_1\" />\n                                    <ns0:ptr cRef=\"/Literatur/M/Verne, Jules/Romane/Clovis Dardentor/6. Capitel#Fußnoten_1\" />\n                                    <ns0:hi rend=\"superscript\" xml:id=\"tg1488.2.4.2.1\">1</ns0:hi>\n                                 </ns0:ref> von Oesterreich über die Balearen besitzt. Es genügt, dessen eingehenden und verläßlichen Text zu durchlesen, die farbigen Stiche, Ansichten, Skizzen, Pläne und Karten desselben anzusehen, die diese Veröffentlichung zu einem Werke ohne Gleichen machen.",
+          "paragraph_xml_id": "tg1488.2.4",
+          "actual_worker_block": [
+            {
+              "locator": "body/div[5]/div[1]/div[0]/p[3]",
+              "text": "Wirklich, nach dem, was über diese Oasen des Mittelmeers, wie für kein andres Land der Erde, geschrieben und gedruckt worden ist, hat man es gar nicht nöthig, sich außer Ordnung zu bringen, sein Haus zu verlassen und sich auf Reisen zu begeben, ist es unnütz, hinzugehen, um die den Touristen gerühmten Naturwunder aus eigner Anschauung kennen zu lernen. Man braucht nur eine Bibliothek aufzusuchen, vorausgesetzt, daß diese Bibliothek das Werk seiner Kaiserl. Hoheit des Erzherzogs Ludwig Salvator 1 von Oesterreich über die Balearen besitzt. Es genügt, dessen eingehenden und verläßlichen Text zu durchlesen, die farbigen Stiche, Ansichten, Skizzen, Pläne und Karten desselben anzusehen, die diese Veröffentlichung zu einem Werke ohne Gleichen machen.",
+              "type": "source_text",
+              "speaker": null
+            }
+          ]
+        }
+      ],
+      "decision": "reject_whole_unit_this_batch",
+      "reason": "Three superscript noteAnchor numbers survive inside narrative/dialogue, with footnotes containers; unresolved apparatus extraction. Whole unit rejected, no chapters skipped."
+    },
+    {
+      "id": "tg1710",
+      "path": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin",
+      "header": "Die Historien von Jean-Marie Cabidoulin Verne, Jules: Element 00055 [2012/04/19 at 05:25:02] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek • Die Historien von Jean-Marie Cabidoulin Jules Verne: Die Historien von Jean-Marie Cabidoulin. Bekannte und unbekannte Welten. Abenteuerliche Reisen von Julius Verne, Band LXXX, Wien, Pest, Leipzig: A. Hartleben, 1902. Verne, Jules 5- Leipzig prose",
+      "front": "Jules Verne Die Historien von Jean-Marie Cabidoulin",
+      "text_children": [
+        "{http://www.tei-c.org/ns/1.0}front",
+        "{http://www.tei-c.org/ns/1.0}body"
+      ],
+      "source_member_sha256": "c3265a0f0761c9cf9eade0286013037064c957596bbc32b2d4337ec407a9b7ce",
+      "chars": 392089,
+      "tag_counts": {
+        "body": 1,
+        "div": 60,
+        "desc": 15,
+        "title": 15,
+        "head": 30,
+        "pb": 202,
+        "p": 1739,
+        "lb": 59,
+        "figure": 29,
+        "graphic": 29,
+        "ab": 29,
+        "milestone": 2,
+        "seg": 2
+      },
+      "div_types": {
+        "null": 30,
+        "text": 15,
+        "h4": 15
+      },
+      "opening": "1. Capitel Erstes Capitel. Eine verzögerte Abfahrt. »Heda, Kapitän Bourcart, wollten Sie denn nicht heute abfahren? – Nein, Herr Brunel, ich fürchte sogar, es wird auch nicht morgen, vielleicht sogar in acht Tagen noch nicht möglich sein... – Das ist ja verdrießlich... – O, sogar beunruhigend, erklärte Bourcart mit Kopfschütteln. Der »Saint Enoch« müßte schon seit Ende vorigen Monats abgegangen sein, um an den Fangplätzen noch zu günstiger Zeit einzutreffen. Wie es jetzt liegt, werden ihm die Engländer oder die Amerikaner zuvorkommen... – Und das nur, weil Ihnen die beiden Leute noch immer fehlen?... – Jawohl, Herr Brunel, einer, den ich auf keinen Fall entbehren kann, und ein anderer, auf den ich vielleicht verzichtete, wenn es darüber nicht strenge Vorschriften gäbe, die... – Den Böttcher meinen Sie damit doch wohl nicht? fragte Brunel. – Ich bitte Sie... nein... das dürfen Sie getrost",
+      "closing": "ist es wohl besser alles, was über sie berichtet wird, ins Gebiet der Fabel zu verweisen. Der Kapitän Bourcart und seine Gefährten kehrten also nach Havre zurück... Diesmal freilich nicht an Bord ihres eigenen Schiffes! Dank dem günstigen Verkaufe der ersten Thranlast in Victoria auf Vancouver, lieferte die Fahrt doch noch für alle einigen Verdienst, und der Verlust des »Saint Enoch« wurde durch die Versicherungsgesellschaft gedeckt. Dem Kapitän traten jedoch die Thränen in die Augen, wenn er seines armen Schiffes gedachte, das nun verlassen und halb zertrümmert im arktischen Eisfelde gefangen lag. Was den Meister Ollive und den Meister Cabidoulin betrifft, so boten diese sich die im Laufe der Fahrt verwetteten – gewonnenen und verlorenen – Flaschen Tafia und Rum gegenseitig an. Dabei sagte unter anderem der erste zu dem zweiten: »Na, Alterchen, glaubst Du denn immer noch an... – Das will ich meinen... nach dem, was wir selbst erlebt haben, erst recht! – Du behauptest auch, das Ungeheuer gesehen zu haben? – So gut, wie ich Dich sehe! – Willst Du damit sagen, daß ich auch ein solches unvernünftiges Geschöpf wäre? – Nun ja... weil... weil Du nicht daran glauben willst. – Danke verbindlichst!« Man erkennt hieraus, daß der Tonnenbinder seine Anschauungen nicht geändert hatte. Er verharrt bei der Behauptung, daß es derlei Ungethüme gebe, und in seinen ewig aufgewärmten Historien kehrt der Bericht über die Abenteuer des »Saint Enoch« unablässig wieder.. Eines aber steht unerschütterlich fest: Die letzte Reise des »Saint Enoch« wird auch die letzte Jean-Marie Cabidoulin's bleiben.",
+      "chapters": [
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/1. Capitel",
+          "type": null,
+          "chars": 26684,
+          "opening": "1. Capitel Erstes Capitel. Eine verzögerte Abfahrt. »Heda, Kapitän Bourcart, wollten Sie denn nicht heute abfahren? – Nein, Herr Brunel, ich fürchte sogar, es wird auch nicht morgen, vielleicht sogar in acht Tagen noch nicht möglich sein... – Das ist ja verdrießlich... – O, sogar beunruhigend, erklärte Bourcart mit Kopfschütteln. Der »Saint Enoch« müßte schon seit Ende vorigen Monats abgegangen sein, um an den Fangplätzen noch zu günstiger Zeit e",
+          "middle": "an der Börse sagte, gehört, daß der »Saint Enoch« infolge des schlechten Gesundheitszustandes seines gewohnten Arztes am Auslaufen verhindert sei. – Das ist leider richtig, mein Herr... Herr?... – Filhiol. Ich bin der Doctor Filhiol, Herr Kapitän, und komme, Ihnen an Stelle des Doctors Sinoquet meine Dienste an Bord Ihres Schiffes anzubieten.« Der ",
+          "closing": "heuer geschrieben hat, und ich wiederhole Ihnen, Ihre Riesenschlange existiert nicht! – I, das wäre!« rief der Böttcher mit so überzeugtem Tone, daß es nutzlos erschien, über diesen Gegenstand mit ihm zu verhandeln. Kurz, nach drängenden Gesuchen und schließlich durch den hohen Lohn, den der Kapitän Bourcart ihm bot, umgestimmt, entschloß sich Jean-Marie Cabidoulin, eine letzte Reise auf den Walfang mitzumachen, und noch an demselben Abend schleppte er seinen Reisesack an Bord des »Saint Enoch«."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/2. Capitel",
+          "type": null,
+          "chars": 24057,
+          "opening": "2. Capitel Zweites Capitel. Der »Saint Enoch«. Den nächsten Tag, den 7. November, verließ der »Saint Enoch« Havre im Schlepptau des »Herkules«, der ihn zur Zeit des höchsten Wasserstandes hinausbugsierte. Das Wetter war ziemlich schlecht. Tiefliegende und zerrissene Wolken flogen, von einer starken Nordwestbrise getrieben, am Himmel hin. Das Fahrzeug des Kapitäns Bourcart maß gegen fünfhundertfünfzig Tonnen und war mit allen Geräthen ausgestattet",
+          "middle": "thwendig, erst in das biscayische Meer einzulaufen, das für Segler oft große Gefahr bringt, wenn ein starker Westwind aufkommt und sie gegen die Küste treibt. Wie häufig müssen da nicht Fahrzeuge, die nicht gegen den Wind segeln können, in einem der französischen oder der spanischen Häfen eiligst Schutz suchen. Saßen der Kapitän und die Officiere z",
+          "closing": "ie beiden Boote am Nachmittage mit einer reichen Beute an leckeren Fischen und nicht minder guten Heuschreckenkrebsen zurück, die für mehrere Tage den Bedarf des Mittagstisches deckten. Von Saint Paul aus segelte der »Saint Enoch« schräg abwärts dem vierzigsten Breitengrade zu, immer begünstigt durch eine Brise, die ihm eine Geschwindigkeit von siebzig bis achtzig Lieues in vierundzwanzig Stunden verlieh, und am Morgen des 15. Februars bekam er die Snares, an der Südspitze Neuseelands, in Sicht."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/3. Capitel",
+          "type": null,
+          "chars": 28242,
+          "opening": "3. Capitel Drittes Capitel. An der Ostküste von Neuseeland. Etwa seit dreißig Jahren beuten die Walfänger die Umgebung von Neuseeland aus, wo der Fischfang sich immer reichlich gelohnt hat. Zur Zeit war das wohl der Theil des Großen Oceans, wo sich die Walfische noch in größter Zahl aufhielten. Doch auch hier kommen sie nur verstreut vor, und es ist immerhin selten, ihnen nahe dem Schiffe zu begegnen. Die Ausbeute von den hiesigen Walen ist aber ",
+          "middle": "ahnungen zur Vorsicht, die ihm zutheil geworden waren. Auch Yves Coquebert, der seine Leine wieder entwirrt hatte, schickte sich jetzt an, dem Kameraden zu helfen. Eine halbe Stunde später zeigte es sich schon deutlich, daß der Walfisch der Erschöpfung nahe war. Er tauchte nur noch für wenige Minuten unter, ein Beweis, daß es ihm an Athem zu fehlen",
+          "closing": "end Seemeilen erstrecken sollte. An der Küste Niederkaliforniens, nahe der Bai Sainte Marguerite war es nämlich, wo der »Saint Enoch« seine so glücklich begonnene Fangreise fortsetzen und voraussichtlich beendigen sollte. Das durfte man freilich vor dem Böttcher nicht aussprechen. »Der Anfang ist nur der Anfang, murmelte dann Jean-Marie Cabidoulin. Warten wir erst das Ende ab... – Ja, ja, das wollen wir gern abwarten,« antwortete darauf Meister Ollive, indem er geringschätzig die Achseln zuckte."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/4. Capitel",
+          "type": null,
+          "chars": 30405,
+          "opening": "4. Capitel Viertes Capitel. Durch den Großen Ocean. Am Morgen des 3. April verließ der »Saint Enoch« seinen Ankerplatz in der Bai des Iles. In seinen Proviantvorräthen mangelte es nur an Cocosnüssen. Geflügel und an Schweinen. Da es dem Kapitän Bourcart an den beiden letzten Halteplätzen in Neuseeland nicht gelungen war, seinen Bedarf daran zu decken, beschloß er, noch eine der Schifferinseln anzulaufen, wo es an jenen Nahrungsmitteln nicht fehlt",
+          "middle": "iff dann vom Abend bis zum Morgen und vom Morgen bis zum Abend der Spielball des Seegangs. Die Seeleute suchen sich deshalb durch Lectüre oder durch Plaudern die Zeit zu verkürzen, wenn sie nicht schlafen, um bei der erdrückenden tropischen Hitze die qualvollen Stunden zu vergessen. Am Nachmittage des 27. April saßen Bourcart, seine Officiere, der ",
+          "closing": "chen, meinte der Kapitän Bourcart. Hissen wir unsere Flagge, so wird er die seinige zeigen, dann wissen wir sofort, woran wir sind.« Eine Minute darauf flatterten die Farben Frankreichs an der Besangaffel des »Saint Enoch«. Das andere Fahrzeug war aber unhöflich genug, nicht zu antworten. »Ah, kein Zweifel, rief Romain Allotte, das ist ein Engländer!« An Bord waren auch alle übrigen der Ansicht, daß ein Fahrzeug, das die französische Flagge nicht grüßte, nur ein »English aus England« sein könne."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/5. Capitel",
+          "type": null,
+          "chars": 28362,
+          "opening": "5. Capitel Fünftes Capitel. In der Bai Marguerite. Nach dem Wiederaufwachen eines günstigen Windes nahm Bourcart mit Recht an, daß der »Saint Enoch« von den in der Nähe des Wendekreises des Krebses so häufigen Windstillen nichts mehr zu fürchten haben werde. Voraussichtlich erreichte er vielmehr die Bai Marguerite ohne weitere Verzögerungen, wenn auch erst gegen Ende der Fangzeit. Die Walfische sammeln sich in dieser Bai gewöhnlich nur in der Jah",
+          "middle": "nd denen man den Speck überläßt, der noch im Innern des Thiergerippes sitzt. Als der Fremde den an der Seite des Fahrzeuges festgelegten Wal näher besichtigt hatte, sagte er: »Das ist wahrhaftig einer der größten, die seit drei Monaten hier in der Margueritebai gefangen worden sind... – War denn die Saison im allgemeinen eine gute? fragte ihn Bourc",
+          "closing": "s Heurtaux und Allotte an Bord zurück waren, berichteten sie dem Kapitän Bourcart und dem Doctor Filhiol den Verlauf der Dinge. Bourcart billigte es, daß sie dem Boote des »Repton« zu Hilfe geeilt waren, doch als er die Antwort des fremden Officiers vernahm, setzte er hinzu: »Da sehen wir ja: wir hatten uns nicht getäuscht, es waren eben Engländer, und zwar richtig stockenglische Engländer... – Gewiß, meinte der Oberbootsmann, bis zu diesem Grade braucht man das aber doch nicht herauszustecken!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/6. Capitel",
+          "type": null,
+          "chars": 26433,
+          "opening": "6. Capitel Sechstes Capitel. Vancouver. Die an der Westküste Nordamerikas zwischen dem 48. und dem 51. Breitengrade gelegene, fünfhundert Kilometer lange und hundertdreißig breite Insel Vancouver gehört zu dem englischen Columbia, dem Nachbarstaate des Dominiums von Canada, dessen Grenze diesen im Osten abschließt. Vor einigen Jahrhunderten hatte die Hudson Bai-Gesellschaft an der südwestlichen Spitze der Insel, nahe dem alten Hafen von Cardoba, ",
+          "middle": "er Kapitän Bourcart ruhig verlassen. Eigentliche ernstere Beschädigungen wurden nicht vorgefunden; es machten sich nur wenige leichtere Ausbesserungen nöthig; so waren zwei oder drei Streifen des Kupferbeschlags zu ersetzen, einige Holzpflöcke an der Bordwand und am Schiffsgerippe zu erneuern, vereinzelte Nahtstellen frisch mit getheertem Hanf zu k",
+          "closing": "hte wenigstens, es bliebe uns erspart, ihm noch einmal zu begegnen!« Mit Einbruch der Nacht begab sich Forth wieder nach seinem Schiffe, wo er am nächsten Tage Bourcart nebst seinen Officieren gastlich empfing. Wiederholt kam da die Rede auf Verschiedenes, was sich in der Bai Marguerite zugetragen hatte. Als sich endlich die beiden Kapitäne von einander verabschiedeten, geschah es in der Hoffnung, daß der »Saint Enoch« und der »Iving« in Zukunft auf den Fangplätzen wieder zusammentreffen würden."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/7. Capitel",
+          "type": null,
+          "chars": 24500,
+          "opening": "7. Capitel Siebentes Capitel. Die zweite Campagne. Der Kapitän Bourcart fuhr am Morgen des 19. Juli ab. Als der Anker gelichtet war, konnte das Schiff nur mit Mühe aus der Bai hinaussteuern. Der Wind, der eben aus Südosten kam, war ihm außerdem hinderlich und konnte erst ausgenutzt werden, wenn der »Saint Enoch« nach Umsegelung der letzten Spitzen von Vancouver einige Meilen draußen in der offenen See war. Das Fahrzeug hatte jetzt übrigens nicht ",
+          "middle": "lugen. Nach diesem vergeblichen Versuche, gegen den Wind aufzukommen, hatte sich der Kapitän erst entschlossen, vor diesem zu fliehen. In der Nacht vom 10. zum 11. August nahm der Sturm allmählich ab. Fast mit dem Tagesanbruche konnte der Meister Ollive schon einige Segel setzen lassen. Das Ungeheuer blieb unbeweglich. (S. 103.) Zu befürchten war n",
+          "closing": "en Kopf bildeten, ähnlich dem ungeheueren pflanzlichen Bandstreifen, dem der »Peking« im Jahre 1848 im Stillen Ocean begegnet war. Da rief der Meister Ollive dem Böttcher spöttischen Tones zu: »Na, da ist es ja, Dein Ungeheuer... Deine berühmte Seeschlange!... Ein Haufen Pflanzen... eine Sargassomasse!... Wirst Du Deinen Glauben nun nicht endlich ablegen? – Ich glaube, was ich glaube, entgegnete Jean-Marie Cabidoulin frostig, und Ihr werdet früher oder später schon noch dasselbe glauben lernen!«"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/8. Capitel",
+          "type": null,
+          "chars": 29906,
+          "opening": "8. Capitel Achtes Capitel. Das Ochotskische Meer. Die Kurilen, die an Zahl den Alëuten nachstehen, sind zum größten Theile unbewohnte Eilande. Drei oder vier davon können jedoch als Inseln angesehen werden, nämlich Paramuchir, Owekotan, Uchichir und etwa noch Matua. Ziemlich gut bewaldet, haben diese auch fruchtbaren Boden. Die anderen sind felsig und sandig, zu jeder Cultur ungeeignet, und deshalb ganz unfruchtbar und öde. Ein Theil der Gruppe g",
+          "middle": "ze Tag auf das Ausschmelzen des Specks verwendet. Auffallend war es, daß das erst vor kurzer Zeit an der Seite verletzte Thier offenbar nicht durch eine Harpune verwundet war. Die Wunde schien vielmehr von dem Bisse eines Haifisches oder ähnlichen Raubfisches herzurühren. Der Wal lieferte übrigens nur fünfundvierzig Faß Thran. Im Ochotskischen Meer",
+          "closing": "r immerhin langen Fahrt wird der »Saint Enoch« aber erst noch in Kamtschatka Station machen müssen.« Dieser Aufenthalt erschien nothwendig, um den Proviant an frischem Fleisch zu erneuern. Im Nothfall war es ja auch möglich, in Petropawlowsk zu überwintern. Der »Saint Enoch« segelte also ab und fuhr in südöstlicher Richtung längs der Küste von Kamtschatka hin. Nach Umschiffung des Caps Lopatka wendete er dann nach Norden, und am Nachmittage des 4. Octobers traf er in Sicht von Petropawlowsk ein."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/9. Capitel",
+          "type": null,
+          "chars": 26293,
+          "opening": "9. Capitel Neuntes Capitel. Bei Kamtschatka. Kamtschatka, die lange, von dem gleichnamigen Strome bewässerte Halbinsel, dehnt sich zwischen dem Ochotskischen Meere und dem arktischen Eismeere aus. Es hat bei vierhundert Kilometern Breite eine Länge von nicht weniger als dreizehnhundertfünfzig Kilometern. Zu Rußland gehört die Provinz seit dem Jahre 1808. Anfänglich dem Gouvernement Irkutsk zugeschlagen, bildet sie jetzt eine der acht großen Abthe",
+          "middle": "ur aus einem begrenzten Stück Landes mit Fichten, Lärchen und anderen harzigen, immergrünen Bäumen. Ein Dutzend Walfänger hätte sich hier kaum hinlänglich mit Holz versorgen können. »Entschieden ist es Kamtschatka nicht, sagte in Bezug hierauf der Zimmermann Thomas, das uns die Feuerung für die Schmelzöfen liefert. Fischer aus der Gegend von Petrop",
+          "closing": "sie nach Osten zu durch die Bai von Avatcha, als träten sie vereint die neue Fahrt an Vielleicht konnten sie bei einem oder dem anderen Unfalle, trotz der herrschenden feindlichen Stimmung, sogar in die Nothlage kommen, einander beizustehen. Die Bevölkerung von Petropawlowsk aber, immer noch eine Beute des Schreckens, nährte als einzige Hoffnung die, daß das Ungeheuer sich, nachdem es seine Wuth am »Repton« und am »Saint Enoch« ausgelassen hätte, aus den sibirischen Gewässern zurückziehen werde."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/10. Capitel",
+          "type": null,
+          "chars": 27994,
+          "opening": "10. Capitel Zehntes Capitel. Ein Doppelangriff. Sobald die mit einem Zwischenraume von sechs oder sieben Kabellängen dahinsegelnden Schiffe aufs offene Meer hinauskamen, wurde die Wasserfläche mit ebensoviel Aufmerksamkeit wie Unruhe beobachtet. Jetzt waren freilich schon achtundvierzig Stunden seit der plötzlichen, überhasteten Heimkehr der Fischer verflossen, ohne daß die Ruhe der Bai gestört worden war. Die Angst der Bewohner von Petropawlowsk",
+          "middle": " Mal angeheizt und der dritte Theil der Fässer war leer geblieben. Hier hieß es also, gute Miene zum bösen Spiele zu machen und sich mit der Hoffnung zu trösten, daß man sich nach einigen Monaten in den neuseeländischen Meeren schadlos halten werde. Meister Ollive predigte auch immer den Leichtmatrosen, denen die Erfahrungen der Vollmatrosen noch f",
+          "closing": "hen. In diesem Augenblicke schwang Ducrest auf dem Boote Allotte's seine Harpune und schleuderte sie kräftig hinaus, während der Harpunier von dem zum »Repton« gehörigen Boote Strok's auch die seine hinauswarf. Der Culammak war getroffen. Aus seinen Spritzlöchern sprang blutiger Schaum in die Höhe, noch einmal schlug er mit dem Schwanze auf das Meer, drehte sich dann auf den Rücken und blieb regungslos liegen. Welcher von den beiden Harpunieren hatte ihm nun die tödtliche Verletzung beigebracht?"
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/11. Capitel",
+          "type": null,
+          "chars": 26665,
+          "opening": "11. Capitel Elftes Capitel. Zwischen Engländern und Franzosen. Wenn jemals die feindselige Stimmung, die die Mannschaften des »Repton« und des »Saint Enoch« erfüllte, Gelegenheit hatte, zu Tage zu treten, so war es, wie jedermann zugeben wird, unter den jetzigen Umständen der Fall. Daß der Walfisch zuerst von den Wachen auf dem »Saint Enoch« bemerkt worden war, und daß sich die Franzosen zuerst zu seiner Verfolgung aufgemacht hatten – das unterla",
+          "middle": "beit aber möglichst zu beschleunigen anbefohlen. Deshalb wurden gleich zwei Winden aufgestellt und die Mannschaften daran lösten einander immer nach kurzer Zeit ab. Schon vorher hatten der Meister Ollive und einige Matrosen eine Kette so um den Wal gelegt, daß dieser leicht um sich selbst gedreht werden konnte. Zuerst wurde jedoch der Kopf des Thie",
+          "closing": "hehen. »Die Boote schnell aufs Wasser!« rief der Kapitän Bourcart. Erst vor zwei Minuten war der »Repton« gesunken, und jetzt durfte man wohl noch hoffen, die Ueberlebenden von dem Schiffbruche zu retten. Plötzlich, und noch bevor die Boote niedergelassen waren, erfolgte ein, wenn auch nicht sehr starker Stoß. Am Hintertheile um sieben bis acht Zoll gehoben, neigte sich der »Saint Enoch« nach Steuerbord auf die Seite und blieb dann, als ob er auf eine Klippe aufgefahren wäre, unbeweglich liegen."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/12. Capitel",
+          "type": null,
+          "chars": 24607,
+          "opening": "12. Capitel Zwölftes Capitel. Strandung. Der Wind, der gegen fünf Uhr abends aus Osten wehte und den der »Repton« hatte benutzen wollen, hielt nicht dauernd an. Nach Sonnenuntergang flaute er ab und legte sich zuletzt gänzlich. Die Bewegung des Wassers verminderte sich bis zum leichten Plätschern an der Oberfläche. Dann trat wieder der dicke Nebel ein, der diesen Theil des Stillen Oceans schon seit achtundvierzig Stunden eingehüllt hatte. Der »Sa",
+          "middle": "ie Unruhe seiner Leute zunahm. Ich hoffe, daß der Nebel am Nachmittage aufsteigen wird, und dann werden wir über unsere Lage bald Aufschluß haben. Voraussichtlich kommen wir ohne großen Schaden davon!« Als die Voll- und die Leichtmatrosen ihre Blicke aber auf Jean-Marie Cabidoulin richteten, sahen sie, wie er den dicken, buschigen Kopf schüttelte, ",
+          "closing": " den Kapitän King wandte, ehe er diesen etwas ausforschte, unter welchen Umständen sein Schiff zu Grunde gegangen wäre, und auch ehe er ihm über die Lage des »Saint Enoch« weiteren Aufschluß gab, ließ er den neuen Passagieren vor allem Speise und Trank vorsetzen. Der Kapitän King wurde nach der Cajüte geführt, seine Leute begaben sich hinunter ins Volkslogis. Dreizehn Mann fehlten von der Mannschaft des Kapitäns King, dreizehn, die beim Schiffbruche des »Repton« den Tod im Meere gefunden hatten."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/13. Capitel",
+          "type": null,
+          "chars": 24764,
+          "opening": "13. Capitel Dreizehntes Capitel. Eine bewegliche Klippe. Als der Kapitän King und seine Leute beim »Saint Enoch« angelangt waren, lag dieser in einem so dichten Nebel, daß jene, wenn die Rufe der Bootsinsassen nicht gehört wurden, jedenfalls an dem Risse vorbeigefahren wären. Steuerten die Engländer nach Süden weiter, so hätten sie weder auf die asiatische, noch auf die amerikanische Küste treffen können. Selbst eine dauernde Zerstreuung des Nebe",
+          "middle": "u. – Es wird flott werden... es schwimmt schon!« versicherte Romain Allotte, dessen Klappsessel, auf dem Fußboden hingleitend, unter ihm fast verschwand. Der Rumpf des »Saint Enoch« war durch mehrere Stöße erschüttert worden. Es schien so, als ob der auf der Oberfläche des Risses hinstreichende Kiel sich gehoben hätte. – Das Schiff schwankte wieder",
+          "closing": ". Kapitän? Etwa weil ich die Wahrheit gesprochen habe? – Die Wahrheit? rief Bourcart. – Ja, die Wahrheit!« wiederholte Jean-Marie Cabidoulin. Und wie um seine Worte zu bestätigen, hob sich das Schiff in einer starken Schlingerbewegung eben seiner ganzen Länge nach. Gleichzeitig wurde einige Kabellängen weit im Süden ein entsetzliches Fauchen hörbar, dann thürmte sich eine furchtbare Woge an dem »Saint Enoch« auf, und mit unberechenbarer Geschwindigkeit wurde er über die Meeresfläche hingerissen."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/14. Capitel",
+          "type": null,
+          "chars": 22006,
+          "opening": "14. Capitel Vierzehntes Capitel. Gen Norden. Wohin trieb nun, den Bug einmal nach Nordosten, das anderemal nach Nordwesten gewendet, der »Saint Enoch« unter der Wirkung eines Motors von unglaublicher Kraft, der an seine Seiten geheftet war? Bei der tiefen Dunkelheit ließ sich gar nichts erkennen. Der Kapitän Bourcart und seine Officiere bemühten sich vergebens, sich wenigstens über die Richtung klar zu werden. Die Mannschaft war wie vom Schrecken",
+          "middle": "e uns erst von der Klippe losriß und uns nun nach Norden zu trägt... – Meiner Ansicht nach, erklärte Heurtaux, der auch den Kapitän King diesen Worten zustimmend nicken sah, ist etwas derartiges weit annehmbarer, als das Vorhandensein eines Seeungeheuers... – Und obendrein, fuhr der Doctor Filhiol fort, eines Geschöpfes, das uns mit der Geschwindig",
+          "closing": "Cajüte vordrang. Wenn jetzt die Lukendeckel des Frachtraumes nicht festgehalten hätten, wäre es dem Untergange geweiht gewesen.. Je weiter der Tag fortschritt, desto stürmischer wurde das Wetter und desto heftigere Windstöße brachen, von Schneetreiben begleitet, über das Schiff herein. Gegen sieben Uhr abends wurde der »Saint Enoch« noch einmal hoch emporgehoben und dann auf das Eisfeld geschleudert, über dessen glatte Fläche er weiter glitt, bis er gegen die ersten Blöcke des Packeises prallte."
+        },
+        {
+          "n": "/Literatur/M/Verne, Jules/Romane/Die Historien von Jean-Marie Cabidoulin/15. Capitel",
+          "type": null,
+          "chars": 21157,
+          "opening": "15. Capitel Fünfzehntes Capitel. Ende. Nach welchem Theile des arktischen Meeres mochte der »Saint Enoch« nun seit dem Augenblicke verschlagen worden sein, wo er – ungefähr vor vierundzwanzig Stunden – von der Klippe weggerissen wurde? Als der Nebel aufstieg, hatte Bourcart beobachtet, daß sein Schiff nach Nordnordwesten trieb. War es seit dem Passieren der Behringstraße aus dieser Richtung nicht abgedrängt worden, so konnten er und seine Gefährt",
+          "middle": " mit der Herstellung der Schlitten endlich fertig, und sofort wurden sie mit Conservenkisten, mit Fleisch, Gemüsen, Schiffszwieback, einem großen Vorrath von Holz, sowie mit mehreren Packen zusammengerollter Segel beladen, die zur Herrichtung von Zelten dienen sollten, wenn Schneestürme das weitere Vorwärtskommen verhinderten. Noch eine letzte Nach",
+          "closing": "unvernünftiges Geschöpf wäre? – Nun ja... weil... weil Du nicht daran glauben willst. – Danke verbindlichst!« Man erkennt hieraus, daß der Tonnenbinder seine Anschauungen nicht geändert hatte. Er verharrt bei der Behauptung, daß es derlei Ungethüme gebe, und in seinen ewig aufgewärmten Historien kehrt der Bericht über die Abenteuer des »Saint Enoch« unablässig wieder.. Eines aber steht unerschütterlich fest: Die letzte Reise des »Saint Enoch« wird auch die letzte Jean-Marie Cabidoulin's bleiben."
+        }
+      ],
+      "figures": [
+        "»Ueberlegen Sie sich die Sache, Meister Cabidoulin.« (S. 19.)",
+        "»He, Alterchen, da bist Du ja!« (S. 24.)",
+        "»Nun, meine Herren...« versicherte Kapitän Bourcart. (S. 28.)",
+        "Neuseeländer.",
+        "Der Wal spritzte noch immer einen weißschaumigen Strahl aus. (S. 39.)",
+        "Längs des Ufers standen aus Holz errichtete Maoriwohnungen. (S. 46.)",
+        "Der Hai warf sich auf den Rücken und wollte nach dem Beine des Mannes schnappen. (S. 53.)",
+        "Die Schlange spielte scheinbar eine Zeitlang mit ihrem Opfer (S. 61.)",
+        "Ein Boot, das ans Land ging, kehrte denn auch nicht leer zurück. (S. 64.)",
+        "Der Fremde besichtigte den an der Seite des Fahrzeuges festgelegten Wal. (S. 70.)",
+        "Der »Saint Enoch« konnte leicht mit dem nöthigen Holzvorrath versorgt werden. (S. 86.)",
+        "Mit Einbruch der Nacht begab sich Forth wieder nach seinem Schiffe. (S. 91.)",
+        "Das Ungeheuer blieb unbeweglich. (S. 103.)",
+        "Ein mit Lanze und Harpune bewaffneter Mann stand Wache. (S. 115)",
+        "Die auffällige Bewegung des Meeres wußte niemand zu erklären. (S. 117.)",
+        "Im Hafen von Petropawlowsk ging der »Saint Enoch« vor Anker. (S. 120.)",
+        "Fischer aus der Gegend von Petropawlowsk.",
+        "Die Fischer wurden durch das Auftauchen eines Meerungeheuers in Schrecken versetzt. (S. 132)",
+        "Ein solches Thier wäre den scharfen Augen Jean-Marie Cabidoulin's nicht entgangen. (S. 140.)",
+        "Das war nicht der Rumpf eines Schiffes, sondern ein großer Wal. (S. 141.)",
+        "Das Meer fing an zu sieden und bedeckte sich mit weißem Schaum. (S. 164.)",
+        "Vorläufig blieb es jedoch unmöglich, etwas zu erkennen. (S. 170.)",
+        "Nirgends erreichte die Sonde den Boden. (S. 173.)",
+        "Mit solcher Kraft ausgestattete Ungeheuer gehören zu den Fabelwesen. (S. 181.)",
+        "Eine furchtbare Woge thürmte sich an dem »Saint Enoch« auf (S. 191.)",
+        "»Alle Teufel!« rief Meister Ollive. (S. 195.)",
+        "Der »Saint Enoch« wurde hoch emporgehoben und auf das Eisfeld geschleudert. (S. 206.)",
+        "Das Eisfeld erstreckte sich über Sehweite hinaus. (S. 208.)",
+        "Eine Fahrt auf dem Packeis. (S. 212.)"
+      ],
+      "notes": [],
+      "decision": "reject_whole_unit_this_batch",
+      "reason": "Caption duplicated outside figure as paragraph tg1719.2.77, with seg rend=zenoTXFontsize80 and page reference (S. 132), survives in worker narrative block. Whole unit rejected after staging assertion; no selective deletion or production admission."
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-16",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open on 2026-11-16, confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Des Epimenides Erwachen",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Des Epimenides Erwachen von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "reviewed_on": "2026-11-16",
+    "live_recheck": "Successfully opened official README with web tool: version II, known conversion limitations and attribution CC BY 3.0 DE verified.",
+    "saved_html": "Explicitly reuse hash-pinned official HTML acquired 2026-11-07; no newly fetched HTML claimed."
+  },
+  "additional_refusal_evidence": {
+    "layout_markup_ancestry": [
+      {
+        "xml": "<ns0:milestone xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" unit=\"hi_start\" />\n                                 ",
+        "ancestors": [
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": null,
+            "type": "h4"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719.2",
+            "type": "text"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}body",
+            "id": null,
+            "type": null
+          }
+        ]
+      },
+      {
+        "xml": "<ns0:seg xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" rend=\"zenoTXColor1\" xml:id=\"tg1719.2.77.1\">\n                                       <ns0:seg rend=\"zenoTXFontsize80\" xml:id=\"tg1719.2.77.1.1\">Die Fischer wurden durch das Auftauchen eines Meerungeheuers in Schrecken versetzt. (S. 132)</ns0:seg>\n                                    </ns0:seg>\n                                 ",
+        "ancestors": [
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}p",
+            "id": "tg1719.2.77",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": null,
+            "type": "h4"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719.2",
+            "type": "text"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}body",
+            "id": null,
+            "type": null
+          }
+        ]
+      },
+      {
+        "xml": "<ns0:seg xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" rend=\"zenoTXFontsize80\" xml:id=\"tg1719.2.77.1.1\">Die Fischer wurden durch das Auftauchen eines Meerungeheuers in Schrecken versetzt. (S. 132)</ns0:seg>\n                                    ",
+        "ancestors": [
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}seg",
+            "id": "tg1719.2.77.1",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}p",
+            "id": "tg1719.2.77",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": null,
+            "type": "h4"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719.2",
+            "type": "text"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}body",
+            "id": null,
+            "type": null
+          }
+        ]
+      },
+      {
+        "xml": "<ns0:milestone xmlns:ns0=\"http://www.tei-c.org/ns/1.0\" unit=\"hi_end\" />\n                              ",
+        "ancestors": [
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": null,
+            "type": "h4"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719.2",
+            "type": "text"
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}div",
+            "id": "tg1719",
+            "type": null
+          },
+          {
+            "tag": "{http://www.tei-c.org/ns/1.0}body",
+            "id": null,
+            "type": null
+          }
+        ]
+      }
+    ],
+    "caption_worker_matches": [
+      {
+        "locator": "body/div[8]/div[1]/div[0]/p[77]",
+        "text": "Die Fischer wurden durch das Auftauchen eines Meerungeheuers in Schrecken versetzt. (S. 132)",
+        "type": "source_text",
+        "speaker": null
+      }
+    ]
+  },
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1314",
+      "title": "Des Epimenides Erwachen",
+      "source_internal_new_segments": 23,
+      "quality_rejections": {},
+      "source_block_count": 1280
+    }
+  ],
+  "temporary_validated_research_segments": 23,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 23,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122108,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "deferred_structural_inspection_only": [
+    {
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "xml_id": "tg1343",
+      "title": "Die natürliche Tochter",
+      "decision": "not_admitted_or_fully_audited_this_batch; small_batch_limit"
+    }
+  ],
+  "staging_attempts": [
+    {
+      "log": "refused-tg1710-validation.log",
+      "result": "failed_closed; caption outside figure detected; whole tg1710 refused"
+    },
+    {
+      "log": "failed-motto-tag-assumption.log",
+      "result": "audit script incorrectly expected motto as l; inspected XML proves 16 p/seg lines. Corrected audit assertion, all 16 source paragraphs preserved unchanged; no production or extraction changes."
+    },
+    {
+      "log": "validation.log",
+      "result": "full isolated E2E passed; 23 quality-passed segments; no global exact overlap"
+    }
+  ],
+  "evidence_sha256": {
+    "tg1482-full-body.txt": "a91ee72b7fd90245c0db379dc123c6f7220926d975ac14991c1126665ba082aa",
+    "structural-inventory-not-admission.json": "d5206b28b27fa9991525b6342f7e80c428411cdb6be638753b2c08d21799a25e",
+    "additional-evidence.json": "60c00ea807d9b7971366b5bd1bd95b972e6c0faa37d9a3cf258a3dc1fb50f5f8",
+    "goethe-candidate-inspection.json": "ee994a8cd9ab032a63986193a4f662724754c8bd1a01f072e2920421ecc3005c",
+    "tg1710-full-body.txt": "5fa76abee717b75f486fede4d65bd46cb05d461fd7eba7641058a77ec882e56d",
+    "official-textgrid-evidence-20261107.html": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "baseline.json": "47683465dabf6093418986148fa325c10bb7168fa64bf242d2de6cec68ed4a0e",
+    "tg1343-full-body.txt": "da6d65495af041aa8ac09d07ca04a1945fc5d256446b529956930958ab1d68a7",
+    "rights-recheck.json": "3221505f2f584b748adea362d42e0f46df5a0f845e5360c24a093e0f44c35d99",
+    "candidate-inspection.json": "97d73cb99fe42b5fdecbfa239b8cafc7e6a5900a3441840fd8d8c485cc551cc7",
+    "tg1314-full-body.txt": "267969e8c1eac5316069771b8268db029dca2a9d912a92b22f69a3c7ca57d62a",
+    "goethe-motto-extraction.json": "c5108bbdf4c5d809ceeb487e29e694cbc0f2dc8eefe754059c98c2bafc44ccc9"
+  },
+  "published_at": "2026-11-16T03:56:42.108483+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "9d27dc581437536a2f470096fa6bad0cfcacea5d0c4c761004e2e5d2c77992fa",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71371049,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "ce4c174b0111ded037c332cda72fde12ba817ceef5734074687ce8fe91590f19",
+      "full-tests.log": "6da95f2abe89e00a61ded9ff01ef55c35c72d59d84ec5f59ffb164c06704d10c"
+    }
+  },
+  "free_bytes_at_publication": 473236316160,
+  "source_manifest_receipt_count_after": 37,
+  "live_import_verified_at": "2026-11-16T03:58:04.878253+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1314",
+      "state": "complete",
+      "valid_segments": 23,
+      "new_segments": 23,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122131,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 23,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "2f4127113bdd47fc27221cd109bb1dda712c5e6cb3a81f240713a643808c4d1e",
+    "publish_batch.py": "376154c94834d1d12bf5d93c9152045279554f485ea5e0c0ae65da256cb2f37e",
+    "finalize_batch.py": "466f757ad446f32b88a4543a67478a303c65fc872bd24b21e98bbf84b784e4c9"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-16T03:58:04.879381+00:00",
+  "free_bytes_after_run": 473235234816,
+  "post_publication_queue_prefix_and_manifest_check": {
+    "old_queue_bytes_sha_verified": true,
+    "old_queue_bytes": 71368542,
+    "receipt_count": 37,
+    "refused_tg1710_and_tg1482_absent_from_production_manifest": true,
+    "implementation_sha256_unchanged": true
+  }
+}

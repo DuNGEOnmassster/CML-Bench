@@ -1,0 +1,815 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-02T08:57:24.559623+00:00",
+  "rule_version": "tcp-eebo-p5-literary-v2",
+  "source_manifest": "dataset_sources/work/corpus/manifests/tcp-eebo-github-p5.jsonl",
+  "source_manifest_records": 60317,
+  "audited_manifest": "dataset_sources/work/corpus/manifests/tcp-eebo-literary-audited.jsonl",
+  "audited_manifest_sha256": "f13955ce0cd030102838a2f0abac33843b8e01f28dac6cb48c5b0f69ca4a8097",
+  "matched_records": 1147,
+  "matched_bytes": 371339622,
+  "by_kind": {
+    "stage_play": 995,
+    "prose_fiction": 152
+  },
+  "by_language": {
+    "eng": 1135,
+    "lat": 9,
+    "sco": 1,
+    "fre": 1,
+    "frm": 1
+  },
+  "by_rule": {
+    "tei_castlist_or_play_div": 902,
+    "tei_multi_act_with_sp": 823,
+    "explicit_drama_title_genre": 684,
+    "controlled_drama_subject_term": 225,
+    "controlled_fiction_subject_term": 101,
+    "explicit_fiction_title_genre": 55
+  },
+  "sample_seed": 20261202,
+  "stratified_samples": {
+    "prose_fiction": [
+      {
+        "tcp_id": "A22560",
+        "title": "The most delectable and pleasaunt history of Clitiphon and Leucippe: written first in Greeke, by Achilles Statius, an Alexandrian: and now newly translated into English, by VV.B. Whereunto is also annexed the argument of euery booke, in the beginning of the same, for the better vnderstanding of the historie",
+        "author": "Achilles Tatius. / Burton, William, 1575-1645.",
+        "language": "eng",
+        "bytes": 413651,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Romances, Byzantine -- Early works to 1800.",
+          "Greek literature -- Translations into English -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A41837",
+        "title": "The Graves-end tilt-boat",
+        "author": "",
+        "language": "eng",
+        "bytes": 79535,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Great Britain -- History -- Revolution of 1688 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A02250",
+        "title": "The antient, true, and admirable history of patient Grisel a poore mans daughter in France: shewing, how maides, by her example, in their good behauiour may marrie rich husbands: and likewise, wiues by their patience and obedience may gaine much glorie. Written first in French. And therefore to French I speake and giue direction. For English dames will liue in no subiection. But now translated into English. Therefore say not so. For English maids and wiues surpasse the French, in goodnesse of their liues.",
+        "author": "Boccaccio, Giovanni, 1313-1375.",
+        "language": "eng",
+        "bytes": 83576,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Griselda (Legendary character) -- Early works to 1800.",
+          "Italian fiction -- Translations into English -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A18452",
+        "title": "[Thystorye and lyf of the noble and crysten prynce Charles the grete kynge of Frauuce [sic]]",
+        "author": "Caxton, William, ca. 1422-1491.",
+        "language": "eng",
+        "bytes": 722433,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Charlemagne, -- Emperor, 742-814 -- Romances -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A71188",
+        "title": "Astrea. Part 1. a romance / written in French by Messire Honoré D'Urfe ; and translated by a person of quality.",
+        "author": "Urfé, Honoré d', 1567-1625. / Davies, John, 1625-1693.",
+        "language": "eng",
+        "bytes": 2435328,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A29294",
+        "title": "The Happy slave a novel in three parts compleat / translated from the French by a person of quality.",
+        "author": "Brémond, Gabriel de. / Person of quality.",
+        "language": "eng",
+        "bytes": 412395,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A88603",
+        "title": "Love in distress, or, The lucky discovery a novel / written by the honourable Lady ***",
+        "author": "Lady.",
+        "language": "eng",
+        "bytes": 225711,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A91849",
+        "title": "The rival princesses, or, The Colchian court a novel.",
+        "author": "",
+        "language": "eng",
+        "bytes": 243685,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "B15867",
+        "title": "A pleasant history of the life and death of Will Summers And how hee came first to be knowne at the court, and how he came up to London, and by what meanes hee got to be King Henry the eights iester. With the entertainment that his cozen Patch, Cardinall Wolsey's foole, gave him at his Lords house, and how the hogs-heads of gold were known by this meanes, and were seized on at his seller in old Fish-street.",
+        "author": "",
+        "language": "eng",
+        "bytes": 84008,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": [
+          "Sommers, William, d. 1560."
+        ]
+      },
+      {
+        "tcp_id": "A38478",
+        "title": "The English princess, or, The duchess-queen a relation of English and French adventures : a novel : in two parts.",
+        "author": "Préchac, Jean de, 1647?-1720.",
+        "language": "eng",
+        "bytes": 281095,
+        "matched_rules": [
+          "controlled_fiction_subject_term",
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": [
+          "Mary, -- Queen, consort of Louis XII, King of France, 1496-1533 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A64779",
+        "title": "The grand Scipio an excellent new romance / written in French by Monsieur de Vaumoriere ; and rendered into English by G.H.",
+        "author": "Vaumorière, M. de (Pierre Ortigue), 1610-1693. / G. H.",
+        "language": "eng",
+        "bytes": 1033117,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Scipio, -- Africanus, ca. 236-183 B.C. -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A06673",
+        "title": "The second part of the historie, called The nature of a woman contayning the end of the strife betwixt Perseus and Theseus. Compiled by C.M.",
+        "author": "C. M., fl. 1596. / Middleton, Christopher, 1560?-1628, attributed name.",
+        "language": "eng",
+        "bytes": 92521,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Women -- Early works to 1800.",
+          "Romances, English -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A47670",
+        "title": "Abra-Mulè, or, A true history of the dethronement of Mahomet IV written in French by M. Le Noble ; made English by J.P.",
+        "author": "Le Noble, Eustache, 1643-1711. / J. P.",
+        "language": "eng",
+        "bytes": 249212,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Mehmed -- IV, -- Sultan of the Turks, 1642-1693 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A20686",
+        "title": "The patterne of painefull aduentures Containing the most excellent, pleasant and variable historie of the strange accidents that befell vnto Prince Apollonius, the Lady Lucina his wife, and Tharsia his daughter. Wherein the vncertaintie of this world, and the fickle state of mans life are liuely described. Gathered into English by Laurence Tvvine Gentleman.",
+        "author": "Twyne, Thomas, 1543-1613, attributed name. / Twyne, Laurence.",
+        "language": "eng",
+        "bytes": 193726,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Shakespeare, William, 1564-1616. -- Pericles -- Sources -- Early works to 1800.",
+          "Romances, Latin (Medieval and modern) -- Early works to 1800.",
+          "Apollonius of Tyre (Fictitious character) -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A21216",
+        "title": "The knight of the swanne Here beginneth the history of the noble Helyas knyght of the Swanne, newly translated out of Frensshe in to Englysshe at thinstygacion of the puyssaunt [and] illustryous Prynce Lorde Edwarde Duke of Buckyngham.",
+        "author": "Copeland, Robert, fl. 1508-1547.",
+        "language": "eng",
+        "bytes": 309090,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Romances -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A10697",
+        "title": "The aduentures of Brusanus Prince of Hungaria, pleasant for all to read, and profitable for some to follow. / Written by Barnaby Riche, seauen or eight yeares sithence, and now published by the great intreaty of diuers of his freendes.",
+        "author": "Rich, Barnabe, 1540?-1617.",
+        "language": "eng",
+        "bytes": 461695,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "English fiction -- Early modern, 1500-1700 -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A09842",
+        "title": "[The noble history of King Ponthus.]",
+        "author": "Watson, Henry, fl. 1500-1518, attributed name.",
+        "language": "eng",
+        "bytes": 31482,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Romances -- Translations into English -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A91424",
+        "title": "The famous history of that most renowned Christian worthy Arthur King of the Britaines, and his famous Knights of the Round Table.",
+        "author": "M. P. (Martin Parker), d. 1656?",
+        "language": "eng",
+        "bytes": 85411,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Arthur, -- King -- Romances -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "B25645",
+        "title": "Taxila, or, Love prefer'd before duty a novel / by D.W., Gent.",
+        "author": "D. W. / La Roche-Guilhen, Mlle de (Anne), 1644-1707.",
+        "language": "eng",
+        "bytes": 328349,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A49595",
+        "title": "Royal loves, or, The unhappy prince a novel / written in French by a person of quality ; now rendred into English.",
+        "author": "La Roche-Guilhen, Mlle de (Anne), 1644-1707.",
+        "language": "eng",
+        "bytes": 231955,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A69555",
+        "title": "The wandring beauty a novel / by Mrs. A. Behn.",
+        "author": "Behn, Aphra, 1640-1689.",
+        "language": "eng",
+        "bytes": 61225,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A55296",
+        "title": "The gallant ladies, or, The mutual confidence. The first part a novel / translated out of the French.",
+        "author": "Poisson, Raymond, 1633-1690.",
+        "language": "eng",
+        "bytes": 157737,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A28287",
+        "title": "Clitie a novel / written by Rich. Blackbourn, Gent.",
+        "author": "Blackbourn, Richard. / Tate, Nahum, 1652-1715.",
+        "language": "eng",
+        "bytes": 331935,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A59021",
+        "title": "The Secret history of the Duke of Alancon and Q. Elizabeth a true history.",
+        "author": "",
+        "language": "eng",
+        "bytes": 249615,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Anjou, François, -- duc d', 1554-1584 -- Fiction.",
+          "Elizabeth -- I, -- Queen of England, 1533-1603 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A36285",
+        "title": "Don Sebastian, King of Portugal an historical novel in four parts / done out of French by Mr. Ferrand Spence.",
+        "author": "Spence, Ferrand.",
+        "language": "eng",
+        "bytes": 346398,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Sebastião, -- King of Portugal, 1554-1578 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A27371",
+        "title": "The court secret a novel / written by P.B., Gent.",
+        "author": "Belon, P. (Peter)",
+        "language": "eng",
+        "bytes": 597518,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A08875",
+        "title": "Palmerin D'Oliua The mirrour of nobilitie, mappe of honor, anotamie [sic] of rare fortunes, heroycall president of Loue: VVonder for chiualrie, and most accomplished knight in all perfections. Presenting to noble mindes, theyr courtlie desire, to gentles, theyr choise expectations, and to the inferior sorte, bowe to imitate theyr vertues: handled vvith modestie to shun offense, yet all delightfull, for recreation. Written in the Spanish, Italian and French; and from them turned into English by A.M., one of the messengers of her Maiesties chamber.",
+        "author": "Munday, Anthony, 1553-1633. aut",
+        "language": "eng",
+        "bytes": 2004610,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Romances, Spanish -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A26632",
+        "title": "Five love-letters from a nun to a cavalier done out of French into English.",
+        "author": "Guilleragues, Gabriel Joseph de Lavergne, vicomte de, 1628-1685. / Alcoforado, Mariana, 1640-1723. / Chamilly, Noël Bouton, marquis de, 1636-1715. / L'Estrange, Roger, Sir, 1616-1704.",
+        "language": "eng",
+        "bytes": 78455,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Alcoforado, Mariana, 1640-1723 -- Fiction."
+        ]
+      },
+      {
+        "tcp_id": "A34385",
+        "title": "A continuation, or second part, of the most pleasant and delightful history of Reynard the fox containing much matter of pleasure and content : written for the delight of young men, pleasure of the aged and profit of all : to which is added many excellent morals.",
+        "author": "",
+        "language": "eng",
+        "bytes": 226143,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A47682",
+        "title": "Cassandra the fam'd romance : the whole work : in five parts / written originally in French ; now elegantly rendred into English by a person of quality.",
+        "author": "La Calprenède, Gaultier de Coste, seigneur de, d. 1663. / Cotterell, Charles, Sir, d. 1701.",
+        "language": "eng",
+        "bytes": 4370502,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Cassander, -- King of Macedonia, ca. 358-297 B.C. -- Fiction.",
+          "Alexander, -- the Great, 356-323 B.C. -- Fiction."
+        ]
+      }
+    ],
+    "stage_play": [
+      {
+        "tcp_id": "A49877",
+        "title": "The rambling justice, or, The jealous husbands with the humours of Sir John Twiford : as it is acted at the Theatre Royal / by John Leanerd.",
+        "author": "Leanerd, John, fl. 1679. / Leanerd, John, fl. 1679. Rambling justice. / Middleton, Thomas, d. 1627. More dissemblers besides women.",
+        "language": "eng",
+        "bytes": 271765,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A39810",
+        "title": "The tragedy of Thierry, King of France, and his brother Theodoret as it was diverse times acted at the Blacke-Friers by the Kings Maiesties servants / written by John Fletcher, gent.",
+        "author": "Fletcher, John, 1579-1625. / Massinger, Philip, 1583-1640. / Beaumont, Francis, 1584-1616.",
+        "language": "eng",
+        "bytes": 276094,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A63229",
+        "title": "Londons triumphs celebrated the 29th of October, 1664 in honour to the truely deserver of honour Sir Iohn Lawrence Knight, Lord Maior of the honourable city of London, and performed at the costs and charges of the worshipful Company of Haberdashers, William Justice, Esq., Master, John King, Phillip Owen, Anthony Dowse, John Mascall, wardens / written by John Tatham Gent.",
+        "author": "Tatham, John, fl. 1632-1664.",
+        "language": "eng",
+        "bytes": 56443,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Lawrence, John, -- Sir, d. 1692."
+        ]
+      },
+      {
+        "tcp_id": "A07004",
+        "title": "Tamburlaine the Great Who, from a Scythian shephearde, by his rare and woonderfull conquests, became a most puissant and mightye monarque. And (for his tyranny, and terrour in warre) was tearmed, the scourge of God. Deuided into two tragicall discourses, as they were sundrie times shewed vpon stages in the citie of London. By the right honorable the Lord Admyrall, his seruauntes.",
+        "author": "Marlowe, Christopher, 1564-1593.",
+        "language": "eng",
+        "bytes": 478501,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Timur, 1336-1405 -- Drama -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A20951",
+        "title": "The lamentable and true tragedie of M. Arden of Feuersham in Kent Who was most wickedlye murdered, by the meanes of his disloyall and wanton wyfe, who for the loue she bare to one Mosbie, hyred two desperat ruffins Blackwill and Shakbag, to kill him. VVherin is shewed the great malice and discimulation of a wicked woman, the vnsatiable desire of filthie lust and the shamefull end of all murderers.",
+        "author": "Shakespeare, William, 1564-1616, attributed name. / Kyd, Thomas, 1558-1594, attributed name.",
+        "language": "eng",
+        "bytes": 237278,
+        "matched_rules": [
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Arden, Thomas, d. 1551 -- Drama."
+        ]
+      },
+      {
+        "tcp_id": "A34585",
+        "title": "Pompey the Great a tragedy as it was acted by the servants of His Royal Highness the Duke of York / translated out of French by certain persons of honour.",
+        "author": "Corneille, Pierre, 1606-1684. / Waller, Edmund, 1606-1687. / Dorset, Charles Sackville, Earl of, 1638?-1706. / Sedley, Charles, Sir, 1639?-1701.",
+        "language": "eng",
+        "bytes": 171914,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Pompey, -- the Great, 106-48 B.C. -- Drama."
+        ]
+      },
+      {
+        "tcp_id": "A07503",
+        "title": "The Inner-Temple masque. Or Masque of heroes Presented (as an entertainement for many worthy ladies:) by gentlemen of the same ancient and noble house. Tho. Middleton.",
+        "author": "Middleton, Thomas, d. 1627.",
+        "language": "eng",
+        "bytes": 43293,
+        "matched_rules": [
+          "tei_castlist_or_play_div"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A19738",
+        "title": "The vvarres of Cyrus King of Persia, against Antiochus King of Assyria with the tragicall ende of Panthæa. Played by the children of her Maiesties Chappell.",
+        "author": "Farrant, Richard, d. 1580, attributed name.",
+        "language": "eng",
+        "bytes": 169886,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Cyrus, -- King of Persia, d. 529 B.C. -- Drama -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A09220",
+        "title": "The araygnement of Paris a pastorall. Presented before the Queenes Maiestie, by the Children of her chappell.",
+        "author": "Peele, George, 1556-1596. / Paulilli, Anello. Giudito di Paride.",
+        "language": "eng",
+        "bytes": 197322,
+        "matched_rules": [
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A12969",
+        "title": "A ryght pithy, pleasaunt and merie comedie: intytuled Gammer gurtons nedle played on stage, not longe a go in Christes Colledge in Cambridge. Made by Mr. S. Mr. of Art.",
+        "author": "Stevenson, William, d. 1575, attributed name. / Bridges, John, d. 1618, attributed name.",
+        "language": "eng",
+        "bytes": 235709,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A59422",
+        "title": "The history of Timon of Athens, the man-hater as it is acted at the Dukes Theatre : made into a play / by Tho. Shadwell.",
+        "author": "Shadwell, Thomas, 1642?-1692. / Shakespeare, William, 1564-1616. Timon of Athens.",
+        "language": "eng",
+        "bytes": 379051,
+        "matched_rules": [
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A34578",
+        "title": "Horace, a French tragedy of Monsieur Corneille Englished by Charles Cotton, esq.",
+        "author": "Corneille, Pierre, 1606-1684. / Cotton, Charles, 1630-1687.",
+        "language": "eng",
+        "bytes": 228233,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A34583",
+        "title": "Pompey a tragœdy, acted with great applause.",
+        "author": "Corneille, Pierre, 1606-1684. / Philips, Katherine, 1631-1664.",
+        "language": "eng",
+        "bytes": 201491,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Pompey, -- the Great, 106-48 B.C. -- Drama."
+        ]
+      },
+      {
+        "tcp_id": "B11385",
+        "title": "Wit without money A comedie, at it hath beene presented with good applause at the private house in Drurie Lane, by her Majesties Servants. Written by Francis Beaumount, and Iohn Flecher. Gent.",
+        "author": "Fletcher, John, 1679-1625. / Beaumont, Francis, 1584-1616.",
+        "language": "eng",
+        "bytes": 258603,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A09224",
+        "title": "The famous chronicle of king Edward the first, sirnamed Edward Longshankes with his returne from the holy land. Also the life of Lleuellen rebell in Wales. Lastly, the sinking of Queene Elinor, who sunck at Charingcrosse, and rose againe at Pottershith, now named Queenehith.",
+        "author": "Peele, George, 1556-1596.",
+        "language": "eng",
+        "bytes": 329844,
+        "matched_rules": [
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Edward -- I, -- King of England, 1239-1307 -- Drama -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A29987",
+        "title": "The rehearsal",
+        "author": "Buckingham, George Villiers, Duke of, 1628-1687.",
+        "language": "eng",
+        "bytes": 204109,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": [
+          "Dryden, John, 1631-1700 -- In literature."
+        ]
+      },
+      {
+        "tcp_id": "A18403",
+        "title": "Bussy d'Ambois a tragedie: as it hath been often presented at Paules.",
+        "author": "Chapman, George, 1559?-1634.",
+        "language": "eng",
+        "bytes": 218467,
+        "matched_rules": [
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Bussy d'Amboise, 1549?-1579 -- Drama -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A11155",
+        "title": "A tragedy called All's lost by lust. Written by William Rowley. Divers times acted by the Lady Elizabeths Servants. And now lately by her Maiesties Servants, with great applause, at the Phœnix in Drury Lane",
+        "author": "Rowley, William, 1585?-1642?",
+        "language": "eng",
+        "bytes": 301499,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "B12027",
+        "title": "The tragedie of Chabot admirall of France as it vvas presented by her Majesties Servants, at the private house in Drury Lane. Written by George Chapman, and Iames Shirly.",
+        "author": "Chapman, George, 1559?-1634. / Shirley, James, 1596-1666. aut",
+        "language": "eng",
+        "bytes": 244215,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Chabot, Philippe, 1480-1543 -- Drama -- Early works to 1800."
+        ]
+      },
+      {
+        "tcp_id": "A03496",
+        "title": "Technogamia: or The marriages of the arts A comedie, written by Barten Holyday, Master of Arts, and student of Christ-Church in Oxford, and acted by the students of the same house before the Vniuersitie, at Shroue-tide.",
+        "author": "Holyday, Barten, 1593-1661.",
+        "language": "eng",
+        "bytes": 432559,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A04653",
+        "title": "The fountaine of selfe-loue. Or Cynthias reuels As it hath beene sundry times priuately acted in the Black-Friers by the Children of her Maiesties Chappell. Written by Ben: Iohnson.",
+        "author": "Jonson, Ben, 1573?-1637.",
+        "language": "eng",
+        "bytes": 323881,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A65052",
+        "title": "Aesop a comedy as it is acted at the Theatre-Royal in Drury-Lane.",
+        "author": "Vanbrugh, John, Sir, 1664-1726. / Boursault, M. (Edme), 1638-1701. Fables d'Esope.",
+        "language": "eng",
+        "bytes": 278734,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A54960",
+        "title": "The Spanish wives a farce, as it was acted by His Majesty's servants at the theatre in Dorset-Garden.",
+        "author": "Pix, Mary, 1666-1720. / Brémond, Gabriel de. Pelerin.",
+        "language": "eng",
+        "bytes": 193637,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A12578",
+        "title": "The tragedye of Solyman and Perseda Wherein is laide open, loues constancy, fortunes inconstancy, and deaths triumphs.",
+        "author": "Kyd, Thomas, 1558-1594, attributed name.",
+        "language": "eng",
+        "bytes": 235733,
+        "matched_rules": [
+          "tei_castlist_or_play_div"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A12149",
+        "title": "A pastorall called the Arcadia Acted by her Majesties Servants at the Phænix in Drury Lane. Written by Iames Shirly Gent.",
+        "author": "Shirley, James, 1596-1666. / Sidney, Philip, Sir, 1554-1586. Arcadia.",
+        "language": "eng",
+        "bytes": 247134,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A30300",
+        "title": "A tragedy of Cola's furie, or, Lirenda's miserie written by Henry Burkhead, 1645.",
+        "author": "Burkhead, Henry, fl. 1641-1645.",
+        "language": "eng",
+        "bytes": 201863,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A19838",
+        "title": "The vision of the 12. goddesses presented in a maske the 8. of Ianuary, at Hampton Court: by the Queenes most excellent Maiestie, and her ladies.",
+        "author": "Daniel, Samuel, 1562-1619.",
+        "language": "eng",
+        "bytes": 44978,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Masques."
+        ]
+      },
+      {
+        "tcp_id": "A25278",
+        "title": "The siege and surrender of Mons a tragi-comedy, exposing the villany of the priests, and the intrigues of the French.",
+        "author": "Ames, Richard, d. 1693.",
+        "language": "eng",
+        "bytes": 120006,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Mons (Belgium) -- History -- Drama."
+        ]
+      },
+      {
+        "tcp_id": "A44429",
+        "title": "Neglected virtue, or, The Unhappy conqueror a play acted at the Theatre-Royal by His Majesty's servants.",
+        "author": "Hopkins, Charles, 1664?-1700? / Horden, Hildebrand, d. 1696. / Fletcher, John, 1579-1625. Pilgrim.",
+        "language": "eng",
+        "bytes": 189242,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "tcp_id": "A59497",
+        "title": "Julius Cæsar a tragedy : as it is now acted at the Theatre Royal / written by William Shakespeare.",
+        "author": "Shakespeare, William, 1564-1616.",
+        "language": "eng",
+        "bytes": 272214,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      }
+    ]
+  }
+}

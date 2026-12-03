@@ -1,0 +1,449 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 499558961152,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open primary-source README successful 2026-11-14; explicitly reuse saved 2026-11-07 HTML",
+    "observations": [
+      "Version II fixed download",
+      "CC BY 3.0 DE; TextGrid/Editura attribution",
+      "Provider warns of boundary and metadata conversion defects; individual review required"
+    ]
+  },
+  "run_started_at": "2026-11-14T11:10:42.542898+00:00",
+  "time": "2026-11-14T12:02:36.153003+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261114-wfbsoi_h",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1079",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1079",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/36d02d364317593e5e0006d83b762c65469261523c08edf875218e9638f78084.xml",
+      "sha256": "76b330480c846e58d78c9c659c24ce567a0f572cd50604b6d26c28d0fcfb8874",
+      "bytes": 176749,
+      "xml_id": "tg1079",
+      "title": "Die Laune des Verliebten",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "1743a55e55cb699ea3b477287ea02ad55975a57d3674bb703a0e0346bbb125fa",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die Laune des Verliebten",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1090",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1090",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/ece3b6e034473e45059c666e8b626eb0f85fdff674b5519f6e5a9c0c211a7994.xml",
+      "sha256": "f05c7cf78295ecb38a56029f2adf7de6787ef97149d6ac51fbef2430febcd5c7",
+      "bytes": 277288,
+      "xml_id": "tg1090",
+      "title": "Die Mitschuldigen",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "0464a52de48de5f3f7c4c63622aface0f6590b20440921bdccb31c185db8f07f",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die Mitschuldigen",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1079",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die Laune des Verliebten",
+      "front_title_genre": "Johann Wolfgang Goethe Die Laune des Verliebten Ein Schäferspiel in Versen und einem Akte",
+      "parts": [
+        "Personen",
+        "1. Szene",
+        "2. Szene",
+        "3. Szene",
+        "4. Szene",
+        "5. Szene",
+        "6. Szene",
+        "7.Szene",
+        "8. Szene",
+        "9. Szene"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Personen",
+          "opening": "Personen Personen. Egle Amine Eridon Lamon",
+          "middle": "le Amine Eridon Lamon",
+          "closing": "Personen Personen. Egle Amine Eridon Lamon"
+        },
+        {
+          "part": "1. Szene",
+          "opening": "1. Szene Erster Auftritt Amine und Egle sitzen an der einen Seite des Theaters und winden Kränze. Lamon kommt dazu und bringt ein Körbchen mit Blumen. LAMON indem er das Körbchen niedersetzt. Hier sind noch Blumen. EGLE. Gut! LAMON. Seht doch, wie schön sie sind! Die Nelke brach ich dir. EGLE. Die Rose! – LAMON. Nein, mein Kind!",
+          "middle": "nswürdig Bild, Wie er sich täglich zeigt, bis Bitten, Küsse, Klagen Den rauhen Winterzug von seiner Stirne jagen. AMINE. Du kennst ihn nicht genug, du hast ihn nicht geliebt. Es ist nicht Eigensinn, der seine Stirne trübt; Ein launischer Verdruß ist seines Herzens Plage Und trübet mir und ihm die besten Sommertage; Und doch verg",
+          "closing": "re dich, du bist nicht mehr zu retten, Da du dein Elend liebst; du klirrst mit deinen Ketten Und überredest dich, es sei Musik. AMINE. Ein Band Zur Schleife fehlt mir noch. EGLE zu Lamon. Du hast mir eins entwandt, Das ich vom Maienkranz beim Frühlingsfest bekommen. LAMON. Ich will es holen. EGLE. Doch du mußt bald wiederkommen."
+        },
+        {
+          "part": "2. Szene",
+          "opening": "2. Szene Zweiter Auftritt Egle. Amine. AMINE. Er achtet das nicht viel, was ihm sein Mädchen schenkt. EGLE. Mir selbst gefällt es nicht, wie mein Geliebter denkt; Zu wenig rühren ihn der Liebe Tändeleien, Die ein empfindlich Herz, so klein sie sind, erfreuen. Doch, Freundin, glaube mir, es ist geringre Pein, Nicht gar so sehr ge",
+          "middle": "h, sollte nichts als Gegenlieb entzünden. EGLE. Du irrst; sei hart und streng, du wirst ihn zärtlich finden. Versuch es nur einmal, bereit ihm kleine Pein: Erringen will der Mensch, er will nicht sicher sein. Kommt Eridon, mit dir ein Stündchen zu verbringen, So weiß er nur zu gut, es muß ihm stets gelingen. Der Nebenbuhler Zahl",
+          "closing": " Geh, du bist allzu schwach. Sieh dort! AMINE. Mein Eridon! EGLE. Das dacht ich. Armes Kind! er kommt, du zitterst schon Vor Freude, das ist nichts; willst du ihn je bekehren, Mußt du ihn ruhig sehn sich nahn, ihn ruhig hören. Das Wallen aus der Brust! die Röte vom Gesicht! Und dann – AMINE. O laß mich los! So liebt Amine nicht."
+        },
+        {
+          "part": "3. Szene",
+          "opening": "3. Szene Dritter Auftritt Eridon kommt langsam mit übereinandergelegten Armen, Amine steht auf und läuft ihm entgegen. Egle bleibt in ihrer Beschäftigung sitzen. AMINE ihn bei der Hand fassend. Geliebter Eridon! ERIDON küßt ihr die Hand. Mein Mädchen! EGLE für sich. Ach wie süße! AMINE. Die schönen Blumen! Sprich, mein Freund, w",
+          "middle": "int, hältst du für Kleinigkeiten; Das, was mich ärgert, hat bei dir nichts zu bedeuten. EGLE. Gut! nimmt's Amine leicht, so sag, was schadet's dir? ERIDON. Das hat sie oft gefragt; ja freilich schadet's mir! EGLE. Was denn? Amine wird nie andern viel erlauben. ERIDON. Zuwenig zum Verdacht, zuviel, sie treu zu glauben. EGLE. Mehr",
+          "closing": "einen Strauß zu pflücken! Ist er von deiner Hand, wie schön wird er mich schmücken! ERIDON. Du hast die Rose ja! AMINE. Ihr Lamon gab sie mir. Sie steht mir schön. ERIDON empfindlich. Jawohl – AMINE. Doch, Freund, ich geb sie dir, Daß du nicht böse wirst. ERIDON nimmt sie an und küßt ihr die Hand. Gleich will ich Blumen bringen."
+        },
+        {
+          "part": "4. Szene",
+          "opening": "4. Szene Vierter Auftritt Amine. Egle. Hernach. Lamon. EGLE. Gutherzig armes Kind, so wird dir's nicht gelingen! Sein stolzer Hunger wächst, je mehr daß du ihm gibst. Gib acht, er raubt zuletzt dir alles, was du liebst. AMINE. Verlier ich ihn nur nicht, das eine macht mir bange. EGLE. Wie schön! Man sieht es wohl, du liebst noch",
+          "middle": " hin, da rief mir Chloris zu. Da hab ich ihr den Hut mit Blumen schmücken müssen. EGLE. Was gab sie dir dafür? LAMON. Was? Nichts! Sie ließ sich küssen. Man tu auch, was man will, man trägt doch nie zum Lohn Von einem Mädchen mehr als einen Kuß davon. AMINE zeigt Eglen den Kranz mit der Schleife. Ist es so recht? EGLE. Ja, gib! ",
+          "closing": " Ich merk es wohl, ihr plagt euch um die Wette. EGLE als ein Zeichen, daß sie mit dem Kopfputze fertig ist. So! LAMON. Schön! AMINE. Ach, daß ich doch jetzt schon die Blumen hätte, Die Eridon mir bringt. EGLE. Erwart ihn immer hier. Ich geh und putze mich. Komm, Lamon, geh mit mir! Wir lassen dich allein und kommen bald zurücke."
+        },
+        {
+          "part": "5. Szene",
+          "opening": "5. Szene Fünfter Auftritt Amine. Hernach Eridon. AMINE. O welche Zärtlichkeit, beneidenswürd'ges Glücke! Wie wünscht ich – sollt es wohl in meinen Kräften stehn –, Den Eridon vergnügt und mich beglückt zu sehn! Hätt ich nicht soviel Macht ihm über mich gegeben, Er würde glücklicher und ich zufriedner leben. Versuch, ihm diese Ma",
+          "middle": ". Und jedes Mädchen – AMINE. Schätzt – ERIDON. Liebe ihn darum! AMINE. Vielleicht. ERIDON. Vielleicht? Verflucht! Gewiß! AMINE. Was machst du für Gebärden? ERIDON. Du fragst? Plagst du mich nicht? Ich möchte rasend werden. AMINE. Ich? Sag, bist du nicht schuld an mein und deiner Pein? Grausamer Eridon! wie kannst du nur so sein?",
+          "closing": "stehst! siehst mich nicht an! Bist du erzürnt auf mich? ERIDON fällt vor ihr nieder. Amine! Scham und Reu! Verzeih, ich liebe dich! Geh zu dem Fest! AMINE. Mein Freund, ich werde bei dir bleiben; Ein zärtlicher Gesang soll uns die Zeit vertreiben. ERIDON. Geliebtes Kind, geh! AMINE. Geh! hol deine Flöte her. ERIDON. Du willst's!"
+        },
+        {
+          "part": "6. Szene",
+          "opening": "6. Szene Sechster Auftritt AMINE. Er scheint betrübt, und heimlich jauchzet er. An ihn wirst du umsonst die Zärtlichkeit verlieren. Dies Opfer, rührt es ihn? Es schien ihn kaum zu rühren; Er hielt's für Schuldigkeit. Was willst du, armes Herz? Du murrst, drückst diese Brust. Verdient ich diesen Schmerz? Ja, wohl verdienst du ihn",
+          "middle": "ill! Ha! ich höre dort Schon die Musik. Es hüpft mein Herz, mein Fuß will fort. Ich will! Was drückt mir so die bange Brust zusammen! Wie ängstlich wird es mir! Es zehren heft'ge Flammen Am Herzen. Fort, zum Fest! Ach, er hält mich zurück! Armsel'ges Mädchen! Sieh, das ist der Liebe Glück! Sie wirft sich auf einen Rasen und wein",
+          "closing": "ust zusammen! Wie ängstlich wird es mir! Es zehren heft'ge Flammen Am Herzen. Fort, zum Fest! Ach, er hält mich zurück! Armsel'ges Mädchen! Sieh, das ist der Liebe Glück! Sie wirft sich auf einen Rasen und weint; da die andern auftreten, wischt sie sich die Augen und steht auf. Weh mir, da kommen sie! wie werden sie mich höhnen!"
+        },
+        {
+          "part": "7.Szene",
+          "opening": "7.Szene Siebenter Auftritt Amine. Egle. Lamon. EGLE. Geschwind! Der Zug geht fort! Amine! wie? in Tränen? LAMON hebt die Kränze auf. Die Kränze? EGLE. Was ist das? Wer riß sie dir vom Haupt? AMINE. Ich! EGLE. Willst du denn nicht mit? AMINE. Gern, wär es mir erlaubt. EGLE. Wer hat dir denn was zu erlauben? Geh und rede Nicht so ",
+          "middle": " Da muß sie einem nun den schönen Tanz verderben! Den Tanz mit rechts und links, sie kann ihn ganz allein, Wie sich's gehört; ich hofft auf sie, nun fällt's ihr ein, Zu Haus zu bleiben! Komm, ich mag ihr nichts mehr sagen. EGLE. Den Tanz versäumst du! Ja, du bist wohl zu beklagen. Er tanzt sich schön. Leb wohl! Egle will Aminen ",
+          "closing": "Er faßt Aminen bei der Hand, singt und tanzt. EGLE singt. Und wenn euch der Liebste mit Eifersucht plagt, Sich über ein Nicken, ein Lächeln beklagt, Mit Falschheit euch necket, von Wankelmut spricht, Dann singet und tanzet, da hört ihr ihn nicht. Lamon zieht im Tanz Aminen mit sich fort. AMINE im Abgehen. O bring ihn ja mit dir!"
+        },
+        {
+          "part": "8. Szene",
+          "opening": "8. Szene Achter Auftritt Egle. Hernach Eridon mit einer Flöte und Liedern. EGLE. Schon gut! Wir wollen sehn! Schon lange wünscht ich mir Gelegenheit und Glück, den Schäfer zu bekehren. Heut wird mein Wunsch erfüllt; wart nur, ich will dich lehren! Dir zeigen, wer du bist; und wenn du dann sie plagst! – Er kommt! Hör, Eridon! ERI",
+          "middle": " zu beneiden? ERIDON gerührt. O Egle! EGLE. Fürchte, daß der Götter Zorn entbrennt, Da der Beglückteste sein Glück so wenig kennt. Auf! sei zufrieden, Freund! Sie rächen sonst die Tränen Des Mädchens, das dich liebt. ERIDON. Könnt ich mich nur gewöhnen, Zu sehn, daß mancher ihr beim Tanz die Hände drückt, Der eine nach ihr sieht",
+          "closing": "ine, wärst du hier! ERIDON. Wär sie's! EGLE. Nur noch getrutzt! Wie schlimm erging' es dir! ERIDON. Ja, keifen würde sie. Du mußt mich nicht verraten. Ich habe dich geküßt, jedoch was kann's ihr schaden? Und wenn Amine mich auch noch so reizend küßt, Darf ich nicht fühlen, daß dein Kuß auch reizend ist? EGLE. Da frag sie selbst."
+        },
+        {
+          "part": "9. Szene",
+          "opening": "9. Szene Letzter Auftritt Amine. Egle. Eridon. ERIDON. Weh mir! AMINE. Ich muß, ich muß ihn sehen! Geliebter Eridon! Es hieß mich Egle gehen, Ich brach mein Wort, mich reut's; mein Freund, ich gehe nicht! ERIDON für sich. Ich Falscher! AMINE. Zürnst du noch? Du wendest dein Gesicht! ERIDON für sich. Was werd ich sagen! AMINE. Ac",
+          "middle": "ihn nicht verlieren. Ich kenn den Eridon und weiß, wie treu er ist. AMINE. Und hat – EGLE. Ja, das ist wahr, und hat mich doch geküßt. Ich weiß, wie es geschah, du kannst ihm wohl vergeben. Sieh! wie er es bereut! ERIDON fällt vor Aminen nieder. Amine! liebstes Leben! O zürne du mit ihr! sie machte sich so schön; Ich war dem Mun",
+          "closing": " gehst mit. AMINE. Komm mit zum Fest! ERIDON. Ich muß; Ein Kuß belehrte mich. EGLE zu Aminen. Verzeih uns diesen Kuß. Und kehrt die Eifersucht in seinen Busen wieder, So sprich von diesem Kuß, dies Mittel schlag ihn nieder. – Ihr Eifersüchtigen, die ihr ein Mädchen plagt, Denkt euren Streichen nach, dann habt das Herz und klagt."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Personen Personen. Egle Amine Eridon Lamon 1. Szene Erster Auftritt Amine und Egle sitzen an der einen Seite des Theaters und winden Kränze. Lamon kommt dazu und bringt ein Körbchen mit Blumen. LAMON indem er das Körbchen niedersetzt. Hier sind noch Blumen. EGLE. Gut! LAMON. Seht doch, wie schön sie sind! Die Nelke brach ich dir. EGLE. Die Rose! – LAMON. Nein, mein Kind! Aminen reich ich heut das ",
+      "closing": "t, Der eine nach ihr sieht, sie nach dem andern blickt, Auch das hat, wie du weißt, nicht gar soviel zu sagen. Ich hoffe, du wirst nie Aminen wieder plagen, Und denke, du gehst mit. AMINE. Komm mit zum Fest! ERIDON. Ich muß; Ein Kuß belehrte mich. EGLE zu Aminen. Verzeih uns diesen Kuß. Und kehrt die Eifersucht in seinen Busen wieder, So sprich von diesem Kuß, dies Mittel schlag ihn nieder. – Ihr Eifersüchtigen, die ihr ein Mädchen plagt, Denkt euren Streichen nach, dann habt das Herz und klagt.",
+      "edition_metadata": "Die Laune des Verliebten Goethe, Johann Wolfgang: Element 01005 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Entstanden 1767/68. Erstdruck in: Werke, Tübingen (Cotta) 1806. Uraufführung am 20.5.1779 in Weimar. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 7- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated single-act play edition, every numbered scene retained in original order. Front contains only title/genre/attribution. Existing explicit castList rule excludes only cast list. Scene opening/middle/closing sampled; not a critical-edition completeness certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "1767/68 composition, 1806 first print, 1779 premiere; Berliner Ausgabe edited by Siegfried Seidel, Aufbau 1960 ff. Editorial and jurisdiction rights remain pending.",
+      "speech_count": 263,
+      "verse_line_count": 662,
+      "stage_element_count": 67,
+      "narrative_review": "Nine ordered scenes: Egle and Lamon contrast with Eridon jealousy and Amine distress; Egle kiss demonstrates the double standard; final scene reconciles the lovers and returns to the festival.",
+      "completeness_phrase_review": "fehlt/fehlen occurrences inspected in dramatic dialogue: missing ribbon, personal faults, lack of money and attendance. None is a provider notice of missing source text. Header/front have no fragment/incomplete marker.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 992
+    },
+    {
+      "xml_id": "tg1090",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die Mitschuldigen",
+      "front_title_genre": "Johann Wolfgang Goethe Die Mitschuldigen Ein Lustspiel in einem Akte [Erste Fassung]",
+      "parts": [
+        "Personen",
+        "1. Szene",
+        "2. Szene",
+        "3. Szene",
+        "4. Szene",
+        "5. Szene",
+        "6. Szene",
+        "7. Szene",
+        "8. Szene",
+        "9. Szene",
+        "10. Szene",
+        "11. Szene",
+        "12. Szene",
+        "13. Szene",
+        "14. Szene",
+        "15. Szene"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Personen",
+          "opening": "Personen Personen. Alcest Sophie Söller Der Wirt",
+          "middle": "t Sophie Söller Der Wirt",
+          "closing": "Personen Personen. Alcest Sophie Söller Der Wirt"
+        },
+        {
+          "part": "1. Szene",
+          "opening": "1. Szene Erster Auftritt Das Theater ist geteilt, der Hauptteil stellt das Zimmer Alcests, der kleinere einen Alkoven vor. SÖLLER in einem Domino, den Hut auf, die Maske vorm Gesicht, ohne Schuhe, kömmt ganz leise zu einer Seitentüre herein, leuchtet vorsichtig mit einer Blendlaterne umher; da er sieht, daß alles still ist, kömm",
+          "middle": "d die Gelegenheit beim Kragen anzufassen, Der Durst verjagte mich von Wirtschaft, Frau und Haus. Er gebt herum und sucht. Ich kann so sachte gehn, vor mir läuft keine Maus. Mein Schwiegervater meint, ich sei die Nacht zum Balle, Das glaubt auch meine Frau, und ich betrüg sie alle. Er findet die Schatulle auf dem Tisch und zieht ",
+          "closing": " gehn, erschrickt und steht still. Schon wieder? Es geht was auf dem Gang. Es geht doch sonst nicht um. Der Teufel hat vielleicht sein Spiel; das Spiel wär dumm. Ist's eine Katze? Nein, das geht nicht wie ein Kater. Geschwind, es dreht am Schloß. Er springt in den Alkoven und sieht durch die Vorhänge. Behüt! mein Schwiegervater!"
+        },
+        {
+          "part": "2. Szene",
+          "opening": "2. Szene Zweiter Auftritt Der Wirt kömmt im Schlafrock, der Nachtmütze und Pantoffeln mit einem Wachsstock furchtsam zur Nebentüre herein. Söller im Alkoven, horchend. DER WIRT. Es ist ein närrisch Ding um ein empfindlich Blut! Es klopft, wenn man auch nur halbweg was Böses tut. Dächt ich nicht aus dem Brief was Wichtiges zu hol",
+          "middle": ". Ich find ihn nicht, den Brief. Er kriegt' ihn doch gewißlich. Vielleicht nahm er ihn mit! Das wäre mir verdrüßlich. Er sucht. SÖLLER im Alkoven. Du guter alter Narr! Ich seh wohl, es hat dich Der Diebs- und Zeitungsgott nicht halb so lieb wie mich. DER WIRT. Ich find ihn nicht. Er erschrickt. O Weh! Hör ich auch recht? Daneben",
+          "closing": "echt er mich vielleicht? DER WIRT. Es knistert, eben Als wär's ein Weiberschuh! SÖLLER getrost. Schuh! Nein, das bin ich nicht. DER WIRT blast den Wachsstock aus. Aus! Bleibe, wer da will! Geh auf! Er kann das Schloß in der Eile nicht aufmachen und läßt darüber den Wachsstock fallen; endlich stößt er die Türe auf und läuft fort."
+        },
+        {
+          "part": "3. Szene",
+          "opening": "3. Szene Dritter Auftritt Sophie mit einem Lichte, kömmt zur Haupttüre herein. Söller im Alkoven. SÖLLER erstaunt. Ein Weibsgesicht! Fast so wie meine Frau. Ich hoffe nicht. SOPHIE setzt das Licht auf den Tisch und kömmt hervor. Ich bebe Bei dem verwegnen Schritt. SÖLLER mit Karikatur. Sie ist's! so wahr ich lebe. Adieu, du arme",
+          "middle": "h, für meine Sünden Mußt ich mich, welch ein Muß! mit einem Vieh verbinden. SÖLLER. Ich, Vieh? Jawohl ein Vieh, von dem gehörnten Vieh! SOPHIE. Was seh ich! SÖLLER. Was Madam? SOPHIE. Des Vaters Wachsstock! Wie Kam der hierher? Vielleicht! Da werd ich fliehen müssen. Vielleicht belauscht er uns. SÖLLER. Oh! setz ihr zu, Gewissen",
+          "closing": ", grob, falsch! SÖLLER. Das bin ich! SOPHIE. Fürwahr! Wenn so ein Scheusal nicht den Abscheu gnug entschuldigt, So lob ich mir das Land, wo man dem Teufel huldigt. Er ist ein Teufel! SÖLLER ergrimmt. Was! Ein Teufel, Scheusal, ich! Ich halt's nicht länger aus! Er will herausbrechen, und da er Alcesten erblickt, fährt er zurücke."
+        },
+        {
+          "part": "4. Szene",
+          "opening": "4. Szene Vierter Auftritt Sophie. Söller im Alkoven. Alcest. ALCEST. Du wartest schon auf mich. SOPHIE. Dir wart ich immer gern. ALCEST. Du zitterst? SOPHIE. Die Gefahren Von hier und dort. Sie deutet auf Alcesten und auf die Türe. SÖLLER. Du, dir! Das sind Präliminaren. SOPHIE. Du weißt es, was mein Herz um deinetwillen litt. D",
+          "middle": "bte. ALCEST. Er liebt, er klagt wie du. SOPHIE. Das lindert meine Pein, Von einem wenigstens, von dir beklagt zu sein. Sie faßt ihn bei der Hand. Alcest, bei dieser Hand, der teuern Hand, beschwöre Ich dich, behalte mir dein Herz gewogen. SÖLLER. Höre! Wie schön sie tut. SOPHIE zärtlich. Dies Herz, das nur für dich empfand, Kenn",
+          "closing": "n dieser sichern Zeit, Versagt dem Freunde nicht den Mund zu Freundschaftsküssen Ein Freund ist auch ein Mensch. SÖLLER. Sie scheint es gut zu wissen. SOPHIE. Leb wohl! ALCEST. Vergiß es nie, daß ich der Deine sei! SÖLLER erholt. Das Ungewitter zieht mir nah am Kopf vorbei. Sophie geht, Alcest begleitet sie zur Haupttüre hinaus."
+        },
+        {
+          "part": "5. Szene",
+          "opening": "5. Szene Fünfter Auftritt SÖLLER im Alkoven. O Tod! Er geht mit ihr! Weh mir! ich bin verloren. Heraus aus deinem Nest. Er wagt sich halb aus dem Alkoven und horcht. Ich bin auf beiden Ohren Entweder würklich taub. Sie ist doch noch nicht fort! Und dennoch rührt sich nichts; ich höre nicht ein Wort. Wie wär es, wenn ich mich ein",
+          "middle": "s. Versuch's! Er traut nicht. Das ist zuviel gewagt. In der äußersten Karikatur von Verlegenheit. Was fang ich an! Ich bin ein Hahnrei! Er rennt mit dem Kopfe wider die Wand. Ah! es ragt An meiner Stirne schon das Zeichen meiner Würde Hervor! Was ist zu tun? Er schlägt auf die Tasche. Komm, meine teure Bürde, Komm, rette dich mi",
+          "closing": " meiner Würde Hervor! Was ist zu tun? Er schlägt auf die Tasche. Komm, meine teure Bürde, Komm, rette dich mit mir, und leite mich zum Wein. Solang man trinken kann, kann man noch glücklich sein. Der wohlgekrönte Stand ist keiner von den bös'ten; Als Hahnrei kann man sich eh als am Galgen trösten. Eilig durch die Nebentüre fort."
+        },
+        {
+          "part": "6. Szene",
+          "opening": "6. Szene Sechster Auftritt ALCEST. Ihr großen Geister sagt, daß keine Tugend sei; Daß Liebe Wollust ist und Freundschaft Heuchelei. Daß man kein einzig Herz, das widerstünde, findet; Daß nur Gelegenheit die Tugend überwindet; Daß es, wenn man in uns das Laster je vermißt, Beim Jüngling Blödigkeit und Furcht beim Mädchen ist. Es ",
+          "middle": "ich nur, daß ich die Nase rümpfe! Gnug das gewohnte Spiel vom Faun und von der Nymphe. So dacht ich. Sah sie oft. Allein, da fühlt ich was. Ihr lüderlichen Herrn, so sagt mir, was ist das, Das hier mich immer schilt, hier immer für sie redet, Mir alle Kühnheit raubt und jeden Anschlag tötet. Sie nennt mich ihren Freund, eröffnet",
+          "closing": "ünfundzwanzig mehr. Seit heute nachmittag! Wer konnte sie entwenden? Die Schlüssel kamen nicht die Zeit aus meinen Händen. Wer war im Zimmer? Ha! Sophie! Gedanke fort! Mein Diener, o der liegt an einem sichern Ort, Er schläft. Gleich will ich hin, ihn eilig aufzuwecken, Ein Dieb beim Überfall verrät sich leicht durchs Schröcken."
+        },
+        {
+          "part": "7. Szene",
+          "opening": "7. Szene Siebenter Auftritt Die Stube des Wirts. Der Wirt im Schlafrocke, in einem Sessel, hinter einem Tische, worauf ein bald abgebrannt Licht, Koffeezeug, Pfeifen und die Zeitungen. Nach den ersten paar Zeilen steht er auf und zieht sich in diesem Auftritt und im Anfang des folgenden an. DER WIRT. Es steht mit Polen jetzt nic",
+          "middle": "ch ein Bärenhäuter! Laut. Du bist ein gutes Kind! Und mein Vertraun zu dir! Wart nur. Er sieht nach der Türe. SOPHIE vor sich. Gebt acht, er kömmt und offenbart sich mir. DER WIRT. Ich kenne dich, Sophie, du bist kein Freund vom Lügen. SOPHIE. Eh hab ich aller Welt als Ihnen was verschwiegen, Drum hoff ich, dieses Mal auch zu ve",
+          "closing": "e denn nicht auch, heut früh – DER WIRT. Ich krieg dich bei den Haaren, Wenn du nicht schweigst und gehst. Sophie geht weinend DER WIRT. Du treibst den Spaß zu weit. Nichtswürd'ge! Sie ist fort! Es war ihr hohe Zeit. Vielleicht bildt sie sich ein, mit Leugnen durchzukommen. Das Geld ist einmal fort, und gnug, sie hat's genommen."
+        },
+        {
+          "part": "8. Szene",
+          "opening": "8. Szene Achter Auftritt Alcest in Gedanken. Der Wirt. DER WIRT verlegen und bittend. Ich bin recht sehr bestürzt, daß ich erfahren muß – Ich sehe, gnäd'ger Herr, Sie sind noch voll Verdruß. Doch bitt ich, vorderhand es gnädigst zu verschweigen, Es wird sich wohl ein Weg zum Wiederkommen zeigen. Kommt's einmal in die Stadt, da f",
+          "middle": "f's nicht sagen. DER WIRT. Aus Polen, denk ich wohl! ALCEST. Sie werden's nicht ertragen. DER WIRT. Vielleicht vom Könige. ALCEST. Vom armen König? Nein! DER WIRT. Gewiß vom Türkenmarsch. ALCEST. Vom Türken! Das kann sein. DER WIRT. Doch nicht vom Paoli. ALCEST. Ich wollte nicht drauf schwören. DER WIRT. Vom Prinz von Travental.",
+          "closing": "chzuverehrender« – ALCEST wie oben. Ich bin ganz stumm davon! DER WIRT wie oben. Ich wollt, er wär es. »Herr« – ALCEST wie oben. So hören Sie! DER WIRT wie oben. »Patron« – ALCEST. Sie sind ein dummer Kerl! DER WIRT. Von Herzen gern. ALCEST. Sie taugen Zu nichts! DER WIRT. Ja, gnäd'ger Herr. ALCEST. Ich will es schon gebrauchen."
+        },
+        {
+          "part": "9. Szene",
+          "opening": "9. Szene Neunter Auftritt DER WIRT liest und spricht dazwischen. »Und Gönner!« Ist er fort? »Die viele Gütigkeit, Die mir schon manchen Fehl verziehen hat, verzeiht Mir, hoff ich, diesmal auch.« – Was gibt's denn zu verzeihen? »Ich weiß es, gnäd'ger Herr, daß Sie sich mit mir freuen.« Schon gut! – »Der Himmel hat mir heut ein Gl",
+          "middle": "icht so ungenossen aus, Alcest! Ich will dich schon! Du sollst mir aus dem Haus. Mich, einen alten Mann, so schändlich anzuführen! Wie möcht ich ihm an Hals! Ich ließ ihn gern zitieren. Doch meine Tochter! Oh! das Henkersding geht schief! Und ich verrate sie um den Gevatternbrief. Er faßt sich in die Perücke. Schweinsaug'ger Och",
+          "closing": "ert Flügeln, Ich möcht die ganze Welt, Sonn, Mond und Sterne prügeln. Ich sterbe, wenn ich nicht! Zerbräch nur eins ein Glas, So hätt ich doch Raison. Beging' der Jung nur was. Er stößt auf einen Sessel und prügelt ihn aus. Was bist du staubigt! Nu, komm her, du sollst mich laben! Alcest, o möcht ich doch so deinen Buckel haben!"
+        },
+        {
+          "part": "10. Szene",
+          "opening": "10. Szene Zehnter Auftritt Der Wirt schlägt immer zu, Söller kömmt ganz in der ersten Kulisse heraus und erschrickt; er ist im Domino, die Maske auf den Arm gebunden, und hat ein kleines Räuschchen. SÖLLER. Was gibt's! Was! ist er toll! Nun sei auf deiner Hut; Sonst wirst du gar vielleicht des Sessels Substitut. Was für ein böse",
+          "middle": "anzen Leib. SÖLLER für sich. Ei wohl, Motion macht warm. Er zeigt sich dem Wirt. Herr Vater! DER WIRT. Ah Mosje! Er lebt die Nacht beim Sause. Ich quäl mich Tag und Nacht und Er läuft aus dem Hause. Da trägt der Fasnachtsnarr zum Tanz und Spiel sein Geld Und lacht, wenn hier im Haus der Teufel Fasnacht hält. SÖLLER. So aufgebrac",
+          "closing": "ld Und lacht, wenn hier im Haus der Teufel Fasnacht hält. SÖLLER. So aufgebracht. DER WIRT. O wart! ich will mich nicht mehr quälen. SÖLLER. Was gab's? DER WIRT zornig. Alcest! Sophie! Soll ich's Ihm noch erzählen! SÖLLER. Nein! Nein! DER WIRT. Wärt Ihr geholt, so hätt ich endlich Ruh! Und der verdammte Kerl, der Kandidat, dazu."
+        },
+        {
+          "part": "11. Szene",
+          "opening": "11. Szene Eilfter Auftritt SÖLLER mit Angst und Karikatur vor Furcht. Was gab's! Weh dir! Vielleicht in wenig Augenblicken! – Gib deine Stirne preis, parier nur deinen Rücken. Vielleicht ist's raus! O weh! Ach, wüßt' ihr, wie mir's graust. Es wird mir siedend heiß! So war's dem Doktor Faust Nicht halb zumut; nicht halb war's so ",
+          "middle": "Der Galgen da! Der Hahnrei in der Mitten! Er läuft wie unsinnig herum, endlich besinnt er sich. O Memme, Bösewicht, den jede Larve schröckt! Pfeif, Spitzmaus! Männchen, pfeif, daß man dich recht entdeckt. Vielleicht ist's nicht so schlimm! Ich will es schon erfahren! Er erblickt Alcesten und läuft fort. O weh! er ist's! er ist's",
+          "closing": "der Mitten! Er läuft wie unsinnig herum, endlich besinnt er sich. O Memme, Bösewicht, den jede Larve schröckt! Pfeif, Spitzmaus! Männchen, pfeif, daß man dich recht entdeckt. Vielleicht ist's nicht so schlimm! Ich will es schon erfahren! Er erblickt Alcesten und läuft fort. O weh! er ist's! er ist's! Er faßt mich bei den Haaren."
+        },
+        {
+          "part": "12. Szene",
+          "opening": "12. Szene Zwölfter Auftritt ALCEST. Solch einen schweren Streit empfand dies Herz noch nie. Das seltene Geschöpf, in dem die Phantasie Des zärtlichen Alcests das Bild der Tugend ehrte; Die ihn den höchsten Grad der süßten Liebe lehrte; Ihm Gottheit, Mädchen, Freund, in allem alles war, Jetzt so herabgesetzt! Es überläuft mich! Z",
+          "middle": " Braucht Geld! Geschwind, Alcest, der Pfennig, den du gibst, Trägt seinen Taler. Nun hat sie sich's selbst genommen; Schon gut; da mag sie noch einmal mit Tugend kommen. Geh wie ein Débauché, und sag mit kaltem Blut: Madam, Sie haben doch das Geld genommen? Gut. Es ist mir herzlich lieb, nur ohne Furcht bedienen Sie sich des wen",
+          "closing": "hnen. Dann den vertrauten Ton, von halbem Mann und Frau! Und selbst die Tugend nimmt nicht alles so genau, Wenn man hübsch sachte geht. Weit eher wird sie weichen. Sie kommt! Du bist bestürzt; das ist ein schlimmes Zeichen. Alcest, du schickst dich nicht zur Bosheit, zum Betrug, Dein Herz ist übrig bös, allein nicht stark genug."
+        },
+        {
+          "part": "13. Szene",
+          "opening": "13. Szene Dreizehnter Auftritt Alcest. Sophie. SOPHIE. Was machen Sie, Alcest? Sie scheinen mich zu fliehen. Hat denn die Einsamkeit so viel, Sie anzuziehen? ALCEST munter. Für diesmal weiß ich nichts, was mich Besondres zog. Wer kennt auch stets den Grund von einem Monolog? SOPHIE. Zwar der Verlust ist groß und kann Sie billig ",
+          "middle": "ie ich. Nimm alles, was du willst, Sophie, nur liebe mich. Sophie schweigt. Befiehl; du findest mich zu allem gleich erbötig. SOPHIE stolz, indem sie sich von ihm losreißt. Respekt vor Ihrem Geld, allein ich hab's nicht nötig. Was ist das für ein Ton? Ich weiß nicht, faß ich's recht? Ha, Sie verkennen mich! ALCEST spottend. Oh! ",
+          "closing": " Sophie! SOPHIE. Mir vom Gesicht. ALCEST. Verzeihn Sie! SOPHIE. Weg von mir! Nein, ich verzeih es nicht. Mein Vater scheut sich nicht, mir meinen Ruf zu rauben. Und Sie, Alcest, und Sie! Sie konnten's würklich glauben? Mein Vater, wissen Sie's, mein Vater hat's getan. Nicht seine Tochter, nein die Bosheit klagt ihn an. Eilig ab."
+        },
+        {
+          "part": "14. Szene",
+          "opening": "14. Szene Vierzehnter Auftritt Alcest, hernach Söller. ALCEST wirft sich in Sessel. Nun, Herr Alcest, wie steht's! nun wärst du ziemlich klüger! Der Vater und Sophie! Und eins ist der Betrüger. Doch sind sie beide sonst beständig, treu und rein! Ha! Söller! Dieser Kerl! Doch nein, es kann nicht sein! Er war die ganze Nacht nicht",
+          "middle": " Und zwar zum Hahnrei schon gekrönt in Mutterleibe. ALCEST herausbrechend. Herr Söller! SÖLLER. Soll er was? ALCEST zurückhaltend. Ich sag Ihm, sei Er still. SÖLLER. Ich will doch sehn, wer mir das Maul verbieten will! ALCEST grimmig. Hätt ich Ihn anderswo, ich wies' Ihm, wer es wäre. SÖLLER trocken. Der beste Champion für meine",
+          "closing": "a fällt mir etwas ein! Sie gehn par compagnie mit auf den Rabenstein. ALCEST. Herr Söller! SÖLLER. Das Gesetz hilft auch euch Herrn vom Brote. Er macht ein Zeichen des Köpfens. ALCEST. Oh, übers alte Zeug, in praxi ist's nicht Mode. Gehangen werden Sie, zum wenigsten gestäupt! SÖLLER zeigt die Stirne. Gebrandmarkt bin ich schon."
+        },
+        {
+          "part": "15. Szene",
+          "opening": "15. Szene Funfzehenter Auftritt Alcest. Söller. Sophie. Der Wirt. SOPHIE im Fond. Mein harter Vater bleibt Bei dem verhaßten Ton. DER WIRT im Fond. Das Mädchen will nicht weichen. SOPHIE. Da ist Alcest! DER WIRT erblickt Alcesten. Aha! SOPHIE. Es muß, es muß sich zeigen. DER WIRT zum Alcest. Mein Herr! Sie ist der Dieb. SOPHIE a",
+          "middle": "d! SÖLLER. Ja, sie hat mir ziemlich warm gemacht. ALCEST zum Wirt. Und Sie? DER WIRT. Ja, Herr Alcest, und ich war auch gekommen! Und der verwünschte Brief! Ich war so eingenommen. Ich dacht, es schrieb ein Prinz, ein polnischer Magnat. Und aus dem Prinzen ward ein Pachter Kandidat. ALCEST. Verzeihen Sie den Scherz. Und Sie, Sop",
+          "closing": "iehl nicht mehr. SÖLLER. Die Länge bringt die Ferne. ALCEST. Herr Wirt, nimm Er das Geld und teilt es. DER WIRT. Wie! ALCEST. Ihr drei! Herr Söller, hoff ich, wird hübsch höflich, still und treu. Doch untersteht Er sich, noch einmal anzufangen, So – Er zeigt ihm das Hängen. SÖLLER. Nein, das wär zuviel, ein Hahnrei und gehangen."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Personen Personen. Alcest Sophie Söller Der Wirt 1. Szene Erster Auftritt Das Theater ist geteilt, der Hauptteil stellt das Zimmer Alcests, der kleinere einen Alkoven vor. SÖLLER in einem Domino, den Hut auf, die Maske vorm Gesicht, ohne Schuhe, kömmt ganz leise zu einer Seitentüre herein, leuchtet vorsichtig mit einer Blendlaterne umher; da er sieht, daß alles still ist, kömmt er mit leisen Schri",
+      "closing": "b ich's selbsten mit. ALCEST. Und Sie verzeihen doch auch unserm Söller! SOPHIE. Gerne. Sie gibt ihm die Hand. Da! ALCEST zum Wirt. Allons. DER WIRT gibt ihm die Hand. Stiehl nicht mehr. SÖLLER. Die Länge bringt die Ferne. ALCEST. Herr Wirt, nimm Er das Geld und teilt es. DER WIRT. Wie! ALCEST. Ihr drei! Herr Söller, hoff ich, wird hübsch höflich, still und treu. Doch untersteht Er sich, noch einmal anzufangen, So – Er zeigt ihm das Hängen. SÖLLER. Nein, das wär zuviel, ein Hahnrei und gehangen.",
+      "edition_metadata": "Die Mitschuldigen Goethe, Johann Wolfgang: Element 01006 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erste Fassung. Entstanden 1768/69. Erstdruck dieser Fassung in: Bausteine (Halle), 1909. Uraufführung am 30.11.1776 in Weimar. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 31- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated single-act play edition, every numbered scene retained in original order. Front contains only title/genre/attribution. Existing explicit castList rule excludes only cast list. Scene opening/middle/closing sampled; not a critical-edition completeness certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "First one-act version, 1768/69 composition, first print of this version Bausteine 1909, 1776 premiere. Berliner Ausgabe edited by Siegfried Seidel, Aufbau 1960 ff. Not conflated with later three-act version. Editorial and jurisdiction rights remain pending.",
+      "speech_count": 426,
+      "verse_line_count": 889,
+      "stage_element_count": 197,
+      "narrative_review": "Fifteen ordered scenes: Soeller theft, innkeeper snooping and Sophie/Alcest meeting generate mutual suspicions; final scene discloses each fault, shares the money and resolves the one-act intrigue.",
+      "completeness_phrase_review": "fehlt/fehlen occurrences inspected in dramatic dialogue: missing ribbon, personal faults, lack of money and attendance. None is a provider notice of missing source text. Header/front have no fragment/incomplete marker.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 1512
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg1114",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Prometheus",
+      "reason": "front_explicitly_labels_Dramatisches_Fragment; refuse_whole_unit",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "front_text": "Johann Wolfgang Goethe Prometheus Dramatisches Fragment",
+      "edition_metadata": "Prometheus Goethe, Johann Wolfgang: Element 01008 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Entstanden 1773, Erstdruck in: Werke, Ausgabe letzter Hand, Stuttgart (Cotta) 1830. Uraufführung am 14.4.1774 in Berlin. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 176- Hamburg drama",
+      "body_opening": "1. Akt Erster Akt Prometheus. Merkur. PROMETHEUS. Ich will nicht, sag es ihnen! Und kurz und gut, ich will nicht! Ihr Wille gegen meinen! Eins gegen eins, Mich dünkt, es hebt sich! MERKUR. Deinem Vater Zeus das bringen? Deiner Mutter? PROMETHEUS. Was Vater! Mutter! Weißt du, woher du kommst? Ich stand, als ich zum erstenmal bemerkte Die Füße stehn, Und reichte, da ich Diese Hände reichen fühlte, Und fand die achtend meiner Tritte, Die du nennst Vater, Mutter. MERKUR. Und reichend dir Der Kindheit note Hülfe. PROMETHEUS. Und dafür hatten sie Gehorsam meiner Kindheit. Den armen Sprößling zu bilden Dahin, dorthin, nach dem Wind ihrer Grillen. ME",
+      "body_closing": " Sturm dein Herz erschwillt, In Tränen sich erleichtern will und seine Glut vermehrt, Und alles klingt an dir und bebt und zittert, Und all die Sinne dir vergehn, Und du dir zu vergehen scheinst Und sinkst, und alles um dich her Versinkt in Nacht, und du, in inner eigenem Gefühle, Umfassest eine Welt: Dann stirbt der Mensch. PANDORA ihn umhalsend. O, Vater, laß uns sterben! PROMETHEUS. Noch nicht. PANDORA. Und nach dem Tod? PROMETHEUS. Wenn alles – Begier und Freud und Schmerz – Im stürmenden Genuß sich aufgelöst, Dann sich erquickt in Wonneschlaf, – Dann lebst du auf, aufs jüngste wieder auf, Aufs neue zu fürchten, zu hoffen und zu begehren!",
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-14",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-14. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1079",
+      "title": "Die Laune des Verliebten",
+      "source_internal_new_segments": 17,
+      "quality_rejections": {},
+      "source_block_count": 1011
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1090",
+      "title": "Die Mitschuldigen",
+      "source_internal_new_segments": 23,
+      "quality_rejections": {},
+      "source_block_count": 1543
+    }
+  ],
+  "temporary_validated_research_segments": 40,
+  "existing_global_exact_overlap_at_audit": 3,
+  "potential_new_global_segments_at_audit": 37,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121933,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-14T12:03:03.438680+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "d86362e3ec9b474a2b4adb9cf55ba3110c17e599ecc59e88a92fc7aa05461b78",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373541,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "5656aa876a4ee4652c7f5c65c14a042ca7d29708f392cd82f62a93645bb63e0a",
+      "full-tests.log": "a2754a2d4af4ddeedcc3ca003f7c0de66e9191dac10731765ed9ecb920bdf4ba"
+    }
+  },
+  "free_bytes_at_publication": 499860406272,
+  "source_manifest_receipt_count_after": 30,
+  "live_import_verified_at": "2026-11-14T12:33:53.367627+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1079",
+      "state": "complete",
+      "valid_segments": 17,
+      "new_segments": 15,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1090",
+      "state": "complete",
+      "valid_segments": 23,
+      "new_segments": 22,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121970,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 37,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "272e57bbabab989930661411de526eda74ff64bd74284802ad9f7e390ba1dd16",
+    "publish_batch.py": "edee29fdc3dfa31cfcf323a07d24715d8dc9553d90b0b5c7e4bcdd4019d905ba",
+    "finalize_batch.py": "f88692a6bbe8afd542fe6d97e0373d2ce7665ac94060fb2a1d0384e28e5afe77"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-14T12:33:53.368298+00:00",
+  "free_bytes_after_run": 498819354624
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "state_dir": "dataset_sources/work/pipeline",
+  "target_metric": "validated_research_segments",
+  "target_segments": 10000000,
+  "min_chars": 500,
+  "max_chars": 2400,
+  "batch_records": 25,
+  "max_asset_bytes": 30000000,
+  "min_free_bytes": 15000000000,
+  "max_store_bytes": 80000000000,
+  "poll_seconds": 60,
+  "max_attempts": 5,
+  "retry_base_seconds": 30,
+  "queues": [
+    "dataset_sources/work/pipeline/queue.jsonl"
+  ],
+  "stats_path": "dataset_sources/work/corpus/explorer/segment-stats.json",
+  "local_refresh": {
+    "enabled": true,
+    "interval_seconds": 21600,
+    "catalog_dir": "dataset_sources/work/corpus/explorer",
+    "queue": "dataset_sources/work/pipeline/queue.jsonl"
+  },
+  "allowed_sources": {
+    "gutenberg": {
+      "access_basis": "Existing official mirror snapshot; local research processing with item-level release review pending",
+      "allowed_rights_statuses": [
+        "unreviewed",
+        "approved"
+      ],
+      "evidence_urls": [
+        "https://www.gutenberg.org/policy/permission",
+        "https://www.gutenberg.org/help/mirroring.html"
+      ]
+    },
+    "soranoha": {
+      "access_basis": "Existing official rights-assessed Soranoha bulk snapshot",
+      "allowed_rights_statuses": [
+        "public-domain",
+        "approved"
+      ],
+      "evidence_urls": [
+        "https://soranoha.org/rights",
+        "https://soranoha.org/start-here"
+      ]
+    },
+    "dracor": {
+      "access_basis": "Previously audited open-license corpora only; excluded corpora cannot enter the queue",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending",
+        "approved"
+      ],
+      "evidence_urls": [
+        "https://dracor.org/doc/corpora"
+      ]
+    },
+    "eltec": {
+      "access_basis": "Previously audited official releases with explicit public-domain text and open markup evidence",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending",
+        "approved"
+      ],
+      "evidence_urls": [
+        "https://www.distant-reading.net/eltec/"
+      ]
+    },
+    "textgrid": {
+      "access_basis": "Audited Digital Library literature text-only v2 snapshot; provider-demarcated literary candidates only, item rights and completeness review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_unit_xml_id": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://textgridrep.de/browse/47bv7.0"
+      ]
+    },
+    "dta_dibilit": {
+      "access_basis": "Audited commit-pinned official DiBiLit TEI snapshot under CC BY-SA 4.0; literary genre directories only, release review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://github.com/deutschestextarchiv/DiBiLit-Korpus"
+      ]
+    },
+    "dta_nschatz": {
+      "access_basis": "Audited commit-pinned official 70-text novella collection under CC BY-SA 4.0; corrected OCR, release review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "evidence_urls": [
+        "https://github.com/deutschestextarchiv/nschatz_deu"
+      ]
+    },
+    "perseus": {
+      "access_basis": "Audited commit-pinned canonical stage-play candidates with explicit edition-header CC BY-SA 4.0; item and release review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://github.com/PerseusDL/canonical-greekLit",
+        "https://github.com/PerseusDL/canonical-latinLit"
+      ]
+    },
+    "standardebooks": {
+      "access_basis": "Commit-pinned official Standard Ebooks source repositories; complete saved source tree and OPF reading order are verified, prose-fiction bodymatter only, jurisdiction review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "evidence_urls": [
+        "https://standardebooks.org/about",
+        "https://github.com/standardebooks"
+      ]
+    },
+    "wikisource": {
+      "access_basis": "Explicitly audited complete Chinese literary works from revision-pinned official ProofreadPage snapshots; only quality3/4 scan pages, offline reproducible TEI, item rights review pending",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+        "https://www.mediawiki.org/wiki/Extension:ProofreadPage"
+      ]
+    },
+    "kanripo": {
+      "access_basis": "Reviewed premodern narrative editions in the commit-pinned Wenyuange Siku Quanshu transcription; CC BY-SA 4.0 credit and source locator retained.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://github.com/kanripo",
+        "https://github.com/kanripo/KR-Catalog"
+      ]
+    },
+    "shiqu": {
+      "access_basis": "Commit-pinned anthology of historical Chinese novels, with original Wikisource revisions, per-page SHA-256 and CC BY-SA 4.0 attribution.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://github.com/yysun/shiqu",
+        "https://zh.wikisource.org/wiki/Wikisource:版权信息"
+      ]
+    },
+    "openguji": {
+      "access_basis": "Item-attributed Chinese premodern fiction/drama in official OpenGuji fixed snapshots, with explicit CC BY-SA 4.0 source revision and chapter evidence.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://github.com/open-guji/book-text",
+        "https://www.openguji.com/"
+      ]
+    },
+    "textcourt": {
+      "access_basis": "Individually reviewed complete Oxford court scripts, pinned source XML and article metadata, TEI performance ranges and attributed CC BY-SA 4.0.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://portal.sds.ox.ac.uk/Textcourt_Drama_Scripts",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    "wikimedia_facsimile": {
+      "access_basis": "Edition-specific offline verification of a historical public-domain imprint and its public-domain scan; independently page-transcribed excerpts.",
+      "allowed_rights_statuses": [
+        "public_domain_facsimile_transcription"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/Template:PD-scan",
+        "https://commons.wikimedia.org/wiki/Commons:Licensing"
+      ]
+    },
+    "tcp_eebo": {
+      "access_basis": "Commit-pinned official EEBO-TCP TEI P5 transcriptions filtered by reproducible, sample-verified high-precision literary rules; CC0/unrestricted TCP text only, page images excluded, release review pending.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://github.com/textcreationpartnership/Texts"
+      ]
+    },
+    "tcp_ecco": {
+      "access_basis": "Released ECCO-TCP TEI P5 transcriptions extracted from audited local archive and filtered by reproducible, sample-verified high-precision literary rules; CC0/unrestricted TCP text only, page images excluded, release review pending.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://github.com/Text-Creation-Partnership/ECCO-TCP"
+      ]
+    },
+    "tcp_evans": {
+      "access_basis": "Released Evans-TCP TEI P5 transcriptions extracted from audited local archive and filtered by reproducible, sample-verified high-precision literary rules; CC0/unrestricted TCP text only, page images excluded, release review pending.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://github.com/Text-Creation-Partnership/Evans-TCP"
+      ]
+    },
+    "zh_wikisource_editions": {
+      "access_basis": "Audited globally public-domain Chinese stage plays and novels from revision-pinned zh.wikisource API snapshots with per-section oldid URLs, SHA-256 receipts, and CC BY-SA 4.0 attribution.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "evidence_urls": [
+        "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    "scp_cn_fiction": {
+      "access_basis": "Community-rated native Simplified Chinese original tales from SCP Foundation CN (CC BY-SA 3.0), with explicit per-story author attribution, source URL, SHA-256 receipts, and no script conversion.",
+      "allowed_rights_statuses": [
+        "open_corpus_underlying_review_pending"
+      ],
+      "require_manifest_file_sha256": true,
+      "require_worker_category": true,
+      "required_item_license_prefix": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "evidence_urls": [
+        "https://scp-wiki-cn.wikidot.com/licensing-guide",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ]
+    }
+  }
+}

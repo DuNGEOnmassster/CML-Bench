@@ -1,0 +1,347 @@
+{
+  "at": "2026-12-03T07:38:45.152958+00:00",
+  "baseline": 6246926,
+  "global_segments": 6249059,
+  "production_net": 2133,
+  "this_batch_zh_first_contributions": 2133,
+  "concurrent_other_net": 0,
+  "other_language_added_this_run": 0,
+  "remaining": 3750941,
+  "benchmark_ready_segments": 0,
+  "primary_zh": {
+    "records": 794,
+    "complete": 787,
+    "valid_segment_links": 44160,
+    "first_contributions": 43341
+  },
+  "editions": [
+    {
+      "record_id": "zh_wikisource_editions:houhan-yanyi@97a49d4d50ae",
+      "state": "complete",
+      "valid_segments": 264,
+      "new_segments": 264,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:liangjin-yanyi@520ce2b116bc",
+      "state": "complete",
+      "valid_segments": 266,
+      "new_segments": 266,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:mingshi-yanyi@16f1ebbf7597",
+      "state": "complete",
+      "valid_segments": 216,
+      "new_segments": 216,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:nanbeishi-yanyi@2f6d59d1ebf6",
+      "state": "complete",
+      "valid_segments": 293,
+      "new_segments": 293,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:qianhan-yanyi@839f1a8a8fbf",
+      "state": "complete",
+      "valid_segments": 264,
+      "new_segments": 264,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:qingshi-yanyi@0179babb4519",
+      "state": "complete",
+      "valid_segments": 274,
+      "new_segments": 274,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:songshi-yanyi@5208c2f4fe9d",
+      "state": "complete",
+      "valid_segments": 269,
+      "new_segments": 269,
+      "error": null
+    },
+    {
+      "record_id": "zh_wikisource_editions:tangshi-yanyi@23d200b8f7d5",
+      "state": "complete",
+      "valid_segments": 287,
+      "new_segments": 287,
+      "error": null
+    }
+  ],
+  "db_inode": 52246959,
+  "free_bytes": 432305242112,
+  "reconciliation": {
+    "count_segments": 6249059,
+    "sum_record_first": 6249059,
+    "counters": {
+      "validated_research_segments": 6249059,
+      "benchmark_ready_segments": 0
+    }
+  },
+  "source_evidence": {
+    "all_narrative_chapters": 100,
+    "prefaces_excluded": true,
+    "per_chapter_oldid_raw_sha_retained": true,
+    "facsimile_collation": false,
+    "rights_receipt": "work/zh-editions-batch2-20261203/rights-source-receipt.json",
+    "benchmark_approval": false
+  },
+  "unresolved": [
+    "OpenGuji and Shiqu GitHub API directory delta unknown: HTTP 403 rate limit",
+    "Oxford 538 frozen originals and Harvard 498 v1.1 originals not redownloaded",
+    "Remaining verified queue plays/novels not yet processed",
+    "民國演義 held out: continuation authorship requires separate review"
+  ],
+  "completed_at": "2026-12-03T07:43:56.695351+00:00",
+  "tests": {
+    "dataset_sources": 104,
+    "catalog": 13,
+    "isolated_editions": 8,
+    "isolated_source_spans": 2133,
+    "integrity": "ok",
+    "idempotence": "no insert on repeat"
+  },
+  "public_delivery": {
+    "manifest_sha256": "f59557d3ba6716296b67548be54f963d1eb0de390c49815dd438fb736c9ebe38",
+    "files_checked": 34,
+    "editions_checked": 8,
+    "source_segment_positions_verified": 2133,
+    "both_anonymous_match_local": true,
+    "results": [
+      {
+        "site": "original",
+        "file": "manifest.json",
+        "bytes": 557003,
+        "sha256": "f59557d3ba6716296b67548be54f963d1eb0de390c49815dd438fb736c9ebe38"
+      },
+      {
+        "site": "original",
+        "file": "edition-e8ce9535cb0f5fae1f89.bin",
+        "bytes": 909405,
+        "sha256": "e8ce9535cb0f5fae1f890242e9c3975c16fe42592388ae9ab12ce500cc20ce1b"
+      },
+      {
+        "site": "original",
+        "file": "provenance-651e95421c39df6a00c1.json",
+        "bytes": 36537,
+        "sha256": "651e95421c39df6a00c13b23afc8e2f2fab324107f165f8a25f17ed4823df6a6"
+      },
+      {
+        "site": "original",
+        "file": "edition-b558a2c4a305a2ef8411.bin",
+        "bytes": 891353,
+        "sha256": "b558a2c4a305a2ef8411c578a96c35ea15db91563bb7412f060a818b312409de"
+      },
+      {
+        "site": "original",
+        "file": "provenance-781b49db088988dac4fa.json",
+        "bytes": 36225,
+        "sha256": "781b49db088988dac4fa6ae764c3179e95ca4a8223bd3d3a607df40c7ec59e87"
+      },
+      {
+        "site": "original",
+        "file": "edition-ceee2f56bf2ba32fd14f.bin",
+        "bytes": 712626,
+        "sha256": "ceee2f56bf2ba32fd14fa5c54af9bd59ca2e9a2ab08fd79fa714bdc7cb3c06b1"
+      },
+      {
+        "site": "original",
+        "file": "provenance-a220e2ece1659eeee2ee.json",
+        "bytes": 33740,
+        "sha256": "a220e2ece1659eeee2ee36341ec5171cb9ba739aa1afa8d6cab7cf4174c3e6c5"
+      },
+      {
+        "site": "original",
+        "file": "edition-74d2767ca6f400e0c20f.bin",
+        "bytes": 944483,
+        "sha256": "74d2767ca6f400e0c20f079c76f45ebbdf6c11cdfcbdcc10deca773d33718919"
+      },
+      {
+        "site": "original",
+        "file": "provenance-93db679836b05b75bb31.json",
+        "bytes": 37505,
+        "sha256": "93db679836b05b75bb312a727d9bd643c670c93ce695950ec1581ec99e8c2cbe"
+      },
+      {
+        "site": "original",
+        "file": "edition-e9e2823bfe6ed316720e.bin",
+        "bytes": 850551,
+        "sha256": "e9e2823bfe6ed316720e154392a1b8dd594d7ef8def9f6401083693594b4cf30"
+      },
+      {
+        "site": "original",
+        "file": "provenance-700a4ddcc68f4b645d94.json",
+        "bytes": 36629,
+        "sha256": "700a4ddcc68f4b645d9400a0f0231760eab5ac1c88530d13ad5fef3497402e37"
+      },
+      {
+        "site": "original",
+        "file": "edition-1b57dcdaf0feeeb4b058.bin",
+        "bytes": 872083,
+        "sha256": "1b57dcdaf0feeeb4b0583d52ef21310a8e7535682aa16ba0dc15474f47b988fa"
+      },
+      {
+        "site": "original",
+        "file": "provenance-20d8d3afdebd3548018b.json",
+        "bytes": 34039,
+        "sha256": "20d8d3afdebd3548018b96ded01f04187617ceddae9d5250ba7e9bda0e50ca43"
+      },
+      {
+        "site": "original",
+        "file": "edition-93de567b4207c77c1cca.bin",
+        "bytes": 858084,
+        "sha256": "93de567b4207c77c1ccaced44d05b2d8f6d552b669de31a73a34e5b5a2d8780f"
+      },
+      {
+        "site": "original",
+        "file": "provenance-48d83e3cc7b4a2e50b57.json",
+        "bytes": 34024,
+        "sha256": "48d83e3cc7b4a2e50b573255cc14106b2ff2383b35dda9057e72612c42883d45"
+      },
+      {
+        "site": "original",
+        "file": "edition-e766bed88f0b6b5eeaf5.bin",
+        "bytes": 944176,
+        "sha256": "e766bed88f0b6b5eeaf52634a6845c1d95ca15a940201b5bf4830f65fad64a5c"
+      },
+      {
+        "site": "original",
+        "file": "provenance-867a894fecb30c6fdd55.json",
+        "bytes": 34092,
+        "sha256": "867a894fecb30c6fdd5568957e22d01bb930a8d09eb4e0203f84f8f165f171df"
+      },
+      {
+        "site": "mirror",
+        "file": "manifest.json",
+        "bytes": 557003,
+        "sha256": "f59557d3ba6716296b67548be54f963d1eb0de390c49815dd438fb736c9ebe38"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-e8ce9535cb0f5fae1f89.bin",
+        "bytes": 909405,
+        "sha256": "e8ce9535cb0f5fae1f890242e9c3975c16fe42592388ae9ab12ce500cc20ce1b"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-651e95421c39df6a00c1.json",
+        "bytes": 36537,
+        "sha256": "651e95421c39df6a00c13b23afc8e2f2fab324107f165f8a25f17ed4823df6a6"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-b558a2c4a305a2ef8411.bin",
+        "bytes": 891353,
+        "sha256": "b558a2c4a305a2ef8411c578a96c35ea15db91563bb7412f060a818b312409de"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-781b49db088988dac4fa.json",
+        "bytes": 36225,
+        "sha256": "781b49db088988dac4fa6ae764c3179e95ca4a8223bd3d3a607df40c7ec59e87"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-ceee2f56bf2ba32fd14f.bin",
+        "bytes": 712626,
+        "sha256": "ceee2f56bf2ba32fd14fa5c54af9bd59ca2e9a2ab08fd79fa714bdc7cb3c06b1"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-a220e2ece1659eeee2ee.json",
+        "bytes": 33740,
+        "sha256": "a220e2ece1659eeee2ee36341ec5171cb9ba739aa1afa8d6cab7cf4174c3e6c5"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-74d2767ca6f400e0c20f.bin",
+        "bytes": 944483,
+        "sha256": "74d2767ca6f400e0c20f079c76f45ebbdf6c11cdfcbdcc10deca773d33718919"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-93db679836b05b75bb31.json",
+        "bytes": 37505,
+        "sha256": "93db679836b05b75bb312a727d9bd643c670c93ce695950ec1581ec99e8c2cbe"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-e9e2823bfe6ed316720e.bin",
+        "bytes": 850551,
+        "sha256": "e9e2823bfe6ed316720e154392a1b8dd594d7ef8def9f6401083693594b4cf30"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-700a4ddcc68f4b645d94.json",
+        "bytes": 36629,
+        "sha256": "700a4ddcc68f4b645d9400a0f0231760eab5ac1c88530d13ad5fef3497402e37"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-1b57dcdaf0feeeb4b058.bin",
+        "bytes": 872083,
+        "sha256": "1b57dcdaf0feeeb4b0583d52ef21310a8e7535682aa16ba0dc15474f47b988fa"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-20d8d3afdebd3548018b.json",
+        "bytes": 34039,
+        "sha256": "20d8d3afdebd3548018b96ded01f04187617ceddae9d5250ba7e9bda0e50ca43"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-93de567b4207c77c1cca.bin",
+        "bytes": 858084,
+        "sha256": "93de567b4207c77c1ccaced44d05b2d8f6d552b669de31a73a34e5b5a2d8780f"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-48d83e3cc7b4a2e50b57.json",
+        "bytes": 34024,
+        "sha256": "48d83e3cc7b4a2e50b573255cc14106b2ff2383b35dda9057e72612c42883d45"
+      },
+      {
+        "site": "mirror",
+        "file": "edition-e766bed88f0b6b5eeaf5.bin",
+        "bytes": 944176,
+        "sha256": "e766bed88f0b6b5eeaf52634a6845c1d95ca15a940201b5bf4830f65fad64a5c"
+      },
+      {
+        "site": "mirror",
+        "file": "provenance-867a894fecb30c6fdd55.json",
+        "bytes": 34092,
+        "sha256": "867a894fecb30c6fdd5568957e22d01bb930a8d09eb4e0203f84f8f165f171df"
+      }
+    ]
+  },
+  "publication": {
+    "project": "cml-literary-atlas-temp",
+    "state": "READY",
+    "url": "https://cml-literary-atlas-temp.vercel.app/",
+    "deployment_id": "dpl_2CrrSmQ6V1626dqu3tgkE7CdaU9S",
+    "catalog": 220849,
+    "chinese_fulltexts": 586,
+    "worker_logic_changed": false,
+    "sites_worker_republished": false,
+    "incremental_upload_bytes": "7.5MB",
+    "source_commit": "65b04dd (working tree source additions; not a committed release)"
+  },
+  "browser_checks": {
+    "local": "後漢演義 segment 1 then next segment 2; matched original and attribution",
+    "original_public": "明史演義 segment 216/216 rendered with highlighted original text and fixed source",
+    "mirror_public": "Chrome extension UI blocked automation; anonymous manifest and all new reader/receipt bytes equal local and original",
+    "console": "Local Chrome extension message channel error observed; no blank or framework overlay"
+  },
+  "notes": [
+    "First sync aborted on stale worker stats; successful retry only after existing worker refreshed its snapshot",
+    "Parser naming guards expanded in intake scripts only; original v1/v2 failures retained; production parsing/configuration unchanged",
+    "TLS gap resumed from existing raw cache; only missing response fetched",
+    "All 808 successful API source responses saved (8 fixed indices + 800 chapter parses); two separate author/license responses retained",
+    "No scan-page collation claimed; edition narratives preserve original per-chapter author comments",
+    "Oxford latest accepted batch ff0bcd4cb254e3f8fa34 read; 538 originals frozen; Harvard 1.1 498 originals frozen"
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "measured_utc": "2026-12-01T19:29:32.526853+00:00",
+  "target": 10000000,
+  "global_segments": 6147388,
+  "previous_published_segments": 6146749,
+  "net_since_previous": 639,
+  "moves_since_previous": {
+    "textcourt": 693,
+    "kanripo": 22,
+    "gutenberg_corrections": -78,
+    "wikimedia_facsimile": 2
+  },
+  "original_chinese_first_seen": 15211,
+  "original_start": 6122323,
+  "net_since_original_start": 25065,
+  "remaining": 3852612,
+  "accounting": {
+    "segments_rows": 6147388,
+    "sum_of_first_contributions": 6147388,
+    "worker_counter": 6147388
+  },
+  "benchmark_ready_segments": 0,
+  "catalog": {
+    "total": 220795,
+    "primary_zh": 1495,
+    "includes_zh": 1496
+  },
+  "primary_chinese": {
+    "all_worker_records": 740,
+    "editions": 733,
+    "editions_with_valid_segments": 731,
+    "within_edition_segments": 41095,
+    "global_first": 40276,
+    "distinct_segments": 40276
+  },
+  "primary_chinese_by_source": {
+    "gutenberg": {
+      "editions": 201,
+      "editions_with_valid_segments": 201,
+      "within_edition_segments": 16598,
+      "global_first": 15873
+    },
+    "kanripo": {
+      "editions": 25,
+      "editions_with_valid_segments": 25,
+      "within_edition_segments": 1055,
+      "global_first": 1055
+    },
+    "shiqu": {
+      "editions": 16,
+      "editions_with_valid_segments": 16,
+      "within_edition_segments": 4137,
+      "global_first": 4136
+    },
+    "openguji": {
+      "editions": 206,
+      "editions_with_valid_segments": 206,
+      "within_edition_segments": 18610,
+      "global_first": 18517
+    },
+    "textcourt": {
+      "editions": 282,
+      "editions_with_valid_segments": 282,
+      "within_edition_segments": 693,
+      "global_first": 693
+    },
+    "wikimedia_facsimile": {
+      "editions": 3,
+      "editions_with_valid_segments": 1,
+      "within_edition_segments": 2,
+      "global_first": 2
+    }
+  },
+  "oxford": {
+    "versions_fetched": 538,
+    "source_extents": {
+      "cached_pending_editorial_review": 534,
+      "cached_partial_or_unknown_extent": 4
+    },
+    "pre_review_nonspace_characters": 1687861,
+    "source_folios": 7894,
+    "cataloged_versions": 538,
+    "public_readers": 282,
+    "metadata_only": 256,
+    "with_validated_segments": {
+      "editions": 282,
+      "editions_with_valid_segments": 282,
+      "within_edition_segments": 693,
+      "global_first": 693
+    },
+    "exact_normalized_diplomatic_body_groups": [
+      [
+        "Q00042_02_A",
+        "Q00115_01_A"
+      ],
+      [
+        "Q00165_01_A",
+        "Q00165_01_E"
+      ],
+      [
+        "Q00165_02_A",
+        "Q00165_02_B",
+        "Q00165_02_C"
+      ],
+      [
+        "Q00682_01_A",
+        "Q00682_01_B"
+      ]
+    ],
+    "same_family_pairs_both_at_least_95_percent": 9,
+    "dramatic_families": 395,
+    "acquisition_terminal": {
+      "pid": 12070,
+      "started": "2026-12-01T18:11:23.571530+00:00",
+      "finished": "2026-12-01T18:20:12.792754+00:00",
+      "exit_code": 0
+    },
+    "withheld_primary_reasons": {
+      "与已收本演词高度对应": 42,
+      "与已收本文字高度对应": 27,
+      "有缺佚或待定字的转录": 62,
+      "有异文增删层的转录": 46,
+      "字间音律、转接或栏目待校": 20,
+      "原始全文过短": 37,
+      "首尾、版本身份或演出范围待校": 4,
+      "TEI藏本字段缺失": 9,
+      "未解原字或残本": 2,
+      "带笺注或乐谱层": 3,
+      "序、卷首题词或角色提纲": 2,
+      "牛津卷次题录相矛盾": 1,
+      "齣内范围、连续性或异本待校": 1
+    },
+    "exact_validated_source_occurrences": 693
+  },
+  "harvard": {
+    "fixed_dataset_version": "1.1",
+    "published_files": 906,
+    "cached": {
+      "verified_source_files": 541,
+      "verified_literary_candidates": 498,
+      "literary_candidates": 498,
+      "literary_files_with_replacement_characters": 132,
+      "replacement_characters_in_literary_files": 1356,
+      "literary_files_with_possible_modern_apparatus": 86,
+      "literary_files_with_possible_source_notices": 5,
+      "exact_duplicate_literary_files_after_removing_record_markers_and_whitespace": 0
+    },
+    "cataloged_source_files": 498,
+    "public_reader_editions": 0,
+    "last_attempt": {
+      "checked_at_epoch": 1796151482.0015721,
+      "status": "complete",
+      "verified_literary_candidates": 498
+    },
+    "direct_cleared": 0,
+    "source_comparison": {
+      "compared_at": "2026-12-01T18:58:18.381413+00:00",
+      "active_atlas_edition_records": 729,
+      "reference_samples_including_deposit": 269974,
+      "candidates": 498,
+      "verified_candidate_bodies_compared": 498,
+      "files_with_at_least_50pct_input_windows_matching_one_atlas_version": 223,
+      "files_with_at_least_50pct_input_windows_matching_another_deposit_file": 91
+    }
+  },
+  "prior_gutenberg_corrections": {
+    "replayed_versions": 181,
+    "replayed_link_locators": 14369,
+    "verified_duplicate_volume_equivalence": {
+      "link_count": 222,
+      "exactly_shared_distinct": 111,
+      "original_codepoints": 220137
+    },
+    "transaction_deltas": {
+      "production-56b41d21d2e7f81b.json": -6,
+      "production-29db0c40f36a50f7.json": 145,
+      "production-7410c5bdb808da33.json": -82,
+      "production-b20b848289d2a270.json": -135
+    }
+  },
+  "independently_transcribed_facsimiles": [
+    {
+      "id": "wikimedia_facsimile:NCL-08528-selected",
+      "title": "閒窗括異志（德藏銅鐘至柘湖三姑）",
+      "reading_scope": "原抄本第10至12頁六則，自〈德藏銅鐘〉至〈柘湖三姑〉，全篇依原次。",
+      "source": "https://commons.wikimedia.org/wiki/File:NCL-08528_%E9%96%92%E7%AA%97%E6%8B%AC%E7%95%B0%E5%BF%97.pdf",
+      "worker_state": "complete",
+      "independent_units": 6,
+      "segment_links": 0,
+      "new_global": 0
+    },
+    {
+      "id": "wikimedia_facsimile:NLC892-GBZX0301014160-265527-selected",
+      "title": "續夷堅志（卷一六則）",
+      "reading_scope": "卷一〈包女得嫁〉、〈銕中蟲〉、〈王增壽外力〉、〈石中蛇蠍〉、〈任氏翁媪〉、〈鄭叟犯土禁〉，刊本葉二至四。",
+      "source": "https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301014160-265527_%E5%BE%97%E6%9C%88%E7%B0%83%E5%8F%A2%E6%9B%B8_%E4%BA%8C%E5%8D%81%E4%B8%80%E7%A8%AE_%E7%AC%AC3%E5%86%8A.pdf",
+      "worker_state": "complete",
+      "independent_units": 6,
+      "segment_links": 0,
+      "new_global": 0
+    },
+    {
+      "id": "wikimedia_facsimile:SSID-12330796-selected",
+      "title": "高坡異纂（卷上張三丰、冷謙、蔡敞選段）",
+      "reading_scope": "卷上第40至41頁張三丰記事和考辨，另錄第43至46頁冷謙及蔡敞二則。中間引《玉堂漫筆》的長段未選錄。",
+      "source": "https://commons.wikimedia.org/wiki/File:SSID-12330796_%E5%8F%A4%E4%BB%8A%E8%AA%AA%E9%83%A8%E5%8F%A2%E6%9B%B8_%E7%AC%AC5%E9%9B%86_25.pdf",
+      "worker_state": "complete",
+      "independent_units": 4,
+      "segment_links": 2,
+      "new_global": 2
+    }
+  ],
+  "public_coverage": {
+    "span_occurrences": 24498,
+    "segment_links": 24497,
+    "reader_editions": 532,
+    "chinese_fulltexts": 532,
+    "fulltext_by_primary_language": {
+      "zh": 532
+    }
+  },
+  "anonymous_verification": {
+    "url": "https://cml-literary-atlas-2026.normanz1.chatgpt.site/data/catalog/",
+    "manifest_sha256": "b371febd4b6935512e343f2513eea8d0ec1fe41db14994657e2cc481e27e1dae",
+    "started": "2026-12-01T19:26:13.767Z",
+    "files_checked": 1221,
+    "bytes_checked": 87610519,
+    "failures": [],
+    "finished": "2026-12-01T19:28:01.583Z"
+  },
+  "mirror_verification": {
+    "url": "https://cml-literary-atlas-temp.vercel.app/data/catalog/",
+    "manifest_sha256": "b371febd4b6935512e343f2513eea8d0ec1fe41db14994657e2cc481e27e1dae",
+    "started": "2026-12-01T19:27:46.093Z",
+    "files_checked": 1221,
+    "bytes_checked": 87610519,
+    "failures": [],
+    "finished": "2026-12-01T19:29:01.450Z"
+  },
+  "browser_readers": {
+    "new_edition_checks": 28,
+    "prior_edition_checks": 12,
+    "restricted_resource_http_statuses": [
+      {
+        "path": "data/preview-details.json",
+        "status": 404
+      },
+      {
+        "path": "data/segment-stats.json",
+        "status": 404
+      },
+      {
+        "path": "data/preview.json",
+        "status": 404
+      },
+      {
+        "path": "data/summary.json",
+        "status": 404
+      },
+      {
+        "path": "data/catalog/original-2434e943b2800c560361a26cb200e5645cb9efb572e9eb408d6456e879874494.txt",
+        "status": 404
+      },
+      {
+        "path": "dataset_sources/work/corpus/explorer/catalog.sqlite",
+        "status": 404
+      },
+      {
+        "path": ".git/config",
+        "status": 404
+      }
+    ],
+    "example_checkpoints": "work/atlas-public-delivery/growth-readers.json"
+  },
+  "links": {
+    "main": "https://cml-literary-atlas-2026.normanz1.chatgpt.site/",
+    "temporary": "https://cml-literary-atlas-temp.vercel.app/"
+  }
+}

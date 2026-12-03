@@ -1,0 +1,561 @@
+{
+  "run_started_at": "2026-11-20T02:48:51.981240+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 466027626496,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-20T02:48:49.484972+00:00",
+    "pid": 31515,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122209,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64011,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-20T02:49:33.461355+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261120-32_avrzr",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg616",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg616",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/4665bf70377c004dfb8f4cc1e3f80184838fe4a982dd8b540b3855e4d7c9ee3f.xml",
+      "sha256": "698267c89ab04a7de3b29802b7c99e40d19d296d184bf199c05040cee3d79886",
+      "bytes": 104647,
+      "xml_id": "tg616",
+      "title": "Des Kindes Ruf",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "a074d12ece00a8fc2d49ad8825cbc1a70f145c91670fd104db8c408949785ceb",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Des Kindes Ruf",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg616",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Des Kindes Ruf",
+      "front_title_genre": "Des Kindes Ruf Eine Geschichte aus dem Erzgebirge von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. I. Die Nachmittagsschule war aus, und die kleinen sechs- bis siebenjährigen A-B-C-Schützen rutschten fröhlich von ihren Bänken, um die unliebsame Gefangenschaft mit der goldenen Freiheit zu vertauschen. Der Lehrer hatte sich an die Thür postirt, um sich die schüchternen Händchen zum Abschiede darreichen zu lassen. »Fährmann's Paul, Deine Hand mag ich nicht!« wies er einen strammen, schwarzäugigen Lockenkopf zurück, welcher ihm mit offenem Läch",
+          "middle": "Ruf' ihn doch herbei, Minna!« »Das ist gar nicht nöthig; er kommt schon ganz von selbst!« Wirklich verabschiedete der Knabe die Genossen und stolzirte dann mit wichtiger Miene herbei. »Großmutter, da bin ich! Ich hab' den Vater frei gemacht.« »Wenn Du das könntest,« seufzte die Angeredete, »so wärst Du größer, als der Advocat, der uns nichts genützt hat, und als die Männer, die ihn festhalten!« »Ich kann's, Großmutter. Ich hab's im Sandloch probi",
+          "closing": "urde. Da stieß er an einen Stein. »Wer da!« rief eine laute, barsche Stimme. Er fürchtete sich und suchte auszuweichen. Jetzt sah der Posten trotz der Dunkelheit die Gestalt, welche sich in einiger Entfernung von ihm bewegte. »Halt, steh'!« gebot er. Der Angerufene begann nun grad' vor Angst zu laufen. »Halt, steh', oder ich schieße!« ertönte es. Das Gewehr klirrte. Der Knabe suchte, von Furcht getrieben, den Ort, an welchem er herabgekommen war; da krachte der Schuß. »Vater!« ertönte es laut durch die Nacht; dann brach der Getroffene zusammen."
+        },
+        {
+          "part": "2.",
+          "opening": "2. II. Es war am Sonnabend früh. Die Anstaltsglocke gab das Zeichen, daß die Gefangenen sich vom Lager zu erheben hatten. Die Aufseher waren aus ihren in der Stadt gelegenen Privatwohnungen eingetroffen und traten in ihre Visitationen, welche während der Nacht von den Posten bewacht worden waren. »Ist etwas vorgefallen?« fragte einer von ihnen den Soldaten, welcher ihn an der Thür zur Ablösung erwartete. »Es war große Unruhe unter den Leuten, wei",
+          "middle": "n; aber der Herr Director hat sie wieder gestrichen, weil ich bisher noch keine Straf' erhalten hab' und weil – Herr Aufseher, wer ist heut' Nacht geschossen worden?« »Da fragst Du mich zu viel; ich kann Dir keine Antwort geben.« »Nicht? Aber wenn ich Sie nun recht sehr dringlich bitt'?« »Auch dann nicht!« »Dürfen Sie bloß mir nicht antworten?« »Nicht Dir allein, sondern jedem Gefangenen. Der Sicherheitsdienst ist ein verschwiegener, das mußt Du ",
+          "closing": " noch zu erkennen war. Nun krachte auch der übliche Böllerschuß, um die Bewohner der Umgegend auf das Geschehene aufmerksam zu machen, und zu gleicher Zeit langten die drei Arrestaten an. Einer von ihnen wurde zur Ablösung des Piquetmannes verwendet; die anderen Beiden nahmen den Letzteren zwischen sich und verschwanden, von dem Unterofficier gefolgt, hinter der Pforte. Das Kind hatte den Vater befreien wollen und trotz des nächtlichen Schusses seinen Zweck erreicht; der Ersehnte hatte seine Banden gesprengt und war dem jammernden Rufe gefolgt."
+        },
+        {
+          "part": "3.",
+          "opening": "3. III. Im Fährmannshofe, der von morgen an das Hilbertgut genannt werden sollte, ging es schon während der Dämmerung gar lustig her. Er war ja heute Polterabend, an welchem sich die Nachbarn und Bekannten das Vergnügen zu machen pflegen, all' ihren Vorrath an altem, unbrauchbarem Topfgeschirr an der Thür des Hochzeitshauses zu zerbrechen. Die Knechte hielten sich zur lustigen Abwehr bereit und trieben dabei mit den Mägden und dem sonstigen Besuc",
+          "middle": "d begründet. Minna, Du bist so gut, so seelensgut, – thu' mir nun auch die Lieb' und glaub', daß ich unschuldig bin!« »Ich glaub's!« antwortete sie einfach. »Aber wie ist's nur zugegangen, daß Du verurtheilt bist?« »Das weiß ich auch nicht! Ich hab' dem Kurt fünfzig Thaler geliehen von meinem eigenen Geld, und einige Tage darauf ist der Brigadier gekommen mit dem Director von der Gesellschaft, um die Cass' zu untersuchen. Da haben achthundert Tha",
+          "closing": "noch vorhanden; er hat die Radirung als sein Werk anerkannt und befindet sich schon nach dem Gefängnisse unterwegs. Auch Sie werden jetzt aufbrechen; doch will ich dafür sorgen, daß es nicht auf lange ist!« – Die Anstaltsglocke gab das Zeichen, daß die Gefangenen sich zu erheben hatten, als in früher Morgenstunde der Flüchtling wieder eingeliefert wurde. Und wer heute nach Oberdorf kommt und den reichen Lindenbauer fragt, der kann erfahren, daß er schon am Abende wieder daheim gewesen ist bei seinem Knaben, dem er die Freiheit zu verdanken hat."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. I. Die Nachmittagsschule war aus, und die kleinen sechs- bis siebenjährigen A-B-C-Schützen rutschten fröhlich von ihren Bänken, um die unliebsame Gefangenschaft mit der goldenen Freiheit zu vertauschen. Der Lehrer hatte sich an die Thür postirt, um sich die schüchternen Händchen zum Abschiede darreichen zu lassen. »Fährmann's Paul, Deine Hand mag ich nicht!« wies er einen strammen, schwarzäugigen Lockenkopf zurück, welcher ihm mit offenem Lächeln die Finger der ausgespreizten Rechten entgegenstreckte. Der Kleine zog die Hand zurück und sah ihn fragend an. »Hast Du Dich gewaschen?« »Nein.« »Heut' nicht?« »Nein.« »Gestern auch nicht?« »Nein.« »Wann denn?« »Gar nicht.« »Und gekämmt auch nich",
+      "closing": "denn es vergingen mehrere Stunden, ehe der Obergendarm erschien. Er betrachtete die Gruppe mit teilnehmendem Blicke. »Fährmann,« meinte er, »jetzt bin ich überzeugt, daß Sie unschuldig sind. Der Husar hat Alles eingestanden. Er hat Sie auf das Zuchthaus bringen wollen, damit Ihre Frau einen Scheidegrund habe. Er hat ohne Ihr Wissen auf dem Hofe Zutritt gehabt, den Schlüssel weggenommen, später die achthundert Thaler gestohlen und während Ihrer Abwesenheit im Buche aus einer Fünf eine Drei, und aus einer Sieben eine Eins gemacht, so daß die Acht herausgekommen ist. Ich war mit ihm im Fährmannshofe und auch beim jetzigen Cassirer. Das Buch ist noch vorhanden; er hat die Radirung als sein Werk anerkannt und befindet sich schon nach dem Gefängnisse unterwegs. Auch Sie werden jetzt aufbrechen; doch will ich dafür sorgen, daß es nicht auf lange ist!« – Die Anstaltsglocke gab das Zeichen, daß die Gefangenen sich zu erheben hatten, als in früher Morgenstunde der Flüchtling wieder eingeliefert wurde. Und wer heute nach Oberdorf kommt und den reichen Lindenbauer fragt, der kann erfahren, daß er schon am Abende wieder daheim gewesen ist bei seinem Knaben, dem er die Freiheit zu verdanken hat.",
+      "edition_metadata": "Des Kindes Ruf May, Karl: Element 00334 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Eine Geschichte aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 11–12. Nr. 21–23. S. 328–331, 345–348 u. 360–363. – Dresden: Adolph Wolf (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VII: Beiträge in der Zeitschrift »Weltspiegel« (1877–1879). Hamburg: Karl-May-Gesellschaft 1974. Des Kindes Ruf. Eine Geschichte aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 11–12. Nr. 21–23. S. 328–331, 345–348 u. 360–363. – Dresden: Adolph Wolf (1878). May, Karl 328- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Each of three chapters opening/middle/closing and samples every3000 characters reviewed. All prose paragraphs retained once in source order. Provider edition completeness only.",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Des Kindes Ruf by Karl May. Weltspiegel 3.Jg.1879 Heft11-12 Nr21-23 pp328-331,345-348,360-363; Dresden Adolph Wolf(1878); Hamburg Karl-May-Gesellschaft1974 facsimile reprint. Preserve both source dates. Not an independent-work count.",
+      "speech_count": 0,
+      "verse_line_count": 0,
+      "stage_element_count": 0,
+      "narrative_review": "Paul is neglected by his mother and her prospective husband Kurt, seeks his imprisoned father and is wounded by a sentry. His father Eduard escapes after hearing the child cry. With Minna and the gendarme he exposes Kurt theft and falsified accounts, vindicating himself. The closing narrator confirms his return home that evening. Three continuous chapters form complete provider narrative; embedded penal criticism remains part of fiction, not a separate legal text.",
+      "completeness_phrase_review": "No fragment/missing-text warnings or note/noteAnchor/footnotes/figure/gap/damage/unclear. Front contains title/genre/author only. Provider duplicate structural labels retained; no copied windows or guessed corrections.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 365
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg632",
+      "title": "Der Giftheiner",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "decision": "refused_incomplete_body_only_extraction",
+      "evidence": {
+        "front_chars": 44024,
+        "front_opening": "Der Giftheiner Eine Erzählung aus dem Erzgebirge von Karl Hohenthal Es war ein wunderschöner Frühlingsmorgen, so warm und sonnig wie nur selten einer im Gebirge. Der freundliche Sonnenstrahl trank die glänzenden Thautropfen von den jungen Pflanzenspitzen und ließ die Nebelballen in wunderlichen Gestalten von Thal zu Berge steigen. Die schon längst aus dem Süden zurückgekehrten befiederten Sänger des Waldes hatten ihr Frühkonzert begonnen und ließen sich in ihrem fröhlichen Gezwitscher durch den Mann, welcher am Rande der Waldwiese an einem Baume lehnte, nicht stören. Er achtete ihrer ja gar nicht, sondern schaute so ernst und gedankenvoll hinaus in die blaue Ferne, als ob die Nähe mit ihrem blühenden, duftenden und jubilirenden Leben für ihn gar nicht vorhanden sei. Doch ja, sie schwiegen plötzlich; er hatte seine Stimme erhoben und ließ ihren herrlichen Tenor mit einer Fülle ertönen, we",
+        "front_closing": "noch niemand gesehen und geles'n hat.« »So bist wohl öfters hier gewes'n?« »Oefters? Was das Herz der Lieb', das war sie mir, und was das Grab der Leich', das ist sie mir geword'n. Da drauß'n hab ich zu sorgen und zu schaff'n, aber so oft ich hier sitz, bin ich todt. Waaßt's net, was hier geschehen ist?« »Sag, was?« fragte sie ausweichend. »Bitt, laß Dir's von den Andern erzähl'n. Wie bist denn Du herbeigekommen? Hast die Laub' vielleicht schon vorher gekannt?« »Nein; ich war heut ganz zum erst'n Mal beim Kantor. Ich wollt – – ich dacht – – – ich sag Dir's schon ein ander Mal. Gut' Nacht, Heiner!« »Halt, nein! Ich will wiss'n, warum Du – – –« »Gut' Nacht!« klang es nochmals, dann war sie ihm entschlüpft. Er lehnte sich zurück. Trotz der Dunkelheit war es ihm, als sei ein Licht-, ein Lebensstrahl in sein Grab gedrungen, unter dessen Wärme der erstarrte Puls von Neuem zu klopfen beginne. –",
+        "body_parts": [
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/3.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/4.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/5.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/6.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/7."
+        ]
+      },
+      "reason": "Front contains extensive narrative; body starts chapter3, so current body-only extraction would omit opening chapters. Whole unit refused, no skipped pages/sections. Requires versioned extractor repair and regression before reconsideration.",
+      "other_inventoried_not_admitted": [
+        "tg612: structure inventory only; no completed narrative audit this run."
+      ]
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-20",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README web.open timed out this run. Reused 2026-11-07 fixed SHA snapshot and pinned per-item header, not newly acquired HTML.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Des Kindes Ruf",
+        "author": "May, Karl",
+        "text": "Das Werk Des Kindes Ruf von May, Karl ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at_utc": "2026-11-20T02:48:52.487764+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "tool": "web.open",
+    "result": "Timeout fetching official README this run; reused verified 2026-11-07 fixed snapshot, not a fresh acquisition.",
+    "release_review": "Underlying edition/editorial/jurisdiction review pending; route=review, release_ready=false."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg616",
+      "title": "Des Kindes Ruf",
+      "source_internal_new_segments": 32,
+      "quality_rejections": {},
+      "source_block_count": 371
+    }
+  ],
+  "temporary_validated_research_segments": 32,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 32,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122209,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "publication_refresh_guard": {
+    "updated_at": "2026-11-20T02:46:43.296865+00:00",
+    "status": "complete",
+    "report": {
+      "queued": 71803,
+      "skipped": 147676,
+      "by_source": {
+        "dracor": 1618,
+        "eltec": 1068,
+        "gutenberg": 34719,
+        "dta_dibilit": 1700,
+        "dta_nschatz": 70,
+        "perseus": 98,
+        "soranoha": 5526,
+        "standardebooks": 1065,
+        "textgrid": 25939
+      },
+      "reasons": {
+        "nonliterary_or_unclassified": 78559,
+        "explicit_item_license_required": 47,
+        "standardebooks_non_narrative_genre": 451,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:non-fiction": 16,
+        "standardebooks_ambiguous_bodymatter:bodymatter,division": 1,
+        "standardebooks_ambiguous_bodymatter:bodymatter": 5,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:drama,z3998:fiction": 3,
+        "source_not_allowlisted": 68430,
+        "missing_or_oversize_asset": 164
+      }
+    },
+    "next_attempt": 1795164403.2968802
+  },
+  "published_at": "2026-11-20T02:50:35.988994+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "8e828e7bb7b599edee490934272c914707e0168282d8eb9cf5ed5181cfc663d8",
+  "queue_sha256_after": "59a13526d08f6324cf48fa04107c9967807c43ea0e0e4118bc3c897e50dbb284",
+  "queue_bytes_before": 74522146,
+  "queue_bytes_after": 74524566,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 31515,
+  "tests": {
+    "relevant_tests": 26,
+    "full_tests": 89,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 98,
+    "log_sha256": {
+      "relevant-tests.log": "46ba6203bad537f6c063b0f6bc16ed0ae585a570c78d91b7fe6509d9111f1740",
+      "full-tests.log": "b6f64dbb170f7d9f31d25e46a798b98bafc6a50d6c8412926b5fc59d24fbf62a"
+    }
+  },
+  "free_bytes_at_publication": 466106232832,
+  "source_manifest_receipt_count_after": 45,
+  "concurrent_completed_records_not_attributed_to_this_batch": [],
+  "global_counter_delta_during_verification": 32,
+  "live_import_verified_at": "2026-11-20T02:51:34.196021+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg616",
+      "state": "complete",
+      "valid_segments": 32,
+      "new_segments": 32,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122241,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 32,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "1697cef90f1b0bd33da50d9e58ad0b80cc48d6b137018b42e5c58d456fac002b",
+    "publish_batch.py": "a61a2872c0b95227917f7a6ddfd162ef31a14371d1fea21eda2fed78a292d3a0",
+    "finalize_batch.py": "80d5a43905f787d2c56b64243348cbdb74826a5ad8e7f6c84840ea1a0d052145"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-20T02:51:34.196704+00:00",
+  "free_bytes_after_run": 466105401344,
+  "per_language_after_import": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28906,
+      "processed_records": 21239,
+      "valid_segment_links": 664491,
+      "unique_segments_first_seen": 486961
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "per_language_note": "Version counts and associations can overlap across languages; never sum as global distinct segments.",
+  "route_run_id": "cml-other-textgrid-20261120-tg616",
+  "execution_notes": [
+    "Initial /tmp setup import failed before mutation; PYTHONPATH fixed.",
+    "First relevant-test invocation named nonexistent test_build_catalog; corrected to test_catalog; relevant26/full89 passed.",
+    "Isolated audit had succeeded; redundant rerun correctly refused existing stage (log overwritten by that guard); audit.json and isolated SQLite retain successful E2E evidence.",
+    "Production publication and finalization required sandbox escalation only for read-only PID liveness checks; succeeded."
+  ],
+  "language_stats_verified_at": "2026-11-20T02:52:46.875613+00:00",
+  "routing_completion": {
+    "run_id": "cml-other-textgrid-20261120-tg616",
+    "preferred_language": "other",
+    "actual_language": "other",
+    "evidence": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/textgrid-unit-audit-2026-11-20.json",
+    "fallback_reason": null,
+    "completed_at": "2026-11-20T02:51:47.141486+00:00"
+  }
+}

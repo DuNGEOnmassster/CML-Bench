@@ -1,0 +1,509 @@
+{
+  "run_started_at": "2026-11-24T06:10:58.894755+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 449000845312,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-24T06:10:48.747695+00:00",
+    "pid": 31515,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122294,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64014,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-24T06:11:02.513261+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261124-tg567",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg567",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg567",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/cd9951963ef39f8fa4bf029bbeb6e2862f52e47f773ddbee771d9eff755a00d0.xml",
+      "sha256": "64f95afbe43a948832c823935c1ef29470e57ea7be47a4b8bbb87ffdce802ef6",
+      "bytes": 49081,
+      "xml_id": "tg567",
+      "title": "Ausgeräuchert",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "ef92f721fe5006b7cc5f54d9fd6a1d798952c64dfcd13b3873d2ab27fada5f50",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ausgeräuchert",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg567",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ausgeräuchert",
+      "front_title_genre": "absent; body retains title and Humoreske von Karl May heads before narrative",
+      "edition_metadata": "Ausgeräuchert May, Karl: Element 00316 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoreske von Karl May. In: Illustrirte Chronik der Zeit. Jahrbuch der Ereignisse. Blätter zur Unterhaltung. [6.] Jg. 1877. Heft 1. S. 10–12 u. 14–15. – Stuttgart: Hermann Schönlein (1876). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1986). S. 190–194. Ausgeräuchert. Humoreske von Karl May. In: Illustrirte Chronik der Zeit. Jahrbuch der Ereignisse. Blätter zur Unterhaltung. [6.] Jg. 1877. Heft 1. S. 10–12 u. 14–15. – Stuttgart: Hermann Schönlein (1876). May, Karl 10- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "review_scope": "Full short story read; saved full body and every3000 character samples; all140 paragraphs in order verified.",
+      "narrative_review": "Humorous fictional marriage tale told by smith Heinrich Halbermann: he courts Marie against her baker fathers wishes, is trapped in the bakery, escapes through the chimney and discovers hidden coins. The recovered inheritance wins consent and financing for marriage and his smithy; the frame closes with advice to hide pots where they can make a wedding.",
+      "completeness_review": "Full140 paragraphs read in order with complete framing opening and explicit marriage conclusion. Bibliography explicitly lists pp10-12 and14-15; retained pb sequence10,10,11,12,14,14,15 matches this discontinuous publication, not skipped by extractor. No front/back or note containers excluded. Provider-version completeness only; no scan collation certification.",
+      "identity_note": "Humoreske; Illustrirte Chronik der Zeit1877 Heft1 pp10-12u14-15, Stuttgart Hermann Schoenlein1876;1986 Karl-May-Gesellschaft reprint edited Herbert Meier. Similar courtship/hidden-inheritance motif to tg566 Im Seegerkasten; story-family/near-duplicate review remains pending, no independent-work count or release approval.",
+      "language": "de",
+      "kind": "prose_fiction",
+      "underlying_edition_rights": "provider public-domain description; jurisdiction and editorial contributions pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 140
+    }
+  ],
+  "refused_candidates": [
+    {
+      "scope": "Historical refusals retained; no refused candidate reconsidered",
+      "evidence_report": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/textgrid-unit-audit-2026-11-23.json"
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-24",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README web.open succeeded this run; versionII, license and known conversion caveats rechecked. Reused 2026-11-07 fixed SHA snapshot and pinned per-item header, not newly acquired HTML.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Ausgeräuchert",
+        "author": "May, Karl",
+        "text": "Das Werk Ausgeräuchert von May, Karl ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "checked_at": "2026-11-24T06:10:58.896005+00:00",
+    "result": "web.open succeeded; versionII download, CC BY3.0 DE and known conversion defects rechecked",
+    "saved_snapshot_fetched_on": "2026-11-07",
+    "no_new_html_claim": true
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg567",
+      "title": "Ausgeräuchert",
+      "source_internal_new_segments": 16,
+      "quality_rejections": {},
+      "source_block_count": 142
+    }
+  ],
+  "temporary_validated_research_segments": 16,
+  "existing_global_exact_overlap_at_audit": 15,
+  "potential_new_global_segments_at_audit": 1,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122294,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "publication_refresh_guard": {
+    "updated_at": "2026-11-24T05:45:16.095026+00:00",
+    "status": "complete",
+    "report": {
+      "queued": 71806,
+      "skipped": 147673,
+      "by_source": {
+        "dracor": 1618,
+        "eltec": 1068,
+        "gutenberg": 34719,
+        "dta_dibilit": 1700,
+        "dta_nschatz": 70,
+        "perseus": 98,
+        "soranoha": 5526,
+        "standardebooks": 1065,
+        "textgrid": 25942
+      },
+      "reasons": {
+        "nonliterary_or_unclassified": 78559,
+        "explicit_item_license_required": 47,
+        "standardebooks_non_narrative_genre": 451,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:non-fiction": 16,
+        "standardebooks_ambiguous_bodymatter:bodymatter,division": 1,
+        "standardebooks_ambiguous_bodymatter:bodymatter": 5,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:drama,z3998:fiction": 3,
+        "source_not_allowlisted": 68430,
+        "missing_or_oversize_asset": 161
+      }
+    },
+    "next_attempt": 1795520716.0950441
+  },
+  "published_at": "2026-11-24T06:11:20.783403+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "be0034730153568e188a9c1ce823e3261c49800f81fa5b09a5501b3c906d51d8",
+  "queue_sha256_after": "5f1bd05ed250bc1a4ab3b69341bf8def658502521389dc7051849fdf0bffce2a",
+  "queue_bytes_before": 74529420,
+  "queue_bytes_after": 74531839,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 31515,
+  "tests": {
+    "relevant_tests": 18,
+    "full_tests": 89,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 98,
+    "log_sha256": {
+      "relevant-tests.log": "08d1d8e7fcb41ebe610c661140a1e92b22bdc1d69b7a874ebf96cf425f60afeb",
+      "full-tests.log": "6fb5cc288c7d6bb51e2a2ff9ff3083a5e5c3146f4c0b539317f7f273de41b4c6"
+    }
+  },
+  "free_bytes_at_publication": 449003319296,
+  "source_manifest_receipt_count_after": 48,
+  "concurrent_completed_records_not_attributed_to_this_batch": [],
+  "global_counter_delta_during_verification": 1,
+  "live_import_verified_at": "2026-11-24T06:12:32.751635+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg567",
+      "state": "complete",
+      "valid_segments": 16,
+      "new_segments": 1,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122295,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 1,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "70b344cf6f39c97d1157d680a24a15fe068cdc999ee92468d230eacb4322692a",
+    "publish_batch.py": "477e31d24360487a61acef24e2f62f332f667c4dcec023726369d1911e285d50",
+    "finalize_batch.py": "ef92044b76df36b95153949f1898a8f6d0b7e96c7f84d7f10b025f04a7616ca6"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-24T06:13:56.488716+00:00",
+  "free_bytes_after_run": 448992854016,
+  "verification_timing_note": "Early read-only finalization preceded existing worker commit; later check passed. Initial language-stat verification preceded next scheduled publication; retry after publication, no re-enqueue.",
+  "story_family_review_pending": {
+    "related_provider_unit": "tg566",
+    "reason": "Similar courtship and hidden-inheritance motif; no claim of independent story identity or near-duplicate clearance."
+  },
+  "per_language_readonly_verified": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28909,
+      "processed_records": 21242,
+      "valid_segment_links": 664568,
+      "unique_segments_first_seen": 487015
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "per_language_note": "Provider versions and multilingual segment associations are not independent works or additive global unique segments.",
+  "language_stats_verified_at": "2026-11-24T06:13:19.400762+00:00",
+  "remaining_to_target": 3877705,
+  "routing_completion": {
+    "run_id": "cml-other-textgrid-20261124-tg567",
+    "actual_language": "other",
+    "completed_runs_after": 12,
+    "next_preferred_language": "zh",
+    "idempotence_verified": true
+  }
+}

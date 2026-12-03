@@ -1,0 +1,367 @@
+{
+  "run_started_at": "2026-11-16T23:22:36.344653+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 470912180224,
+  "time": "2026-11-17T02:07:23.607624+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261117-endtgad6",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1343",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1343",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/add97a702eea1438007720ab5a3bb1328d9f4e236a0e9faa32afd752aff56635.xml",
+      "sha256": "8aee9d3a8db868e7630fbffd7d048cc8b121b1a9289862afbec8e3f23d7bbd5d",
+      "bytes": 611275,
+      "xml_id": "tg1343",
+      "title": "Die natürliche Tochter",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "da6d65495af041aa8ac09d07ca04a1945fc5d256446b529956930958ab1d68a7",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die natürliche Tochter",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1343",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Die natürliche Tochter",
+      "front_title_genre": "Johann Wolfgang Goethe Die natürliche Tochter Trauerspiel",
+      "parts": [
+        "Personen",
+        "1. Akt",
+        "2. Akt",
+        "3. Akt",
+        "4. Akt",
+        "5. Akt"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Auftritt",
+          "opening": "1. Auftritt Erster Auftritt König. Herzog. KÖNIG. Das flücht'ge Ziel, das Hunde, Roß und Mann, Auf seine Fährte bannend, nach sich reißt, Der edle Hirsch, hat über Berg und Tal So weit uns irr' geführt, daß ich mich selbst, Obgleich so landeskundig, hier nicht finde. Wo sind wir, Oheim? Herzog, sage mir, Zu welchen Hügeln schweiften wir heran? HERZOG. Der Bach, der uns umrauscht, mein König, fließt Durch deines Dieners Fluren, die er deiner Und d",
+          "middle": "stät getrost Von seinen Fehlern, wenn sie nicht allein Den Fehl in Recht und Glück verwandeln könnte. KÖNIG. Der wonnevoll geheim verwahrte Schatz? HERZOG. Ist eine Tochter. KÖNIG. Eine Tochter? Wie? Und suchte, Fabelgöttern gleich, mein Oheim, Zum niedern Kreis verstohlen hingewandt, Sich Liebesglück und väterlich Entzücken? HERZOG. Das Große wie das Niedre nötigt uns, Geheimnisvoll zu handeln und zu wirken. Nur allzu hoch stand jene heimlich mi",
+          "closing": "Hügel Dunkelheit. Und so verschwand sie mir. HERZOG. Noch einmal hat Mein Auge sie gesehen, eh' ich sie Im Labyrinth der hast'gen Jagd verlor. Wer weiß, welch ferne Gegend sie durchstreift, Verdroßnen Muts, am Ziel sich nicht zu finden, Wo, ihrem angebeteten Monarchen sich In ehrerbietiger Entfernung anzunähern, Allein ihr jetzt erlaubt ist, bis er sie Als Blüte seines hochbejahrten Stammes Mit königlicher Huld zu grüßen würdigt. KÖNIG. Welch ein Getümmel seh' ich dort entstehn? Welch einen Zulauf nach den Felsenwänden? Er winkt nach der Szene."
+        },
+        {
+          "part": "2. Auftritt",
+          "opening": "2. Auftritt Zweiter Auftritt Die Vorigen. Graf. KÖNIG. Warum versammelt sich die Menge dort? GRAF. Die kühne Reiterin ist eben jetzt Von jener Felsenwand herabgestürzt. HERZOG. Gott! KÖNIG. Ist sie sehr beschädigt? GRAF. Eilig hat Man deinen Wundarzt, Herr, dahingerufen. HERZOG. Was zaudr' ich? Ist sie tot, so bleibt mir nichts, Was mich im Leben länger halten kann.",
+          "middle": "ÖNIG. Ist sie sehr beschädigt? GRAF. Eilig hat Man deinen Wundarzt, Herr, dahingerufen. HERZOG. Was zaudr' ich? Ist sie tot, so bleibt mir nichts, Was mich im Leben länger halten kann.",
+          "closing": "2. Auftritt Zweiter Auftritt Die Vorigen. Graf. KÖNIG. Warum versammelt sich die Menge dort? GRAF. Die kühne Reiterin ist eben jetzt Von jener Felsenwand herabgestürzt. HERZOG. Gott! KÖNIG. Ist sie sehr beschädigt? GRAF. Eilig hat Man deinen Wundarzt, Herr, dahingerufen. HERZOG. Was zaudr' ich? Ist sie tot, so bleibt mir nichts, Was mich im Leben länger halten kann."
+        },
+        {
+          "part": "3. Auftritt",
+          "opening": "3. Auftritt Dritter Auftritt König. Graf. KÖNIG. Kennst du den Anlaß der Begebenheit? GRAF. Vor meinen Augen hat sie sich ereignet. Ein starker Trupp von Reitern, welcher sich Durch Zufall von der Jagd getrennt gesehn, Geführt von dieser Schönen, zeigte sich Auf jener Klippen waldbewachsner Höhe. Sie hören, sehen unten in dem Tal Den Jagdgebrauch vollendet. Sehn den Hirsch Als Beute liegen seiner kläffenden Verfolger. Schnell zerstreuet sich die ",
+          "middle": ", eh' der Menge Drang Sie mir verdeckte. Doch ich hörte bald Nach deinem Arzte rufen. So erschein' ich nun Auf deinen Wink, den Vorfall zu berichten. KÖNIG. O möge sie ihm bleiben! Fürchterlich Ist einer, der nichts zu verlieren hat. GRAF. So hat ihm dieser Schrecken das Geheimnis Auf einmal abgezwungen, das er sonst Mit so viel Klugheit zu verbergen strebte? KÖNIG. Er hatte schon sich völlig mir vertraut. GRAF. Die Lippen öffnet ihm der Fürstin ",
+          "closing": "so viel Klugheit zu verbergen strebte? KÖNIG. Er hatte schon sich völlig mir vertraut. GRAF. Die Lippen öffnet ihm der Fürstin Tod, Nun zu bekennen, was für Hof und Stadt Ein offenbar Geheimnis lange war. Es ist ein eigner, grillenhafter Zug, Daß wir durch Schweigen das Geschehene Für uns und andre zu vernichten glauben. KÖNIG. O laß dem Menschen diesen edlen Stolz. Gar vieles kann, gar vieles muß geschehn, Was man mit Worten nicht bekennen darf. GRAF. Man bringt sie, fürcht' ich, ohne Leben her! KÖNIG. Welch unerwartet, schreckliches Ereignis!"
+        },
+        {
+          "part": "4. Auftritt",
+          "opening": "4. Auftritt Vierter Auftritt Die Vorigen. Eugenie, auf zusammengeflochtenen Ästen für tot hereingetragen. Herzog. Wundarzt. Gefolge. HERZOG zum Wundarzt. Wenn deine Kunst nur irgend was vermag, Erfahrner Mann, dem unsers Königs Leben, Das unschätzbare Gut, vertraut ist, laß Ihr helles Auge sich noch einmal öffnen, Daß Hoffnung mir in diesem Blick erscheine! Daß aus der Tiefe meines Jammers ich Nur Augenblicke noch gerettet werde! Vermagst du dann",
+          "middle": "eine Stimme dir Zuerst das Ohr berühren, da du uns Aus jener stummen Nacht zurückekehrst. EUGENIE die indes nach und nach zu sich gekommen ist und sich aufgerichtet hat. Was ist aus uns geworden? HERZOG. Kenne mich Nur erst! – Erkennst du mich? EUGENIE. Mein Vater! HERZOG. Ja! Dein Vater, den mit diesen holden Tönen Du aus den Armen der Verzweiflung rettest. EUGENIE. Wer bracht' uns unter diese Bäume? HERZOG dem der Wundarzt ein weißes Tuch gegeb",
+          "closing": "hielt ich, dort vermaß ich mich Herab zu reiten, grad herab. Verzeih! Nicht wahr, ich bin gestürzt? Vergibst du mir's? Für tot hob man mich auf? Mein guter Vater! Und wirst du die Verwegne lieben können, Die solche bittre Schmerzen dir gebracht? HERZOG. Zu wissen glaubt' ich, welch ein edler Schatz In dir, o Tochter, mir beschieden ist; Nun steigert mir gefürchteter Verlust Des Glücks Empfindung ins Unendliche. KÖNIG der sich bisher im Grunde mit dem Wundarzt und dem Grafen unterhalten, zu dem letzten. Entferne jedermann! ich will sie sprechen."
+        },
+        {
+          "part": "5. Auftritt",
+          "opening": "5. Auftritt Fünfter Auftritt König. Herzog. Eugenie. KÖNIG näher tretend. Hat sich die wackre Reiterin erholt? Hat sie sich nicht beschädigt? HERZOG. Nein, mein König! Und was noch übrig ist von Schreck und Weh, Nimmst du, o Herr, durch deinen milden Blick, Durch deiner Worte sanften Ton hinweg. KÖNIG. Und wem gehört es an, das liebe Kind? HERZOG nach einer Pause. Da du mich fragst, so darf ich dir bekennen; Da du gebietest, darf ich sie vor dich",
+          "middle": "eise sehn, Und aller Augen werden auf dir haften. Die schönste Zierde gab dir die Natur; Und daß der Schmuck der Fürstin würdig sei, Die Sorge laß dem Vater, laß dem König. EUGENIE. Der freud'gen Überraschung laut Geschrei, Bedeutender Gebärde dringend Streben, Vermöchten sie die Wonne zu bezeugen, Die du dem Herzen schaffend aufgeregt? Zu deinen Füßen, Herr, laß mich verstummen. Sie will knieen. KÖNIG hält sie ab. Du sollst nicht knieen. EUGENIE",
+          "closing": "verbürgte unsre Taten; Ein Vorsatz, mitgeteilt, ist nicht mehr dein; Der Zufall spielt mit deinem Willen schon; Selbst wer gebieten kann, muß überraschen. Ja, mit dem besten Willen leisten wir So wenig, weil uns tausend Willen kreuzen. O wäre mir zu meinen reinen Wünschen Auch volle Kraft auf kurze Zeit gegeben: Bis an den letzten Herd im Königreich Empfände man des Vaters warme Sorge. Begnügte sollten unter niedrem Dach, Begnügte sollten im Palaste wohnen. Und hätt' ich einmal ihres Glücks genossen, Entsagt' ich gern dem Throne, gern der Welt."
+        },
+        {
+          "part": "6. Auftritt",
+          "opening": "6. Auftritt Sechster Auftritt Herzog. Eugenie. EUGENIE. O welch ein selig jubelvoller Tag! HERZOG. O möcht' ich Tag' auf Tage so erleben! EUGENIE. Wie göttlich hat der König uns beglückt. HERZOG. Genieße rein so ungehoffte Gaben. EUGENIE. Er scheint nicht glücklich, ach! und ist so gut. HERZOG. Die Güte selbst erregt oft Widerstand. EUGENIE. Wer ist so hart, sich ihm zu widersetzen? HERZOG. Der Heil des Ganzen von der Strenge hofft. EUGENIE. Des ",
+          "middle": "hafft, Und heute noch, verwahrt im edlen Schrein, Erhältst du Gaben, die du nicht erwartet. Doch leichte Prüfung leg' ich dir dabei Zum Vorbild mancher künftig schweren auf. Hier ist der Schlüssel! den verwahre wohl; Bezähme deine Neugier! öffne nicht, Eh' ich dich wiedersehe, jenen Schatz. Vertraue niemand, sei es, wer es sei. Die Klugheit rät's, der König selbst gebeut's. EUGENIE. Dem Mädchen sinnst du harte Prüfung aus; Doch will ich sie beste",
+          "closing": "h, die Ärmste, stünde ganz allein Auf dieser weiten, fremden, wilden Welt, Müßt' ich von ihm, dem Einzigen, mich trennen. HERZOG. Wie du mich stärktest, geb' ich dir's zurück. Laß uns getrost, wie immer, vorwärts gehen. Das Leben ist des Lebens Pfand; es ruht Nur auf sich selbst und muß sich selbst verbürgen. Drum laß uns eilig auseinander scheiden! Von diesem allzu weichen Lebewohl Soll ein erfreulich Wiedersehn uns heilen. Sie trennen sich schnell; aus der Entfernung werfen sie sich mit ausgebreiteten Armen ein Lebewohl zu und gehen eilig ab."
+        },
+        {
+          "part": "1. Auftritt",
+          "opening": "1. Auftritt Erster Auftritt Hofmeisterin. Sekretär. SEKRETÄR. Verdien' ich, daß du mich, im Augenblick, Da ich erwünschte Nachricht bringe, fliehst? Vernimm nur erst, was ich zu sagen habe! HOFMEISTERIN. Wohin es deutet, fühl ich nur zu sehr. O laß mein Auge vom bekannten Blick, Mein Ohr sich von bekannter Stimme wenden. Entfliehen laß mich der Gewalt, die, sonst Durch Lieb' und Freundschaft wirksam, fürchterlich Wie ein Gespenst mir nun zur Seit",
+          "middle": "n will, Die, eingedrungen, ihm das Erbteil schmälert? Man stelle sich an seinen Platz und richte. HOFMEISTERIN. Und ist er nicht schon jetzt ein reicher Fürst? Und wird er's nicht durch seines Vaters Tod Zum Übermaß? Wie wär' ein Teil der Güter So köstlich angelegt, wenn er dafür Die holde Schwester zu gewinnen wüßte! SEKRETÄR. Willkürlich handeln ist des Reichen Glück! Er widerspricht der Fordrung der Natur, Der Stimme des Gesetzes, der Vernunft",
+          "closing": "ein, Und zwar, indem du uns gehorchst. Ergreife Sie schnell, die holde Tochter, führe sie, So weit du kannst, hinweg, verbirg sie fern Von aller Menschen Anblick, denn – Du schauderst, Du fühlst, was ich zu sagen habe. Sei's, Weil du mich drängest, endlich auch gesagt: Sie zu entfernen, ist das Mildeste. Willst du zu diesem Plan nicht tätig wirken, Denkst du, dich ihm geheim zu widersetzen, Und wagtest du, was ich dir anvertraut, Aus guter Absicht irgend zu verraten, So liegt sie tot in deinen Armen! Was Ich selbst beweinen werde, muß geschehn."
+        },
+        {
+          "part": "2. Auftritt",
+          "opening": "2. Auftritt Zweiter Auftritt HOFMEISTERIN. Die kühne Drohung überrascht mich nicht! Schon lange seh' ich dieses Feuer glimmen, Nun schlägt es bald in lichte Flammen aus. Um dich zu retten, muß ich, liebes Kind, Dich deinem holden Morgentraum entreißen. Nur eine Hoffnung lindert meinen Schmerz; Allein sie schwindet, wie ich sie ergreife. Eugenie! wenn du entsagen könntest Dem hohen Glück, das unermeßlich scheint, An dessen Schwelle dir Gefahr und ",
+          "middle": "st Dem hohen Glück, das unermeßlich scheint, An dessen Schwelle dir Gefahr und Tod, Verbannung als ein Milderes begegnet. O dürft' ich dich erleuchten! dürft' ich dir Verborgne Winkel öffnen, wo die Schar Verschworener Verfolger tückisch lauscht! Ach, schweigen soll ich! Leise kann ich nur Dich ahnungsvoll ermahnen; wirst du wohl Im Taumel deiner Freude mich verstehen?",
+          "closing": " ich, liebes Kind, Dich deinem holden Morgentraum entreißen. Nur eine Hoffnung lindert meinen Schmerz; Allein sie schwindet, wie ich sie ergreife. Eugenie! wenn du entsagen könntest Dem hohen Glück, das unermeßlich scheint, An dessen Schwelle dir Gefahr und Tod, Verbannung als ein Milderes begegnet. O dürft' ich dich erleuchten! dürft' ich dir Verborgne Winkel öffnen, wo die Schar Verschworener Verfolger tückisch lauscht! Ach, schweigen soll ich! Leise kann ich nur Dich ahnungsvoll ermahnen; wirst du wohl Im Taumel deiner Freude mich verstehen?"
+        },
+        {
+          "part": "3. Auftritt",
+          "opening": "3. Auftritt Dritter Auftritt Eugenie. Hofmeisterin. EUGENIE. Sei mir gegrüßt! du Freundin meines Herzens, An Mutter Statt Geliebte, sei gegrüßt. HOFMEISTERIN. Mit Wonne drück' ich dich an dieses Herz, Geliebtes Kind, und freue mich der Freude, Die reich aus Lebensfülle dir entquillt. Wie heiter glänzt dein Auge! Welch Entzücken Umschwebet Mund und Wange! Welches Glück Drängt aus bewegtem Busen sich hervor! EUGENIE. Ein großes Unheil hatte mich er",
+          "middle": "eich vertrauen! EUGENIE. Von allen Menschen dir zuerst. Nur jetzt, Geliebte, laß mich mir. Ich muß allein Ins eigene Gefühl mich finden lernen. Du weißt, wie hoch mein Vater sich erfreut, Wenn unerwartet ihm ein klein Gedicht Entgegen kommt, wie mir's der Muse Gunst Bei manchem Anlaß willig schenken mag. Verlaß mich! Eben schwebt mir's heiter vor, Ich muß es haschen, sonst entschwindet's mir. HOFMEISTERIN. Wann soll, wie sonst, vertrauter Stunden",
+          "closing": "chen, sonst entschwindet's mir. HOFMEISTERIN. Wann soll, wie sonst, vertrauter Stunden Reihe Mit reichlichen Gesprächen uns erquicken? Wann öffnen wir, zufriednen Mädchen gleich, Die ihren Schmuck einander wiederholt Zu zeigen kaum ermüden, unsres Herzens Geheimste Fächer, uns bequem und herzlich Des wechselseit'gen Reichtums zu erfreuen? EUGENIE. Auch jene Stunden werden wiederkehren, Von deren stillem Glück man mit Vertrauen, Sich des Vertrauns erinnernd, gerne spricht. Doch heute laß in voller Einsamkeit Mich das Bedürfnis jener Tage finden."
+        },
+        {
+          "part": "4. Auftritt",
+          "opening": "4. Auftritt Vierter Auftritt Eugenie, nachher Hofmeisterin außen. EUGENIE eine Brieftasche hervorziehend. Und nun geschwind zum Pergament, zum Griffel! Ich hab' es ganz, und eilig fass' ich's auf, Was ich dem Könige zu jener Feier, Bei der ich, neugeboren durch sein Wort, Ins Leben trete, herzlich widmen soll. Sie rezitiert langsam und schreibt. Welch Wonneleben wird hier ausgespendet! Willst du, o Herr der obern Regionen, Des Neulings Unvermögen",
+          "middle": "en Thron und stellt mich vor, Sie gibt im Kreise mir – HOFMEISTERIN außen. Eugenie! EUGENIE. Was soll das? HOFMEISTERIN. Höre mich und öffne gleich! EUGENIE. Verhaßte Störung! Öffnen kann ich nicht. HOFMEISTERIN. Vom Vater Botschaft! EUGENIE. Wie? vom Vater? Gleich! Da muß ich öffnen. HOFMEISTERIN. Große Gaben scheint Er dir zu schicken. EUGENIE. Warte! HOFMEISTERIN. Hörst du? EUGENIE. Warte! Doch wo verberg' ich dieses Blatt? Zu klar Spricht's j",
+          "closing": "argst! Du, den mir kindisch allausspähende, Von Neugier und von Müßiggang erzeugte, Rastlose Tätigkeit entdecken half, Du, jedem ein Geheimnis, öffne dich! Sie drückt an einer unbemerkbaren Feder, und eine kleine Türe springt auf. So wie ich sonst verbotnes Zuckerwerk Zu listigem Genuß in dir versteckte, Vertrau' ich heute meines Lebens Glück Entzückt und sorglich dir, auf kurze Zeit. Sie legt das Pergament in den Schrank und drückt ihn zu. Die Tage schreiten vor, und ahnungsvoller Bewegen sich nun Freud' und Schmerz heran. Sie öffnet die Türe."
+        },
+        {
+          "part": "5. Auftritt",
+          "opening": "5. Auftritt Fünfter Auftritt Eugenie. Hofmeisterin. Bediente, die einen prächtigen Putzkasten tragen. HOFMEISTERIN. Wenn ich dich störte, führ' ich gleich mit mir, Was mich gewiß entschuld'gen soll, herbei. EUGENIE. Von meinem Vater? dieser prächt'ge Schrein! Auf welchen Inhalt deutet solch Gefäß? Zu den Bedienten. Verweilt! Sie reicht ihnen einen Beutel hin. Zum Vorschmack eures Botenlohns Nehmt diese Kleinigkeit, das Beßre folgt. Bediente gehen",
+          "middle": ", Verborgner Wonne Seligkeit erfahren? EUGENIE. Gefaltet kann die Knospe sich genügen Solange sie des Winters Frost umgibt; Nun schwillt vom Frühlingshauche Lebenskraft, In Blüten bricht sie auf, an Licht und Lüfte. HOFMEISTERIN. Aus Mäßigkeit entspringt ein reines Glück. EUGENIE. Wenn du ein mäßig Ziel dir vorgesteckt. HOFMEISTERIN. Beschränktheit sucht sich der Genießende. EUGENIE. Du überredest die Geschmückte nicht. O daß sich dieser Saal erw",
+          "closing": "nter seinesgleichen stellen kann? Was reizt das Auge mehr als jenes Kleid, Das kriegerische lange Reihen zeichnet? Und dieses Kleid und seine Farben, sind Sie nicht ein Sinnbild ewiger Gefahr? Die Schärpe deutet Krieg, womit sich, stolz Auf seine Kraft, ein edler Mann umgürtet. O meine Liebe! Was bedeutend schmückt, Es ist durchaus gefährlich. Laß auch mir Das Mutgefühl, was mir begegnen kann, So prächtig ausgerüstet, zu erwarten. Unwiderruflich, Freundin, bleibt mein Glück. HOFMEISTERIN beiseite. Das Schicksal, das dich trifft, unwiderruflich."
+        },
+        {
+          "part": "1. Auftritt",
+          "opening": "1. Auftritt Erster Auftritt Sekretär. Weltgeistlicher. SEKRETÄR. Tritt still herein in diese Totenstille! Wie ausgestorben findest du das Haus, Der Herzog schläft, und alle Diener stehen, Von seinem Schmerz durchdrungen, stumm gebeugt. Er schläft! Ich segnet' ihn, als ich ihn sah Bewußtlos auf dem Pfühle ruhig atmen. Das Übermaß der Schmerzen löste sich In der Natur balsam'scher Wohltat auf. Den Augenblick befürcht' ich, der ihn weckt: Euch wird ",
+          "middle": "h Zufriedenheit im kleinen Hause Gefühl des Reichtums über alles goß, Und ich, nach meiner Einsicht, zur Gemeinde Als Freund, als Vater aus dem Herzen sprach, Dem Guten fördernd meine Hände reichte, Dem Bösen wie dem Übel widerstritt. O hätte damals ein wohltät'ger Geist Vor meiner Türe dich vorbeigewiesen, An der du müde, durstig von der Jagd Zu klopfen kamst, mit schmeichlerischem Wesen, Mit süßem Wort mich zu bezaubern wußtest. Der Gastfreunds",
+          "closing": "ISTLICHER. Laß uns das Auf ein Gespräch der Mitternacht versparen. O dieses Mädchens trauriges Geschick Verschwindet, wie ein Bach im Ozean, Wenn ich bedenke, wie, verborgen, ihr Zu mächtiger Parteigewalt euch hebt Und an die Stelle der Gebietenden Mit frecher List euch einzudrängen hofft. Nicht ihr allein; denn andre streben auch, Euch widerstrebend, nach demselben Zweck. So untergrabt ihr Vaterland und Thron; Wer soll sich retten, wenn das Ganze stürzt? SEKRETÄR. Ich höre kommen! Tritt hier an die Seite! Ich führe dich zu rechter Zeit herein."
+        },
+        {
+          "part": "2. Auftritt",
+          "opening": "2. Auftritt Zweiter Auftritt Herzog. Sekretär. HERZOG. Unsel'ges Licht! du rufst mich auf zum Leben, Mich zum Bewußtsein dieser Welt zurück Und meiner selbst. Wie öde, hohl und leer Liegt alles vor mir da, und ausgebrannt, Ein großer Schutt, die Stätte meines Glücks. SEKRETÄR. Wenn jeder von den Deinen, die um dich In dieser Stunde leiden, einen Teil Von deinen Schmerzen übertragen könnte, Du fühltest dich erleichtert und gestärkt. HERZOG. Der Sc",
+          "middle": "en die Verwegenheit, Dem Übermut mich scheltend widersetzen, Verbieten jene Raserei, die, sich Unsterblich, unverwundbar wähnend, blind, Wetteifernd mit dem Vogel, sich durch Wald Und Fluß und Sträuche von dem Felsen stürzt. SEKRETÄR. Was oft und glücklich unsre Besten tun, Wie sollt' es dir des Unglücks Ahnung bringen? HERZOG. Die Ahnung dieser Leiden fühlt' ich wohl, Als ich zum letztenmal – Zum letztenmal! Du sprichst es aus, das fürchterliche",
+          "closing": "eck, Den alten, vielgeliebten Mann zu sehn. Ein einz'ger Reitknecht nur war im Geheimnis, Er unterlegt' ihr jedesmal das Pferd, Wie wir vermuten; denn auch er ist fort. Der arme Mensch und jene Frau verloren Aus Furcht vor dir sich in die weite Welt. HERZOG. Die Glücklichen, die noch zu fürchten haben, Bei denen sich der Schmerz um ihres Herrn Verlornes Heil in leicht verwundene, In leicht gehobne Bangigkeit verwandelt! Ich habe nichts zu fürchten! nichts zu hoffen! Drum laß mich alles wissen; zeige mir Den kleinsten Umstand an, ich bin gefaßt."
+        },
+        {
+          "part": "3. Auftritt",
+          "opening": "3. Auftritt Dritter Auftritt Herzog. Sekretär. Weltgeistlicher. SEKRETÄR. Auf diesen Augenblick, verehrter Fürst, Hab' ich hier einen Mann zurückgehalten, Der, auch gebeugt, vor deinem Blick erscheint. Es ist der Geistliche, der aus der Hand Des Todes deine Tochter aufgenommen Und sie, da keiner Hilfe Trost sich zeigte, Mit liebevoller Sorgfalt beigesetzt.",
+          "middle": "einem Blick erscheint. Es ist der Geistliche, der aus der Hand Des Todes deine Tochter aufgenommen Und sie, da keiner Hilfe Trost sich zeigte, Mit liebevoller Sorgfalt beigesetzt.",
+          "closing": "3. Auftritt Dritter Auftritt Herzog. Sekretär. Weltgeistlicher. SEKRETÄR. Auf diesen Augenblick, verehrter Fürst, Hab' ich hier einen Mann zurückgehalten, Der, auch gebeugt, vor deinem Blick erscheint. Es ist der Geistliche, der aus der Hand Des Todes deine Tochter aufgenommen Und sie, da keiner Hilfe Trost sich zeigte, Mit liebevoller Sorgfalt beigesetzt."
+        },
+        {
+          "part": "4. Auftritt",
+          "opening": "4. Auftritt Vierter Auftritt Herzog. Weltgeistlicher. WELTGEISTLICHER. Den Wunsch, vor deinem Antlitz zu erscheinen, Erhabner Fürst, wie lebhaft hegt' ich ihn! Nun wird er mir gewährt im Augenblick, Der dich und mich in tiefen Jammer senkt. HERZOG. Auch so willkommen, unwillkommner Bote! Du hast sie noch gesehn, den letzten Blick, Den sehnsuchtsvollen, dir ins Herz gefaßt, Das letzte Wort bedächtig aufgenommen, Dem letzten Seufzer Mitgefühl erwid",
+          "middle": "s bescheidne Wege her, Schon wird der Platz gerundet, wo mein König Als Oheim sie an seine Brust geschlossen, Und Ebenmaß und Ordnung will den Raum Verherrlichen, der mich so hoch beglückt. Doch jede Hand soll feiern! Halb vollbracht Soll dieser Plan, wie mein Geschick, erstarren! Das Denkmal nur, ein Denkmal will ich stiften, Von rauhen Steinen ordnungslos getürmt, Dorthin zu wallen, stille zu verweilen, Bis ich vom Leben endlich selbst genese. ",
+          "closing": "ne Macht entreißen kann, zurück. HERZOG. Laß eines dumpfen, dunkeln Traumgeflechtes Verworrne Todesnetze mich zerreißen! Und bleibe mir, du vielgeliebtes Bild, Vollkommen, ewig jung und ewig gleich! Laß deiner klaren Augen reines Licht Mich immerfort umglänzen! Schwebe vor, Wohin ich wandle, zeige mir den Weg Durch dieser Erde Dornenlabyrinth!. Du bist kein Traumbild, wie ich dich erblicke; Du warst, du bist. Die Gottheit hatte dich Vollendet einst gedacht und dargestellt. So bist du teilhaft des Unendlichen, Des Ewigen, und bist auf ewig mein."
+        },
+        {
+          "part": "1. Auftritt",
+          "opening": "1. Auftritt Erster Auftritt Eugenie, in einen Schleier gehüllt, auf einer Bank im Grunde, mit dem Gesicht nach der See. Hofmeisterin, Gerichtsrat im Vordergrunde. HOFMEISTERIN. Drängt unausweichlich ein betrübt Geschäft Mich aus dem Mittelpunkt des Reiches, mich Aus dem Bezirk der Hauptstadt an die Grenze Des festen Lands, zu diesem Hafenplatz, So folgt mir streng die Sorge, Schritt vor Schritt, Und deutet mir bedenklich in die Weite. Wie müssen ",
+          "middle": "lauben können. Leider sind auch sie Gebunden und gedrängt. Sie wirken selten Aus freier Überzeugung. Sorge, Furcht Vor größerm Übel nötiget Regenten Die nützlich ungerechten Taten ab. Vollbringe, was du mußt, entferne dich Aus meiner Enge reingezognem Kreis. HOFMEISTERIN. Den eben such' ich auf! da dring' ich hin! Dort hoff' ich Heil! du wirst mich nicht verstoßen. Den werten Zögling wünscht' ich lange schon Vom Glück zu überzeugen, das im Kreise",
+          "closing": "einer Freunde Herzen sieh umher, Und findest du ein überfließend Maß Von Liebe, von Ergebung, Kraft und Mut, So werde dem Verdientesten dies Kleinod Mit stillem Segen heimlich übergeben! GERICHTSRAT. Ich weiß, ich fühle deinen Zustand, kann Und mag nicht mit mir selbst bedächtig erst, Wie Klugheit forderte, zu Rate gehn! Ich will sie sprechen. HOFMEISTERIN tritt zurück gegen Eugenien. GERICHTSRAT. Was geschehen soll, Es wird geschehn! In ganz gemeinen Dingen Hängt viel von Wahl und Wollen ab; das Höchste, Was uns begegnet, kommt wer weiß woher."
+        },
+        {
+          "part": "2. Auftritt",
+          "opening": "2. Auftritt Zweiter Auftritt Eugenie. Gerichtsrat. GERICHTSRAT. Indem du mir, verehrte Schöne, nahst, So zweifl' ich fast, ob man mich treu berichtet. Du bist unglücklich, sagt man; doch du bringst, Wohin du wandelst, Glück und Heil heran. EUGENIE. Find' ich den Ersten, dem aus tiefer Not Ich Blick und Wort entgegenwenden darf, So mild und edel, als du mir erscheinst: Dies Angstgefühl, ich hoffe, wird sich lösen. GERICHTSRAT. Ein Vielerfahrner wä",
+          "middle": " schwer bedrohter Tage. Als Gott erscheint ihm der erfahrne Mann. Doch ach! ein bitter, unerträglich Mittel Wird nun geboten. Ach! soll ihm vielleicht Der edlen Glieder grausame Verstümmlung, Verlust statt Heilung angekündigt werden? Gerettet willst du sein! Zu retten bist du, Nicht herzustellen. Was du warst, ist hin, Und was du sein kannst, magst du's übernehmen? EUGENIE. Um Rettung aus des Todes Nachtgewalt, Um dieses Lichts erquickenden Genuß",
+          "closing": "echten. EUGENIE. Vergib! Mir schwebt noch allzu lebhaft vor, Was ich verscherzte! Du, Großmütiger, Bedenkest nur, was mir noch übrig blieb. Wie wenig ist es! Dieses wenige Lehrst du mich schätzen, gibst mein eignes Wesen Durch dein Gefühl belebend mir zurück. Verehrung zoll' ich dir. Wie soll ich's nennen? Dankbare, schwesterlich entzückte Neigung! Ich fühle mich als dein Geschöpf und kann Dir leider, wie du wünschest, nicht gehören. GERICHTSRAT. So schnell versagst du dir und mir die Hoffnung? EUGENIE. Das Hoffnungslose kündet schnell sich an!"
+        },
+        {
+          "part": "3. Auftritt",
+          "opening": "3. Auftritt Dritter Auftritt Die Vorigen. Hofmeisterin. HOFMEISTERIN. Dem günst'gen Wind gehorcht die Flotte schon' Die Segel schwellen, alles eilt hinab. Die Scheidenden umarmen tränend sich, Und von den Schiffen, von dem Strande wohn Die weißen Tücher noch den letzten Gruß. Bald lichtet unser Schiff die Anker auch! Komm! laß uns gehen! Uns begleitet nicht Ein Scheidegruß, wir ziehen unbeweint. GERICHTSRAT. Nicht unbeweint, nicht ohne bittern Sc",
+          "middle": ". Ach! fern von Rettung stehn wir nur zu bald. GERICHTSRAT. Und hast du künftig Drohendes bedacht? EUGENIE. Sogar das letzte Drohende, den Tod. HOFMEISTERIN. Ein angebotnes Leben schlägst du aus? GERICHTSRAT. Erwünschte Feier froher Bundestage. EUGENIE. Ein Fest versäumt' ich, keins erscheint mir wieder. HOFMEISTERIN. Gewinnen kann, wer viel verloren, schnell. GERICHTSRAT. Nach glänzendem ein dauerhaft Geschick. EUGENIE. Hinweg die Dauer, wenn de",
+          "closing": "rten widerspricht mein Herz Und widerstrebt euch beiden, ungeduldig. GERICHTSRAT. Ach, allzu lästig scheint, ich weiß es wohl, Uns unwillkommne Hilfe! Sie erregt Nur innern Zwiespalt. Danken möchten wir, Und sind undankbar, da wir nicht empfangen. Drum laßt mich scheiden! doch des Hafenbürgers Gebrauch und Pflicht vorher an euch erfüllen, Aufs unfruchtbare Meer von Landesgaben Zum Lebewohl Erquickungsvorrat widmen. Dann werd' ich stehen, werde starren Blicks Geschwollne Segel ferner, immer ferner, Und Glück und Hoffnung weichend schwinden sehn."
+        },
+        {
+          "part": "4. Auftritt",
+          "opening": "4. Auftritt Vierter Auftritt Eugenie. Hofmeisterin. EUGENIE. In deiner Hand, ich weiß es, ruht mein Heil, So wie mein Elend. Laß dich überreden! Laß dich erweichen! Schiffe mich nicht ein! HOFMEISTERIN. Du lenkest nun, was uns begegnen soll, Du hast zu wählen! Ich gehorche nur Der starken Hand, sie stößt mich vor sich hin. EUGENIE. Und nennst du Wahl, wenn Unvermeidliches Unmöglichem sich gegenüber stellt? HOFMEISTERIN. Der Bund ist möglich, wie ",
+          "middle": "gegneten mir holder nicht als du. Was konnt' ich wünschen? Vorbereitet war's. Was durft' ich fürchten? Abgelehnt war alles! Und zog sich ins Verborgne meine Mutter Vor ihres Kindes Blicken früh zurück, So reichtest du ein überfließend Maß Besorgter Mutterliebe mir entgegen. Bist du denn ganz verwandelt? Äußerlich Erscheinst du mir die Vielgeliebte selber; Doch ausgewechselt ist, so scheint's, dein Herz – Du bist es noch, die ich um Klein- und Gro",
+          "closing": "ohe Menge hast du nie gekannt, Sie starrt und staunt und zaudert, läßt geschehn; Und regt sie sich, so endet ohne Glück, Was ohne Plan zufällig sie begonnen. EUGENIE. Den Glauben wirst du mir mit kaltem Wort Nicht, wie mein Glück mit frecher Tat, zerstören. Dort unten hoff' ich Leben, aus dem Leben, Dort, wo die Masse tätig strömend wogt, Wo jedes Herz, mit wenigem befriedigt, Für holdes Mitleid gern sich öffnen mag. Du hältst mich nicht zurück! Ich rufe laut, Wie furchtbar mich Gefahr und Not bedrängen, Ins wühlende Gemisch mich stürzend, aus."
+        },
+        {
+          "part": "1. Auftritt",
+          "opening": "1. Auftritt Erster Auftritt Eugenie. Hofmeisterin. EUGENIE. Mit welchen Ketten führst du mich zurück? Gehorch' ich, wider Willen, diesmal auch! Fluchwürdige Gewalt der Stimme, die Mich einst so glatt zur Folgsamkeit gewöhnte, Die meines ersten bildsamen Gefühls Im ganzen Umfang sich bemeisterte! Du warst es, der ich dieser Worte Sinn Zuerst verdanke, dieser Sprache Kraft Und künstliche Verknüpfung; diese Welt Hab' ich aus deinem Munde, ja, mein e",
+          "middle": "einen armen Zögling zu verderben. HOFMEISTERIN. Er wartet wohl am fremden Strande mein! Das Segel schwillt und fahrt uns beide hin. EUGENIE. Noch hat das Schiff in seine Kerker nicht Mich aufgenommen. Sollt' ich willig gehn? HOFMEISTERIN. Und riefst du nicht das Volk zur Hilfe schon? Es staunte nur dich an und schwieg und ging. EUGENIE. Mit ungeheurer Not im Kampfe, schien Ich dem gemeinen Blick des Wahnsinns Beute. Doch sollst du mir mit Worten,",
+          "closing": " Meer gewinnen. Schon regt sich am Palast des Gouverneurs Die Wache. Jener ist es, der die Stufen, Von mehreren begleitet, niedersteigt. Ich will ihn sprechen, ihm den Fall erzählen! Und ist er wert, an meines Königs Platz Den wichtigsten Geschäften vorzustehn, So weist er mich nicht unerhört von hinnen. HOFMEISTERIN. Ich hindre dich an diesem Schritte nicht, Doch nennst du keinen Namen, nur die Sache. EUGENIE. Den Namen nicht, bis ich vertrauen darf. HOFMEISTERIN. Es ist ein edler junger Mann und wird, Was er vermag, mit Anstand gern gewähren."
+        },
+        {
+          "part": "2. Auftritt",
+          "opening": "2. Auftritt Zweiter Auftritt Die Vorigen. Der Gouverneur. Adjutanten. EUGENIE. Dir in den Weg zu treten, darf ich's wagen? Wirst du der kühnen Fremden auch verzeihn? GOUVERNEUR nachdem er sie aufmerksam betrachtet. Wer sich, wie du, dem ersten Blick empfiehlt, Der ist gewiß des freundlichsten Empfangs. EUGENIE. Nicht froh und freundlich ist es, was ich bringe, Entgegen treibt mich dir die höchste Not. GOUVERNEUR. Ist, sie zu heben, möglich, sei m",
+          "middle": "oll ich nun Des wunderbaren Knotens Rätselschlinge, Die euch umstrickt, zu lösen übernehmen? EUGENIE. Wenn du mich hören willst, vertrau' ich mehr. HOFMEISTERIN. Auch ich vermöchte manches zu erklären. GOUVERNEUR. Daß uns mit Fabeln oft ein Fremder täuscht, Muß auch der Wahrheit schaden, wenn wir sie In abenteuerlicher Hülle sehn. EUGENIE. Mißtraust du mir, so bin ich ohne Hilfe. GOUVERNEUR. Und traut' ich auch, ist doch zu helfen schwer. EUGENIE",
+          "closing": "schuldigst du gewiß Im Augenblick, wo ein Geschäft mich ruft, Wenn ich auf morgen frühe dich hinein In meine Wohnung lade, dort genauer Das Schicksal zu erfahren, das dich drängt. EUGENIE. Mit Freuden werd' ich kommen. Nimm voraus Den lauten Dank für meine Rettung an! HOFMEISTERIN die ihm ein Papier überreicht. Wenn wir auf deine Ladung nicht erscheinen, So ist dies Blatt Entschuldigung genug. GOUVERNEUR der es aufmerksam eine Weile angesehn, es zurückgebend. So kann ich freilich nur beglückte Fahrt, Ergebung ins Geschick und Hoffnung wünschen."
+        },
+        {
+          "part": "3. Auftritt",
+          "opening": "3. Auftritt Dritter Auftritt Eugenie. Hofmeisterin. EUGENIE. Ist dies der Talisman, mit dem du mich Entführst, gefangen hältst, der alle Guten, Die sich zu Hilfe mir bewegen, lähmt? Laß mich es ansehn, dieses Todesblatt! Mein Elend kenn' ich; nun, so laß mich auch, Wer es verhängen konnte, laß mich's wissen. HOFMEISTERIN die das Blatt offen darzeigt. Hier! Sieh herein. EUGENIE sich wegwendend. Entsetzliches Gefühl! Und überlebt' ich's, wenn des V",
+          "middle": "ie oben. Der Mut verläßt mich! Nein, ich wag' es nicht. Sei's, wie es will, ich bin verloren, bin Aus allem Vorteil dieser Welt gestoßen; Entsag' ich denn auf ewig dieser Welt! O dies vergönnst du mir! du willst es ja, Die Feinde wollen meinen Tod, sie wollen Mich lebend eingescharrt. Vergönne mir, Der Kirche mich zu nähern, die begierig So manch unschuldig Opfer schon verschlang. Hier ist der Tempel: diese Pforte führt Zu stillem Jammer wie zu s",
+          "closing": "nnst du mir! du willst es ja, Die Feinde wollen meinen Tod, sie wollen Mich lebend eingescharrt. Vergönne mir, Der Kirche mich zu nähern, die begierig So manch unschuldig Opfer schon verschlang. Hier ist der Tempel: diese Pforte führt Zu stillem Jammer wie zu stillem Glück. Laß diesen Schritt mich ins Verborgne tun; Was mich daselbst erwartet, sei mein Los. HOFMEISTERIN. Ich sehe, die Äbtissin steigt, begleitet Von zwei der Ihren, zu dem Platz herab; Auch sie ist jung, von hohem Haus entsprossen: Entdeck' ihr deinen Wunsch, ich hindr' es nicht."
+        },
+        {
+          "part": "4. Auftritt",
+          "opening": "4. Auftritt Vierter Auftritt Die Vorigen. Äbtissin. Zwei Nonnen. EUGENIE. Betäubt, verworren, mit mir selbst entzweit Und mit der Welt, verehrte heil'ge Jungfrau, Siehst du mich hier. Die Angst des Augenblicks, Die Sorge für die Zukunft treiben mich In deine Gegenwart, in der ich Lindrung Des ungeheuren Übels hoffen darf. ÄBTISSIN. Wenn Ruhe, wenn Besonnenheit und Friede Mit Gott und unserm eignen Herzen sich Mitteilen läßt, so soll es, edle Frem",
+          "middle": "ntschiedner Wert ist leicht zu kennen, leicht, Was du bedingen möchtest, zu erfüllen. ÄBTISSIN. Ich zweifle nicht am Adel der Geburt, Nicht am Vermögen, dieses Hauses Rechte, Die groß und wichtig sind, dir zu gewinnen. Drum laßt mich bald vernehmen, was ihr denkt. EUGENIE. Gewähre meine Bitte, nimm mich auf! Verbirg mich vor der Welt, im tiefsten Winkel, Und meine ganze Habe nimm dahin. Ich bringe viel und hoffe mehr zu leisten. ÄBTISSIN. Kann un",
+          "closing": " gutes Kind. Geliebte Tochter! komm an meine Brust! EUGENIE. Mit diesem Wort, mit diesem Herzensdruck Besänftigst du auf einmal alles Toben Der aufgeregten Brust. Die letzte Welle Umspielt mich weichend noch. Ich bin im Hafen. HOFMEISTERIN dazwischentretend. Wenn nicht ein grausam Schicksal widerstünde! Betrachte dieses Blatt, uns zu beklagen. Sie reicht der Äbtissin das Blatt. ÄBTISSIN die gelesen. Ich muß dich tadeln, daß du wissentlich So manch vergeblich Wort mit angehört. Ich beuge vor der höhern Hand mich tief, Die hier zu walten scheint."
+        },
+        {
+          "part": "5. Auftritt",
+          "opening": "5. Auftritt Fünfter Auftritt Eugenie. Hofmeisterin. EUGENIE. Wie? höhre Hand? Was meint die Heuchlerin? Versteht sie Gott? Der himmlisch Höchste hat gewiß nicht hier, Mit dieser Freveltat, zu tun. Versteht Sie unsern König? Wohl! ich muß es dulden, Was dieser über mich verhängt. Allein Ich will nicht mehr in Zweifel, zwischen Furcht Und Liebe schweben, will nicht weibisch mehr, Indem ich untergehe, noch des Herzens Und seiner weichlichen Gefühle ",
+          "middle": "as ist des Menschen wunderbar Geschick, Daß bei dem größten Übel noch die Furcht Vor fernerem Verlust ihm übrig bleibt. Sind wir so reich, ihr Götter, daß ihr uns Mit einem Schlag nicht alles rauben könnt? Des Lebens Glück entriß mir dieses Blatt Und läßt mich größern Jammer noch befürchten. Sie entfaltet's. Wohlan! Getrost, mein Herz, und schaudre nicht, Die Neige dieses bittern Kelchs zu schlürfen. Blickt hinein. Des Königs Hand und Siegel! HOF",
+          "closing": "rz, und schaudre nicht, Die Neige dieses bittern Kelchs zu schlürfen. Blickt hinein. Des Königs Hand und Siegel! HOFMEISTERIN die ihr das Blatt abnimmt. Gutes Kind, Bedaure mich, indem du dich bejammerst. Ich übernahm das traurige Geschäft, Der Allgewalt Befehl vollzieh' ich nur, Um dir in deinem Elend beizustehn, Dich keiner fremden Hand zu überlassen. Was meine Seele peinigt, was ich noch Von diesem schrecklichen Ereignis kenne, Erfährst du künftig. Jetzt verzeihe mir, Wenn mich die eiserne Notwendigkeit Uns unverzüglich einzuschiffen zwingt."
+        },
+        {
+          "part": "6. Auftritt",
+          "opening": "6. Auftritt Sechster Auftritt Eugenie allein, hernach Hofmeisterin im Grunde. EUGENIE. So ist mir denn das schönste Königreich, Der Hafenplatz, von Tausenden belebt, Zur Wüste worden, und ich bin allein. Hier sprechen edle Männer nach Gesetzen, Und Krieger lauschen auf gemeßnes Wort. Hier flehen heilig Einsame zum Himmel; Beschäftigt strebt die Menge nach Gewinn. Und mich verstößt man, ohne Recht und Urteil, Nicht eine Hand bewaffnet sich für mic",
+          "middle": "t'ger Wind bewegt die Wimpel seewärts, Bald werd' ich alle Segel schwellen sehn. Die Flotte löset sich vom Hafen ab! Und nun das Schiff, das mich Unsel'ge trägt. Man kommt! Man fordert mich an Bord. O Gott! Ist denn der Himmel ehern über mir? Dringt meine Jammerstimme nicht hindurch? So sei's! Ich gehe! Doch mich soll das Schiff In seines Kerkers Räume nicht verschlingen. Das letzte Brett, das mich hinüber führt, Soll meiner Freiheit erste Stufe ",
+          "closing": "chließen Mich fest und ängsten mich einander zu. Und wie ich mich von einem schaudernd wende, So grinst das andre mir mit Höllenblick Ist denn kein menschlich, ist kein göttlich Mittel, Von tausendfacher Qual mich zu befreien? O daß ein einzig ahnungsvolles Wort Zufällig, aus der Menge, mir ertönte! O daß ein Friedensvogel mir vorbei Mit leisem Fittich leitend sich bewegte! Gern will ich hin, wohin das Schicksal ruft: Es deute nur! und ich will gläubig folgen. Es winke nur, ich will dem heil'gen Winke, Vertrauend, hoffend, ungesäumt mich fügen."
+        },
+        {
+          "part": "7. Auftritt",
+          "opening": "7. Auftritt Siebenter Auftritt Eugenie. Mönch. EUGENIE die eine Zeitlang vor sich hingesehen, indem sie die Augen aufhebt und den Mönch erblickt. Ich darf nicht zweifeln, ja! ich bin gerettet! Ja! dieser ist's, der mich bestimmen soll. Gesendet auf mein Flehn, erscheint er mir, Der Würdige, Bejahrte, dem das Herz Beim ersten Blick vertraut entgegenflieht. Ihm entgegen gehend. Mein Vater! laß den, ach! mir nun versagten, Verkümmerten, verbotnen Va",
+          "middle": "t, Den zu erfüllen, ist sein göttlich Amt. EUGENIE. Ins Elend übers Meer verbannst du mich. MÖNCH. Zum Troste jener drüben ziehe hin. EUGENIE. Wie soll ich trösten, wenn ich selbst verzweifle? MÖNCH. Ein reines Herz, wovon dein Blick mir zeugt, Ein edler Mut, ein hoher, freier Sinn Erhalten dich und andre, wo du auch Auf dieser Erde wandelst. Wenn du nun, In frühen Jahren ohne Schuld verbannt, Durch heil'ge Fügung fremde Fehler büßest, So führst ",
+          "closing": "ormten Schutt Die Prachterscheinung. Wenig Lebendes Durchklimmt bekümmert neuentstandne Hügel, Und jede Trümmer deutet auf ein Grab. Das Element zu bändigen, vermag Ein tiefgebeugt, vermindert Volk nicht mehr, Und rastlos wiederkehrend füllt die Flut Mit Sand und Schlamm des Hafens Becken aus. EUGENIE. Die Nacht entwaffnet erst den Menschen, dann Bekämpft sie ihn mit nichtigem Gebild. MÖNCH. Ach! bald genug steigt über unsern Jammer Der Sonne trübgedämpfter Blick heran. Du aber fliehe, die ein guter Geist Verbannend segnete. Leb' wohl und eile!"
+        },
+        {
+          "part": "8. Auftritt",
+          "opening": "8. Auftritt Achter Auftritt EUGENIE allein. Vom eignen Elend leitet man mich ab, Und fremden Jammer prophezeit man mir. Doch wär' es fremd, was deinem Vaterland Begegnen soll? Dies fällt mit neuer Schwere Mir auf die Brust! Zum gegenwärt'gen Übel Soll ich der Zukunft Geistesbürden tragen? So ist's denn wahr, was in der Kindheit schon Mir um das Ohr geklungen, was ich erst Erhorcht, erfragt und nun zuletzt sogar Aus meines Vaters, meines Königs Mu",
+          "middle": "Gelegenheit, mich kühn Der hohen Ahnen würdig zu beweisen Und jeden, der mich ungerecht verletzt, In böser Stunde hilfreich zu beschämen? Nun bist du, Boden meines Vaterlands, Mir erst ein Heiligtum, nun fühl' ich erst Den dringenden Beruf, mich anzuklammern. Ich lasse dich nicht los, und welches Band Mich dir erhalten kann, es ist nun heilig. Wo find' ich jenen gutgesinnten Mann, Der mir die Hand so traulich angeboten? An ihn will ich mich schli",
+          "closing": "t, Geschieht's durch liebevolle, treue Herzen. Die Größe der Gefahr betracht' ich nicht, Und meine Schwäche darf ich nicht bedenken: Das alles wird ein günstiges Geschick Zu rechter Zeit auf hohe Zwecke leiten. Und wenn mein Vater, mein Monarch mich einst Verkannt, verstoßen, mich vergessen, soll Erstaunt ihr Blick auf der Erhaltnen ruhn, Die das, was sie im Glücke zugesagt, Aus tiefem Elend zu erfüllen strebt. Er kommt! Ich seh' ihm freudiger entgegen, Als ich ihn ließ. Er kommt. Er sucht mich auf! Zu scheiden denkt er – bleiben werd' ich ihm."
+        },
+        {
+          "part": "9. Auftritt",
+          "opening": "9. Auftritt Neunter Auftritt Eugenie. Gerichtsrat. Ein Knabe mit einem schönen Kästchen. GERICHTSRAT. Schon ziehn die Schiffe nacheinander fort, Und bald, so fürcht' ich, wirst auch du berufen Empfange noch ein herzlich Lebewohl Und eine frische Gabe, die auf langer Fahrt Beklommnen Reisenden Erquickung atmet. Gedenke mein! O daß du meiner nicht Am bösen Tage sehnsuchtsvoll gedenkest! EUGENIE. Ich nehme dein Geschenk mit Freuden an, Es bürgt mir ",
+          "middle": ", find' ich gleich Der Tätigkeit bereiten Stoff und Raum. Sobald ich mich die Deine nenne, laß, Von irgendeinem alten zuverläss'gen Knecht Begleitet, mich, in Hoffnung einer künft'gen Beglückten Auferstehung, mich begraben. GERICHTSRAT. Und zum Besuch, wann darf ich dort erscheinen? EUGENIE. Du wartest meinen Ruf geduldig ab. Auch solch ein Tag wird kommen, uns vielleicht Mit ernsten Banden enger zu verbinden. GERICHTSRAT. Du legest mir zu schwer",
+          "closing": "ich, sein Leben lang, Der unsichtbaren Gottheit niederbeugt, Die im beglückten Augenblick vor ihm Als höchstes Musterbild vorüberging, So soll von deinem Dienste mich fortan, Wie du dich auch verhüllest, nichts zerstreun. EUGENIE. Ob ich vertraue, daß dein Äußres nicht, Nicht deiner Worte Wohllaut lügen kann; Daß ich empfinde, welch ein Mann du bist, Gerecht, gefühlvoll, tätig, zuverlässig: Davon empfange den Beweis, den höchsten, Den eine Frau besonnen geben kann! Ich zaudre nicht, ich eile, dir zu folgen! Hier meine Hand: wir gehen zum Altar."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Personen Personen. König Herzog Graf Eugenie Hofmeisterin Sekretär Weltgeistlicher Gerichtsrat Gouverneur Äbtissin Mönch 1. Akt 1. Auftritt Erster Auftritt König. Herzog. KÖNIG. Das flücht'ge Ziel, das Hunde, Roß und Mann, Auf seine Fährte bannend, nach sich reißt, Der edle Hirsch, hat über Berg und Tal So weit uns irr' geführt, daß ich mich selbst, Obgleich so landeskundig, hier nicht finde. Wo sind wir, Oheim? Herzog, sage mir, Zu welchen Hügeln schweiften wir heran? HERZOG. Der Bach, der uns umrauscht, mein König, fließt Durch deines Dieners Fluren, die er deiner Und deiner Ahnherrn königlicher Gnade, Als erster Lehnsmann deines Reiches, dankt. An jenes Felsens andrer Seite liegt Am grüne",
+      "closing": "ren, Ja, die entfernten Lieben will ich nur Im Geist besuchen, keine Zeile soll, Kein Bote dort mich nennen, wo vielleicht Zu meinem Heil ein Funke glühen möchte. GERICHTSRAT. In diesem wicht'gen Fall was soll ich sagen? Uneigennütz'ge Liebe kann der Mund Mit Frechheit oft beteuern, wenn im Herzen Der Selbstsucht Ungeheuer lauschend grinst. Die Tat allein beweist der Liebe Kraft. Indem ich dich gewinne, soll ich allem Entsagen, deinem Blick sogar! Ich will's. Wie du zum ersten Male mir erschienen, Erscheinst du bleibend mir, ein Gegenstand Der Neigung, der Verehrung. Deinetwillen Wünsch' ich zu leben, du gebietest mir. Und wenn der Priester sich, sein Leben lang, Der unsichtbaren Gottheit niederbeugt, Die im beglückten Augenblick vor ihm Als höchstes Musterbild vorüberging, So soll von deinem Dienste mich fortan, Wie du dich auch verhüllest, nichts zerstreun. EUGENIE. Ob ich vertraue, daß dein Äußres nicht, Nicht deiner Worte Wohllaut lügen kann; Daß ich empfinde, welch ein Mann du bist, Gerecht, gefühlvoll, tätig, zuverlässig: Davon empfange den Beweis, den höchsten, Den eine Frau besonnen geben kann! Ich zaudre nicht, ich eile, dir zu folgen! Hier meine Hand: wir gehen zum Altar.",
+      "edition_metadata": "Die natürliche Tochter Goethe, Johann Wolfgang: Element 01026 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Entstanden 1799–1803. Erstdruck in: Taschenbuch auf das Jahr 1804, Tübingen 1804. Uraufführung am 2.4.1803 in Weimar. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 215- Hamburg drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Five acts with consecutive scene sequences 6+5+4+4+9 verified. Each scene opening/middle/closing sampled. Every ordered atomic dialogue line, speaker and stage direction verified exactly once, castList excluded by existing rule. Completeness assessed for this provider five-act tragedy edition, not a critical-edition certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Die natürliche Tochter, five-act Trauerspiel. Header records composition 1799–1803, first print Taschenbuch auf das Jahr 1804, Tübingen 1804, premiere Weimar 1803-04-02. Hamburger Ausgabe, edited by Erich Trunz, Christian Wegener 1948 ff.; page concordance to mixed 1959/1960 edition. Preserve source bibliographic assertions verbatim; editorial/jurisdiction release rights pending.",
+      "speech_count": 566,
+      "verse_line_count": 3005,
+      "stage_element_count": 96,
+      "narrative_review": "Theatrical fiction: Duke introduces daughter Eugenie to King after hunting accident. Secretary and governess conspire to remove her; father is deceived into mourning her reported death. At port the councillor offers marriage to avert exile; governor and abbess decline help after reading authority. After monk warns of turmoil, Eugenie chooses to remain through marriage; the final ninth scene closes with her giving her hand and going to the altar. All five acts are one provider tragedy, not independent acts/poems or historical records.",
+      "completeness_phrase_review": "No fragment/missing-text warning in header/front, no provider gap/damage/unclear or apparatus markers. Dialogue fehlt/fehlen refers to characters needs and absence, not source omission notices.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 3667
+    }
+  ],
+  "refused_candidates": [],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-17",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open on 2026-11-17, confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Die natürliche Tochter",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Die natürliche Tochter von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "reviewed_on": "2026-11-17",
+    "live_recheck": "Official README successfully opened via web tool; version II, CC BY3.0 DE attribution, provider conversion limitations verified.",
+    "saved_html": "Explicit reuse of 2026-11-07 hash-pinned official HTML; no fresh HTML acquisition claimed."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1343",
+      "title": "Die natürliche Tochter",
+      "source_internal_new_segments": 69,
+      "quality_rejections": {},
+      "source_block_count": 3729
+    }
+  ],
+  "temporary_validated_research_segments": 69,
+  "existing_global_exact_overlap_at_audit": 22,
+  "potential_new_global_segments_at_audit": 47,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122131,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-17T02:07:57.434845+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "28203b82aa276627ed10234f13d632748d80fe0cc06e7725d3377158384da4c5",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71371049,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "a8824a216647c35be1b78ca852b5d70727e566c552d6d45f7f4f1be0e2c89b00",
+      "full-tests.log": "e2bdfaea43a1dfdd71e9fa4c4ac9548d9cf636f76d74f9c85745315cf4aa8da3"
+    }
+  },
+  "free_bytes_at_publication": 471151673344,
+  "source_manifest_receipt_count_after": 38,
+  "live_import_verified_at": "2026-11-17T02:09:18.549569+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1343",
+      "state": "complete",
+      "valid_segments": 69,
+      "new_segments": 47,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122178,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 47,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "7423986989620dfb415f96ca0b62ca2dd83f455f14917a5e05ab8454f5a13bd8",
+    "publish_batch.py": "45f395384d943fe76e132eacb3bc549161e02fa01fa67b434be09c94ee4d71a0",
+    "finalize_batch.py": "afc0351267e6cd167e24b162ceb80ef87c9f3959b0fd418cfbe51246555d5b54"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-17T02:09:18.550187+00:00",
+  "free_bytes_after_run": 470360219648
+}

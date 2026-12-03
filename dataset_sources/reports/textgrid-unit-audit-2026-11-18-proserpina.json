@@ -1,0 +1,392 @@
+{
+  "run_started_at": "2026-11-18T00:21:00.702317+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 470883491840,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-17T23:50:47.887883+00:00",
+    "pid": 32599,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122187,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64007,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-18T05:26:26.547645+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261118-5zlrmw7u",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1150",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1150",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/62f47e8b3dad517f60ab07f88e8926933eff868ab47f09b7cfce6b7a7405e210.xml",
+      "sha256": "c3522f544dd2af8d79bf081eb4bc7fbc8efc122780a957cf43669329f2bacb2f",
+      "bytes": 16197,
+      "xml_id": "tg1150",
+      "title": "Proserpina",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "93652e7a69c727c1c30a180a9575e368ea3273efd8d87d6243a32ddde384a2f9",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Proserpina",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1150",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Proserpina",
+      "front_title_genre": "Johann Wolfgang Goethe Proserpina Ein Monodrama",
+      "parts": [
+        "[Stücktext]"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "[Stücktext]",
+          "opening": "[Stücktext] [Stücktext] Eine öde, felsigte Gegend, Höhle im Grund, auf der einen Seite ein Granatbaum mit Früchten. PROSERPINA. Halte! Halte einmal, Unselige! Vergebens irrst du in diesen rauhen Wüsten hin und her! Endlos liegen sie vor dir, die Trauergefilde, und was du suchst, liegt immer hinter dir. Nicht vorwärts, aufwärts auch soll dieser Blick nicht steigen! Die schwarze Höhle des Tartarus umwölkt die liebe Gegenden des Himmels, in die ich ",
+          "middle": "ill keinen Gang scheuen hierhin und dorthin!« Dir blinken deine Drachen mit klugen Augen zu; aller Pfade gewohnt, folgen sie deinem Lenken. In der unbewohnten Wüste treibt dich's irre – ach, nur hierher, hierher nicht! Nicht in die Tiefe der Nacht, unbetreten den Ewiglebenden, wo, bedeckt von beschwerendem Graus, deine Tochter ermattet! Wende aufwärts! aufwärts den geflügelten Schlangenpfad! aufwärts nach Jupiters Wohnung! Der weiß es, der weiß e",
+          "closing": ", unser! hohe Königin! PROSERPINA. Fern! weg von mir sei eure Treu und Herrlichkeit! Wie haß ich euch! Und dich, wie zehnfach haß ich dich, Abscheu und Gemahl, o Pluto! Pluto! – Weh mir! ich fühle schon die verhaßten Umarmungen! DIE PARZEN. Unser! Unsere Königin! PROSERPINA. Warum reckst du sie nach mir aus? Recke sie über den Avernus! Rufe die Qualen aus stygischen Nächten empor! Sie steigen deinem Wink entgegen, nicht meine Liebe. Gib mir das Schicksal deiner Verdammten! Nenn es nicht Liebe! Wirf mich mit diesen Armen in die zerstörende Qual."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "[Stücktext] [Stücktext] Eine öde, felsigte Gegend, Höhle im Grund, auf der einen Seite ein Granatbaum mit Früchten. PROSERPINA. Halte! Halte einmal, Unselige! Vergebens irrst du in diesen rauhen Wüsten hin und her! Endlos liegen sie vor dir, die Trauergefilde, und was du suchst, liegt immer hinter dir. Nicht vorwärts, aufwärts auch soll dieser Blick nicht steigen! Die schwarze Höhle des Tartarus umwölkt die liebe Gegenden des Himmels, in die ich sonst nach meines Ahnherrn froher Wohnung mit Liebesblick hinaufsah. Ach, Enkelin des Jupiters, wie tief bist du verloren! – Gespielinnen! als jene blumenreiche Täler für uns gesamt noch blühten, als an dem himmelklaren Strom des Alpheus wir plätsche",
+      "closing": "cht zu deinem lichten Thron auf? Warum den Apfel? O verflucht die Früchte! Warum sind Früchte schön, wenn sie verdammen? DIE PARZEN. Bist nun unser! Warum trauerst du? Sieh, wir ehren dich! Dich, o Königin! PROSERPINA. O hätte der Tartarus eine Tiefe, daß ich euch drein verwünschte! O wäre der Kozyt nicht euer ewig Bad, daß ich für euch noch Flammen übrig hätte! Ich Königin, und kann euch nicht vernichten? In ewigem Haß sei ich mit euch verbunden! – So schöpfet, Danaiden! spinnt, Parzen! wütet, Furien! in ewig gleich elendem Schicksal! Ich beherrsch euch und bin drum elender als ihr alle. DIE PARZEN. Bist nun unser! Wir neigen dir! Bist unser, unser! hohe Königin! PROSERPINA. Fern! weg von mir sei eure Treu und Herrlichkeit! Wie haß ich euch! Und dich, wie zehnfach haß ich dich, Abscheu und Gemahl, o Pluto! Pluto! – Weh mir! ich fühle schon die verhaßten Umarmungen! DIE PARZEN. Unser! Unsere Königin! PROSERPINA. Warum reckst du sie nach mir aus? Recke sie über den Avernus! Rufe die Qualen aus stygischen Nächten empor! Sie steigen deinem Wink entgegen, nicht meine Liebe. Gib mir das Schicksal deiner Verdammten! Nenn es nicht Liebe! Wirf mich mit diesen Armen in die zerstörende Qual.",
+      "edition_metadata": "Proserpina Goethe, Johann Wolfgang: Element 01017 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erste Fassung. Erstdruck in: Teutscher Merkur (Weimar), 1778. Uraufführung als Einlage in das Drama »Der Triumph der Empfindsamkeit« am 30.1.1778 in Weimar. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 335- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Proserpina: entire 7638-character normalized body read; ordered atomic dialogue/paragraph/speaker/stage coverage checked exactly once. Provider first-version completeness; no critical-edition certification. Erwin is deferred here because a separate concurrent audit selected that unit.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Proserpina first version, first print Teutscher Merkur Weimar 1778; first performed as an insertion in Der Triumph der Empfindsamkeit 1778-01-30 Weimar. This separately demarcated provider monodrama is an edition unit, not an additional unique intellectual-work assertion. Exact global dedup remains enabled.",
+      "speech_count": 9,
+      "verse_line_count": 3,
+      "stage_element_count": 2,
+      "narrative_review": "Proserpina laments abduction, recalls Ceres and appeals to Jupiter. Eating the underworld fruit binds her there; the Parcae answer and acclaim her queen, while she rejects Pluto and closes by demanding punishment rather than enforced love. Mythological theatrical fiction, not a historical or devotional document.",
+      "completeness_phrase_review": "No fragment/unfinished/missing-text warning in selected headers/fronts and no gap/damage/unclear/note/noteAnchor/footnotes/figure. Erwin dedication remains in body. Source structural labels and matching headings retained. Proserpina relation to the larger play retained as provenance, no independent-work multiplication.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 20
+    }
+  ],
+  "refused_candidates": [
+    {
+      "id": "tg1131",
+      "path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "header": "Claudine von Villa Bella Goethe, Johann Wolfgang: Element 01013 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erste Fassung. Entstanden 1774/75. Erstdruck: Berlin (Mylius) 1776. Uraufgeführt in einer Neufassung 1795 in Weimar. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 71- Berlin drama",
+      "front": "Johann Wolfgang Goethe Claudine von Villa Bella Ein Schauspiel mit Gesang",
+      "tag_counts": {
+        "body": 1,
+        "div": 8,
+        "desc": 2,
+        "title": 2,
+        "castList": 1,
+        "head": 2,
+        "castGroup": 1,
+        "castItem": 8,
+        "lb": 119,
+        "stage": 150,
+        "hi": 201,
+        "sp": 596,
+        "speaker": 596,
+        "lg": 88,
+        "l": 708,
+        "pb": 48,
+        "p": 143
+      },
+      "samples": [
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/Personen",
+          "offset": 0,
+          "text": "Personen Personen. Don Gonzalo, Herr von Villa Bella Donna Claudina, seine Tochter Sibylla, Camilla, seine Nichten Don Sebastian von Rovero, ein Freund des Hauses Don Pedro von Castelvecchio, ein Fremder Crugantino, Basko, Vagabunden"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 0,
+          "text": "[Stücktext] [Stücktext] Die Musik kündigt einen Wirrwarr, einen fröhlichen Tumult an, einen Zusammenlauf des Volks zu einem festlichen Pompe. Eine geschmückte Gartenszene stellt sich dar. Unter einem feurigen Marsche naht sich der Zug. Kleine Kinder gehen voran mit Blumenkörben und Kränken; ihnen folgen Mädchen und Jünglinge mit Früchten; darauf kommen Alte mit allerlei Gaben. Sibylla und Camilla fragen Geschmeide und köstliche Kleider. Sodann gehen die beiden Alten, Don Gonzalo und Don Sebastian. Gleich hinter ihnen erscheint, getragen von vier Jünglingen, auf einem mit Blumen geschmückten Sessel, Donna Claudina. Die herabhangenden Kränke fragen vier andere Jünglinge, deren erster, rechter Hand, Don Pedro ist. Während des Zugs singt der Ch"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 3000,
+          "text": " mir diese Tochter gibt. O ihr Wert entzückt mich mehr als die Aussicht über eine grenzenlose Nachkommenschaft! SEBASTIAN. Nein, ich sage dir, mich ergötzt das kleine Fest recht herzlich. Denn ob ich gleich kein Freund von Umständen bin, so bin ich doch den Zeremonien nicht feind. Ein feierlicher Aufzug von geputzten Leuten, ein Zusammenlauf des Volks; gejauchzt, die Glocken geläutet, gejauchzt und geschossen drein: es geht einem das Herz doch immer dabei auf, und ich verdenk's den Leuten nicht, wenn sie dadurch glauben, die Heiligen zu verehren und Gott selbst zu verherrlichen. GONZALO. Und ich glaube, für Claudinen niemals genug zu tun. Wie kann ich genug ausdrücken, daß sie Königin ist über alle meine Besitztümer, über meine Untertanen, "
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 6000,
+          "text": "h nicht abritte und abarbeitete, wir wären noch auf dem alten Flecke. GONZALO. Unter uns, Bastian, hast du was heraus? SEBASTIAN. Es bleibt bei dir. Wenn nicht alle Umstände lügen, so hab ich den Vogel, dem wir so sehnlich nachstreben, hier im Städtchen nahbei, wo er lustig und guter Ding ist. Heut früh sagt ich's Pedro so halb und halb; wir wollen aber das Pest nicht verderben, sagt ich. Ach Claudine! seufzte der Arme aus tief er Brust, als wollt er sagen; den Bruder zum Teufel und dich mir in Arm! GONZALO. Ich habe das Mädchen bemerkt, ich habe die keimende Leidenschaft in ihrer Seele beobachtet: es ist ein reizendes Schauspiel, das einem wieder ganz jung macht! SEBASTIAN. Hätten, wir nur erst unser Vorhaben ausgeführt, woran dem ganzen H"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 9000,
+          "text": "chaft, wo ich nicht begreife, wie er's aushält; denn er hatte immer einen Grund von Edelmut und Großheit im Herzen. GONZALO. Glück zu, Bastian! und gib ihn seiner Familie zurück. SEBASTIAN. Nicht eben das! Umsonst soll er uns nicht genarrt haben. Krieg ich ihn nur einmal beim Kragen, ich will schon in einem Kloster oder irgendeiner Festung ein Plätzchen für ihn finden, und Pedro soll mir die Rechte des Erstgebornen genießen. Der König hat schon seine Gesinnung hierüber blicken lassen. Wenn's wahr ist, daß mein Mann sich in der Gegend aufhält, so müßt es arg zugehn, wenn ich ihn nicht, zu Ehren des Fests, heute noch packe. Wir können's vor Gott und der Welt nicht verantworten; der alte Vater würde sich im Grab umwenden! GONZALO. Brav, Bastia"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 12000,
+          "text": "eines Lebens. Ohne ihn kennte ich Sie nicht. Ohne ihn – CLAUDINE. Und wenn Sie ihn erwischen, ihn wieder durch Liebe und Beispiel dem rechten Weg zuführen, wenn Sie ihn seiner Familie zurückbringen, Pedro, wie werden Sie empfangen werden, mit welchen Freuden! PEDRO. Nichts davon, um Gottes willen! Ich kenne mich selbst nicht; ich weiß nicht, wo ich bin; ich sehe kaum, wohin ich trete. Zurück nach Hause! zurück! Von Ihnen weg, mein Fräulein! CLAUDINE. Der König, der Sie liebt, der so ein trefflicher Herr sein soll; der Hof, der Sie mit aller Herrlichkeit erwartet – PEDRO. Ist das ein Leben? Und doch, sonst war mir's nicht ganz zuwider. Wenn ich meine Tage den Geschäften des Vaterlands gewidmet hatte, könnt ich wohl meine Abende und Nächte in"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 15000,
+          "text": "Männer scherzen Über treue Liebe nur. PEDRO. Drüber scherzen Schlechte Herzen Nur, verderbte Männer nur. CLAUDINE. Aber sag, wo sind die Rechten, Und wie kennt man sie von Schlechten; Sieht man's 'en an den Augen an? PEDRO. Zwar verstellen sich die Schlechten, Blicken, seufzen wie die Rechten; Doch das geht so lang nicht an. CLAUDINE. Ach, des Betrugs ist viel, Wir Arme sind ihr Spiel! PEDRO. Wer findt ein treues Blut, Findt drum ein edel Gut. CLAUDINE. Ach, nur zu viel Ein Sonntagsspiel! PEDRO. Ein treues Blut Ein edel Gut! In dem Schluß des Duetts hört man schon von weitem singen Camillen und Sibyllen, die singend näher kommen. BEIDE. Vom hohen, hohen Sternenrund Bis nunter in tiefen Erdengrund Muß nichts so Schön', so Liebes sein Als nur"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 18000,
+          "text": " unerträglich. CAMILLE. Unausstehlich! Ja, aber ich hab einen Fang getan, wenn du mich nicht verraten willst. SIBYLLE. Ich dächte, du weißt, daß du dich auf mich verlassen kannst; und wahrhaftig, ich weiß auch, du hilfst mir Rache an Pedro nehmen und an seiner zärtlichen Dulzinee. CAMILLE. Hör nur, in der Nachbarschaft hält sich ein Kavalier auf. Siehst du, ich sage nichts; aber es ist der Ausbund vom ganzen Geschlecht. Reich muß er sein und vornehm; das sieht man ihm an. Und ein Bürschchen wie ein Hirschchen! SIBYLLE. Wie heißt er? Wo ist er? CAMILLE. Er verbirgt seinen Stand und Namen. Sie heißen ihn Don Crugantino. Heiß er, wie er will, es gibt nicht seinesgleichen. SIBYLLE. Den hast du gewiß ehegestern aufm Jahrmark gekapert? CAMILLE. S"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 21000,
+          "text": " Wenn ich mich wollte brauchen lassen, ging' in honette Gesellschaft und gab mich mit Lumpen nicht ab, wie ihr seid. ERSTER VAGABUND. Laßt ihn! Er ist guten Humors. DRITTER VAGABUND. Ich wette, er harrt auf die Stunde zum Rendezvous. Wohin geht's heut? zur Almeria hinüber? CRUGANTINO. Wie du meinst. ZWEITER VAGABUND. Nein, der Roman ist gewiß zu Ende. Er dauert schon drei Wochen. ERSTER VAGABUND. Wett, ich rat's! Zur Camilla, die aufm letzten Jahrmark ihm mit ihren schwarzen Augen stracks durch die Leber geschossen hat. CRUGANTINO. Ich dächte, du gingst mit und sähst zu; wärst du doch deiner Sache gewiß. ERSTER VAGABUND. Viel Ehr. Wenn sie nur so eine lange Nas nicht hätt. Sonst ist sie nicht übel, außer – fürcht ich – CRUGANTINO. Ich glaub"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 24000,
+          "text": "en! – Was bringst du, Basko? Was bringst du von Villa Bella? BASKO. Viel, gar viel. CRUGANTINO. Hab ich Hoffnung, mich Claudinen zu nähern? Ein Engel, ganzer Engel! BASKO. Camillchen, das liebe Camillchen hat mir Winke gegeben, hat mir zugeflüstert: »Dem edlen Crugantino meinen Gruß!« CRUGANTINO. Laß sie zum Teufel gehen! Red mir von Claudinen. BASKO. Herr! Wir, oder unser Genius, oder allzusammen sind ausgemachte Esel. CRUGANTINO. Was gibt's? BASKO. Ich, der ich sonst herumschwärme den ganzen Tag und plane wie ein Raubvogel, muß heut den ganzen Nachmittag hier auf der Bärenhaut liegen. CRUGANTINO. Nun? BASKO. Und drüben, ich hätte mir die Augen ausschlagen mögen, drüben in Villa Bella – Ich hab in Gonzalos Hofe bei Claudinen gestanden, von"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 27000,
+          "text": "jetzt um mein Herz; Eine mit immer schlimmen Laune, Eine mit immer Lust und Scherz. Mondschein. Die Terrasse des Gartens von Villa Bella, mit einer Gartentüre, wohin auf eine doppelte Treppe führt. Eine Reihe hoher Kastanienbäume vor der Terrasse. Claudine oben, Crugantino unter den Bäumen. CLAUDINE. Hier, im stillen Mondenscheine Mit dir, heil'ge Nacht! alleine, Schlägt dies Herz so liebevoll; Ach, daß ich's nicht sagen soll! CRUGANTINO. In dem stillen Mondenscheine Wandelst, Engel, nicht alleine; Seufzet noch ein armes Herz, Birgt im Schatten seinen Schmerz. CLAUDINE sich der Türe nähernd. Welche Stimmet Ich vergehe. CRUGANTINO nimmt die Maske vor und steigt die Treppe leise hinauf. Auf, ich wag mich in die Nähe. CLAUDINE an der Gartentür"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 30000,
+          "text": " beschäftigend. Das blutet verteufelt für eine Armritze! CRUGANTINO auf und ab gehend. Esel! tausendfacher Esel! Sich an die Stirn schlagend. BASKO. Seid Ihr nicht Pedro? PEDRO. Bring mich wohin, daß ich ruhe und verbunden werde. CRUGANTINO. Pedro! Claudinens Pedro! Bring ihn hinüber nach Sarossa! in unser Wirtshaus, Basko! leg ihn auf mein Bett, Basko! BASKO. Nun, nun! Ermannt Euch, Herr! Kommt! Ab. CRUGANTINO. Nun, und was soll's? Der Teufel hol die Pratzen! Armer Pedro! Aber ich weiß, Degen! du sollst mir stecken bleiben! Ich will dich zu Haus lassen, ich will dich ins Wasser werfen! – Mußt er denn auch just: »Wer da!« rufen, und »Wer da!« mit einem so gebietenden Ton? Ich kann den gebietenden Ton nicht leiden – Und darüber alles zugrund"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 32998,
+          "text": " – Genug, mein Herr! Sie haben niemanden gesehen? CRUGANTINO. Niemanden. Ich ging hier auf und ab, wie ich denn die Einsamkeit liebe, und hing meinen stillen Betrachtungen nach, als Sie mich zu unterbrechen beliebten. GONZALO. Nichts mehr davon. Ich danke dem Zufall und meiner Hitze, daß sie mir die Bekanntschaft eines so wackern Mannes verschafft haben. Sie halten sich auf, wenn man fragen darf? CRUGANTINO. Nicht weit von hier, in Sarossa. GONZALO. Es ist nicht zu spät, noch hereinzutreten und auf weitere Bekanntschaft ein Gläschen zu stoßen? CRUGANTINO. Wenn's Mitternacht wäre, und Sie erlaubten. So ein Trunk war eine Pilgrimschaft wert. GONZALO. Allzu höflich! Allenfalls steht auch ein Pferd zum Rückweg zu Diensten. CRUGANTINO. Sie überh"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 33000,
+          "text": " Genug, mein Herr! Sie haben niemanden gesehen? CRUGANTINO. Niemanden. Ich ging hier auf und ab, wie ich denn die Einsamkeit liebe, und hing meinen stillen Betrachtungen nach, als Sie mich zu unterbrechen beliebten. GONZALO. Nichts mehr davon. Ich danke dem Zufall und meiner Hitze, daß sie mir die Bekanntschaft eines so wackern Mannes verschafft haben. Sie halten sich auf, wenn man fragen darf? CRUGANTINO. Nicht weit von hier, in Sarossa. GONZALO. Es ist nicht zu spät, noch hereinzutreten und auf weitere Bekanntschaft ein Gläschen zu stoßen? CRUGANTINO. Wenn's Mitternacht wäre, und Sie erlaubten. So ein Trunk war eine Pilgrimschaft wert. GONZALO. Allzu höflich! Allenfalls steht auch ein Pferd zum Rückweg zu Diensten. CRUGANTINO. Sie überhäu"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 36000,
+          "text": "d Gläsern, indes Gonzalo sich beschäftigt am Tisch. CRUGANTINO heimlich. Sollten Sie verkennen, daß eben der glückliche Sterbliche neben Ihnen, Götter! neben Ihnen steht, der vor wenigen Augenblicken – CLAUDINE. Ich bitte Sie! CRUGANTINO. Nichts in der Welt als Ihre Liebe oder den Tod! Sibylle und Camille spüren. GONZALO. Ein Glas! Wovon spracht ihr? CRUGANTINO. Von Gesängen. Das Fräulein hat besondere Kenntnisse der Poesie. GONZALO. Nun gebt uns einmal was zur Zither! Ein Bursche, der eine Zither und Stimme hat, schlägt sich überall durch. CRUGANTINO. Wenn ich imstande bin. GONZALO. Ohne Umstände. CRUGANTINO meist zu Claudinen gekehrt. Liebliches Kind! Kannst du mir sagen, Sagen, warum Zärtliche Seelen Einsam und stumm Immer sich quälen? S"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 39000,
+          "text": "inder! Sie ordnen sich um den Tisch. Crugantino nebenan, Claudine hinten, Gonzalo dem Crugantino gegenüber; zwischen Claudinen und Crugantino schiebt sich Camille ein; Sibylle hält hinter Gonzalo. CRUGANTINO. Ein Licht aus! Und das andere weit weg! GONZALO. Recht! Recht! wird so vertraulicher und schauriger. CRUGANTINO. Es war ein Buhle frech genung, War erst aus Frankreich kommen, Der hat ein armes Maidel jung Gar oft in Arm genommen, Und liebgekost und liebgeherzt, Als Bräutigam herumgescherzt, Und endlich sie verlassen. Das arme Maidel das erfuhr, Vergingen ihr die Sinnen. Sie lacht' und weint', und bet' und schwur: So fuhr die Seel von hinnen. Die Stund, da sie verschieden war, Wird bang dem Buben, graust sein Haar; Es treibt ihn fort z"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 42000,
+          "text": "afft sich auf und krapelt nach; Die Lichtlein ferne weichen; Irrführen ihn die Quer und Läng, Treppauf, treppab, durch enge Gang, Verfallne wüste Keller. Ein Bedienter kommt unter die Türe. Sibylle sieht sich um, er winkt ihr, sie geht, um nicht zu stören, auf den Zehen zu ihm. Gonzalo, der's doch merkt, wird ungeduldig, und stampt. Crugantino fährt fort. Auf einmal steht er hoch im Saal, Sieht sitzen hundert Gäste, Hohlaugig grinsen allzumal Und winken ihm zum Feste, Sibylle kommt leise hinter Claudinens Stuhl und redt ihr in die Ohren. Gonzalo wird wild, Crugantino singt. Er sieht sein Schätzel untenan, Mit weißen Tüchern angetan, Die wendt sich – CLAUDINE mit einem Schrei. Pedro! Sie fällt ohnmächtig zurück, alle springen auf. GONZALO. H"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 45000,
+          "text": "Mach, was du willst. CLAUDINE. Sebastian. SEBASTIAN. Auf Wiedersehn, Fräulein. CLAUDINE. Pedro! Er ist tot? SEBASTIAN. Sie ist verwirrt, pflegt sie, ich muß fort. Ab. GONZALO sie zum Sessel führend. Beruhige dich, Engel. CLAUDINE. Er geht. Und sagt mir nicht: ist er tot, lebt er? Ach, meine Knie, meine armen Knie! Mein Herz wird brechen. Sibylle kommt. SIBYLLE. Hier der Balsam. CLAUDINE. Gefährlich verwundet, sagtest du? In Sarossa? GONZALO. Wer! SIBYLLE. Pedro. GONZALO. Wie! SIBYLLE. Ach, daß man nicht von Sinnen kommt über den Lärm und das Gewirre. Heiliger Gott! Da kommt Bastians Diener gesprengt, fragt nach seinem Herrn, und da er ihn nicht antrifft, hinterläßt er: Pedro sei gefährlich verwundet, in Sarossa im Wirtshaus, und fort! Und g"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 48000,
+          "text": "uerst ins Bett. CLAUDINE. Laßt's nur. Ich bin ja hier gleich nebenan. Und muß mich noch erst erholen. SIBYLLE und CAMILLE. Gute Nacht denn. CLAUDINE. Gute Nacht. Sibylle und Camille ab. Bin ich euch los? Darf ich dem Tumult meines Herzens Freiheit lassen? Pedro! Pedro! wie fühl ich in diesen Augenblicken, daß ich dich liebe! Ha, wie das all drängt und tobt, die verborgne, mir selbst bisher verborgne Leidenschaft! – – Wo bist du? – und was bist du mir? – Tot, Pedro! – Nein! verwundet! – Ohne Hülfe! – Verwundet? – Zu dir – zu dir! – Mein Schimmel, der du mich so treu auf die Falkenjagd trugst, was wärst du mir jetzt! Mein Kopf! Mein Herz! – Es ist nicht kühn, es ist nichts. – Auf dem Tisch die Gartenschlüssel findend. Und diese Schlüssel? Ein"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 51000,
+          "text": "änge kam mit seinem Freund, und sich durchschlug und seinen Freund im Stich ließ? Pfui! über den Kerl! Pfui! Und deine Zither, mehr wert als zehn Freunde; deine Gesellin, Gespielin, Buhlerin; die noch all deine Liebsten ausgehalten hat! Wie wär's, ich kehrte zurück? denn die Spürhunde sind fort! Wohl! kein Mensch vermutet mich dort! Wohl! ich weiß die Schliche! Das war ein Streich! In der Verwirrung, in der das Haus ist – Ach, und die arme Claudine! Dies Abenteuer sieht windig aus. Doch, allons! erst die Zither befreit, und das übrige gibt sich! Er die eine Seite der Straße hinauf; Claudine in Mannskleidern an der andern. CLAUDINE. Da bin ich! Götter, das ist Sarossa! Und nun die Herberge! Mir zittern meine Knie; ich kann nicht mehr. Auf ei"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 54000,
+          "text": "PEDRO. Wende die Spitze! Wag's, mir zu stehn! CRUGANTINO. Zurück! Zurück! BEIDE. Götter! CRUGANTINO. Du siehst ihr Blut Aus diesem Herzen fließen! PEDRO. Schreckliche Wut! Sieh mich zu deinen Füßen! CRUGANTINO. Mäß'ge die Hitze! PEDRO. Wende die Spitze! CRUGANTINO. Es ist um sie geschehn! PEDRO. Höre mein Flehn! CRUGANTINO. Zurück! Zurück! BEIDE. Götter! BASKO von ferne. Hör ich ein Lärmen, Hör ich ein Getöse? Säufer, die schwärmen Feindlich so böse? CRUGANTINO ihn hörend. Basko! BASKO antwortet mit einer Fratze und füllt den Rhythmus mit dem Nachtigallenschlag. Tarasko! Titilirtirerireli! CRUGANTINO. Führ den Verwundeten, Er irrt uns hie. PEDRO Basko drohend. Laß mich hinüber! CRUGANTINO Claudinen wegführend. Er raset im Fieber. BASKO Pedr"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 57000,
+          "text": "e, bist du's? – Claudine – CLAUDINE. Überlassen Sie mich meinem Elend! Ich will des Tages Licht, will euch alle nicht wiedersehn. SEBASTIAN. Nur ein Wort; nur ein gescheut Wort, Pedro! Wie kommt ihr daher? Mir schwimmt alles im Kopfe. PEDRO. Ich hatte eine kleine Rencontre, ward in dem Arm verwundt und hierher gebracht. Gegen Tag ging's; ich lag in der Herberge auf einem Bette und schlummerte; da hört ich Claudinens Stimme, hörte sie um Hülfe rufen; sprang herunter und fände sie mit einem Wagehals ringen; ich wollte sie befreien und ward mit ihr eingesperrt. SEBASTIAN. Item, und du, Liebchen? CLAUDINE. Können Sie fragen? SEBASTIAN. Du hörtest Pedros Unfall, und dein gutes Herzchen – PEDRO. Schone sie! Ihr Herz ist in fürchterlichem Aufruhr."
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 60000,
+          "text": " Wie erniedrigt er mich! Er hat recht! O Liebe! Liebe! PEDRO. Ich bin der Glücklichste unter der Sonne! SEBASTIAN. Und glaubt Ihr dann, das putzte man alles so ab, wie ein Bauer die Nase am Ärmel? Ihr müßt ein Gewissen haben. CRUGANTINO. Erst Richter; und dann Beichtvater. SEBASTIAN. Stünd's bei mir, ich machte auch den Medikus und ließ Euch ein bißchen zur Ader; nur aus Kuriosität, das edle Blut zu sehn. CRUGANTINO. Edles Blut, Herr? Edles Blut? Eure Habichtsnase sieht freilich in eine alte Familie; aber mein Blut darf sich gegen dem Eurigen nicht schämen. Edles Blut? SEBASTIAN. Reiß dem die Zunge aus, der gegen Castelvecchio was redet. CRUGANTINO. Castelvecchio? Ich bin verraten! SEBASTIAN. Und was soll man dir tun, der du dies edle Haus "
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 63000,
+          "text": "gieren einläßt, dann kein Ziel mehr hat und keine Grenzen; denn unser Herz – ach! das ist unendlich, solang ihm Kräfte zureichen! PEDRO. Lieber Bruder, sollte dir's in dem Kreise unsrer Liebe zu enge werden? CRUGANTINO. Ich bitte dich, laß mich! Es ist das erstemal, daß ich dich sozusagen sehe und – PEDRO. Laß uns Brüder sein! CRUGANTINO. Ich bin dein Gefangener. PEDRO. Nichts davon! CRUGANTINO. Ich bin's willig; nur überlaßt mich mir selbst. – Wenn ich je euch zur Freude leben kann, so müßt ihr mir das schuldig sein. PEDRO. In diesen edlen, zärtlichen Empfindungen find ich das Ungeheuer nicht mehr, das Claudinens Blut zu vergießen drohte. CRUGANTINO lächelnd. Claudinens Blut zu vergießen? Du hättest mir den Degen durch den Leib rennen könn"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 65996,
+          "text": "dchen nein, du bist nicht tot! Zu vier. SEBASTIAN. Wie erbärmlich unsre Not! CRUGANTINO. Ich vergeh in ihrer Not. PEDRO. Laßt mich sterben! Sie ist tot! GONZALO. Mädchen, nein, du bist nicht tot. SEBASTIAN. Sie richtet sich, CRUGANTINO. Sie lebt. PEDRO [und] GONZALO [zugleich]. Claudine! CLAUDINE sie sieht starr ihren Vater und Pedro an. Mein Vater! Pedro! GONZALO. Meine Tochter! SEBASTIAN. Schont sie. CLAUDINE. Pedro! Mein Vater! GONZALO. Sei unser! Lebe! lebe! um meinetwillen; um des Edlen willen! Pedro wirft sich vor ihr nieder. SEBASTIAN. Schont sie! Schone sie! Sie ist dein. PEDRO. Mein Vater! GONZALO. Sie ist dein! CHOR. Brüllt nicht der Donner mehr, Ruhet der Sturm im Meer; Leuchtet die Sonne Über euch gar. Ewige Wonne! Seliges Paar!"
+        },
+        {
+          "part": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Claudine von Villa Bella/[Stücktext]",
+          "offset": 66000,
+          "text": "n nein, du bist nicht tot! Zu vier. SEBASTIAN. Wie erbärmlich unsre Not! CRUGANTINO. Ich vergeh in ihrer Not. PEDRO. Laßt mich sterben! Sie ist tot! GONZALO. Mädchen, nein, du bist nicht tot. SEBASTIAN. Sie richtet sich, CRUGANTINO. Sie lebt. PEDRO [und] GONZALO [zugleich]. Claudine! CLAUDINE sie sieht starr ihren Vater und Pedro an. Mein Vater! Pedro! GONZALO. Meine Tochter! SEBASTIAN. Schont sie. CLAUDINE. Pedro! Mein Vater! GONZALO. Sei unser! Lebe! lebe! um meinetwillen; um des Edlen willen! Pedro wirft sich vor ihr nieder. SEBASTIAN. Schont sie! Schone sie! Sie ist dein. PEDRO. Mein Vater! GONZALO. Sie ist dein! CHOR. Brüllt nicht der Donner mehr, Ruhet der Sturm im Meer; Leuchtet die Sonne Über euch gar. Ewige Wonne! Seliges Paar!"
+        }
+      ],
+      "decision": "refuse_whole_edition_pending_source_quality_resolution",
+      "reason": "Unresolved suspected transcription corruption in narrative/stage directions; no silent correction or partial chapter admission.",
+      "suspected_source_phrases": [
+        "Blumenkörben und Kränken",
+        "Sibylla und Camilla fragen Geschmeide",
+        "Die herabhangenden Kränke fragen vier andere",
+        "wir wollen aber das Pest nicht verderben",
+        "Weg vn hier!"
+      ],
+      "certainty": "Suspected defects only; no claim of comparison with the printed exemplar. Quality uncertainty suffices for refusal in this expansion."
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-18",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open on 2026-11-18, confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Proserpina",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Proserpina von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at_utc": "2026-11-18T05:26:23.468469+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "tool": "web.open",
+    "result": "Official README retrieved on this run: fixed v2 text archive and boundary/known conversion limitations, CC BY 3.0 DE and TextGrid/Editura attribution. Item headers independently checked.",
+    "saved_html": "Reused hash-pinned 2026-11-07 HTML; no fresh HTML download claimed.",
+    "release_review": "Underlying edition/editorial/jurisdiction review pending; route=review, release_ready=false."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1150",
+      "title": "Proserpina",
+      "source_internal_new_segments": 4,
+      "quality_rejections": {},
+      "source_block_count": 22
+    }
+  ],
+  "temporary_validated_research_segments": 4,
+  "existing_global_exact_overlap_at_audit": 1,
+  "potential_new_global_segments_at_audit": 3,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122187,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "concurrent_audit_note": "Another run created 20261118-d9cs2o26 after this run began, selecting tg1127 and tg1152. This run selects tg1150 only and uses its own explicit audit path and unique report name. No edits to other audit artifacts intended.",
+  "published_at": "2026-11-18T05:27:16.118103+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "06b8e0949be20cf55ff470b9614c44e3c790b5620c9e03bf25974b348d55105c",
+  "queue_sha256_after": "1590cd69a44bff06a2de063f65d5152c5b3ea677f52bd4d4b33ec2855ea37087",
+  "queue_bytes_before": 71373556,
+  "queue_bytes_after": 71376023,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 17,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "1c27ac8103a928d0db2708f1adba71a338db3390a085ae8c0e5bc4f11ce384a3",
+      "full-tests.log": "125a761d46a4ecae95e178abb86f405b38be1613f50be6290c38b86714fb5f39"
+    }
+  },
+  "free_bytes_at_publication": 471149801472,
+  "source_manifest_receipt_count_after": 43,
+  "observed_global_counter_delta": 19,
+  "concurrent_other_import_delta": 16,
+  "live_import_verified_at": "2026-11-18T05:28:11.808984+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1150",
+      "state": "complete",
+      "valid_segments": 4,
+      "new_segments": 3,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122206,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 3,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "8ddb2f03642f738283b72cc6dc5c88eb65e8a93f46df30c7141fa5b0159fab35",
+    "publish_batch.py": "ede1b4992cd89ad35864ef6185f7da0c03c3d5adfe71e7ba4e5a37c0c366c888",
+    "finalize_batch.py": "c15b9e6405141698354f9d004cdbc38309e6b12ba15a91218bad66d423118df8"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-18T05:28:11.809637+00:00",
+  "free_bytes_after_run": 471140679680
+}

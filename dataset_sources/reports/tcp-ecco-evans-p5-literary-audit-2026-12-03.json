@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T06:24:05.532798+00:00",
+  "rule_version": "tcp-eebo-p5-literary-v2",
+  "scanned_p5_members": {
+    "tcp_ecco": 2473,
+    "tcp_evans": 5012
+  },
+  "audited_manifest": "dataset_sources/work/corpus/manifests/tcp-ecco-evans-p5-literary-audited.jsonl",
+  "audited_manifest_sha256": "c78b629bd7527f4e216327a8034603604eda9cf6a96c4e5812c5e9463b48d8bb",
+  "matched_records": 545,
+  "matched_bytes": 118650770,
+  "by_source_and_kind": {
+    "tcp_ecco:stage_play": 389,
+    "tcp_ecco:prose_fiction": 34,
+    "tcp_evans:stage_play": 75,
+    "tcp_evans:prose_fiction": 47
+  },
+  "sample_seed": 20261203,
+  "stratified_samples": {
+    "tcp_ecco:prose_fiction": [
+      {
+        "id": "tcp_ecco:K060458.001",
+        "title": "The history of Lady Barton: a novel, in letters, by Mrs. Griffith. In three volumes. ... [pt.1]",
+        "author": "Griffith, Mrs. (Elizabeth), 1720?-1793.",
+        "bytes": 263132,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K016332.002",
+        "title": "The delicate distress, a novel: in letters. In two volumes. By Frances. ... [pt.2]",
+        "author": "Griffith, Mrs. (Elizabeth), 1720?-1793.",
+        "bytes": 324197,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K062088.001",
+        "title": "Celestina: A novel. In four volumes. By Charlotte Smith. ... [pt.1]",
+        "author": "Smith, Charlotte Turner, 1749-1806.",
+        "bytes": 311526,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K060458.002",
+        "title": "The history of Lady Barton: a novel, in letters, by Mrs. Griffith. In three volumes. ... [pt.2]",
+        "author": "Griffith, Mrs. (Elizabeth), 1720?-1793.",
+        "bytes": 274239,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110414.004",
+        "title": "Hermione, or the orphan sisters: A novel. In four volumes. ... [pt.4]",
+        "author": "Lennox, Charlotte, ca. 1729-1804.",
+        "bytes": 298672,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110414.001",
+        "title": "Hermione, or the orphan sisters: A novel. In four volumes. ... [pt.1]",
+        "author": "Lennox, Charlotte, ca. 1729-1804.",
+        "bytes": 307685,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110414.003",
+        "title": "Hermione, or the orphan sisters: A novel. In four volumes. ... [pt.3]",
+        "author": "Lennox, Charlotte, ca. 1729-1804.",
+        "bytes": 344593,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K105233.001",
+        "title": "The monk: a romance. In three volumes. ... [pt.1]",
+        "author": "Lewis, M. G. (Matthew Gregory), 1775-1818.",
+        "bytes": 297278,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110414.002",
+        "title": "Hermione, or the orphan sisters: A novel. In four volumes. ... [pt.2]",
+        "author": "Lennox, Charlotte, ca. 1729-1804.",
+        "bytes": 334652,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K057520.001",
+        "title": "The story of Lady Juliana Harley: A novel. In letters. By Mrs. Griffith. ... [pt.1]",
+        "author": "Griffith, Mrs. (Elizabeth), 1720?-1793.",
+        "bytes": 226915,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110238.005",
+        "title": "Anna St. Ives: a novel. By Thomas Holcroft. ... [pt.5]",
+        "author": "Holcroft, Thomas, 1745-1809.",
+        "bytes": 205909,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K108983.001",
+        "title": "The younger brother: a novel, in three volumes, written by Mr. Dibdin. ... [pt.1]",
+        "author": "Dibdin, Charles, 1745-1814.",
+        "bytes": 402898,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K110238.004",
+        "title": "Anna St. Ives: a novel. By Thomas Holcroft. ... [pt.4]",
+        "author": "Holcroft, Thomas, 1745-1809.",
+        "bytes": 207468,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K062088.003",
+        "title": "Celestina: A novel. In four volumes. By Charlotte Smith. ... [pt.3]",
+        "author": "Smith, Charlotte Turner, 1749-1806.",
+        "bytes": 354688,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K062088.004",
+        "title": "Celestina: A novel. In four volumes. By Charlotte Smith. ... [pt.4]",
+        "author": "Smith, Charlotte Turner, 1749-1806.",
+        "bytes": 448684,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      }
+    ],
+    "tcp_ecco:stage_play": [
+      {
+        "id": "tcp_ecco:K100784.000",
+        "title": "The inoculator: a comedy in three acts.",
+        "author": "Carey, George Saville, 1743-1807.",
+        "bytes": 279315,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K120974.000",
+        "title": "The non-juror: A comedy. As it is acted at the Theatre-Royal, by His Majesty's servants. Writien [sic] by Mr. Cibber.",
+        "author": "Cibber, Colley, 1671-1757. / Molière, 1622-1673.",
+        "bytes": 312801,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K099251.000",
+        "title": "The new cosmetic: or the triumph of beauty, a comedy. By C. Melmonth, Esq. Inscribed to Mrs. Hodges.",
+        "author": "Pratt, Mr. (Samuel Jackson), 1749-1814.",
+        "bytes": 158251,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K024779.000",
+        "title": "Philander. A dramatic pastoral: By the author of the Female quixote.",
+        "author": "Lennox, Charlotte, ca. 1729-1804.",
+        "bytes": 77280,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K122295.000",
+        "title": "Zobeide. A tragedy: As it is acted at the Theatre-Royal in Covent-Garden.",
+        "author": "Cradock, Joseph, 1742-1826.",
+        "bytes": 136076,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K044268.000",
+        "title": "A school for greybeards: or, the mourning bride: a comedy, in five acts. As performed at the Theatre Royal, Drury-Lane. By Mrs. Cowley.",
+        "author": "Cowley, Mrs. (Hannah), 1743-1809.",
+        "bytes": 219265,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K037297.000",
+        "title": "The fatal falsehood: a tragedy: As it is acted at the Theatre-Royal, in Covent-Garden. By the author of Percy.",
+        "author": "More, Hannah, 1745-1833.",
+        "bytes": 196787,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K030147.000",
+        "title": "Lock and key: a musical entertainment, in two acts, as performed at the Theatre Royal, Covent-Garden. By Prince Hoare, Esq. ... Correctly taken from the prompt-book.",
+        "author": "Hoare, Prince, 1755-1834.",
+        "bytes": 125768,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K056731.000",
+        "title": "The Highland reel: a comic opera. In three acts. As it is performed at the Theatres-Royal in London and Dublin. By John O'Keeffe, Esq.",
+        "author": "O'Keeffe, John, 1747-1833.",
+        "bytes": 261416,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K035834.000",
+        "title": "Abroad and at home: A comic opera, in three acts. Now performing at the Theatre-Royal, Covent-Garden. By J. G. Holman,.",
+        "author": "Holman, J. G. (Joseph George), 1764-1817.",
+        "bytes": 232252,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K057720.000",
+        "title": "A bold stroke for a husband: a comedy, as acted at the Theatre Royal, in Covent Garden. By Mrs. Cowley.",
+        "author": "Cowley, Mrs. (Hannah), 1743-1809.",
+        "bytes": 242135,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K045363.000",
+        "title": "The sultan, or a peep into the seraglio: A farce, in two acts. By Isaac Bickerstaffe. Acted at the Theatres Royal in Drury-Lane and Covent-Garden.",
+        "author": "Bickerstaff, Isaac, 1735-1812.",
+        "bytes": 73088,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K050218.000",
+        "title": "The farce of the Modern antiques, or the merry mourners. In two acts. As performed at the Theatre-Royal, Smoke-Alley",
+        "author": "O'Keeffe, John, 1747-1833.",
+        "bytes": 102510,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K021271.000",
+        "title": "The deaf lover: a farce in two acts; as performed at the Theatre Royal Covent Garden. Written by F. Pilon.",
+        "author": "Pilon, Frederick, 1750-1788.",
+        "bytes": 110167,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_ecco:K081022.000",
+        "title": "The Earl of Essex: A tragedy. As it is acted at the Theatre Royal in Covent-Garden. Written by Mr. Henry Jones.",
+        "author": "Jones, Henry, 1721-1770.",
+        "bytes": 178480,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": []
+      }
+    ],
+    "tcp_evans:prose_fiction": [
+      {
+        "id": "tcp_evans:N24716",
+        "title": "Infidelity, or The victims of sentiment. A novel, in a series of letters. : [One line from Young]",
+        "author": "Relf, Samuel, 1776-1823. / Bingham, Ann Louisa, dedicatee.",
+        "bytes": 281536,
+        "matched_rules": [
+          "controlled_fiction_subject_term",
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": [
+          "Novels.",
+          "Subscribers' lists."
+        ]
+      },
+      {
+        "id": "tcp_evans:N10525",
+        "title": "A pretty story written in the year of our Lord, 2774, by Peter Grievous, Esquire, A.B.C.D.E. ; [One line of Latin text]",
+        "author": "Hopkinson, Francis, 1737-1791.",
+        "bytes": 48496,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "United States -- History -- Colonial period, ca. 1600-1775 -- Fiction.",
+          "Satires."
+        ]
+      },
+      {
+        "id": "tcp_evans:N36979",
+        "title": "The fortunate discovery: or, The history of Henry Villars. By a lady of the state of New-York.",
+        "author": "Lady of the state of New York.",
+        "bytes": 238253,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Novels."
+        ]
+      },
+      {
+        "id": "tcp_evans:N26508",
+        "title": "Ormond; or The secret witness. By the author of Wieland; or The transformation.",
+        "author": "Brown, Charles Brockden, 1771-1810. / Rosenberg, I. E., dedicatee.",
+        "bytes": 688650,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Novels."
+        ]
+      },
+      {
+        "id": "tcp_evans:N25416",
+        "title": "Fidelity rewarded: or, The history of Polly Granville. In a series of letters; giving an account of her suffering for her stedfast adherance to her promise; and also of her deliverance from her troubles, and her marriage, in consequence of her father's commencing a virtuous and religious course of life.",
+        "author": "",
+        "bytes": 223126,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Novels."
+        ]
+      },
+      {
+        "id": "tcp_evans:N36808",
+        "title": "Seraphina: a novel. / From the French of M. Mercier. ; To which is added Auguste &amp; Madelaine. A real history. By Miss Helen Maria Williams.",
+        "author": "Mercier, Louis-Sébastien, 1740-1814. / Williams, Helen Maria, 1762-1827. Auguste and Madelaine.",
+        "bytes": 75540,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_evans:N25411",
+        "title": "Fables in monosyllables by Mrs. Teachwell, ; to which are added morals in dialogues between a mother and children. ; [Six lines from Rousseau]",
+        "author": "Lovechild, Mrs., 1743-1813.",
+        "bytes": 89539,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Fables.",
+          "Juvenile literature -- 1798."
+        ]
+      },
+      {
+        "id": "tcp_evans:N10523",
+        "title": "A pretty story written in the year of our Lord 2774, by Peter Grievous, Esq, A.B.C.D.E. ; [One line of Latin text]",
+        "author": "Hopkinson, Francis, 1737-1791.",
+        "bytes": 51571,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "United States -- History -- Colonial period, ca. 1600-1775 -- Fiction.",
+          "Satires."
+        ]
+      },
+      {
+        "id": "tcp_evans:N26840",
+        "title": "Ambrosio; or, The monk. A romance. / By M.G. Lewis, Esq. M.P. author of \"Castle spectre,\" &amp;c. &amp;c. ; Three volumes in two. ; Vol. I[-II].",
+        "author": "Lewis, M. G. (Matthew Gregory), 1775-1818.",
+        "bytes": 1054275,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_evans:N28364",
+        "title": "Arundel. A novel. / By Harriet Lee author of Constantia de Valmont.",
+        "author": "Lee, Harriet, 1757-1851.",
+        "bytes": 158979,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_evans:N19950",
+        "title": "The inquisitor; or, Invisible rambler. In three volumes. / By Mrs. Rowson, author of Victoria. ; Volume I[-III].",
+        "author": "Rowson, Mrs., 1762-1824. / Cockburne, Lady, dedicatee.",
+        "bytes": 491785,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "Novels.",
+          "Booksellers' advertisements -- Pennsylvania -- Philadelphia."
+        ]
+      },
+      {
+        "id": "tcp_evans:N22989",
+        "title": "Alexis: or; The cottage in the woods. A novel, / from the French. The manuscript found on the banks of the Isere. ; Ornamented with handsome copper-plates.",
+        "author": "Ducray-Duminil, M. (François Guillaume), 1761-1819.",
+        "bytes": 714164,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_evans:N22741",
+        "title": "The foresters, an American tale; : being a sequel to the History of John Bull the clothier. : In a series of letters to a friend. : Published according to act of Congress.",
+        "author": "Belknap, Jeremy, 1744-1798. / Arbuthnot, John, 1667-1735. History of John Bull.",
+        "bytes": 296519,
+        "matched_rules": [
+          "controlled_fiction_subject_term"
+        ],
+        "subject_terms": [
+          "United States -- History -- Revolution, 1775-1783 -- Fiction.",
+          "United States -- Foreign relations -- Revolution, 1775-1783 -- Fiction.",
+          "Novels."
+        ]
+      },
+      {
+        "id": "tcp_evans:N22096",
+        "title": "The Mystic cottager of Chamouny: a novel. : [Six lines from Thomson]",
+        "author": "",
+        "bytes": 418669,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      },
+      {
+        "id": "tcp_evans:N22358",
+        "title": "Montalbert a novel. / By Charlotte Smith. ; In two volumes. Vol. 1.",
+        "author": "Smith, Charlotte Turner, 1749-1806.",
+        "bytes": 575004,
+        "matched_rules": [
+          "explicit_fiction_title_genre"
+        ],
+        "subject_terms": []
+      }
+    ],
+    "tcp_evans:stage_play": [
+      {
+        "id": "tcp_evans:N24030",
+        "title": "The man of the times: or, A scarcity of cash. A farce. As performed, with universal applause, at the Church-Street Theatre, Charleston. / Written by Mr. Beete, comedian.",
+        "author": "Beete, Mr. (John).",
+        "bytes": 99274,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Plays -- 1797."
+        ]
+      },
+      {
+        "id": "tcp_evans:N21768",
+        "title": "Belisarius: a tragedy. / By Margaretta V. Faugeres.",
+        "author": "Faugeres, Margaretta V., 1771-1801. / Robertson, Archibald, 1765-1835, ill. / Graham, George, fl. 1797-1813, engraver.",
+        "bytes": 174644,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Belisarius, 505 (ca.)-565 -- Drama.",
+          "Plays -- 1795."
+        ]
+      },
+      {
+        "id": "tcp_evans:N25710",
+        "title": "A cure for the heart-ache. A comedy, in five acts. : As performed at the Theatre-Royal, Covent-Garden, and by the Old American Company, New-York, with universal applause. / By Thomas Morton, Esq. Author of Columbus, Zorinski, Way to get married, and Children in the wood.",
+        "author": "Morton, Thomas, 1764-1838. / Fitzgerald, T. W. / Andrews, Miles Peter, d. 1814. / Old American Company.",
+        "bytes": 324259,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Plays -- 1798.",
+          "Prospectuses."
+        ]
+      },
+      {
+        "id": "tcp_evans:N11606",
+        "title": "The battle of Bunkers-Hill. A dramatic piece, of five acts in heroic measure. / By a gentleman of Maryland. ; [Two lines of quotations]",
+        "author": "Brackenridge, H. H. (Hugh Henry), 1748-1816. / Parke, John, 1754-1789. / Norman, John, ca. 1748-1817, engraver.",
+        "bytes": 92060,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Bunker Hill, Battle of, Boston, Mass., 1775 -- Drama.",
+          "United States -- History -- Revolution, 1775-1783 -- Drama.",
+          "Plays -- 1776."
+        ]
+      },
+      {
+        "id": "tcp_evans:N14493",
+        "title": "The mercenary match, a tragedy. / By Barna Bidwell. ; Characteristics. ; [Twenty six lines of text]",
+        "author": "Bidwell, Barnabas, 1763-1833.",
+        "bytes": 200483,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Plays -- 1785."
+        ]
+      },
+      {
+        "id": "tcp_evans:N26015",
+        "title": "Dramatic dialogues for the use of schools. By Charles Stearns, A.M. Pastor of the church, and preceptor of the Liberal School in Lincoln. ; [Five lines from Milton] ; Published according to act of Congress.",
+        "author": "Stearns, Charles, 1753-1826. / Liberal School (Lincoln, Mass.), dedicatee.",
+        "bytes": 1765781,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": [
+          "College and school drama.",
+          "Moral education.",
+          "Schools -- Exercises and recreations -- Massachusetts -- Lincoln.",
+          "Schools -- Massachusetts -- Lincoln."
+        ]
+      },
+      {
+        "id": "tcp_evans:N17012",
+        "title": "The politician out-witted, a comedy, in five acts. : Written in the year 1788. / By an American. ; [Two lines from Falconer's Shipwreck]",
+        "author": "Low, Samuel, b. 1765.",
+        "bytes": 286644,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "United States -- Politics and government -- 1789-1809 -- Drama.",
+          "United States -- Politics and government -- 1789-1809 -- Anecdotes",
+          "Plays -- 1789.",
+          "Satires."
+        ]
+      },
+      {
+        "id": "tcp_evans:N14155",
+        "title": "The Double conspiracy, or Treason discovered but not punished. A matter of fact, delineated after the life, in the form of a play. : [One line of text in Latin]",
+        "author": "",
+        "bytes": 285790,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "United States -- History -- Revolution, 1775-1783 -- Drama.",
+          "Plays -- 1783."
+        ]
+      },
+      {
+        "id": "tcp_evans:N22728",
+        "title": "The disappointment: or, The force of credulity. A new American comic-opera, in three acts. / By Andrew Barton, Esq.",
+        "author": "Forrest, Thomas, 1747-1825. / Leacock, John. / Seymour, Joseph H., engraver.",
+        "bytes": 383977,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Operas -- Librettos.",
+          "Plays -- 1796."
+        ]
+      },
+      {
+        "id": "tcp_evans:N12055",
+        "title": "The Blockheads: or, The affrighted officers. A farce.",
+        "author": "Warren, Mercy Otis, 1728-1814.",
+        "bytes": 64012,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "United States -- History -- Revolution, 1775-1783 -- Drama.",
+          "Plays -- 1776.",
+          "Satires."
+        ]
+      },
+      {
+        "id": "tcp_evans:N23558",
+        "title": "Select plays: containing, 1. Wild oats. By Mr. O'Keefe. 2. Lionel and Clarissa. By Mr. Bickerstaff. 3. Love in a village. By the same. 4. The suspicious husband. By Dr. Hoadley.",
+        "author": "",
+        "bytes": 1068097,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": [
+          "Plays -- 1796.",
+          "Anthologies."
+        ]
+      },
+      {
+        "id": "tcp_evans:N16839",
+        "title": "The better sort: or, The girl of spirit. An operatical, comical farce: : [Seven lines from the Epilogue]",
+        "author": "Brown, William Hill, 1765-1793.",
+        "bytes": 121391,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "controlled_drama_subject_term"
+        ],
+        "subject_terms": [
+          "Farces.",
+          "Plays -- 1789."
+        ]
+      },
+      {
+        "id": "tcp_evans:N15619",
+        "title": "Columbia and Britannia: a dramatic piece. / By a citizen of the United States. ; [One line in Latin]",
+        "author": "Peck, Jabez, 1761-1791. / Niles, Nathaniel, 1741-1828.",
+        "bytes": 149798,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Washington, George, 1732-1799 -- Drama.",
+          "Arnold, Benedict, 1741-1801 -- Drama.",
+          "United States -- History -- Revolution, 1775-1783 -- Drama.",
+          "Plays -- 1787."
+        ]
+      },
+      {
+        "id": "tcp_evans:N24781",
+        "title": "Edwin and Angelina; or The banditti. An opera, in three acts.",
+        "author": "Smith, E. H. (Elihu Hubbard), 1771-1798. / Pelissier, Victor.",
+        "bytes": 163755,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp",
+          "controlled_drama_subject_term",
+          "explicit_drama_title_genre"
+        ],
+        "subject_terms": [
+          "Operas -- Librettos.",
+          "Plays -- 1797."
+        ]
+      },
+      {
+        "id": "tcp_evans:N28324",
+        "title": "The happy family; a drama, in five acts. / Translated from the German of Kotzebue.",
+        "author": "Kotzebue, August von, 1761-1819. / Smith, Charles, 1768-1808, tr. / Thompson, Benjamin, 1776?-1816, tr.",
+        "bytes": 323919,
+        "matched_rules": [
+          "tei_castlist_or_play_div",
+          "tei_multi_act_with_sp"
+        ],
+        "subject_terms": [
+          "Plays -- 1800."
+        ]
+      }
+    ]
+  }
+}

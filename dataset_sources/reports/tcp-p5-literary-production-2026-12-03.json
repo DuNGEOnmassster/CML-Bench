@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T06:27:38.185448+00:00",
+  "run_id": "tcp-p5-literary-2026-12-03-run24",
+  "rule_version": "tcp-eebo-p5-literary-v2",
+  "baseline_global_segments": 6147388,
+  "after_global_segments": 6245994,
+  "net_new_global_segments": 98606,
+  "benchmark_ready_segments": 0,
+  "target_segments": 10000000,
+  "remaining_segments": 3754006,
+  "sources": {
+    "tcp_eebo": {
+      "complete": {
+        "records": 1088,
+        "valid_segments": 72835,
+        "new_segments": 72791
+      },
+      "rejected": {
+        "records": 59,
+        "valid_segments": 0,
+        "new_segments": 0
+      }
+    },
+    "tcp_ecco": {
+      "complete": {
+        "records": 422,
+        "valid_segments": 18991,
+        "new_segments": 18969
+      },
+      "rejected": {
+        "records": 1,
+        "valid_segments": 0,
+        "new_segments": 0
+      }
+    },
+    "tcp_evans": {
+      "complete": {
+        "records": 107,
+        "valid_segments": 6846,
+        "new_segments": 6846
+      },
+      "rejected": {
+        "records": 15,
+        "valid_segments": 0,
+        "new_segments": 0
+      }
+    }
+  },
+  "audit_reports": [
+    "dataset_sources/reports/tcp-eebo-literary-audit-2026-12-02.json",
+    "dataset_sources/reports/tcp-ecco-evans-p5-literary-audit-2026-12-03.json"
+  ],
+  "notes": "High-precision sample-verified literary admission from local TCP TEI P5 archives (EEBO GitHub P5, ECCO P5 released, Evans P5 released). Multi-work collections rejected by top-level single-body check."
+}

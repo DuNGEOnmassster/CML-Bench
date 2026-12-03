@@ -1,0 +1,412 @@
+{
+  "time": "2026-11-08T13:39:51.907931+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261108-batch2-kplndets",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg344",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg344",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/51864d9247860fc1825ffd9fb634881911a1511c1928dcfe3d10a533d9d11b96.xml",
+      "sha256": "b470aeb1046efd9c268416c022865ea6cf9546f61c7a4552a27b96ecde5c7a4f",
+      "bytes": 1283794,
+      "xml_id": "tg344",
+      "title": "Der Waldläufer",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "0c973fd094550fc412a9d5ed45b89c43dc93b630654f3e0580856cfb19ecb418",
+      "collection_path": "/Literatur/M/May, Karl/Jugenderzählungen/Der Waldläufer",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg596",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg596",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/dcd66dc06ed0c67314363450172e488f8d56494576ee24881e657c5a242051f4.xml",
+      "sha256": "3b93a920f246e1e171788ed3c5508c086f8906c3939f3f3fe2f8d2b3d8b9c3a6",
+      "bytes": 246115,
+      "xml_id": "tg596",
+      "title": "Der Dukatenhof",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "3f6f167ad9c99a996f5297d00949c2f9d051d4917cfd9f7156bbbcbd3c49da3d",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Dukatenhof",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg344",
+      "collection_path": "/Literatur/M/May, Karl/Jugenderzählungen/Der Waldläufer",
+      "front_title_genre": "Der Waldläufer Von Gabriel Ferry. Für die Jugend bearbeitet von Karl May",
+      "parts": [
+        "1. Einleitung",
+        "2. Die Bonanza",
+        "3. Der letzte Mediana",
+        "4. Die Insel im Rio Gilo",
+        "5. Das Lager",
+        "6. Im Goldthale",
+        "7. Falkenauge",
+        "8. Ein Savannengericht",
+        "9. Die Belagerung",
+        "10. Die Verfolgung",
+        "11. Schluß"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Einleitung",
+          "opening": "1. Einleitung I Einleitung Da, wo der jedem Seefahrer als »Matrosenkirchhof« bekannte Meerbusen von Biskaya sich zwischen Frankreich und der pyrenäischen Halbinsel einschiebt, liegt an der Nordküste der letzteren der kleine spanische Hafen Elanchovi. Pittoresk und imposant zugleich, steigt die Küste terrassenförmig empor, vor de",
+          "closing": "hen Anklage gefänglich eingezogen worden sei. Später hörte man, daß er auf der Galeere nach dem Präsidio Ceuta gehen werde, um Thunfische zu fangen. Ehe man ihn jedoch an die Kette schmiedete, erhielt er einen Besuch des Hauptmannes Don Lukas Despierto. Am andern Morgen war er verschwunden, wohin, das vermochte Niemand zu sagen."
+        },
+        {
+          "part": "2. Die Bonanza",
+          "opening": "2. Die Bonanza II Die Bonanza Es war im Jahre 1830, als sich die Einwohner von Arispe, der Hauptstadt der mexikanischen Provinz Sonora, in einer nicht geringen Aufregung befanden. Sonora, einer der reichsten Staaten der Konföderation von Mexiko, bildete damals eine der am wenigsten bekannten Gegenden Mittelamerika's. Die Natur h",
+          "closing": "erde? Er versank in süße Grübeleien. Die Vorsehung hat dem Menschen nicht erlaubt, in die Zukunft zu blicken, ihm aber für diese Gabe etwas weit Besseres verliehen, die Hoffnung, welche Jedem lacht, ganz besonders aber der Jugend zugethan ist, welche das größte Recht besitzt, von der Zukunft nur Glück und Freude zu erwarten. – –"
+        },
+        {
+          "part": "3. Der letzte Mediana",
+          "opening": "3. Der letzte Mediana III Der letzte Mediana Es war gegen Abend. Ein goldenes Licht, ähnlich dem, mit welchem die niedersteigende Sonne die Wogen des Ozeans küßt und sie mit purpurnen und silbernen Tinten färbt, spielte auf den zitternden Wellen, welche der Abendwind die grünen, biegsamen Stengel der Maisfelder ausführen ließ. V",
+          "closing": "jenseitige Ufer; aber da wich das von dem Zahne der Zeit zermürbte Gestein unter ihm – ein Schrei des Entsetzens aus dem Munde der beiden Jäger, ein Jubelruf Don Estevans – Roß und Reiter verschwanden mit lautem, gräßlichem Aufschlage in den Fluthen, aus deren tosendem und wirbelndem Chaos kein Entkommen möglich sein konnte. – –"
+        },
+        {
+          "part": "4. Die Insel im Rio Gilo",
+          "opening": "4. Die Insel im Rio Gilo IV Die Insel im Rio Gilo Jenseits des Präsidio Tubac liegen die ungeheuren Ebenen, welche Mexiko von den Vereinigten Staaten trennen, und nur durch die unbestimmten und abenteuerlichen Berichte der Jäger und Gambusino's bekannt sind. Durch einen Theil derselben windet sich der Rio Gilo unter den verschie",
+          "closing": "tilgen und jeden niedergetretenen Grasstengel wieder aufzurichten. »So!« entschied Pepe. »Jetzt sind wir vollständig fertig und können gehen. Viel aber gäbe ich darum, die Gesichter dieser Rothhäute zu sehen, wenn sie bemerken, daß die Insel verschwunden ist und der ›fliegende Blitz‹ sich über alle Berge davongemacht hat!« – – –"
+        },
+        {
+          "part": "5. Das Lager",
+          "opening": "5. Das Lager V Das Lager Die Expedition des Don Estevan de Arechiza hatte unweit des Rio Gilo ihr Lager bezogen, nachdem sie während einer Wanderung von zehn Tagemärschen den Indianern und den Hindernissen der Wüste einen ziemlich starken Tribut bezahlt, das heißt, nachdem sie über zwanzig der Ihrigen unterwegs verloren hatte. A",
+          "closing": "n muß sehen die Skalpe der drei Jäger von der verschwundenen Insel,« meinte der Erstere. »Er kann ihnen nicht nachjagen, aber mein Sohn wird ihre Haare bringen.« »Morgen wird Antilope dreißig Männer nehmen und ihre Spur verfolgen,« antwortete der Läufer. »Die Jäger aus dem Norden sollen ihren Todesgesang anstimmen. Howgh!« – – –"
+        },
+        {
+          "part": "6. Im Goldthale",
+          "opening": "6. Im Goldthale VI Im Goldthale Die Dunkelheit der Nacht, welche bereits in die Dämmerung des Morgens überging, umhüllte die Landschaft und zeigte sie nur in großen, weit gezogenen Kontouren. Am Himmel, welchen ein Stern nach dem andern verließ, malten sich die Spitzberge der Sierra ab wie Thürme und phantastische Zinnen, deren ",
+          "closing": "eden freien Mannes, der das Verbrechen straflos und trotzig das Haupt erheben sieht,« gab Bois-rosé zur Antwort. »Folgt uns zu Euren Pferden zurück und denkt daran, daß die Richter der Savanne andere Männer sind, als die feilen Knechte, die einen ehrlichen Miquelete vernichten, um die Verbrechen eines Grafen zu verbergen!« – – –"
+        },
+        {
+          "part": "7. Falkenauge",
+          "opening": "7. Falkenauge VII Falkenauge Nachdem der Rio Gila die Kette der Nebelberge durchschnitten hat, wendet er sich dem Red River (rothen Flusse) zu, welcher Texas und die Jagdgründe der Comanchen- und Caiguasindianer durchfließend, sich nach einem fast zweihundert Stunden langen Laufe in den Meerbusen von Mexiko ergießt. Von dem Wink",
+          "closing": "ein Wigwam, bis er ihnen ihre Skalpe genommen hat. Der kluge Fuchs mag ihm zehn Krieger senden, welche am rothen Flusse auf der Büffelinsel auf ihn warten. Er wird sie treffen, wenn der Mond fünfmal der Sonne gefolgt ist. Howgh!« Er stieg auf sein Pferd, winkte mit der Hand, ritt davon, den Spuren der Piraten der Wüste nach. – –"
+        },
+        {
+          "part": "8. Ein Savannengericht",
+          "opening": "8. Ein Savannengericht VIII Ein Savannengericht Als Baraja und Oroche hinter der Ecke des Indianergrabes verschwunden waren, blieben sie stehen und blickten einander unschlüssig an. »Sennor Oroche, ich glaube, wir sind ganz fürchterlichen Teufeln entgangen!« Oroche warf die etwas verwirrten Locken nach hinten und drapirte seinen",
+          "closing": " des Tages hatten ihn innerlich so angegriffen, daß er das Bedürfniß fühlte, mit seinen Gedanken allein zu sein. Er setzte sich auf einen der Steine, welche die Brüstung bildeten; die beiden Andern aber hüllten sich in ihre Decken und schlossen die Augen, um sich durch den Schlaf für die kommenden Anstrengungen zu stärken. – – –"
+        },
+        {
+          "part": "9. Die Belagerung",
+          "opening": "9. Die Belagerung IX Die Belagerung Der gefangene Baraja lehnte an dem Stamme eines Eichenbaumes, an welchen man ihn gebunden hatte. Er sah den Tod in seiner schrecklichsten Gestalt vor sich. Eine Abtheilung der Wilden vollführten um ihn einen fürchterlichen Rundtanz; Andere hatten in der Erwartung, daß Schwarzvogel bald das Zei",
+          "closing": " bebte unter der übermächtigen Aufregung, und es lag ein furchtbarer Grimm in dem knirschenden Tone, mit dem er, Pepe die Faust schwer auf die Schulter legend, betheuerte. »Wir werden ihn wiederfinden, todt oder lebendig. Aber wehe Denen, die ihn angetastet haben; sie müssen sterben, und wenn sie der Satan selbst beschützt! – –«"
+        },
+        {
+          "part": "10. Die Verfolgung",
+          "opening": "10. Die Verfolgung X Die Verfolgung Es war am Nachmittage des vorigen Tages, als ein Reiter den Ufern des Rio Gila folgte, der den Boden mit außerordentlich aufmerksamen Blicken musterte. Er war von eleganten, nervigen Körperformen, trug eine feine Serape von Santille, Kamaschen von scharlachrothem Tuche und Moccassins von einer",
+          "closing": "Auch Pepe und der Comanche folgten ihm. »Santa Lauretta, er ists, er ists wahrhaftig! Hin zur Insel, Rosenholz, hin, und wenn das ganze Wasser von Thunfischen wimmelte.« Einige Augenblicke später landeten sie; die Fesseln Fabians wurden zerschnitten, und er lag in den Armen Derer, die um ihn so unendlich besorgt gewesen waren. –"
+        },
+        {
+          "part": "11. Schluß",
+          "opening": "11. Schluß XI Schluß Sechzig Stunden von der Hazienda del Venado nach Norden entfernt dehnt sich ein großer, aus Cedern, Eichen, Korkbäumen, Sumachen und Wurzelträgern bestehender Wald aus. Von dem Saume dieses Waldes bis zum rothen Flusse bildet der Boden eine einzige große Ebene, deren dichter Graswuchs eine solche Länge errei",
+          "closing": "? Was wurde aus Petro Diaz, aus Encinas und allen Denen, welche diese Erzählung überlebten? Hat der Stern von Sonora dem großen Pfadfinder auch fernerhin geleuchtet? Heut müssen diese Frage unbeantwortet bleiben, denn der »Waldläufer« hat noch gar manches Abenteuer erlebt, von welchem der freundliche Leser später hören wird. – –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Einleitung I Einleitung Da, wo der jedem Seefahrer als »Matrosenkirchhof« bekannte Meerbusen von Biskaya sich zwischen Frankreich und der pyrenäischen Halbinsel einschiebt, liegt an der Nordküste der letzteren der kleine spanische Hafen Elanchovi. Pittoresk und imposant zugleich, steigt die Küste terrassenförmig empor, vor den gefräßigen Fluthen des Meeres durch einen aus Quadersteinen errichte",
+      "closing": " geblieben, oder hörte man die Stimmen ihrer Büchsen wieder in der Prairie? Ist keine Kunde zwischen den Bleichgesichtern und Falkenauge, dem Comanchen, gewechselt worden? Was wurde aus Petro Diaz, aus Encinas und allen Denen, welche diese Erzählung überlebten? Hat der Stern von Sonora dem großen Pfadfinder auch fernerhin geleuchtet? Heut müssen diese Frage unbeantwortet bleiben, denn der »Waldläufer« hat noch gar manches Abenteuer erlebt, von welchem der freundliche Leser später hören wird. – –",
+      "edition_metadata": "Der Waldläufer May, Karl: Element 00287 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erstdruck: Stuttgart (Franz Neugebauer) [1879]. Der Waldläufer von Gabriel Ferry. Für die Jugend bearbeitet von Carl May. Stuttgart: Franz Neugebauer (1879). 2 Bl., 562 S. May, Karl 1- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Gabriel Ferry adaptation by Karl May; retain both roles",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg596",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Dukatenhof",
+      "front_title_genre": "Der Dukatenhof Eine Erzählung aus dem Erzgebirge. Von Karl May",
+      "parts": [
+        "1. Der Köpfle-Franz",
+        "2. Aus vergangener Zeit",
+        "3. Ein Gottesgericht",
+        "4. Gesühnte Schuld"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Der Köpfle-Franz",
+          "opening": "1. Der Köpfle-Franz 1. Der Köpfle-Franz Die steile Bergstraße hinauf schob sich mit langsamen, schildkrötenartigen Bewegungen eine so eigenthümliche Figur, daß ein Unbekannter sie von Weitem wohl kaum für ein menschliches Wesen gehalten hätte. In der Nähe aber erkannte man die seltsame Gestalt als einen Mann, welcher sich mühsam",
+          "closing": "chem ganze Stöße von Zeichnungen lagen, die immer nur den einen Kopf behandelten. Er räumte sie zur Seite, und wer nach kurzer Zeit an dem Laden gehorcht hätte, dem wäre es bei scharfem Gehör vielleicht gelungen, einen Klang zu erlauschen, der mit der Aermlichkeit der halb zerfallenen Hütte nur schwer in Harmonie zu bringen war."
+        },
+        {
+          "part": "2. Aus vergangener Zeit",
+          "opening": "2. Aus vergangener Zeit 2. Aus vergangener Zeit »Auff dem Hoff ißt gesessen eyn Herr von Stiegelitz, so beynahe achtzig Jahre alt gewessen ißt vnd hat gehabt eyn so überauß rothe Nasen, weyl er den Safft geliebet hat, so auß dem Faß gelauffen kompt. Daherohalben ißt ihme der Beyttel klein geworden vnd besagter Stiegelitz hat sic",
+          "closing": " den Sessel sank. Das Gesicht in die Hände vergraben, legte sie den Kopf auf den Tisch und ließ den Thränen freien Lauf, die sich zwischen den Fingern Bahn brachen und schwer und langsam auf die Diele niedertropften. Ihr blühendes Leben war seit Monaten schon welk geworden, und heut', heut' hatte es den schwersten Stoß erhalten."
+        },
+        {
+          "part": "3. Ein Gottesgericht",
+          "opening": "3. Ein Gottesgericht 3. Ein Gottesgericht Ganz am oberen Ende des Dorfes lag ein kleines Häuschen, einstöckig wie das des Köpfle-Franz, und nur mit Stroh gedeckt; aber es war sauber gehalten, und die Fenster, durch welche das Licht hinaus auf die Straße blitzte, weil die Läden noch nicht geschlossen waren, zeigten kein einziges ",
+          "closing": "ein fürchterlicher Schrei erscholl durch die Nacht – ein dumpfes Rollen ließ den Boden erzittern – ein schmetternder Schlag machte das Haus erbeben, grad' wie in jener entsetzlichen Nacht, nur daß der Schrei heut' vor dem Anpralle erfolgte – dann herrschte auf kurze Zeit eine lautlose Stille über dem verhängnißvollen Orte. – – –"
+        },
+        {
+          "part": "4. Gesühnte Schuld",
+          "opening": "4. Gesühnte Schuld 4. Gesühnte Schuld Der Winter war schon längst vergangen; der Frühling hatte seine Blüthenflocken bereits verschneit und es war Sommer geworden. Im Niederlande hatte man die Getreideernte bereits eingeheimst, im Gebirge aber wogte das goldene Aehrenmeer noch über die Felder, und nur hier oder da lag auf der So",
+          "closing": " zuweillen dabey der Dukkatengraff, so da ißt der Letzte seynes Geschlechtes, sambt dem kleynen Enkeleyn, dieweylen die Bäurin in der Küchen schantzt. Vnd weyl so allermassen viele Bilder gehn von deme Hoff hinauß ins weitte Land, derohalben ist er bey Denen, so ihn kennen, nicht mehr Dukkatenhoff, sondern Köpflehoff geheissen.«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Der Köpfle-Franz 1. Der Köpfle-Franz Die steile Bergstraße hinauf schob sich mit langsamen, schildkrötenartigen Bewegungen eine so eigenthümliche Figur, daß ein Unbekannter sie von Weitem wohl kaum für ein menschliches Wesen gehalten hätte. In der Nähe aber erkannte man die seltsame Gestalt als einen Mann, welcher sich mühsam mit den Händen fortschieben mußte, weil ihm beide Beine gänzlich fehl",
+      "closing": "ein, fürnämlich des Sonntags, in hellen Hauffen herbey, umb sich zu holen eyn Contrefey, so mann alsbald hänkt in die Stuben, allwo das Licht am Beßten trifft. Sitzt auch zuweillen dabey der Dukkatengraff, so da ißt der Letzte seynes Geschlechtes, sambt dem kleynen Enkeleyn, dieweylen die Bäurin in der Küchen schantzt. Vnd weyl so allermassen viele Bilder gehn von deme Hoff hinauß ins weitte Land, derohalben ist er bey Denen, so ihn kennen, nicht mehr Dukkatenhoff, sondern Köpflehoff geheissen.«",
+      "edition_metadata": "Der Dukatenhof May, Karl: Element 00329 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Eine Erzählung aus dem Erzgebirge. Von Karl May. In: Bibliothek der Unterhaltung und des Wissens. Jg. 1877. Elfter Band. S. 92–208. – Stuttgart: Hermann Schönlein (1877). Reprint in: Bibliothek der Abenteuer. Band II. Hrsg. von Thomas Ostwald. Braunschweig: Edition Corsar 1987. Der Dukatenhof. Eine Erzählung aus dem Erzgebirge. Von Karl May. In: Bibliothek der Unterhaltung und des Wissens. Jg. 1877. Elfter Band. S. 92–208. – Stuttgart: Hermann Schönlein (1877). May, Karl 92- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Karl May narrative edition; modern reprint bibliographic metadata excluded with header",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg356",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": {
+        "leaked_headings": [
+          {
+            "locator": "body/div[3]/div[1]/div[2]/head[0]",
+            "text": "Fußnoten",
+            "type": "source_text",
+            "speaker": null
+          }
+        ],
+        "footnote_div_count": 1
+      },
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "retry_condition": "Versioned extractor fix with isolated E2E and full tests before admission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg361",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": {
+        "leaked_headings": [
+          {
+            "locator": "body/div[4]/div[1]/div[2]/head[0]",
+            "text": "Fußnoten",
+            "type": "source_text",
+            "speaker": null
+          }
+        ],
+        "footnote_div_count": 1
+      },
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "retry_condition": "Versioned extractor fix with isolated E2E and full tests before admission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg367",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": {
+        "leaked_headings": [
+          {
+            "locator": "body/div[3]/div[1]/div[2]/head[0]",
+            "text": "[Fußnoten]",
+            "type": "source_text",
+            "speaker": null
+          }
+        ],
+        "footnote_div_count": 1
+      },
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "retry_condition": "Versioned extractor fix with isolated E2E and full tests before admission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg372",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": {
+        "leaked_headings": [
+          {
+            "locator": "body/div[3]/div[1]/div[3]/head[0]",
+            "text": "[Fußnoten]",
+            "type": "source_text",
+            "speaker": null
+          }
+        ],
+        "footnote_div_count": 1
+      },
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "retry_condition": "Versioned extractor fix with isolated E2E and full tests before admission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg590",
+      "reason": "narrative_opening_in_front_would_be_omitted_by_body_only_extractor",
+      "evidence": {
+        "front_text": "Die Rose von Ernstthal Eine Geschichte aus der Mitte des vorigen Jahrhunderts. Von Karl May Zwischen den Ausläufern des sächsischen Erzgebirges, da, wo das berühmte Zwickauer und Würschnitzer Kohlenbecken sich bis in die Nähe von Chemnitz zieht, liegen am nördlichen Rande desselben die beiden Schwesterstädte Hohenstein und Ernstthal, welche dem freundlichen Leser ihres Gewerbfleißes wegen gewiß bekannt sein werden. Besonders ist es Ernstthal, dessen Weberei schon vor langen Zeiten sich eines weitgehenden Rufes erfreute und für seine Waaren nicht blos in Deutschland und den angrenzenden Ländern, sondern auch über die See hinüber ein weites Absatzgebiet fand. Aber der Webstuhl vermag der Hand auch des fleißigsten Arbeiters keine Reichthümer zu bieten, und so schmiegt sich das arme Städtchen klein und bescheiden an die Thalsenkung, welche das Auge des Touristen nicht durch landschaftliche Schönheiten zu fesseln vermag und keinen andern Ruhm beansprucht als den, der friedliche Tummelplatz eines rührigen und genügsamen Völkchens zu sein. Bei diesem angestrengten Ringen mit den nackten Sorgen des Lebens mag wohl die Nüchternheit desselben mehr in Anschauung treten; doch weht uns nicht, wie man behauptet hat, der Hauch der Poesie nur aus Romanen und solchen Ereignissen entgegen, welche sich auf dem platten Spiegel des Parquets oder von der Natur bevorzugtem Boden entwickeln, sondern grad in den Pausen des großen Kampfes, welchen wir Arbeit nennen, wenn der Mensch sich den Schweiß von der erhitzten Stirn streicht und Hammer und Spaten bei Seite legt, läßt sich jener beseligende Odem kühler und würziger empfinden, und der dichtende Gott kehrt ein selbst in die ärmlichste Hütte. Mag also der Leser getrost die Gassen Ernstthal's betreten oder an der Hand unserer Erzählung den Fuß nach einer halbverschütteten Höhle oder einem einsamen und primitiven Waldhäuschen lenken; sind auch keine welterschütternden Begebenheiten zu berichten, so wird ihn doch die wohlthuende Erfahrung anmuthen, daß der Hauch des Himmels die Blüthenflocken der Poesie auch in die entlegenen Winkel trage, an welchen die gewaltige Fluth der Geschichte nur fern vorüberrauscht."
+      },
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "retry_condition": "Versioned extractor fix with isolated E2E and full tests before admission"
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-08",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-08. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May; Gabriel Ferry (Der Waldläufer original). CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg344",
+      "title": "Der Waldläufer",
+      "source_internal_new_segments": 389,
+      "quality_rejections": {},
+      "source_block_count": 5059
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg596",
+      "title": "Der Dukatenhof",
+      "source_internal_new_segments": 80,
+      "quality_rejections": {},
+      "source_block_count": 726
+    }
+  ],
+  "temporary_validated_research_segments": 469,
+  "existing_global_exact_overlap_at_audit": 451,
+  "potential_new_global_segments_at_audit": 18,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121051,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 505752068096,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "checked_at": "2026-11-08T13:40:31.636244+00:00",
+    "method": "web.open successful primary-source README",
+    "observations": [
+      "Version II text-only download link present",
+      "Author-level files distinguish works and chapters",
+      "CC BY 3.0 DE annotation and database license; TextGrid/Editura attribution",
+      "Underlying public-domain assertion is not worldwide edition clearance",
+      "Known upstream conversion errors require individual boundary audit"
+    ]
+  },
+  "published_at": "2026-11-08T13:40:33.076387+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "c352fcdc72d2a16dc6edd147a225a35ff55a306765c7d1f97936bfbb4bd92cca",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373297,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "06b0964df079f5b9d639c4fe561b61de31e438622083586ace80290291b0611d",
+      "full-tests.log": "b3d7135e0dcff8d539f19109044be1f1d39ad02cb11ea715835abdf0319673ac"
+    }
+  },
+  "free_bytes_at_publication": 505762107392,
+  "source_manifest_receipt_count_after": 10,
+  "live_import_verified_at": "2026-11-08T13:41:30.229198+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg344",
+      "state": "complete",
+      "valid_segments": 389,
+      "new_segments": 14,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg596",
+      "state": "complete",
+      "valid_segments": 80,
+      "new_segments": 4,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121069,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 18,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "5179a8053550b5f6643d9a54584e772beb7a655c3f61b985446535534c42c116",
+    "publish_batch.py": "02822a52b61db5e06d04849a651257dd393d21a1eb12b8960a1ca6181594a5aa",
+    "finalize_batch.py": "43cad37c80ed302fba9dd3a3cdab977ce3709a38e3d45f8868c1c10f0dd51673"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-08T13:41:30.229647+00:00",
+  "free_bytes_after_run": 505748525056
+}

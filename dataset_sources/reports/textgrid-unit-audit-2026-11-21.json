@@ -1,0 +1,563 @@
+{
+  "run_started_at": "2026-11-21T07:10:44.161986+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 466923798528,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-21T07:09:45.762636+00:00",
+    "pid": 31515,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122241,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64012,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-21T07:10:59.489388+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261121-_cytt4hn",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg612",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg612",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/5a3747864582deef0a4c7c5df33180dfa21c363959a75664705561c255900eda.xml",
+      "sha256": "9ca3cad5a4699f75dd8598094c6ce74c02d15c16de9dd3572971d0ad90f8cc1c",
+      "bytes": 164383,
+      "xml_id": "tg612",
+      "title": "Der Herrgottsengel",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "73d4def6b160afbde69039f1f339b9afec91973580f9a0a13058b0a3117904e2",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Herrgottsengel",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg612",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Herrgottsengel",
+      "front_title_genre": "Der Herrgottsengel Erzählung von Emma Pollmer",
+      "parts": [
+        "1. Beim Schmuggelbalzer",
+        "2. Beim »Herrgottle«",
+        "3. Beim Klapperbein"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Beim Schmuggelbalzer",
+          "opening": "1. Beim Schmuggelbalzer I. Beim Schmuggelbalzer Der Abend begann zu dämmern. Das Mädchen, welches dem auf halber Bergeshöhe liegenden Kirchhofe zuschritt, sputete sich; der Ort, nach dem es seine Schritte lenkte, gehörte zu denen, welche man nicht gern in der Dunkelheit aufzusuchen pflegt. Noch glänzte der Himmel im Lichte des scheidenden Tages; aber das Thal hüllte sich bereits in tiefe Schatten, und die alten rissigen Mauern des Gottesackers bl",
+          "middle": "agd, welche er suchte, nicht antwortete, wiederholte er seinen Ruf. Im Nu stand der Bauer hinter ihm und schlug ihm mit der Faust auf den Kopf, daß er fast zusammenbrach. »Was hat denn der Sackerment hier zu schrei'n, daß Einem das Ohr zerplatzen möcht'?« fuhr er ihn wüthend an. Seine Züge waren verzerrt, als habe ein fürchterlicher Schreck sie verzogen; sein Auge glühte zwischen Angst und Zorn, und aus dem Gesichte war die Farbe vollständig gewi",
+          "closing": "r zu! Er hat vor seinem End' noch gar schön für Euch gesorgt, schöner und besser, als Ihr's denkt, und wenn es Euch gar zu prächtig wird, so kannst ja wieder einen Brief hinauf zum Herrgottle tragen und eine Kerz' in die Latern' thun; Du bist ja dem Herrgottsengel sein Briefmacher; er wird Dir auch so beisteh'n wie der Botengustel. Wer Andre vor der Pfändung bewahrt, mag sich hüten, daß er sie nicht gar selbst bekommt. Schau nur, daß Du jetzt bald an Eurer Klink' den Leinwandbeutel findest mit den zweitausend Thalern, die Du mir nun schuldest!«"
+        },
+        {
+          "part": "2. Beim »Herrgottle«",
+          "opening": "2. Beim »Herrgottle« II. Beim »Herrgottle« Hoch über dem Dorfe tritt eine umfangreiche Taubsteinhalde aus dem Berge hervor. Sie stammt aus einer Zeit, in welcher man hier nach Metallen grub. Als die Lager ausgebeutet waren, verließ man das Werk, verschüttete den Schacht kaum zur Hälfte und ließ das Breterhäuschen, welches sein Mundloch überdeckte, zum Andenken an die vollendete Arbeit stehen. Seit jener Zeit war die Halde gemieden worden fast ein",
+          "middle": "ord ist zu Vielem gut, sogar zum Zuchthaus und zum Galgen! Schlag' zu, Schmuggelbalzersbub'; es ist kein Zeug' vorhanden! Nachher heirathest die Selma und wirst Richterbauer. Schlag' zu!« »Die Selma?« fragte der junge Mann, zurücktretend. »Frieder, daß Ihr diesen Namen nennt, das ist ein Glück für Euch und auch für mich!« Er holte tief Athem, als sei eine große Gefahr an ihm vorüber gegangen. »Nein, vergreifen werd' ich mich nicht an Euch, dazu i",
+          "closing": "ß sie zu Boden. In diesem Augenblicke huschte ein Schatten gedankenschnell über die Fläche. Der Brief wurde aufgegriffen; die Lampe verlöschte im Nu, und eine tiefe, dröhnende Stimme antwortete: »Paß auf, Richterbauer, wie der Herrgottsengel seine Bittsteller schützt!« Eine hohe, im Dunkel der Nacht riesengroß erscheinende Gestalt fuhr vor ihm wie aus der Erde empor; ein schwerer, schmetternder Schlag streckte ihn zu Boden nieder, und dieselbe Stimme erklang: »Der Herrgottsengel hat Euern Brief empfangen! Schlaft ruhig, Ihr Kinder. Gute Nacht!«"
+        },
+        {
+          "part": "3. Beim Klapperbein",
+          "opening": "3. Beim Klapperbein III. Beim Klapperbein Heute sollte der Schmuggelbalzer begraben werden. Der Leichenhans hatte Bahre und Sargtuch vor das Haus getragen und kehrte von da nach dem Kirchhofe zurück, um bei der Beerdigung behilflich zu sein und nach derselben die offene Grube zu verschütten. Er traf seinen Herrn und Meister, welcher nachsah, ob Alles sich im gehörigen Stande befinde. Still, wie immer, legte er die Seile und Unterlagen zurecht; de",
+          "middle": "stweilen in meine Hand gegeben. Was meinst, daß ich mit Dir thu'?« Der Gefragte schwieg; er blickte starr und unentschlossen vor sich nieder. Es entstand eine Pause, und dann klang es merklich milder: »Schubertfrieder, Du hast den Richterbauers-Anton zum Klapperbein gemacht; benutz' die Freud', die er in diesem Augenblick empfindet, sonst find'st Du kein Erbarmen! Warum hast Du die That begangen?« »Ich hab' sie nicht begangen, denn ich hab' sie n",
+          "closing": "ihrer harrenden Mädchen. Draußen schien der Mond und blinkten die Sterne so hell wie zuvor herab in die kleine Ecke, in welcher der Richter den wohlverdienten und von ihm selbst vorbereiteten Lohn gefunden hatte. Auch das größte Glück oder Leid der Erde vermag nicht, die Bahnen des Himmels zu stören. So wandelt auch die Vorsehung in unerreichbarer Höhe und läßt sich durch keinen Spott und durch kein Sträuben ein Jota abdingen von den Gesetzen, nach denen der Sterbliche unter die unnachsichtliche Gerichtsbarkeit seiner eigenen That gestellt ist."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Beim Schmuggelbalzer I. Beim Schmuggelbalzer Der Abend begann zu dämmern. Das Mädchen, welches dem auf halber Bergeshöhe liegenden Kirchhofe zuschritt, sputete sich; der Ort, nach dem es seine Schritte lenkte, gehörte zu denen, welche man nicht gern in der Dunkelheit aufzusuchen pflegt. Noch glänzte der Himmel im Lichte des scheidenden Tages; aber das Thal hüllte sich bereits in tiefe Schatten, und die alten rissigen Mauern des Gottesackers blickten beinahe gespenstig aus dem sich schwärzenden Grün der hoch emporsteigenden Halde hernieder. Das breite, rostige Gitterthor knarrte in den Angeln. Der Mann, welcher hervortrat, hatte Hacke und Spaten über die Schulter gelegt und schickte sich e",
+      "closing": "t?« Der Gefragte zog den Brief hervor. »Warum hast mein Schreiben verloren, das ich auf Deine Post gegeben hab'? Richterbauers-Anton, hier liegt Einer, den das Gericht Gottes niedergestreckt hat auch mit für Das, was er uns Böses gethan. Doch der Herrgott straft nicht allein, sondern er weiß auch zu belohnen, und was dort droben am Kreuzle für gute That geschehen ist, das wird keinem Andern als nur Dir vergolten werden. Hab' ich Recht?« »Die Post am Herrgottle ist nicht um des Lohnes willen angebracht worden. Doch komm' herein. Du und die Selma, Ihr sollt erfahren, was Niemand wissen darf!« Sie gingen in das Haus zu dem in schwerer Besorgniß ihrer harrenden Mädchen. Draußen schien der Mond und blinkten die Sterne so hell wie zuvor herab in die kleine Ecke, in welcher der Richter den wohlverdienten und von ihm selbst vorbereiteten Lohn gefunden hatte. Auch das größte Glück oder Leid der Erde vermag nicht, die Bahnen des Himmels zu stören. So wandelt auch die Vorsehung in unerreichbarer Höhe und läßt sich durch keinen Spott und durch kein Sträuben ein Jota abdingen von den Gesetzen, nach denen der Sterbliche unter die unnachsichtliche Gerichtsbarkeit seiner eigenen That gestellt ist.",
+      "edition_metadata": "Der Herrgottsengel May, Karl: Element 00333 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erzählung von Emma Pollmer. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 4–7. Nr. 8–14. S. 126–128, 137–138, 157–160, 174–175, 190–192, 204–208 u. 222–224. – Dresden: Adolph Wolf (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VII: Beiträge in der Zeitschrift »Weltspiegel« (1877–1879). Hamburg: Karl-May-Gesellschaft 1974. Der Herrgottsengel. Erzählung von Emma Pollmer. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 4–7. Nr. 8–14. S. 126–128, 137–138, 157–160, 174–175, 190–192, 204–208 u. 222–224. – Dresden: Adolph Wolf (1878). May, Karl 126- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Each of three chapters opening/middle/closing and samples every3000 characters reviewed. All prose paragraphs retained once in source order. Provider edition completeness only.",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author Karl May; front and first-print attribution Emma Pollmer retained verbatim, no independent authorship resolution. Weltspiegel 3.Jg.1879 Heft4-7 Nr8-14; Dresden Adolph Wolf(1878); 1974 Karl-May-Gesellschaft reprint. Not independent work count.",
+      "speech_count": 0,
+      "verse_line_count": 0,
+      "stage_element_count": 0,
+      "narrative_review": "Selma and Ludwig face the oppressive Richterbauer Schubert. Debt and forged obligations connect a dying smuggler, a hidden mine and a suppressed crime against Bertha. Klapperbein learns the truth; Schubert attempts theft at the grave, is confronted and dies. The closing returns to Selma and Ludwig and reflects on consequences. Religious imagery and legal obligations remain within fictional narration, not standalone religious or legal material.",
+      "completeness_phrase_review": "No fragment/missing-text warnings or note/noteAnchor/footnotes/figure/gap/damage/unclear. Front contains title/genre/author only. Provider duplicate structural labels retained; no copied windows or guessed corrections.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 522,
+      "attribution_caveat": "Preserve front attribution Emma Pollmer verbatim alongside provider May,Karl; authorship/edition jurisdiction unresolved, no rights approval."
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg632",
+      "title": "Der Giftheiner",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "decision": "refused_incomplete_body_only_extraction",
+      "evidence": {
+        "front_chars": 44024,
+        "front_opening": "Der Giftheiner Eine Erzählung aus dem Erzgebirge von Karl Hohenthal Es war ein wunderschöner Frühlingsmorgen, so warm und sonnig wie nur selten einer im Gebirge. Der freundliche Sonnenstrahl trank die glänzenden Thautropfen von den jungen Pflanzenspitzen und ließ die Nebelballen in wunderlichen Gestalten von Thal zu Berge steigen. Die schon längst aus dem Süden zurückgekehrten befiederten Sänger des Waldes hatten ihr Frühkonzert begonnen und ließen sich in ihrem fröhlichen Gezwitscher durch den Mann, welcher am Rande der Waldwiese an einem Baume lehnte, nicht stören. Er achtete ihrer ja gar nicht, sondern schaute so ernst und gedankenvoll hinaus in die blaue Ferne, als ob die Nähe mit ihrem blühenden, duftenden und jubilirenden Leben für ihn gar nicht vorhanden sei. Doch ja, sie schwiegen plötzlich; er hatte seine Stimme erhoben und ließ ihren herrlichen Tenor mit einer Fülle ertönen, we",
+        "front_closing": "noch niemand gesehen und geles'n hat.« »So bist wohl öfters hier gewes'n?« »Oefters? Was das Herz der Lieb', das war sie mir, und was das Grab der Leich', das ist sie mir geword'n. Da drauß'n hab ich zu sorgen und zu schaff'n, aber so oft ich hier sitz, bin ich todt. Waaßt's net, was hier geschehen ist?« »Sag, was?« fragte sie ausweichend. »Bitt, laß Dir's von den Andern erzähl'n. Wie bist denn Du herbeigekommen? Hast die Laub' vielleicht schon vorher gekannt?« »Nein; ich war heut ganz zum erst'n Mal beim Kantor. Ich wollt – – ich dacht – – – ich sag Dir's schon ein ander Mal. Gut' Nacht, Heiner!« »Halt, nein! Ich will wiss'n, warum Du – – –« »Gut' Nacht!« klang es nochmals, dann war sie ihm entschlüpft. Er lehnte sich zurück. Trotz der Dunkelheit war es ihm, als sei ein Licht-, ein Lebensstrahl in sein Grab gedrungen, unter dessen Wärme der erstarrte Puls von Neuem zu klopfen beginne. –",
+        "body_parts": [
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/3.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/4.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/5.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/6.",
+          "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner/7."
+        ]
+      },
+      "reason": "Front contains extensive narrative; body starts chapter3, so current body-only extraction would omit opening chapters. Whole unit refused, no skipped pages/sections. Requires versioned extractor repair and regression before reconsideration.",
+      "other_inventoried_not_admitted": [
+        "tg612: structure inventory only; no completed narrative audit this run."
+      ]
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-21",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README web.open timed out this run. Reused 2026-11-07 fixed SHA snapshot and pinned per-item header, not newly acquired HTML.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Der Herrgottsengel",
+        "author": "May, Karl",
+        "text": "Das Werk Der Herrgottsengel von May, Karl ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at": "2026-11-21T07:10:44.165573+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "result": "web.open Timeout this run; reuse SHA-verified 2026-11-07 primary snapshot and pinned item header; not new acquisition"
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg612",
+      "title": "Der Herrgottsengel",
+      "source_internal_new_segments": 52,
+      "quality_rejections": {},
+      "source_block_count": 531
+    }
+  ],
+  "temporary_validated_research_segments": 52,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 52,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122241,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "refused_candidates_scope": "Historical tg632 refusal copied from 2026-11-20 for continuity; not a newly audited unit or new refusal this run.",
+  "audit_units_this_run": [
+    "tg612"
+  ],
+  "publication_refresh_guard": {
+    "updated_at": "2026-11-21T02:22:35.936207+00:00",
+    "status": "complete",
+    "report": {
+      "queued": 71804,
+      "skipped": 147675,
+      "by_source": {
+        "dracor": 1618,
+        "eltec": 1068,
+        "gutenberg": 34719,
+        "dta_dibilit": 1700,
+        "dta_nschatz": 70,
+        "perseus": 98,
+        "soranoha": 5526,
+        "standardebooks": 1065,
+        "textgrid": 25940
+      },
+      "reasons": {
+        "nonliterary_or_unclassified": 78559,
+        "explicit_item_license_required": 47,
+        "standardebooks_non_narrative_genre": 451,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:non-fiction": 16,
+        "standardebooks_ambiguous_bodymatter:bodymatter,division": 1,
+        "standardebooks_ambiguous_bodymatter:bodymatter": 5,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:drama,z3998:fiction": 3,
+        "source_not_allowlisted": 68430,
+        "missing_or_oversize_asset": 163
+      }
+    },
+    "next_attempt": 1795249355.9362261
+  },
+  "published_at": "2026-11-21T07:11:21.023222+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "6c0f71e8664995b4777a72571dfb5325c7a94b9d486a76334f1ca17f526803e6",
+  "queue_sha256_after": "0a9ad2ddc902ab092d48a88375bc099468374a3d6820e0edc3fd244cb7e4ac1b",
+  "queue_bytes_before": 74524566,
+  "queue_bytes_after": 74526998,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 31515,
+  "tests": {
+    "relevant_tests": 17,
+    "full_tests": 89,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 98,
+    "log_sha256": {
+      "relevant-tests.log": "bd463f2f70805013d3ea0b163d9fa751955572ac5dd79bc8feb904dc0fc3949b",
+      "full-tests.log": "13fbab54c2c3189e19554ec5d8ccedab1e714a0f23dc42143857697880d37b2a"
+    }
+  },
+  "free_bytes_at_publication": 465390125056,
+  "source_manifest_receipt_count_after": 46,
+  "concurrent_completed_records_not_attributed_to_this_batch": [],
+  "global_counter_delta_during_verification": 52,
+  "live_import_verified_at": "2026-11-21T07:13:05.557959+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg612",
+      "state": "complete",
+      "valid_segments": 52,
+      "new_segments": 52,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122293,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 52,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/explorer_data/build_catalog.py": "4f9e195073af4f11977ab3448f99348af3a571284fe922bb5e807222f806b898",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "91043bfda20240feb693d252147a7ea72dd62b9a69f70cff0a9400c1424f2d9b",
+    "publish_batch.py": "bacd3c510e9ef758ce90607b9c11492f2f2550ad2525c3f45bdd6551cc1c19d7",
+    "finalize_batch.py": "7b19d1e8b36462d990d42754f65f069790fe56da2252b9941c4967e1214af67a"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-21T07:13:05.558541+00:00",
+  "free_bytes_after_run": 464741642240,
+  "per_language_after_import": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28907,
+      "processed_records": 21240,
+      "valid_segment_links": 664543,
+      "unique_segments_first_seen": 487013
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "per_language_note": "Version and association counts can overlap; never sum multilingual links as global distinct segments.",
+  "language_stats_verified_at": "2026-11-21T07:13:35.491175+00:00",
+  "routing_completion": {
+    "run_id": "cml-other-textgrid-20261121-tg612",
+    "preferred_language": "other",
+    "actual_language": "other",
+    "evidence": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/textgrid-unit-audit-2026-11-21.json",
+    "fallback_reason": null,
+    "completed_at": "2026-11-21T07:13:05.601952+00:00"
+  },
+  "execution_notes": [
+    "First read-only finalization ran before worker transaction became visible; later finalization passed. No production retry or duplicate publication.",
+    "Relevant tests are 17, full source tests 89, 9 catalog tests included in relevant: 98 distinct tests.",
+    "One tg612 unit audited; tg632 refusal and candidate inspection file copied as historical evidence, tg616 not re-admitted.",
+    "Official README web request timed out; SHA verified preserved primary HTML dated 2026-11-07 used with pinned item header."
+  ]
+}

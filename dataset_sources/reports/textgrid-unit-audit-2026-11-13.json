@@ -1,0 +1,319 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 498735382528,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-13; saved HTML explicitly reused from 2026-11-07",
+    "observations": [
+      "Version II fixed download confirmed",
+      "CC BY3.0 DE TextGrid/Editura attribution confirmed",
+      "Known conversion and boundary issues require individual audit"
+    ]
+  },
+  "run_started_at": "2026-11-13T15:50:59.415453+00:00",
+  "time": "2026-11-13T15:51:49.067003+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261113-p8rh3t61",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg773",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg773",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/3123d78dc45e1c0c5e3f7f0220e0d598a28f0117764145d8358bc48f4c592168.xml",
+      "sha256": "8ea2799d64711865815c15dbf6ccd1e771e73fe3b902113c8057c27952783381",
+      "bytes": 16064,
+      "xml_id": "tg773",
+      "title": "Im Mistake-Cannon",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "c26eb727cc82608326ea2a09cf96d3c8fbf4a6923061803306832538c9625d26",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Im Mistake-Cannon",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg774",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg774",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/081ff9d05dcab354140bfc1afb2e41c830228b00a59bfc35d5195feecfeb040f.xml",
+      "sha256": "a7bfa9583a22b2bd24f688e8c7d927a8981e13f39bd2f81a9ea423277d9df64a",
+      "bytes": 28423,
+      "xml_id": "tg774",
+      "title": "Am »Kai-p'a«",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "9a3271bb9bac210adf322f827c46accfa6316d4420eabb4f9ab4f6af01572329",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Am »Kai-p'a«",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg773",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Im Mistake-Cannon",
+      "front_title_genre": "",
+      "parts": [
+        "text"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "text",
+          "opening": "Im Mistake-Cannon »So, jetzt befinden wir uns an der richtigen Stelle. Setzt euch nieder; hier will ich euch erzählen, wie die Schlucht zu ihrem jetzigen Namen gekommen ist.« »Weißt Du's denn?« fragte einer der Goldsucher den alten Westmann, welcher obige Worte gesprochen hatte. »Ob ich es weiß! Hier von dem Stein aus, auf welch",
+          "middle": "d, trifft aber glücklicherweise wegen der weiten Entfernung nicht. Der Comanche fährt, als er den Schuß hört, herum, erblickt den neuen Feind, reißt sich los, springt, sein Gewehr liegen lassend, nach dem Mustang des Apachen, schwingt sich auf und jagt davon. Klapperschlange, vor Wut und Schmerz fast wahnsinnig, wischt sich das ",
+          "closing": "eim Spiel. Nur eins ist mir geblieben und wird mich bis an mein Ende nicht verlassen, nämlich die Erinnerung an den Augenblick, da mein Blei den Roten vom Pferde riß. Dieses Bild schwebt mir immer und immer vor, und dazu gellt mir im Ohr der Todesschrei. Es schüttelt mich. Kommt, wollen fort! Ich mag den Ort nicht länger sehen!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Im Mistake-Cannon »So, jetzt befinden wir uns an der richtigen Stelle. Setzt euch nieder; hier will ich euch erzählen, wie die Schlucht zu ihrem jetzigen Namen gekommen ist.« »Weißt Du's denn?« fragte einer der Goldsucher den alten Westmann, welcher obige Worte gesprochen hatte. »Ob ich es weiß! Hier von dem Stein aus, auf welchem ich sitze, habe ich damals den verhängnisvollen Schuß abgefeuert. M",
+      "closing": " aufhörte. Wir gruben und arbeiteten noch wochenlang, doch vergeblich. Und was wir mitnahmen, das hat nicht lange vorgehalten; es ist bald alle geworden – beim Wein und beim Spiel. Nur eins ist mir geblieben und wird mich bis an mein Ende nicht verlassen, nämlich die Erinnerung an den Augenblick, da mein Blei den Roten vom Pferde riß. Dieses Bild schwebt mir immer und immer vor, und dazu gellt mir im Ohr der Todesschrei. Es schüttelt mich. Kommt, wollen fort! Ich mag den Ort nicht länger sehen!«",
+      "edition_metadata": "Im Mistake-Cannon May, Karl: Element 00388 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek In: Illustrirte Welt. Deutsches Familienbuch. Blätter aus Natur und Leben, Wissenschaft und Kunst. 38. Jg. 1890. Heft 6. S. 145, 148 u. 150. – Stuttgart, Leipzig, Berlin, Wien: Verlag der Deutschen Verlags-Anstalt (1889). Reprint in: Karl May: Der Krumir. Seltene Originaltexte. Band 1. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1985). Im Mistake-Cannon. In: Illustrirte Welt. Deutsches Familienbuch. Blätter aus Natur und Leben, Wissenschaft und Kunst. 38. Jg. 1890. Heft 6. S. 145, 148 u. 150. – Stuttgart, Leipzig, Berlin, Wien: Verlag der Deutschen Verlags-Anstalt (1889). May, Karl 148- Wien other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; original periodical volume 1890 (imprint 1889) and 1985 reprint; editorial and jurisdiction review pending; explicit figure caption excluded by existing figure rule",
+      "narrative_paragraphs_reviewed": 15,
+      "narrative_review": "Read all 15 narrative paragraphs: campfire frame, mistaken identity, accidental death, confession and resolved frame ending; fictional Western narrative",
+      "figures_excluded_from_blocks": [
+        "Ein gedrucktes Buch. - Im Maschinensaal.",
+        "Im Mistake-Cannon. Originalzeichnung von G. Montbard."
+      ],
+      "figure_review": "Captions include an unrelated printing-room/lion illustration; each is explicitly inside figure, existing extractor excludes every figure, all narrative paragraphs retained; no narrative removed to repair this provider issue",
+      "completeness_phrase_review": "tg774 has es fehlen uns die Hände in resolved fictional dialogue about counting dollars; not missing text. Header/front contain no missing-installment marker. tg773 contains no fehlen.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg774",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Am »Kai-p'a«",
+      "front_title_genre": "",
+      "parts": [
+        "text"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "text",
+          "opening": "Am »Kai-p'a« Heigh-day! gab das eine Ueberraschung, als heut vor Jim Hallers armseligem Blockhause ganz unerwartet dessen jüngster Bruder Bill, der berühmte Westmann, den er jahrelang nicht gesehen hatte, und eine junge, schöne Lady sich von den Pferden schwangen! Jim sprang schnell hinaus, um Bill mit Macht um den Hals zu falle",
+          "middle": "sichtig, dem Rande des Bergkessels zu.« »Die Schlucht lag nun offen vor mir da. Im Hintergrunde wurde sie durch die kahle Masse des Slippery-Berges scheinbar abgeschlossen; links zog sich eine mit Tannen und Cedern arm bewachsene Höhe, welche hart am Wasserkessel in einen kahlen, zerrissenen Steinkoloß auslief, heran und rechts ",
+          "closing": "men, um euch abzuholen. Wollt ihr uns helfen?« Da springt Jim auf, schleudert mit dem Fuße seinen Schemel fort und jauchzt: »Sofort, sofort! Frau, Kinder, die Not hat ein Ende. Laß Dich umarmen, alter Bill! In Zukunft werden wir jährlich einmal nach den Bighornbergen wandern, um Deinem ›singenden Wasser‹ unsern Dank zu bringen!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Am »Kai-p'a« Heigh-day! gab das eine Ueberraschung, als heut vor Jim Hallers armseligem Blockhause ganz unerwartet dessen jüngster Bruder Bill, der berühmte Westmann, den er jahrelang nicht gesehen hatte, und eine junge, schöne Lady sich von den Pferden schwangen! Jim sprang schnell hinaus, um Bill mit Macht um den Hals zu fallen; dieser ließ das über sich ergehen und sagte dann: »Gib auch Amely e",
+      "closing": "ein alter Jim. Die Mine ist ganz überflüssig, sie macht uns schwere Sorgen, denn es fehlen uns die Hände, täglich so einen Haufen Dollars abzuzählen. Darum sind wir gekommen, um euch abzuholen. Wollt ihr uns helfen?« Da springt Jim auf, schleudert mit dem Fuße seinen Schemel fort und jauchzt: »Sofort, sofort! Frau, Kinder, die Not hat ein Ende. Laß Dich umarmen, alter Bill! In Zukunft werden wir jährlich einmal nach den Bighornbergen wandern, um Deinem ›singenden Wasser‹ unsern Dank zu bringen!«",
+      "edition_metadata": "Am »Kai-p'a« May, Karl: Element 00389 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek In: Illustrirte Welt. Deutsches Familienbuch. Blätter aus Natur und Leben, Wissenschaft und Kunst. 38. Jg. 1890. Heft 14. S. 335, 337–338 u. 344. – Stuttgart, Leipzig, Berlin, Wien: Verlag der Deutschen Verlags-Anstalt (1890). Reprint in: Karl May: Der Krumir. Seltene Originaltexte. Band 1. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1985). Am »Kai-p'a«. In: Illustrirte Welt. Deutsches Familienbuch. Blätter aus Natur und Leben, Wissenschaft und Kunst. 38. Jg. 1890. Heft 14. S. 335, 337–338 u. 344. – Stuttgart, Leipzig, Berlin, Wien: Verlag der Deutschen Verlags-Anstalt (1890). May, Karl 335- Wien other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; original periodical 1890 and 1985 reprint; editorial and jurisdiction review pending; two explicit figure captions excluded by existing figure rule; all narrative retained in its original position",
+      "narrative_paragraphs_reviewed": 29,
+      "narrative_review": "Read all 29 narrative paragraphs: visiting newlyweds frame, rescue story told by Bill, marriage, return to frame and resolved family ending; fictional Western narrative",
+      "figures_excluded_from_blocks": [
+        "Am »Kai-p'a«. Zeichnung von G. Montbard.",
+        "Ein Löwe als Kunstreiter."
+      ],
+      "figure_review": "Captions include an unrelated printing-room/lion illustration; each is explicitly inside figure, existing extractor excludes every figure, all narrative paragraphs retained; no narrative removed to repair this provider issue",
+      "completeness_phrase_review": "tg774 has es fehlen uns die Hände in resolved fictional dialogue about counting dollars; not missing text. Header/front contain no missing-installment marker. tg773 contains no fehlen.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg765",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Unter der Windhose",
+      "reason": "footnotes_container_heading_leaks_into_body_blocks; refuse_whole_unit",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 0,
+      "front_opening": "",
+      "edition_metadata": "Unter der Windhose May, Karl: Element 00386 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Ein Erlebnis aus dem fernen Westen von Karl May. In: Das Buch der Jugend. Ein Jahrbuch der Unterhaltung und Belehrung für unsere Knaben. 1. Bd. S. 64-67 u. 85-99. – Stuttgart: K. Thienemann, Gebr. Hoffmann (1886). Reprint in: Karl May: Der Krumir. Seltene Originaltexte. Band 1. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1985). Unter der Windhose. Ein Erlebnis aus dem fernen Westen von Karl May. In: Das Buch der Jugend. Ein Jahrbuch der Unterhaltung und Belehrung für unsere Knaben. 1. Bd. S. 64-67 u. 85-99. – Stuttgart: K. Thienemann, Gebr. Hoffmann (1886). May, Karl 64- Stuttgart other",
+      "body_closing": " nächsten Settlement, wo Mutter und Sohn eine bessere Reisegelegenheit abwarten konnten, nahmen wir Abschied von ihnen, denen die Windhose so schlimme Aufklärung, dafür aber auch die Mittel zu einer besseren Existenz gebracht hatte. Und was aus Joseph und dem ›kleinen Hirsch‹ geworden ist? Der Apache ist jetzt ein berühmter Krieger, und aus dem blauäugigen Joseph ist, so jung er noch ist, ein tüchtiger Regierungsbeamter geworden, welcher vor nicht gar langer Zeit im Felsengebirge ein höchst wunderbares Wiedersehen mit dem ›großen Hirsch‹ gefeiert hat. Doch davon vielleicht das nächste Mal! – – – [Fußnoten] 1 Präsident der Vereinigten Staaten.",
+      "body_parts": [
+        ""
+      ],
+      "body_part_openings": [
+        "Unter der Windhose Ein Erlebnis aus dem fernen Westen von Karl May Es war ein wunderbar schöner Junimorgen, eine wirkliche Seltenheit in jener weit entlegenen Ecke, welche der nordwestliche Winkel des Indianerterritoriums mit den geradlinigen Grenzen von Kansas, Colorado und Neu-Mexiko bildet. Es hatte während der Nacht ziemlich stark getaut; nun funkelten an Halmen und Zweigen brillantene Tropfen, und der eigenartige Duft des Büffelgrases und der kurzlockigen Grama erhielt eine so erquickende Frische, daß die Lunge das balsamische Cumarin in langen, tiefen Zügen einatmete – Ein solcher Morgen pflegt auf die Stimmung des Menschen von wohlthät"
+      ],
+      "footnotes_containers": 1,
+      "note_count": 1,
+      "note_texts": [
+        "1 Präsident der Vereinigten Staaten."
+      ],
+      "worker_block_tail": [
+        {
+          "locator": "body/div[0]/div[2]/p[214]",
+          "text": "Am andern Vormittag verließen auch wir die Gegend, Joseph und seine Mutter mit uns nehmend. Der alte Gaul trug das Gold, der Fuchs die Lady und mein Brauner den Knaben; Will und ich schritten nebenher. Im nächsten Settlement, wo Mutter und Sohn eine bessere Reisegelegenheit abwarten konnten, nahmen wir Abschied von ihnen, denen die Windhose so schlimme Aufklärung, dafür aber auch die Mittel zu einer besseren Existenz gebracht hatte.",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[0]/div[2]/p[215]",
+          "text": "Und was aus Joseph und dem ›kleinen Hirsch‹ geworden ist? Der Apache ist jetzt ein berühmter Krieger, und aus dem blauäugigen Joseph ist, so jung er noch ist, ein tüchtiger Regierungsbeamter geworden, welcher vor nicht gar langer Zeit im Felsengebirge ein höchst wunderbares Wiedersehen mit dem ›großen Hirsch‹ gefeiert hat. Doch davon vielleicht das nächste Mal! – – –",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[0]/div[3]/head[0]",
+          "text": "[Fußnoten]",
+          "type": "source_text",
+          "speaker": null
+        }
+      ],
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-13",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-13. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg773",
+      "title": "Im Mistake-Cannon",
+      "source_internal_new_segments": 4,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 16
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg774",
+      "title": "Am »Kai-p'a«",
+      "source_internal_new_segments": 9,
+      "quality_rejections": {},
+      "source_block_count": 30
+    }
+  ],
+  "temporary_validated_research_segments": 13,
+  "existing_global_exact_overlap_at_audit": 7,
+  "potential_new_global_segments_at_audit": 6,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121927,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "staging_retry_note": "First isolated run stopped at overbroad fehlen keyword assertion on tg774 fictional dialogue. Preserved failed-staging-narrative-fehlen and log; changed only batch audit assertion to require exact reviewed dialogue. No production implementation or thresholds changed.",
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-13T15:52:06.029043+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "09f09ebd207bc14dbc834bb15c67a62692933eafe8487a209cd6f5a0283baa27",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373303,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "5b617902c4564309b1f7dd308571ca719776f72f0bc55e4757d972bd6fb2d762",
+      "full-tests.log": "909c0306c37b388f7336298d7d39300eecbf51eb49e0ca11b7f637f554359b0c"
+    }
+  },
+  "free_bytes_at_publication": 498758811648,
+  "source_manifest_receipt_count_after": 28,
+  "live_import_verified_at": "2026-11-13T15:53:48.344913+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg773",
+      "state": "complete",
+      "valid_segments": 4,
+      "new_segments": 4,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg774",
+      "state": "complete",
+      "valid_segments": 9,
+      "new_segments": 2,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121933,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 6,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "80ec11b36122d8d32f6b8a21607062f657caf9a9c1fc107e3da0cbab7e3ce0cc",
+    "publish_batch.py": "11c617067de1cd6c55f657d81d6cb4f0f72e11e2045b435826dac67cbbe90382",
+    "finalize_batch.py": "587870c1c3ba17453f0b758dcded48b1d27fd5039c1b0e6b27293ba758823d72"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-13T15:53:48.345460+00:00",
+  "free_bytes_after_run": 498753744896
+}

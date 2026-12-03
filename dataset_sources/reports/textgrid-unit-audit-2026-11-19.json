@@ -1,0 +1,279 @@
+{
+  "run_started_at": "2026-11-18T16:32:02.423547+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 473442787328,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-18T16:31:22.885148+00:00",
+    "pid": 32599,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122206,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64010,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-18T16:32:43.583642+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261119-hh2qmpm8",
+  "receipt_count": 1,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg604",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg604",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/883676eca62e934d314fe2d8c0383dbe5aea5bde1ba0e2be51c81a5268dfaa61.xml",
+      "sha256": "300798c571883568b23bb0cc7551440dbc94882252823e706991bd0c8e8b1e4f",
+      "bytes": 63979,
+      "xml_id": "tg604",
+      "title": "Der Kaiserbauer",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "5139677851a136e3663f72e33025c59536a2b1784265200cbea463660c7d2d99",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Kaiserbauer",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg604",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Kaiserbauer",
+      "front_title_genre": "Der Kaiserbauer Eine erzgebirgische Dorfgeschichte von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. 1. Am Eingange des Dorfes lag ein kleines einstöckiges Häuschen, dessen roth angestrichenes Fachwerk munter aus dem frischen Weiß der Wände hervortrat. An einem Fenster des Wohnstübchens saß Meister Peter Fährmann, der »Bonapartenschuster« genannt, und betrachtete nachdenklich das gegenüber liegende Vordergebäude des stattlichen »Kaiserhofes«. »Komm her, Vater; bitt', geh' auch herbei, Mutter; das Essen ist fertig!« weckte ihn eine freundliche",
+          "middle": "u erklären vermochten. Hier mußte ein ganz besonderer Umstand obgewaltet haben, und da man keinen anderen kannte, so sprach man erst heimlich und sodann offener davon, daß die Habe jener verstorbenen Französin wohl bedeutender gewesen sei, als Kaiser angegeben hatte. Auf diese Vermuthung hindeutend, nannten die Dorfbewohner, wenn der alte Kaiser es nicht hörte, seine Besitzung auch wohl den »Franzosenhof«. Wilhelm, der junge Kaiserbauer, kannte d",
+          "closing": "b' die Steine gar nimmer aus der Hand, bis ich das Geld einstecken kann, und Du sollst blos die Unterhandlung führen. Ich setze zu viel auf diese Karte, als daß ich mir nicht Alles ganz genau und reiflich überlegen sollte.« »Ach, so ist das gemeint?« frug der Müller, dem es kaum gelang, seine Enttäuschung nothdürftig zu verbergen. »So heb' sie auf, aber schau auch zu, daß der Wilhelm Dir die Rechnung nicht verdirbt!« »Dafür laß Du mich nur sorgen! Ich bin der Kaiserbauer, und wenn der was will, so ziehen zehn Pferde ihn nicht vom Platz hinweg!«"
+        },
+        {
+          "part": "2.",
+          "opening": "2. 2. Bertha, die hübsche Tochter des »Bonapartenschusters«, saß noch immer mit ihrer Arbeit am Fenster, als sie plötzlich ausrief: »Vater, der Kaiser geht über die Straße. Ich glaub' gar, er kommt zu uns!« »Denk' nur so was nicht, da müßte ja eher der Himmel einfallen.« »Aber er kommt doch, und der Steinmüller ist auch dabei!« Es war so, wie sie sagte. Die Thüre wurde geöffnet, doch blieben die beiden Männer auf der Schwelle stehen. Kaiser warf ",
+          "middle": " hast schon Eine lieb?« frug sie mit sinkender Stimme. »Hier im Dorfe?« »Ja, hier im Dorf!« »Aber ich hab' Dich doch noch mit Keiner gesehen, weder auf dem Tanz, noch sonst wo!« »Ja, eben weil sie mich nicht leiden mag. Ich hab' ihr ja noch gar nichts merken lassen.« »Warum denn nicht? Du bist doch sonst kein Hasenfuß und schaffst gerade das am liebsten, was Andern schwierig fällt. Der Wilhelm vom Kaiserhof ist überall willkommen.« »Meinst wirkli",
+          "closing": "Ja, so ist's!« antwortete dieser mit nachdenklichem Kopfnicken. Der Bauer blickte verlegen vor sich nieder und schritt schweigend an seiner Seite hin. Beim Hofe angekommen blieb er stehen. »Hör', Müller, wenn Du Dich auf die schlechte Seite legen willst, so kannst Du doch nichts ausrichten; mir kann ja nichts bewiesen werden, da Du keine Zeugen hast. Aber so weit soll's auch gar nicht kommen! Ich nehme den Wilhelm jetzt gleich noch 'mal vor und Du wirst sehen, daß er sich fügen muß. Ich bin schon noch der Mann, den Trotzkopf gefügig zu machen!«"
+        },
+        {
+          "part": "3.",
+          "opening": "3. 3. Wilhelm kehrte von seinem Gange zu Bertha's Eltern soeben in den Kaiserhof zurück, wo seine Mutter schon in lebhafter Besorgniß auf ihn wartete. »Ja, Mutter, ich war drüben,« erwiederte er auf ihre Frage. »Aber weine doch nicht, vielleicht gibt der Vater noch nach! Mag's kommen, wie es will, ich bin Dir doch nicht verloren.« »Und was hat Fährmann gesagt?« »Ich wär' ein braver Bursch' und ihm schon recht und lieb als Schwiegersohn, wenn ich ",
+          "middle": "it wird mir das Gericht schon glauben. Das Gewand ist nur in Deiner Hand gewesen, und Du wirst den Beweis gegen Dich selber doch wohl nicht hineingethan haben!« »Zeig her die Schrift!« »Die bekommst Du nicht! Bleib' aber dort stehen, dann will ich Dir beweisen, wo sie gesteckt hat.« Er öffnete das wieder mitgebrachte Kinderkleidchen, zog an einer geschützteren Stelle desselben das Futter von dem Zeuge und brachte aus dem Verstecke ein feines, eng",
+          "closing": "cht hätte, doch ich habe jetzt eingesehen, daß ich gar viel an Dir gut zu machen habe, und ich werd's nach Kräften thun!« Als die Anderen herbeikamen, fanden sie die beiden Männer Hand in Hand neben einander sitzen. Ein einziger Nachmittag hatte die Entzweiung eines ganzen Menschenalters ausgeglichen; der Abend war hereingebrochen, und als nun traulicher Lampenschimmer die Stube erhellte, beleuchtete er einen Kreis glücklicher Personen, unter denen es Einen gab, der erst jetzt erkannte, worin der wahre Reichthum bestehe – den alten Kaiserbauer."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. 1. Am Eingange des Dorfes lag ein kleines einstöckiges Häuschen, dessen roth angestrichenes Fachwerk munter aus dem frischen Weiß der Wände hervortrat. An einem Fenster des Wohnstübchens saß Meister Peter Fährmann, der »Bonapartenschuster« genannt, und betrachtete nachdenklich das gegenüber liegende Vordergebäude des stattlichen »Kaiserhofes«. »Komm her, Vater; bitt', geh' auch herbei, Mutter; das Essen ist fertig!« weckte ihn eine freundliche Stimme aus seinem Sinnen. Die Eltern folgten der Einladung, stellten sich an ihre gewohnten Plätze und nachdem der Hausvater der schmucken Tochter zugenickt, faltete diese die Hände und betete: »Komm, Herr Jesus, sei unser Gast, Und segne, was Du be",
+      "closing": "zu Ende fertig gebracht und den Namen nicht mehr hinzufügen können; gewiß fühlte sie, daß es zu Ende ging und hat nur noch mit letzter Kraft das Papier in mein Gewand genäht, und auf dem Wappen ist auch nichts zu lesen. Ich bin und bleibe der Schuster Fährmann und passe nicht unter vornehme Leute! Zufriedenheit ist mehr werth als äußerer Schein, und ein Schuster, der seine Pflicht erfüllt, ist auch nichts Schlechteres als ein Graf, der das Seinige versteht. Ich bleibe in meinem Häuschen!« »Und ich? Darf ich auf meinem Hofe bleiben?« frug Kaiser in trübem Scherz. »Peter, Du hast mir die Hölle so heiß gemacht, wie's kein Pfarrer zu Stande gebracht hätte, doch ich habe jetzt eingesehen, daß ich gar viel an Dir gut zu machen habe, und ich werd's nach Kräften thun!« Als die Anderen herbeikamen, fanden sie die beiden Männer Hand in Hand neben einander sitzen. Ein einziger Nachmittag hatte die Entzweiung eines ganzen Menschenalters ausgeglichen; der Abend war hereingebrochen, und als nun traulicher Lampenschimmer die Stube erhellte, beleuchtete er einen Kreis glücklicher Personen, unter denen es Einen gab, der erst jetzt erkannte, worin der wahre Reichthum bestehe – den alten Kaiserbauer.",
+      "edition_metadata": "Der Kaiserbauer May, Karl: Element 00331 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Eine erzgebirgische Dorfgeschichte von Karl May. In: Illustrirte Chronik der Zeit. Jahrbuch der Ereignisse. Blätter zur Unterhaltung. 7. Jg. 1878. Heft 10. S. 190–197. – Stuttgart: Hermann Schönlein (1877). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1986). Der Kaiserbauer. Eine erzgebirgische Dorfgeschichte von Karl May. In: Illustrirte Chronik der Zeit. Jahrbuch der Ereignisse. Blätter zur Unterhaltung. 7. Jg. 1878. Heft 10. S. 190–197. – Stuttgart: Hermann Schönlein (1877). May, Karl 190- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Each of three chapters opening/middle/closing and samples every3000 characters reviewed. All prose paragraphs and embedded prayer retained once in source order. Provider edition completeness only.",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Der Kaiserbauer, erzgebirgische Dorfgeschichte by Karl May; header gives Illustrirte Chronik der Zeit,7.Jg.1878,Heft10,pp190-197,Stuttgart Hermann Schönlein(1877); preserve this dual date rather than infer a single publication date.1986 Meier/Karl-May-Gesellschaft reprint. Not a new independent-work count.",
+      "speech_count": 0,
+      "verse_line_count": 3,
+      "stage_element_count": 0,
+      "narrative_review": "Wilhelm loves Bertha despite his wealthy father arranging a marriage with the miller daughter. The old wealth originates in a Frenchwoman estate withheld from her son Peter Fährmann. A letter sewn in old baby clothing and jewels exposed when a clock falls reveal the inheritance. Wilhelm and Bertha unite, Peter and Kaiser reconcile; final lamp-lit family scene closes chapter3. This is authored village fiction, not a historical record or autobiography. Embedded three-line prayer belongs to the scene and is not a separately counted poem.",
+      "completeness_phrase_review": "No fragment/missing-text warnings or note/noteAnchor/footnotes/figure/gap/damage/unclear. Front contains title/genre/author only. Provider duplicate structural labels retained; no copied windows or guessed corrections.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 186
+    }
+  ],
+  "refused_candidates": [
+    {
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "xml_id": "tg640",
+      "title": "Unter den Werbern",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "decision": "refused_quality_uncertain_no_queue",
+      "evidence": "Chapter5 offset8000 sample contains: der Wirth ihnen einen fragen den Blick zuwarf. Suspected transcription word split; not compared to print; no automatic correction or omitted passage. Whole unit deferred/refused until resolved.",
+      "inspection_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261119-xjhqec5m",
+      "source_header": "Unter den Werbern May, Karl: Element 00340 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoristische Episode aus dem Leben des alten Dessauer von Karl May. In: Deutsches Familienblatt. Sammlung ausgewählter Original-Romane, Novellen, Erzählungen, Biographieen, Scizzen der Vor- und Neu-Zeit. 2. Bd. Heft 1–6. S. 12–16, 28–32, 44–48, 55–60, 71–75 u. 87–92. – Dresden: H.G. Münchmeyer (1876). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1986). Unter den Werbern. Humoristische Episode aus dem Leben des alten Dessauer von Karl May. In: Deutsches Familienblatt. Sammlung ausgewählter Original-Romane, Novellen, Erzählungen, Biographieen, Scizzen der Vor- und Neu-Zeit. 2. Bd. Heft 1–6. S. 12–16, 28–32, 44–48, 55–60, 71–75 u. 87–92. – Dresden: H.G. Münchmeyer (1876). May, Karl 12- Heft other",
+      "front": "Unter den Werbern Humoristische Episode aus dem Leben des alten Dessauer von Karl May"
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-18",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open during this run (UTC2026-11-18), confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Der Kaiserbauer",
+        "author": "May, Karl",
+        "text": "Das Werk Der Kaiserbauer von May, Karl ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at_utc": "2026-11-18T16:32:02.827407+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "tool": "web.open",
+    "result": "Official README retrieved this run: v2 download, known conversion bugs, CC BY3.0 DE with TextGrid/Editura attribution. Saved HTML explicitly reuses 2026-11-07 SHA-pinned snapshot, not newly downloaded.",
+    "release_review": "Underlying edition/editorial/jurisdiction review pending; route=review, release_ready=false."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 1,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 1
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg604",
+      "title": "Der Kaiserbauer",
+      "source_internal_new_segments": 19,
+      "quality_rejections": {},
+      "source_block_count": 192
+    }
+  ],
+  "temporary_validated_research_segments": 19,
+  "existing_global_exact_overlap_at_audit": 16,
+  "potential_new_global_segments_at_audit": 3,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122206,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "scheduler_date_note": "Report filename uses supplied environment date2026-11-19; actual run timestamps are host UTC and are authoritative.",
+  "publication_refresh_guard": {
+    "updated_at": "2026-11-18T11:08:22.893868+00:00",
+    "status": "complete",
+    "report": {
+      "queued": 71759,
+      "skipped": 147720,
+      "by_source": {
+        "dracor": 1618,
+        "eltec": 1068,
+        "gutenberg": 34719,
+        "dta_dibilit": 1700,
+        "dta_nschatz": 70,
+        "perseus": 98,
+        "soranoha": 5526,
+        "standardebooks": 1065,
+        "textgrid": 25895
+      },
+      "reasons": {
+        "nonliterary_or_unclassified": 78559,
+        "explicit_item_license_required": 47,
+        "standardebooks_non_narrative_genre": 451,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:non-fiction": 16,
+        "standardebooks_ambiguous_bodymatter:bodymatter,division": 1,
+        "standardebooks_ambiguous_bodymatter:bodymatter": 5,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:drama,z3998:fiction": 3,
+        "source_not_allowlisted": 68430,
+        "missing_or_oversize_asset": 208
+      }
+    },
+    "next_attempt": 1795021702.893895
+  },
+  "published_at": "2026-11-18T16:33:18.102665+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "73f51137b57066fcb1e201700a47d6be492ef315eb5abd55b32ba9867020b646",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71370921,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 17,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "df6eb263aee07c528462fcb623137eb47bb325f3df1fd2812364b09fcb2fbffe",
+      "full-tests.log": "99a675c8a5c79dd2827494d1e6e85201976f02331e5f140eddb4641688dd42c6"
+    }
+  },
+  "free_bytes_at_publication": 473448914944,
+  "source_manifest_receipt_count_after": 44,
+  "concurrent_completed_records_not_attributed_to_this_batch": [],
+  "global_counter_delta_during_verification": 3,
+  "live_import_verified_at": "2026-11-18T16:34:05.133267+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg604",
+      "state": "complete",
+      "valid_segments": 19,
+      "new_segments": 3,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122209,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 3,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "fa39de16b9975d298ea6852106d8f89603d5cd8e56e91484f4625cdd2a30fc42",
+    "publish_batch.py": "e0d6ff38026f83dc6aaa7b8ac989f69d362060e0aba77040c36bd4bdc708d5f8",
+    "finalize_batch.py": "fb0cfcf45ebab37bc6a1533ec8cf0639fd4db80aed864cadd7a1ea4014304375"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-18T16:34:05.134069+00:00",
+  "free_bytes_after_run": 473444679680
+}

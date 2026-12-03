@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T06:26:30+00:00",
+  "purpose": "Verified globally public-domain Chinese stage-play and novel backlog on zh.wikisource (CC BY-SA 4.0) for continued expansion via dataset_sources.zh_wikisource_editions",
+  "rights_guardrail": "Only premodern works or authors deceased <= 1955 (globally public domain across 50-year and 70-year jurisdictions). Authors deceased 1956-1975 (e.g., Lao She d. 1966, Zhang Henshui d. 1967, Tian Han d. 1968, Bao Tianxiao d. 1973) are intentionally held out of worldwide open release until global clearance.",
+  "screenplay_status": {
+    "modern_commercial_chinese_screenplays": "Excluded from open corpus absent direct rightsholder license (commercial copyright; Hugging Face MIT-labeled script collections often contain uncleared studio films).",
+    "viable_compliant_paths": [
+      "Direct rightsholder CC-BY / CC0 grants from independent Chinese screenwriters, film schools, and theater troupes",
+      "Facsimile transcription of globally public-domain 1920s-1930s Chinese film scripts by authors deceased <= 1955 (e.g., Zheng Zhengqiu d. 1935, Hong Shen d. 1955)"
+    ]
+  },
+  "batch_1_active_in_zh_wikisource_editions": {
+    "yuan_zaju_stage_plays": 36,
+    "ming_liushizhongqu_stage_plays": 5,
+    "global_pd_chinese_novels": 6,
+    "total_editions": 47
+  },
+  "batch_2_verified_backlog": {
+    "cai_dongfan_1877_1945_remaining_historical_novels": [
+      {
+        "title": "前漢演義",
+        "revid": 2606577,
+        "kind": "novel"
+      },
+      {
+        "title": "後漢演義",
+        "revid": 2606578,
+        "kind": "novel"
+      },
+      {
+        "title": "兩晉演義",
+        "revid": 2452392,
+        "kind": "novel"
+      },
+      {
+        "title": "南北史演義",
+        "revid": 2606573,
+        "kind": "novel"
+      },
+      {
+        "title": "唐史演義",
+        "revid": 2606580,
+        "kind": "novel"
+      },
+      {
+        "title": "宋史演義",
+        "revid": 2606581,
+        "kind": "novel"
+      },
+      {
+        "title": "明史演義",
+        "revid": 2606582,
+        "kind": "novel"
+      },
+      {
+        "title": "清史演義",
+        "revid": 2606574,
+        "kind": "novel"
+      },
+      {
+        "title": "民國演義",
+        "revid": 2606584,
+        "kind": "novel"
+      }
+    ],
+    "additional_global_pd_novels_verified_on_zh_wikisource": [
+      {
+        "title": "反三國演義",
+        "author": "周大荒（1886–1951）",
+        "revid": 2638589,
+        "kind": "novel"
+      },
+      {
+        "title": "劫餘灰",
+        "author": "吳趼人（1866–1910）",
+        "revid": 2606592,
+        "kind": "novel"
+      },
+      {
+        "title": "廿載繁華夢",
+        "author": "黃世仲（1872–1912）",
+        "revid": 2606593,
+        "kind": "novel"
+      },
+      {
+        "title": "續濟公傳",
+        "author": "清人",
+        "revid": 2608585,
+        "kind": "novel"
+      },
+      {
+        "title": "薛剛反唐",
+        "author": "清人",
+        "revid": 2606337,
+        "kind": "novel"
+      },
+      {
+        "title": "白蛇全傳",
+        "author": "清人",
+        "revid": 2608572,
+        "kind": "novel"
+      },
+      {
+        "title": "聖朝鼎盛萬年青",
+        "author": "清人",
+        "revid": 2605454,
+        "kind": "novel"
+      },
+      {
+        "title": "大八義",
+        "author": "清人",
+        "revid": 2608856,
+        "kind": "novel"
+      },
+      {
+        "title": "續鏡花緣",
+        "author": "華琴珊（清）",
+        "revid": 12688662,
+        "kind": "novel"
+      },
+      {
+        "title": "唐鍾馗全傳",
+        "author": "明人",
+        "revid": 2609016,
+        "kind": "novel"
+      },
+      {
+        "title": "西太后演義",
+        "author": "清末民初",
+        "revid": 2606583,
+        "kind": "novel"
+      },
+      {
+        "title": "鐵樹記",
+        "author": "鄧志謨（明）",
+        "revid": 12445215,
+        "kind": "novel"
+      }
+    ],
+    "remaining_yuan_zaju_stage_plays_in_category": 116,
+    "remaining_ming_liushizhongqu_stage_plays": [
+      "懷香記",
+      "曇花記",
+      "東郭記",
+      "殺狗記",
+      "水滸記",
+      "灌園記",
+      "玉合記",
+      "玉鏡臺記",
+      "種玉記",
+      "節俠記",
+      "紅拂記",
+      "紅梨記",
+      "紫簫記",
+      "義俠記",
+      "西樓記",
+      "金雀記",
+      "雙烈記",
+      "龍膏記"
+    ],
+    "openguji_unadmitted_candidate": [
+      {
+        "work_id": "d59f2njjtj40",
+        "title": "綠牡丹",
+        "chapters": 64,
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  "batch_2_completed": {
+    "report": "dataset_sources/reports/chinese-incremental-ledger-2026-12-03-cml-batch2.json",
+    "editions": 8,
+    "chapters": 800,
+    "first_contributions": 2133,
+    "titles": [
+      "前漢演義",
+      "後漢演義",
+      "兩晉演義",
+      "南北史演義",
+      "唐史演義",
+      "宋史演義",
+      "明史演義",
+      "清史演義"
+    ],
+    "do_not_reacquire_same_snapshots": true
+  }
+}
