@@ -1,0 +1,330 @@
+{
+  "time": "2026-11-09T03:49:51.520805+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261109-76aq1jm0",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg691",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg691",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/c0e2528886f6145968c8f7c8ffdb7c9c5e2e69d8d030f0c422ae190fcc716588.xml",
+      "sha256": "2866fce7ab17bfa93302cf5995d189f548363eae88f8f81d570265d36e470dc0",
+      "bytes": 463497,
+      "xml_id": "tg691",
+      "title": "Wanda",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "c975148b8bbd97cc7f3dfb5a122dfa0bc8639efa4a3a4f44632750be725239ee",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Wanda",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg696",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg696",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/4e35c25bdac72a6968b3f3c4f8c17048a5f24b1aeecdf963b751ce6331d77ac7.xml",
+      "sha256": "e2aa9a82739e5e150dadb238f128ffcd71dc047323fef388e89f075f107c2bdc",
+      "bytes": 906278,
+      "xml_id": "tg696",
+      "title": "Auf der See gefangen",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "c437ce43f5d6358898a03b396e02806baca933e4c111cc3afb5cae12161c1f64",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Auf der See gefangen",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg691",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Wanda",
+      "front_title_genre": "Wanda Novelle von Karl May",
+      "parts": [
+        "1. Die Auction",
+        "2. Im Felsenbruch",
+        "3. Auf der Fährte",
+        "4. Ueber den Wolken"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Die Auction",
+          "opening": "1. Die Auction I. Die Auction Unter allen Gesellschaften der Stadt war »die Erheiterung« die beliebteste. Zwar gehörten ihre Mitglieder ohne Ausnahme dem gewöhnlichen Handwerkerstande an; aber bei all' ihren Zusammenkünften und Vergnügungen herrschten anständiger Ton und löbliche Sitte, und da die dem einfachen Bürgersmanne mehr",
+          "closing": "e ich Ihnen für die gnädige Herablassung, welche uns einen so unerwartet schönen Abend bereitet hat!« »Wollen Sie nicht für einen Augenblick Zutritt nehmen, damit auch Mutter Ihnen für Ihre Begleitung Dank sage?« »Ich bitte, mich zu dispensiren. Die späte Stunde wird mich genügend entschuldigen.« »Dann gute Nacht!« »Gute Nacht!«"
+        },
+        {
+          "part": "2. Im Felsenbruch",
+          "opening": "2. Im Felsenbruch II. Im Felsenbruch Hingerissen von der begeisternden Gewalt der herrlichen Dichtung hatte Wanda vorgelesen. Jetzt schlug sie das Buch zu und blickte hinüber zur Mutter, um zu erforschen, welchen Eindruck die Vorlesung auf dieselbe gemacht habe. Auf den kalten, starren, empfindungslosen Zügen der Frau von Chlowi",
+          "closing": "cht nebst der klaren Darstellung seiner Vermuthungen aufzuzeichnen. Als er geendet hatte, überlas er das Geschriebene noch einmal und meinte dann mit einem Lächeln, in welchem sich das wohlthuende Gefühl der Hoffnung aussprach: »So, das wäre der Anfang. Gott gebe, daß es ein Gelingen hat und ihm Erfüllung seiner Wünsche bringt!«"
+        },
+        {
+          "part": "3. Auf der Fährte",
+          "opening": "3. Auf der Fährte III. Auf der Fährte Es läutete zum dritten Male, und die drei Schläge der Perronglocke gaben das Zeichen zum Schließen des Waggons. Eine schrillpfeifende Anfrage des Maschinisten, ob Alles zur Abfahrt fertig sei, wurde in bejahender Weise durch das trillernde Signal des Zugführers beantwortet, und nach einigen ",
+          "closing": "allen Dingen mußte der Tod des wirklichen Säumen nachgewiesen werden. Wie das aber ermöglicht werden könne, das wollte er dem Bruder überlassen und beschloß deßhalb, ihn heut Abend noch aufzusuchen. Seit der Anwesenheit des Professors schien sich die Entwickelung zu beschleunigen, und es durfte also keine Zeit verloren werden. –"
+        },
+        {
+          "part": "4. Ueber den Wolken",
+          "opening": "4. Ueber den Wolken IV. Ueber den Wolken Es war noch früh am Morgen, wenigstens nach der Zeitrechnung derjenigen Leute, welche nach englischem Modus leben und den Tag beginnen, wenn die Sonne schon hoch am Himmel steht. Zu dieser Classe von Menschenkindern gehörte der Polizeirath nicht. Von Jugend auf an ernstes, aufmerksames Sc",
+          "closing": "cht hätte. Een Essenkehrer und 'ne Baronin! Bist mein Seel' een ganzer Kerl; weshalb, das brauchte ich ooch itzt nich erst zu sagen. Offgepaßt Ihr Leute! Fife Lamporör unser Vorsteher zum ersten Male, zum zweeten Male und zum dritten Male! Das Faß von mir is leer; morgen bist Du an der Reihe. Gute Nacht, Emil, altes Haus! – – –«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Die Auction I. Die Auction Unter allen Gesellschaften der Stadt war »die Erheiterung« die beliebteste. Zwar gehörten ihre Mitglieder ohne Ausnahme dem gewöhnlichen Handwerkerstande an; aber bei all' ihren Zusammenkünften und Vergnügungen herrschten anständiger Ton und löbliche Sitte, und da die dem einfachen Bürgersmanne mehr als dem Höhergestellten eigenthümliche Gemüthlichkeit ihre Anziehungs",
+      "closing": " Baßstimme: »Hab ichs alleweil getroffen, Alter, von wegen der Verlobung?« »Ich wills nicht bestreiten, Anton.« »Hab mirs gedacht, obgleichs een Anderer nich zuwege gebracht hätte. Een Essenkehrer und 'ne Baronin! Bist mein Seel' een ganzer Kerl; weshalb, das brauchte ich ooch itzt nich erst zu sagen. Offgepaßt Ihr Leute! Fife Lamporör unser Vorsteher zum ersten Male, zum zweeten Male und zum dritten Male! Das Faß von mir is leer; morgen bist Du an der Reihe. Gute Nacht, Emil, altes Haus! – – –«",
+      "edition_metadata": "Wanda May, Karl: Element 00353 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Novelle von Karl May. In: Der Beobachter an der Elbe. Unterhaltungsblätter für Jedermann. 2. Jg. Nr. 26–35, 38–44. S. 413–416, 430–432, 446–448, 462–464, 478–480, 495–496, 510–512, 526–528, 542–544, 558–560, 606–608, 622–624, 638–640, 654–656, 669–672, 684–688 u. 696–700. – Dresden: H.G. Münchmeyer (1875). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie II: Beiträge in der Zeitschrift »Der Beobachter an der Elbe«, 2. Jahrgang (1874–75). Hamburg: Karl-May-Gesellschaft 1974. Wanda. Novelle von Karl May. In: Der Beobachter an der Elbe. Unterhaltungsblätter für Jedermann. 2. Jg. Nr. 26–35, 38–44. S. 413–416, 430–432, 446–448, 462–464, 478–480, 495–496, 510–512, 526–528, 542–544, 558–560, 606–608, 622–624, 638–640, 654–656, 669–672, 684–688 u. 696–700. – Dresden: H.G. Münchmeyer (1875). May, Karl 413- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Karl May narrative edition; modern reprint bibliographic metadata excluded with header",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg696",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Auf der See gefangen",
+      "front_title_genre": "Auf der See gefangen Criminalroman von Karl May",
+      "parts": [
+        "1. Beim »alten Knaster«",
+        "2. Eine finstre That",
+        "3. Der Schwur des Trackers",
+        "4. Auf der Fährte",
+        "5. Miß Admiral",
+        "6. Entkommen",
+        "7.",
+        "8. »Swallow« und »l'Horrible«",
+        "9. Die Einschiffung",
+        "10. In der Heimath"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Beim »alten Knaster«",
+          "opening": "1. Beim »alten Knaster« 1. Beim »alten Knaster« Der Reiteroberst a.D. Prinz Otto Victor von Schönberg-Wildauen stand am geöffneten Fenster, gehüllt in eine undurchdringliche Tabakswolke, die sich unter den kräftigen Zügen, welche er aus der langen, holländischen Thonpfeife that, immer vergrößerte, so daß sie endlich das ganze Zi",
+          "closing": "ißt Du, welchen?« »Nun?« »Mich selbst!« »Ich danke Dir, mein liebes, süßes Mädchen! Es kann keinen herrlicheren Preis für mich geben, und Du darfst glauben, daß ich Alles thun und wagen werde, ihn zu erringen!« Er zog sie liebevoll an sich und legte seinen Mund auf die warmen Lippen, welche sie ihm bereitwillig darreichte. – – –"
+        },
+        {
+          "part": "2. Eine finstre That",
+          "opening": "2. Eine finstre That 2. Eine finstre That Er war ein schöner, ein sehr schöner Mann, dieser Vicomte de Latour; das wußte er selbst recht gut und verwandte auch auf die Pflege der ihm von der Natur verliehenen äußeren Vorzüge eine Sorgfalt, als ob es sich dabei um die wichtigste Angelegenheit des irdischen Lebens handle. Eben jet",
+          "closing": "te, sondern aller werthvollen Gegenstände, welche er bei sich getragen hatte, beraubt. Der Lieutenant hatte an demselben Morgen und an mehreren Orten Kassenscheine ausgegeben, welche von der Herzogin von Oerstädt nachweislich als Zahlung verwendet worden waren. Er wurde verhaftet und wegen Raubmordes in Untersuchung gezogen. – –"
+        },
+        {
+          "part": "3. Der Schwur des Trackers",
+          "opening": "3. Der Schwur des Trackers 3. Der Schwur des Trackers Jene weiten Prairieen Nordamerika's, welche sich westlich vom »Vater der Ströme,« dem Missisippi, bis an den Fuß des Felsengebirges und von dem jenseitigen Abhange derselben wieder bis an die Küste des stillen Weltmeeres erstrecken, haben nicht blos in physikalischer Beziehun",
+          "closing": " und seht zu, daß wir sie gut ins Hide-spot bringen. Come on, der Weg ist noch weit!« Der kleine Zug setzte sich wieder in Bewegung. Die Vorsehung hatte eine jener tausendfältigen Episoden gestattet, welche der Ungläubige Zufall nennt, in denen aber der schärfere Beobachter das Walten einer Alles lenkenden Vorsehung erkennt. – –"
+        },
+        {
+          "part": "4. Auf der Fährte",
+          "opening": "4. Auf der Fährte 4. Auf der Fährte »Mutter Thick in Hobokken,« welch' einen prächtigen, anheimelnden Klang hat doch dieser Name für die seefahrenden Angehörigen aller Nationen, die einmal vor New-York vor Anker gegangen sind! Eine zweite Mutter Thick ist nicht zu finden, so weit die Winde gehen und die Wogen rauschen, und wer n",
+          "closing": "dem Hide-spot, der ganz in der Nähe liegt. Dort können wir das Willkommen sammt unserer Rettung feiern und die Wunden verbinden, die wir davongetragen haben!« »Ja, auf nach dem Hide-spot,« meinte auch der Steuermann. »Ich habe da ein Wörtlein mit dem ›bösen Jean‹ zu reden von wegen der Uhr, mit der er mir davongesegelt ist!« – –"
+        },
+        {
+          "part": "5. Miß Admiral",
+          "opening": "5. Miß Admiral 5. Miß Admiral Es giebt Fieber, welche ihre Entstehung nicht den in den ärztlichen Verzeichnissen enthaltenen Contagien verdanken und doch so rapid und ansteckend wirken, wie jene körperlichen Krankheitserscheinungen, die sich seuchenartig von Mensch zu Mensch verbreiten und im Stande sind, ganze Ort- und Völkersc",
+          "closing": "en, und zwar von Herzen gern!« Er senkte den Blick tief in ihr leuchtendes Auge. Sie schlug erglühend die Wimpern nieder, während ihre kleinen, weißen Händchen leise zitterten. Der wackere Offizier fühlte sich gefangen; aber die Fesseln, die ihn umschlangen, waren zu süß, zu verführerisch, als daß er sich hätte sträuben mögen. –"
+        },
+        {
+          "part": "6. Entkommen",
+          "opening": "6. Entkommen 6. Entkommen Die erregten Lüfte, welche heulend über die Ebene jagten, sie fangen sich an den Felsenmauern der Gebirge und gehen – zur Ruhe. Die Wolken, die entweder majestätisch langsam am Himmel hinzogen, oder, vom Sturme gepeitscht, wie wilde, wirre Gespensterschaaren an Firmamente sich auf- und niederwälzten, si",
+          "closing": " nur sein Leben zu retten, sondern auch den Reichthum zu bewahren, zu dem er so plötzlich gekommen war. Und zudem erfüllte ihn der Gedanke, Clairon zu ereilen, mit einer Energie, die ihn zu den äußersten Anstrengungen befähigte, den Trappern zu entkommen, die ihm jedenfalls nachgejagt kamen, sobald sie seine Flucht entdeckten. –"
+        },
+        {
+          "part": "7.",
+          "opening": "7. 7. Da wo die letzten Häuser von San Franzisko hinaus in das Freie blicken, kamen zwei Männer langsam die Straße daher geritten. Ihre Pferde schienen von guter Raçe zu sein, obgleich sie fürchterlich abgetrieben aussahen und sich kaum noch von der Stelle bewegen konnten. Auch die Reiter hatten ganz das Aeußere von Leuten, die ",
+          "closing": "r wissen, wo sie sich befindet. – Jetzt bring die frühere Mannschaft des ›l'Horrible‹ einzeln an Deck. Ich werde sehen, was aus den Leuten zu machen ist!« Jean ging. Latour zog seine Gefangene in die Nebenkoje und verdoppelte hier ihre Fesseln. Er wußte, daß er die Wahrheit gesagt habe: sie hatte keine Macht mehr über ihn. – – –"
+        },
+        {
+          "part": "8. »Swallow« und »l'Horrible«",
+          "opening": "8. »Swallow« und »l'Horrible« 8. »Swallow« und »l'Horrible« Es war am späten Abend. Sam Fire-gun ging längs des Quai's auf und ab, um sich keines der abstoßenden Boote entgehen zu lassen. Diese Aufgabe war für eine einzelne Person eine schwierige, wo nicht unmögliche, und in Wirklichkeit wurde auch gar mancher Kahn vom Lande ger",
+          "closing": "este Hoffnung mehr für sie vorhanden sei und streckten die Waffen, obgleich sie sich dadurch ein Anrecht auf Gnade nicht erlangen konnten. Ein vielstimmiges Hurrah scholl über das Deck; die »Swallow« antwortete mit drei Kanonenschüssen; sie hatte ihren Ruf gerechtfertigt und ihren bisherigen Ehren eine neue, größere hinzugefügt."
+        },
+        {
+          "part": "9. Die Einschiffung",
+          "opening": "9. Die Einschiffung 9. Die Einschiffung Wieder war es bei Mutter Thick in Hobokken. Die gute, brave Frau war noch immer die Alte; hatte sie sich verändert, so war es höchstens in der Weise, daß ihre volle, umfangreiche Gestalt noch einige Zoll im Durchmesser zugenommen hatte. Es war bereits am Spätnachmittage und es hatte sich e",
+          "closing": " sie zwei gewaltige Hände. Winnetou hatte sie ergriffen und hielt sie fest, bis sie gebunden war. »Hinab auch mit ihr« gebot Treskow. »Ein Verhör wird das Dunkel aufklären und ich vermuthe, daß wir hier einen Fang gemacht haben der ebenso wichtig ist, wie die Ergreifung der andern Beiden. Sie sollen uns nicht mehr entgehen!« – –"
+        },
+        {
+          "part": "10. In der Heimath",
+          "opening": "10. In der Heimath 10. In der Heimath Ein schriller Pfiff ertönte; die Glocke gab das Zeichen, und der Courirzug kam mit abnehmender Geschwindigkeit in den Bahnhof hereingerollt. Er gab nur einen einzigen Passagier ab, eine Dame welche mit Hülfe des dienstbeflissenen Conducteurs ein Coupee erster Classe verließ und dann nach dem",
+          "closing": "ße Wigwam meines weißen Bruders ist schöner als die Wohnung Manitou's, aber der Sohn der Prairie liebt die freie Luft und den Glanz der Sterne. Winnetou, der Häuptling der Apachen wird schlafen in den Halmen des Grases und sich bedecken mit den Wolken des Himmels, wie es thun die Kinder seines Volkes von Jugend auf. Howgh!«– – –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Beim »alten Knaster« 1. Beim »alten Knaster« Der Reiteroberst a.D. Prinz Otto Victor von Schönberg-Wildauen stand am geöffneten Fenster, gehüllt in eine undurchdringliche Tabakswolke, die sich unter den kräftigen Zügen, welche er aus der langen, holländischen Thonpfeife that, immer vergrößerte, so daß sie endlich das ganze Zimmer erfüllte und das Erkennen der in demselben befindlichen Gegenstän",
+      "closing": "aten näher. »Wer ist hier?« klang die barsche Frage des Schloßherrn. Die Gestalt wickelte sich aus der sie umhüllenden Decke und erhob sich. Es war der Indianer. »Das große Wigwam meines weißen Bruders ist schöner als die Wohnung Manitou's, aber der Sohn der Prairie liebt die freie Luft und den Glanz der Sterne. Winnetou, der Häuptling der Apachen wird schlafen in den Halmen des Grases und sich bedecken mit den Wolken des Himmels, wie es thun die Kinder seines Volkes von Jugend auf. Howgh!«– – –",
+      "edition_metadata": "Auf der See gefangen May, Karl: Element 00354 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Criminalroman von Karl May. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 21–52. S. 321–323, 337–339, 353–355, 369–371, 385–386, 401–404, 417–420, 433–437, 449–452, 465–468, 481–484, 497–500, 513–516, 529–532, 545–548, 561–564, 577–580, 593–596, 609–613, 625–628, 641–644, 657–660, 673–676, 689–692, 705–708, 721–724, 737–740, 753–756, 769–772, 785–789, 801–807 u. 817–824. – Dresden, Leipzig: Bruno Radelli (1878–1879). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VI: Beiträge in der Zeitschrifft »Frohe Stunden« (1877/78). Hamburg: Karl-May-Gesellschaft 1971. Auf der See gefangen. Criminalroman von Karl May. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 21–52. S. 321–323, 337–339, 353–355, 369–371, 385–386, 401–404, 417–420, 433–437, 449–452, 465–468, 481–484, 497–500, 513–516, 529–532, 545–548, 561–564, 577–580, 593–596, 609–613, 625–628, 641–644, 657–660, 673–676, 689–692, 705–708, 721–724, 737–740, 753–756, 769–772, 785–789, 801–807 u. 817–824. – Dresden, Leipzig: Bruno Radelli (1878–1879). May, Karl 321- Leipzig other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Karl May narrative edition; modern reprint bibliographic metadata excluded with header",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-09",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-09. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg691",
+      "title": "Wanda",
+      "source_internal_new_segments": 149,
+      "quality_rejections": {},
+      "source_block_count": 1619
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg696",
+      "title": "Auf der See gefangen",
+      "source_internal_new_segments": 273,
+      "quality_rejections": {},
+      "source_block_count": 3490
+    }
+  ],
+  "temporary_validated_research_segments": 422,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 422,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121069,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 502437924864,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "checked_at": "2026-11-09T03:50:00.756176+00:00",
+    "method": "web.open successful primary-source README",
+    "observations": [
+      "Version II download and author/work distinctions confirmed",
+      "CC BY 3.0 DE annotation/database attribution TextGrid/Editura confirmed",
+      "Known upstream conversion errors require individual boundary checks"
+    ]
+  },
+  "audit_script_retry": {
+    "reason": "Initial isolated audit script missed header initialization; corrected before successful E2E; no live queue or database touched",
+    "failed_artifacts": "failed-staging-script-nameerror"
+  },
+  "published_at": "2026-11-09T03:50:08.650112+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "37a64af145185cb7d01f9654ac28140adbaa1764def5b85393fd5e0fac178ff9",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373287,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "dc30c5916e2685743aaf77da779ec143915e1277222c26aef1e502e839a718be",
+      "full-tests.log": "a9a617d15457a41d5b431f86e5cd6a0fbb20ee85a724f76289b31dd0ce39c764"
+    }
+  },
+  "free_bytes_at_publication": 503696580608,
+  "source_manifest_receipt_count_after": 12,
+  "live_import_verified_at": "2026-11-09T03:51:15.410987+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg691",
+      "state": "complete",
+      "valid_segments": 149,
+      "new_segments": 149,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg696",
+      "state": "complete",
+      "valid_segments": 273,
+      "new_segments": 273,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121491,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 422,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "79ad337e8f7280971b0a8b22cd0b9ced3daf081d11db70bc37f0e9802d55ccf9",
+    "publish_batch.py": "57484454171f8f0c26c3cd74486f7c5290296aae38d881ff4e60449ce3913c5f",
+    "finalize_batch.py": "f43c2af701f656fec11c9bd9090518e0eab8662d5dc63c9e5b3a40353d960a58"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-09T03:51:15.411652+00:00",
+  "free_bytes_after_run": 503861006336
+}

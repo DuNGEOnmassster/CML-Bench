@@ -1,0 +1,1116 @@
+{
+  "run_id": "cml-zh-pillow-youxianku-inventory-20261122-batch2",
+  "completed_at": "2026-11-22T04:57:06.293546+00:00",
+  "local_date": "2026-11-22 Asia/Shanghai",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "status": "audit_complete_no_admission",
+  "before": {
+    "checked_at": "2026-11-22T04:56:40.363017+00:00",
+    "counters": {
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "bf98071f7fa78f198183f2ab595788c7dd6bd0a27b1401115eebe4ae56bb8392",
+    "free_bytes": 448197677056,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-22T04:55:59.760088+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64013,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28907,
+        "processed_records": 21240,
+        "valid_segment_links": 664543,
+        "unique_segments_first_seen": 487013
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "after": {
+    "checked_at": "2026-11-22T04:56:41.046040+00:00",
+    "counters": {
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "bf98071f7fa78f198183f2ab595788c7dd6bd0a27b1401115eebe4ae56bb8392",
+    "free_bytes": 448197238784,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-22T04:55:59.760088+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64013,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28907,
+        "processed_records": 21240,
+        "valid_segment_links": 664543,
+        "unique_segments_first_seen": 487013
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "record_id": "gutenberg:52238",
+      "title": "枕中記",
+      "metadata": {
+        "record_id": "gutenberg:52238",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/52238",
+        "title": "枕中記",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/52238.txt",
+        "format": "gutenberg_text",
+        "sha256": "32fd073ed3ec1745b8db4341d88786cbcb8eeddbdc5ae2607681782e63b41e01",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:52238",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:52238",
+        "catalog_release_date": "2016-06-05",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Shen, Jiji, 740?-800?"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "52238",
+        "source_url": "https://www.gutenberg.org/ebooks/52238",
+        "story_family_id": null,
+        "subjects": "Chinese fiction -- Tang dynasty, 618-907",
+        "title": "枕中記",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/52238",
+      "asset_sha256": "32fd073ed3ec1745b8db4341d88786cbcb8eeddbdc5ae2607681782e63b41e01",
+      "raw_bytes": 24218,
+      "header": "The Project Gutenberg eBook of 枕中記\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 枕中記\n\nAuthor: Jiji Shen\n\n\n        \nRelease date: June 5, 2016 [eBook #52238]\n                Most recently updated: October 23, 2024\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/52238\n\nCredits: Produced by Kay Chiang\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 枕中記 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 788,
+      "lf_body_end": 2380,
+      "lf_body_sha256": "44d1fd4b71ffb9d98490d1aef3ee936f491ad17d559adcdb575ee3b5c3bd247f",
+      "full_body": "\n\nTitle: The World Inside a Pillow (Zhěn Zhōng Jì - 枕中記)\nAuthor: Jì Jì Shěn (Shen Jiji)\n\n\n\n枕中記\n\n   開元七年、道士有呂翁者、得神仙術、行邯鄲道中、息邸舍、攝帽弛帶、隱嚢而坐。\n   俄見旅中少年、乃盧生也。衣短褐、乘靑駒、將適于田、亦止於邸中、與翁共席而坐、言笑殊暢。\n   久之、盧生顧其衣裝敝褻、乃長歎息曰、「大丈夫生世不諧、困如是也。」 翁曰、「觀子形體、無苦無恙、談諧方適、而歎其困者、何也。」 生曰、「吾此苟生耳。何適之謂。」 翁曰、「此不謂適、而何謂適。」 答曰、「士之生世、當建功樹名、出將人相、列鼎而食、選聲而聽。使族益昌而家益肥、然後可以言適乎。吾嘗志于學、富於游藝、自惟當年、靑紫可拾。今已適壯、猶勤畎畝、非困而何。」\n   言訖而目昏思寐。時主人方蒸黍。翁乃探嚢中枕以授之曰、「子枕吾枕、當令子榮適如志。」 其枕靑瓷、而竅其兩端。生俛首就之、見其竅漸大、明朗、乃舉身而入、遂至其家。\n   數月、娶清河崔氏女。女容甚麗、生資愈厚。 生大悦。由是衣裝服馭、日益鮮盛。明年、舉進士、登第。釋褐祕校。應制、轉渭南尉。俄遷監察御史、轉起居舍人、知制誥。三載、出典同州、遷陜牧。生性好土功、自陜西鑿河八十里、以濟不通。邦人利之、刻石紀德。\n\n　 　移節汴州、領河南道採訪使、徴爲京兆尹。是歳、神武皇帝方事戎狄、恢宏土宇。會吐蕃悉抹邏及燭龍莽布支、攻陷瓜沙、而節度使王君新被殺、河湟震動。帝思將帥之才、遂除生御史中丞、河西道節度。大破戎虜、斬首七千級、開地九百里、築三大城、以遮要害。邊人立石於居延山以頌之。歸朝册勳、恩禮極盛。轉吏部侍郎、遷戸部尚書兼御史大夫。時望清重、羣情翕習、大爲時宰所忌。以飛語中之、貶爲端州刺史。\n   三年、徴爲常侍。未幾、同中書門下平章事。與蕭中令嵩、裴侍中光庭、同執大政十餘年、嘉謨密命、一日三接。 獻替啓沃、號爲賢相。同列害之、復誣與邊將交結、所圖不軌。下制獄。府吏引從至其門、而急收之。生惶駭不測。謂妻子曰、「吾家山東、有良田五頃、足以禦寒餒。何苦求祿。而今及此、思衣短褐、乘靑駒、行邯鄲道中、不可得也。」 引刃自刎。其妻救之、獲免。其罹者皆死、獨生爲中官保之、減罪死、投驩州。\n     數年、帝知冤、復追爲中書令、封燕國公、恩旨殊異。\n    生五子、曰儉、曰傳、曰位、曰倜、曰倚、皆有才器。儉進士登第、爲考功員外、傳爲侍御史、位爲太常丞、倜爲萬年尉。倚最賢、年二十八、爲左襄。其姻媾皆天下望族。有孫十餘人。\n\n　　 兩竄荒徼、再登台鉉。出入中外、徊翔臺閣。五十餘年、崇盛赫奕。性頗奢盪、甚好佚樂。後庭聲色、皆第一綺麗。前後賜良田、甲第、佳人、名馬、不可勝數。\n    後年漸衰邁、屡乞骸骨、不許。病、中人候問、相踵於道。名醫上藥、無不至焉。將歿、上疏曰、「臣本山東諸生、以田圃爲娯。偶逢聖運、得列官敘。過蒙殊獎、特秩鴻私。出擁節旌、入昇台輔。周旋中外、綿歴歳時。有忝天恩、無裨聖化。負乘貽寇、履薄增憂。日懼一日、不知老至。今年逾八十、位極三事、鐘漏並歇、筋骸倶耄。彌留沈頓、待時益盡。顧無成效、上答休明。空負深恩、永辭聖代。無任感戀之至、謹奉表陳謝。」 詔曰、「卿以俊德、作朕元輔。出擁藩翰、入贊雍熙、昇平二紀、實卿所頼。比嬰疾疹、日謂痊平。豈斯沈痼、良用憫惻。今令驃騎大將軍高力士、就第候省。其勉加鍼石、爲予自愛。猶冀無妄、期於有瘳。」 是夕、薨。\n    盧生欠伸而悟、見其身方偃於邸舍、呂翁坐其傍、主人蒸黍未熟、觸類如故。生蹶然而興、曰、「豈其夢寐也。」 翁謂生曰、「人生之適、亦如是矣。」 生憮然良久、謝曰、「夫寵辱之道、窮逹之運、得喪之理、死生之情、盡知之矣。此先生所以窒吾欲也。敢不受教。」 稽首再拜而去。\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "6b43679ad3c624699b50c007ce46d3dee346876ed599356957ff8f7cc84a2440",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Fictional dream narrative: Lu Sheng borrows pillow, dreams official career, disgrace, recovery and death, awakens before millet is cooked.",
+        "boundary": "Narrative begins 開元七年, ends 稽首再拜而去. Single tale; English Title/Author fields are inside PG START/END.",
+        "reasons": [
+          "post_start_english_title_author_metadata_in_body"
+        ]
+      },
+      "completeness_review": "Opening/closing and samples every 1500 LF-body chars reviewed; 52238 entire short tale read. Structural and full-byte evidence retained; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 1,
+      "historical_first_contribution": 1,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 0,
+      "stored_bibliographic_links": 1,
+      "stored_question_mark_phrase_links": 0,
+      "stored_any_identified_defect_links": 1,
+      "body_samples": [
+        {
+          "lf_body_offset": 0,
+          "text": "\n\nTitle: The World Inside a Pillow (Zhěn Zhōng Jì - 枕中記)\nAuthor: Jì Jì Shěn (Shen Jiji)\n\n\n\n枕中記\n\n   開元七年、道士有呂翁者、得神仙術、行邯鄲道中、息邸舍、攝帽弛帶、隱嚢而坐。\n   俄見旅中少年、乃盧生也。衣短褐、乘靑駒、將適于田、亦止於邸中、與翁共席而坐、言笑"
+        },
+        {
+          "lf_body_offset": 1500,
+          "text": "夢寐也。」 翁謂生曰、「人生之適、亦如是矣。」 生憮然良久、謝曰、「夫寵辱之道、窮逹之運、得喪之理、死生之情、盡知之矣。此先生所以窒吾欲也。敢不受教。」 稽首再拜而去。\n\n\n\n\n\n\n\n"
+        }
+      ],
+      "question_mark_contexts": [],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_english_title_author_metadata_in_body"
+      ]
+    },
+    {
+      "record_id": "gutenberg:24295",
+      "title": "遊仙窟",
+      "metadata": {
+        "record_id": "gutenberg:24295",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/24295",
+        "title": "遊仙窟",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/24295.txt",
+        "format": "gutenberg_text",
+        "sha256": "7ae5e07166d132c666445fd26980cf28b37d65a897bed673e8175626879e2f0f",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:24295",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:24295",
+        "catalog_release_date": "2008-01-15",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Zhang, Zhuo, 660?-740?"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "24295",
+        "source_url": "https://www.gutenberg.org/ebooks/24295",
+        "story_family_id": null,
+        "subjects": "Chinese fiction -- Tang dynasty, 618-907",
+        "title": "遊仙窟",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/24295",
+      "asset_sha256": "7ae5e07166d132c666445fd26980cf28b37d65a897bed673e8175626879e2f0f",
+      "raw_bytes": 53753,
+      "header": "The Project Gutenberg eBook of 遊仙窟\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 遊仙窟\n\nAuthor: Zhuo Zhang\n\n\n        \nRelease date: January 15, 2008 [eBook #24295]\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/24295\n\nCredits: Produced by Pei-Hsuan Yan\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 遊仙窟 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 740,
+      "lf_body_end": 12251,
+      "lf_body_sha256": "911eb693bbdb34b7cb0309d638e1f261d3b034db00ef7c5ff8b978306f538a5a",
+      "full_body": "\n\n\n\n\nProduced by Pei-Hsuan Yan\n\n\n\n\n遊仙窟\n\n張鷟著\n\n若夫積石山者，在乎金城西南，河所經也。《書》云：「導河積石，至於龍門。」即此\n山也。僕從汧隴，奉使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，十萬里之波濤\n；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天，刀削崗巒之勢。煙\n霞子細，泉石分明。實天上之靈奇，乃人間之妙絕。目所不見，耳所不聞。日晚途遙，\n馬疲人乏。行至一所，險峻非常。向上則有青壁萬尋，直下則有碧潭千仞。古老相傳云\n：「此是神仙窟也。人跡罕及，鳥路纔通。每有香果瓊枝，天衣錫缽，自然浮出，不知\n從何而至。」余乃端仰一心，潔齋三日。緣細葛，泝輕舟。身體若飛，精靈似夢。須臾\n之間，忽至松柏岩，桃華澗，香風觸地，光彩遍天。　　見一女子向水側浣衣，余乃問\n曰：「承聞此處有神仙之窟宅，故來祗候。山川阻隔\n，疲頓異常，欲投娘子，片時停歇。賜惠交情，幸垂聽許。」　　女子答曰：「兒家堂\n舍淺陋，供給單疏，只恐不堪，終無吝惜。」　　余答曰：「下官是客，觸事卑微，但\n避風塵，則為幸甚。」　　遂止余於門側草亭中，良久乃出。余問曰：「此誰家舍也？\n」　　女子答曰：「此是崔女郎之舍耳。」　　余問曰：「崔女郎何人也？」　　女子\n答曰：「博陵王之苗裔，清河公之舊族。容貌似舅，潘安仁之外甥；氣調如兄\n，崔季珪之小妹。華容婀娜，天上無儔；玉體逶迤，人間少匹。輝輝面子，荏苒畏彈穿\n；細細腰支，參差疑勒斷。韓娥宋玉，見則愁生；絳樹青琴，對之羞死。千嬌百媚，造\n次無可比方；弱體輕身，談之不能備盡。」　　須臾之間，忽聞內裡調箏之聲，僕因詠\n曰：「自隱多姿則，欺他獨自眠。故故將纖\n手，時時弄小弦。耳聞猶氣絕，眼見若為憐。從渠痛不肯，人更別求天。」　　片時，\n遣婢桂心傳語，報余詩曰：「面非他舍面，心是自家心。何處關天事，辛苦\n漫追尋！」　　余讀詩訖，舉頭門中，忽見十娘半面，余即詠曰：「斂笑偷殘靨，含羞\n露半唇。一\n眉猶叵耐，雙眼定傷人。」　　又遣婢桂心報余詩曰：「好是他家好，人非著意人；何\n須漫相弄，幾許費精神。」\n　　於時夜久更深，沉吟不睡，彷徨徙倚，無便披陳。彼誠既有來意，此間何能不答！\n遂申懷抱，因以贈書曰：　　「余以少娛聲色，早慕佳期，歷訪風流，遍遊天下。彈鶴\n琴於蜀郡，飽見文君；吹\n鳳管於秦樓，熟看弄玉。雖復贈蘭解佩，未甚關懷；合巹橫陳，何曾愜意！昔日雙眠；\n痗夜短；今宵獨臥，實怨更長。一種天公，兩般時節。遙聞香氣，獨傷韓壽之心；近\n聽琴聲，似對文君之面。向來見桂心談說十娘，天上無雙，人間有一。依依弱柳，束作\n腰支；燄燄橫波，翻成眼尾。纔舒兩頰，孰疑地上無華；乍出雙眉，漸覺天邊失月。能\n使西施掩面，百遍燒妝；南國傷心，千回撲鏡。洛川回雪，只堪使疊衣裳；巫峽仙雲，\n未敢為擎靴履。忿秋胡之眼拙，枉費黃金；念交甫之心狂，虛當白玉。下官寓游勝境，\n旅泊閒亭，忽遇神仙，不勝迷亂。芙蓉生於澗底，蓮子實深；木棲出於山頭，相思日遠\n。未曾飲炭，腸熱如燒；不憶吞刃，腹穿似割。無情明月，故故臨窗；多事春風，時時\n動帳。愁人對此，將何自堪！空懸欲斷之腸，請救臨終之命。元來不見，他自尋常；無\n故相逢，卻交煩惱。敢陳心素，幸願照知！若得見其光儀，豈敢論其萬一！」　　書達\n之後，十娘斂色謂桂心曰：「向來劇戲相弄，真成欲逼人。」　　余更又贈詩一首，其\n詞曰：　　「今朝忽見渠姿首，不覺慇懃著心口；令人頻作許叮嚀，渠家太劇難求守。\n端坐剩\n心驚，愁來益不平。看時未必相看死，難時那許太難生。沉吟坐幽室，相思轉成疾。自\n恨往還疏，誰肯交遊密！夜夜空知心失眼，朝朝無便投膠漆。園裡華開不避人，閨中面\n子翻羞出。如今寸步阻天津，伊處留心更覓新。莫言長有千金面，終歸變作一抄塵。生\n前有日但為樂，死後無春更著人。只可倡佯一生意，何須負持百年身？」　　少時，坐\n睡，則夢見十娘。驚覺攬之，忽然空手。心中悵怏，復何可論！余因詠曰\n：「夢中疑是實，覺後忽非真。誠知腸欲斷，窮鬼故調人。」　　十娘見詩，並不肯讀\n，即欲燒卻。僕即詠曰：「未必由詩得，將詩故表憐。聞渠擲\n入火，定是欲相燃。」　　十娘讀詩，悚息而起。匣中取鏡，箱裡拈衣。袨服靚妝，當\n階正履。　　余又為詩曰：「薰香四面合，光色兩邊披。錦障划然卷，羅帷垂半欹。紅\n顏雜綠黛\n，無處不相宜。豔色浮妝粉，含香亂口脂。鬢欺蟬鬢非成鬢，眉笑蛾眉不是眉。見許實\n娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，??眼子長長馨。巧兒\n舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎風帔子鬱金香，照日裙裾\n石榴色。口上珊瑚耐拾取，頰裡芙蓉堪摘得。聞名腹肚已猖狂，見面精神更迷惑。心肝\n恰欲摧，踴躍不能裁。徐行步步香風散，欲語時時媚子開。靨疑織女留星去，眉似姮娥\n送月來。含嬌窈窕迎前出，忍笑嫈嫇返卻回。」　　余遂止之曰：「既有好意，何須卻\n入？」然後逶迤回面，婭?向前。　　十娘斂手而再拜向下官，下官亦低頭盡禮而言曰\n：「向見稱揚，謂言虛假；誰知對\n面，恰是神仙。此是神仙窟也！」　　十娘曰：「向見詩篇，謂是凡俗，今逢玉貌，更\n勝文章。此是文章窟也！」　　僕因問曰：「主人姓望何處？夫主何在？」　　十娘答\n曰：「兒是清河崔公之末孫，適弘農楊府君之長子。成就大禮，隨父住於河\n西。蜀生狡猾，屢屢侵境，兄及夫主，棄筆從戎，身死寇場，煢魂莫返。兒年十七，死\n守一夫；嫂年十九，誓不再醮。兄即清河崔公之第五息，嫂即太原公之第三女。別宅於\n此，積有歲年。室宇荒涼，家途翦弊。不知上客從何而至？」　　僕斂容而答曰：「下\n官望屬南陽，住居西鄂。得黃石之靈術，控白水之餘波。在漢\n則七葉貂蟬，居韓則五重卿相。鳴鐘食鼎，積代衣纓；長戟高門，因循禮樂。下官堂構\n不紹，家業淪湑。青州刺史博望侯之孫，廣武將軍鉅鹿侯之子。不能免俗，沉跡下寮。\n非隱非遁，逍遙鵬鷃之間；非吏非俗，出入是非之境。暫因驅使，至於此間。卒爾干煩\n，實為傾仰。」　　十娘問曰：「上客見任何官？」　　下官答曰：「幸屬太平，恥居\n貧賤。前被賓貢，已入甲科；後屬搜揚，又蒙高第。\n奉敕授關內道小縣尉，見筦河源道行軍總管記室。頻繁上命，徒想報恩。馳騁下寮，不\n遑寧處。」　　十娘曰：「少府不因行使，豈肯相過？」　　下官答曰：「比不相知，\n闕為參展。今日之後，不敢差違。」　　十娘遂回頭喚桂心曰：「料理中堂，將少府安\n置。」　　下官逡巡而謝曰：「遠客卑微，此間幸甚。才非賈誼，豈敢升堂？」　　十\n娘答曰：「向者承聞，謂言凡客，拙為禮貺，深覺面慚。兒意相當，事須引接。\n此間疏陋，未免風塵。入室不合推辭，升堂何須進退？」遂引入中堂。　　於時，金台\n銀闕，蔽日干雲。或似銅雀之新開，乍如靈光之且敞。梅梁桂棟，疑飲\n澗之長虹；反宇雕甍，若排天之嬌鳳。水精浮柱，的皪含星；雲母飾窗，玲瓏映日。長\n廊四注，爭施玳瑁之椽；高閣三重，悉用琉璃之瓦。白銀為壁，照耀於魚鱗；碧玉緣階\n，參差於雁齒。入穹崇之室宇，步步心驚；見儻閬之門庭，看看眼磣。遂引少府升階。\n　　下官答曰：「客主之間，豈無先後？」　　十娘曰：「男女之禮，自有尊卑。」　\n　下官遷延而退曰：「向來有罪過，忘不通五嫂。」　　十娘曰：「五嫂亦應自來，少\n府遣通，亦是周匝。」　　則遣桂心通，暫參屈五嫂。十娘共少府語話片時，須臾之間\n，五嫂則至。羅綺繽紛\n，丹青暐曄。裙前麝散，髻後龍盤。珠繩絡彩衫，金薄涂丹履。　　余乃詠曰：「奇異\n妍雅，貌特驚新。眉間月出疑爭夜，頰上華開似鬥春。細腰偏愛\n轉，笑臉特宜嚬。真成物外奇稀物，實是人間斷絕人。自然能舉止，可念無比方。能令\n公子百重生，巧使王孫千回死。黑雲裁兩鬢，白雪分雙齒。織成綿袖麒麟兒，刺繡裙腰\n鸚鵡子。觸處盡開懷，何曾有不佳！機關太雅妙，行步絕娃。傍人一一丹羅襪，侍婢三\n三綠線鞋。黃龍透入黃金釧，白燕飛來白玉釵。」　　相見既畢，五嫂曰：「少府跋涉\n山川，深疲道路，行途屆此，不及傷神。」　　下官答曰：「黽勉王事，豈敢辭勞！」\n　　五嫂回頭笑向十娘曰：「朝聞鳥鵲語，真成好客來。」　　下官曰：「昨夜眼皮?\n，今朝見好人。」　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。\n八尺象牙?，緋綾\n帖薦褥。車渠等寶，俱映優曇之花；瑪瑙真珠，並貫頗梨之線。文柏榻子，俱寫豹頭；\n蘭草燈芯，並燒魚腦。管弦寥亮，分張北戶之間；杯盞交橫，列坐南窗之下。各自相讓\n，俱不肯先坐。　　僕曰：「十娘主人，下官是客。請主人先坐。」　　五嫂為人饒劇\n，掩口而笑曰：「娘子既是主人母，少府須作主人公。」　　下官曰：「僕是何人，敢\n當此事！」　　十娘曰：「五嫂向來戲語，少府何須漫怕！」　　下官答曰：「必其不\n免，只須身當。」　　五嫂笑曰：「只恐張郎不能禁此事。」　　眾人皆大笑。一時俱\n坐。即喚香兒取酒。俄爾中間，擎一大缽，可受三升已來。金\n釵銅環，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲器；觴則兕觥\n犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細辛酌酒，並不肯先\n提。　　五嫂曰：「張郎門下賤客，必不肯先提。娘子逕須把取。」　　十娘則斜眼佯\n嗔曰：「少府初到此間，五嫂會些頻頻相弄！」　　五嫂曰：「娘子把酒莫嗔，新婦更\n亦不敢。」　　酒巡到下官，飲乃不盡。五嫂曰：「胡為不盡？」　　下官答曰：「性\n飲不多，恐為顛沛。」　　五嫂罵曰：「何由叵耐！女婿是婦家狗，打殺無文。但終須\n傾使盡，莫漫造眾諸！\n」　　十娘謂五嫂曰：「向來正首病發耶？」　　五嫂起謝曰：「新婦錯大罪過。」因\n回頭熟視下官曰：「新婦細見人多矣，無如少\n府公者；少府公乃是仙才，本非凡俗。」　　下官起謝曰：「昔卓王之女，聞琴識相如\n之器量；山濤之妻，鑿壁知阮籍為賢人。\n誠如所言，不敢望德。」　　十娘曰：「遣綠竹取琵琶彈，兒與少府公送酒。」　　琵\n琶入手，未彈中間，僕乃詠曰：「心虛不可測，眼細強關情；回身已入抱，不見\n有嬌聲。」　　十娘應聲即詠曰：「憐腸忽欲斷，憶眼已先開；渠未相撩撥，嬌從何處\n來？」　　下官當見此詩，心膽俱碎。下?起謝曰：「向來唯睹十娘面，如今始見十娘\n心；足\n使班婕妤扶輪，曹大家閣筆，豈可同年而語，共代而論哉！」請索筆硯，抄寫置於懷袖\n。　　抄詩訖，十娘弄曰：「少府公非但詞句妙絕，亦自能書。筆似青鸞，人同白鶴。\n」　　下官曰：「十娘非直才情，實能吟詠。誰知玉貌，恰有金聲。」　　十娘曰：「\n兒近來患嗽，聲音不徹。」　　下官答曰：「僕近來患手，筆墨未調。」　　五嫂笑曰\n：「娘子不是故誇，張郎復能應答。」　　十娘語五嫂曰：「向來純當漫劇，元來無次\n第，請五嫂當作酒章。」　　五嫂答曰：「奉命不敢，則從娘子；不是賦古詩云，斷章\n取意，唯須得情，若不愜\n當，罪有科罰。」　　十娘即遵命曰：「關關雎鳩，在河之洲。窈窕淑女，君子好逑。\n」　　次，下官曰：「南有樛木，不可休息。漢有游女，不可求思。」　　五嫂曰：「\n折薪如之何？匪斧不克。娶妻如之何？匪媒不得。」　　又次，五嫂曰：「不見復關，\n泣涕漣漣；既見復關，載笑載言。」　　次，十娘曰：「女也不爽，士二其行。士也罔\n極，二三其德。」　　次，下官曰：「谷則異室，死則同穴；謂余不信，有如曒日。」\n　　五嫂笑曰：「張郎心專，賦詩大有道理。俗諺曰：『心欲專，鑿石穿。』誠能思之\n，何遠之有！」　　其時，綠竹彈箏。五嫂詠箏曰：「天生素面能留客，發意關情並在\n渠。莫怪向者頻\n聲戰，良由得伴乍心虛。」　　十娘曰：「五嫂詠箏，兒詠尺八：『眼多本自令渠愛，\n口少元來每被侵；無事風聲\n徹他耳，教人氣滿自填心。』」　　下官又謝曰：「盡善盡美，無處不佳；此是下愚，\n預聞高唱。」　　少時，桂心將下酒物來：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚\n；雁醢荇菹，\n鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。　　十娘曰\n：「少府亦應太饑。」喚桂心盛飯。　　下官曰：「向來眼飽，不覺身饑。」　　十娘\n笑曰：「莫相弄！且取雙六局來，共少府公睹酒。」　　僕答曰：「下官不能賭酒，共\n娘子賭宿。」　　十娘問曰：「若為賭宿？」　　余答曰：「十娘輸籌，則共下官臥一\n宿；下官輸籌，則共十娘臥一宿。」　　十娘笑曰：「漢騎驢則胡步行，胡步行則漢騎\n驢，總悉輸他便點。兒遞換作，少府\n公太能生。」　　五嫂曰：「新婦報娘子，不須賭來賭去，今夜定知娘子不免。」　　\n十娘曰：「五嫂時時漫語，浪與少府作消息。」　　下官起謝曰：「元來知劇，未敢承\n望。」　　局至，十娘引手向前，眼子盱瞜，手子膃腯。一雙臂腕，切我肝腸；十個指\n頭，刺\n人心髓。　　下官因詠局曰：「眼似星初轉，眉如月欲消，先須捺後腳，然後勒前腰。\n」　　十娘則詠曰：「勒腰須巧快，捺腳更風流，但令細眼合，人自分輸籌。」　　須\n臾之間，有一婢名琴心，亦有姿首，到下官處，時復偷眼看，十娘欲似不快。五\n嫂大語嗔曰：「知足不辱，人生有限。娘子欲似皺眉，張郎不須斜眼。」　　十娘佯作\n色嗔曰：「少府關兒何事，五嫂頻頻相惱！」　　五嫂曰：「娘子向來頻盼少府，若非\n情想有所交通，何因眼詠朝來頓引？」　　十娘曰：「五嫂自隱心偏，兒復何曾眼引！\n」　　五嫂曰：「娘子不能，新婦自取。」　　十娘答曰：「自問少府，兒亦不知。」\n　　五嫂遂詠曰：「新華髮兩樹，分香遍一林。迎風轉細影，向日動輕陰。戲蜂時隱見\n，飛蝶遠追尋。承聞欲採摘，若個動君心？」　　下官謂：「為性貪多，欲兩華俱彩。\n」　　五嫂答曰：「暫游雙樹下，遙見兩枝芳；向日俱翻影，迎風並散香。戲蝶扶丹萼\n，\n游蜂入紫房。人今總摘取，各著一邊廂。」　　五嫂曰：「張郎太貪生，一箭射兩垛。\n」　　十娘則謂曰：「遮三不得一，覓兩都盧失。」　　五嫂曰：「娘子莫分疏，兔入\n狗突裡，知復欲何如！」　　下官即起謝曰：「乞漿得酒，舊來伸口，打兔得獐，非意\n所望。」　　十娘曰：「五嫂如許大人，專擬調合此事。少府謂言兒是九泉下人，明日\n在外處，\n談道兒一錢不值。」　　下官答曰：「向來承顏色，神氣頓盡；又見清談，心膽俱碎。\n豈敢在外談說，妄事\n加諸？忝預人流，寧容如此！伏願歡樂盡情，死無所恨。」　　少時，飲食俱到。薰香\n滿室，赤白兼前，窮海陸之珍羞，備川原之果菜，肉則龍肝\n鳳髓，酒則玉醴瓊漿。城南雀噪之禾，江上蟬鳴之稻。雞?雉臛，鱉醢鶉羹，椹下肥肫，\n荷間細鯉；鵝子鴨卵，照曜於銀盤；麟脯豹胎，紛綸於玉疊。熊腥純白，蟹醬純黃；鮮\n膾共紅縷爭輝，冷肝與青絲亂色。蒲桃甘蔗，?棗石榴，河東紫鹽，嶺南丹橘；敦煌八\n子柰，青門五色瓜；太谷張公之梨，房陵朱仲之李；東王公之仙桂，西王母之神桃；南\n燕\n牛乳之椒，北趙雞心之棗。千名萬種，不可具論。　　下官起謝曰：「予與夫人娘子，\n本不相識，暫緣公使，邂逅相遇。玉饌珍奇，非常\n厚重，粉身灰骨，不能酬謝。」　　五嫂曰：「親則不謝，謝則不親。幸願張郎，莫為\n形跡。」　　下官曰：「既奉恩命，不敢辭遜。」當此之時，氣便欲絕，不覺轉眼，時\n復偷看十\n娘。　　十娘曰：「少府莫看兒！」　　五嫂曰：「還相弄！」　　下官詠曰：「忽然\n心裡愛，不覺眼中憐。未關雙眼曲，直是寸心偏。」　　十娘詠曰：「眼心非一處，心\n眼舊分離。直令渠眼見，誰遣報心知！」　　下官詠曰：「舊來心使眼，心思眼即傳。\n由心使眼見，眼亦共心憐。」　　十娘詠曰：「眼心俱憶念，心眼共追尋。誰家解事眼\n，副著可憐心？」　　於時五嫂遂向果子上作機警曰：「但問意如何，相知不在棗。」\n　　十娘曰：「兒今正意密，不忍即分梨。」　　下官曰：「忽遇深恩，一生有杏。」\n　　五嫂曰：「當此之時，誰能忍柰！」　　十娘曰：「暫借少府刀子割梨。」　　下\n官詠刀子曰：「自憐膠漆重，相思意不窮。可惜尖頭物，終日在皮中。」　　十娘詠鞘\n曰：「數捺皮應緩，頻磨快轉多；渠今拔出後，空鞘欲如何！」　　五嫂曰：「向來漸\n漸入深也。」即索棋局，共少府賭酒。下官得勝。　　五嫂曰：「圍棋出於智慧，張郎\n亦復太能。」　　下官曰：「智者千慮，必有一失；愚者千慮，亦有一得。且休卻。」　\n　五嫂曰：「何為即休？」　　下官詠曰：「向來知道逕，生平不忍欺。但令守行跡，\n何用數圍棋！」　　五嫂詠曰：「娘子為性好圍棋，逢人劇戲不尋思；氣欲斷絕先挑眼\n，既得速罷即須\n遲。」　　十娘見五嫂頻弄，佯嗔不笑。余詠曰：「千金此處有，一笑待渠為；不望全\n露齒，\n請為暫顰眉。」　　十娘詠曰：「雙眉碎客膽，兩眼判君心。誰能用一笑，賤價買千金\n。」　　當時有一破銅熨鬥在於?側，十娘忽詠曰：「舊來心肚熱，無端強熨他。即今\n形勢\n冷，誰肯重相磨！」　　下官詠曰：「若冷頭面在，生平不熨空，即今雖冷惡，人自覓\n殘銅。」眾人皆笑。\n十娘喚香兒為少府設樂，金石並奏，簫管間響。蘇合彈琵琶，綠竹吹篳篥，仙人鼓瑟，\n玉女吹笙。玄鶴俯而聽琴，白魚躍而應節。清音叨咷，片時則樑上塵飛；雅韻鏗鏘，卒\n爾則天邊雪落。一時忘味，孔丘留滯不虛；三日繞樑，韓娥餘音是實。　　十娘曰：「\n少府稀來，豈不盡樂！五嫂大能作舞，且勸作一曲。」亦不辭憚。遂即\n逶迤而起，婀娜徐行。蟲蛆面子，妒殺陽城；蠶賊容儀，迷傷下蔡。舉手頓足，雅合宮\n商；顧後窺前，深知曲節。欲似蟠龍宛轉，野鵠低昂。回面則日照蓮花，翻身則風吹弱\n柳。斜眉盜盼，異種?姑，緩步急行，窮奇造鑿。羅衣熠耀，似彩鳳之翔雲；錦袖紛披，\n若青鸞之映水。千嬌眼子，天上失其流星；一搦腰支，洛浦愧其回雪。光前豔後，難遇\n難逢；進退去來，希聞希見。兩人俱起舞，共勸下官。　　下官遂作而謝曰：「滄海之\n中難為水，霹靂之後難為雷。不敢推辭，定為丑拙。」\n遂起作舞。桂心咥咥然低頭而笑。　　十娘問曰：「笑何事？」　　桂心曰：「笑兒等\n能作音聲。」　　十娘曰：「何處有能？」　　答曰：「若其不能，何因百獸率舞？」\n　　下官笑曰：「不是百獸率舞，乃是鳳凰來儀。」一時大笑。　　五嫂謂桂心曰：「\n莫令曲誤！張郎頻顧。」　　桂心曰：「不辭歌者苦，但傷知音稀。」　　下官曰：「\n路逢西施，何必須識！」遂舞，著詞曰：「從來巡繞四邊，忽逢兩個神\n仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若其不得，剩\n命\n過與黃泉。」又一時大笑。　　舞畢，因謝曰：「僕實庸才，得陪清賞，賜垂音樂，慚\n荷不勝。」　　十娘詠曰：「得意似鴛鴦，情乖若胡越。不向君邊盡，更知何處歇！」\n　　十娘曰：「兒等並無可收彩，少府公雲『冬天出柳，旱地生蓮』，總是相弄也。」\n　　下官答曰：「十娘面上非春，翻生柳葉。」　　十娘應聲曰：「少府頭中有水，那\n不生蓮華？」　　下官笑曰：「十娘機警，異同著便。」　　十娘答曰：「得便不能與\n，明年知有何處？」　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉須磨\n。所以研難竟，良由\n水太多。」　　十娘忽見鴨頭鐺子，因詠曰：「嘴長非為嗍，項曲不由攀。但令腳直上\n，他自眼雙\n翻。」　　五嫂曰：「向來大大不遜，漸漸深入也。」　　於時乃有雙燕子，梁間相逐\n飛。僕因詠曰：「雙燕子，聯翩幾萬回。強知人是客，\n方便惱他來。」　　十娘詠曰：「雙燕子，可可事風流。即令人得伴，更亦不相求。」\n　　酒巡到十娘，下官詠酒杓子曰：「尾動惟須急，頭低則不平。渠今合把爵，深淺任\n君情。」　　十娘詠盞曰：「發初先向口，欲竟漸伸頭；從君中道歇，到底即須休。」\n　　下官翕然起謝曰：「十娘詞句，事盡入神；乃是天生，不關人學。」　　五嫂曰：\n「張郎新到，無可散情，且游後園，暫適懷抱。」　　其時園內：雜果萬株，含青吐綠\n；叢花四照，散紫翻紅。激石鳴泉，流岩鑿磴。無\n冬無夏，嬌鶯亂於錦枝；非古非今，花魴躍於銀池。婀娜蓊茸，清冷飋?；鵝鴨分飛，\n芙\n蓉間出。大竹小竹，誇渭南之千畝；花合花開，笑河陽之一縣。青青岸柳，絲條拂於武\n昌；赫赫山楊，箭幹稠於董澤。　　余乃詠花曰：「風吹遍樹紫，日照滿池丹。若為交\n暫折，擎就掌中看。」　　十娘詠曰：「映水俱知笑，成蹊竟不言。即今無自在，高下\n任渠攀。」　　下官即起謝曰：「君子不出遊言，意言不勝再；娘子恩深，請五嫂等各\n制一篇。」　　下官詠曰：「昔時過小苑，今朝戲後園。兩歲梅花匝，三春柳色繁。水\n明魚影靜，\n林翠鳥歌喧。何須杏樹嶺，即是桃花源。」　　十娘詠曰：「梅蹊命道士，桃澗佇神仙\n。舊魚成大劍，新龜類小錢。水湄唯見柳，\n池曲且生蓮。欲知賞心處，桃花落眼前。」　　五嫂詠曰：「極目游芳苑，相將對花林\n。露淨山光出，池鮮樹影沉。落花時泛酒，\n歌鳥惑鳴琴。是時日將夕，攜樽就樹陰。」　　當時，樹上忽有一李子落下官懷中，下\n官詠曰：「問李樹，如何意不同？應來主手\n裡，翻入客懷中？」　　五嫂即報詩曰：「李樹子，元來不是偏，巧知娘子意，擲果到\n渠邊。」　　於時，忽有一蜂子飛上十娘面上，十娘詠曰：「問蜂子：蜂子太無情，飛\n來蹈人面\n，欲似意相輕？」下官代蜂子答曰：「觸處尋芳樹，都盧少物華，試從香處覓，正值可\n憐花。」眾人皆拊掌而笑。　　其時，園中忽有一雉，下官命弓箭射之，應弦而倒。五\n嫂笑曰：「張郎才器，乃是\n曹植天然。今見武功，又復子南夫也。今共娘子相配，天下惟有兩人耳。」　　十娘因\n見射雉，詠曰：「大夫巡麥隴，處子習桑間。若非由一箭，誰能為解顏？」　　僕答曰\n：「心緒恰相當，誰能護短長；一?無兩好，半丑亦何妨。」　　五嫂曰：「張郎射長\n垛如何？」　　僕答曰：「且得不闕事而已。」遂射之，三發皆繞遮齊，眾人稱好。　\n　十娘詠弓曰：「平生好須弩，得挽即低頭。聞君把提快，更乞五三籌。」　　下官答\n曰：「縮乾全不到，抬頭則大過。若令臍下入，百放故籌多。」　　於時，日落西淵，\n月臨東渚。五嫂曰：「向來調謔，無處不佳；時既曛黃，且還房\n室。庶張郎共娘子安置。」　　十娘曰：「人生相見，且論杯酒，房中小小，何暇匆匆\n！」遂引少府向十娘臥處：\n屏風十二扇，畫障五三張，兩頭安彩幔，四角垂香囊；檳榔荳蔻子，蘇合綠沉香，織文\n安枕席，亂彩疊衣箱。相隨入房裡，縱橫照羅綺，蓮花起鏡台，翡翠生金履；帳口銀虺\n裝，?頭玉獅子，十重蛩駏氈，八疊鴛鴦被；數個袍褲，異種妖嬈；姿質天生有，風流\n本性饒；紅衫窄裹小擷臂，綠袂帖亂細纏腰；時將帛子拂，還投和香燒；妍華天性足，\n由來能裝束；斂笑正金釵，含嬌累繡褥；梁家妄稱梳髮緩，京兆何曾畫眉曲。　　十娘\n因在後，沉吟久不來。余問五嫂曰：「十娘何處去，應有別人邀？」　　五嫂曰：「女\n人羞自嫁，方便待渠招。」言語未畢，十娘則到。　　僕問曰：「旦來披霧，香處尋花\n，忽遇狂風，蓮中失藕。十娘何處漫行來？」　　十娘回頭笑曰：「星留織女，遂處人\n間；月待姮娥，暫歸天上。少府何須苦相怪！\n」　　於時兩人對坐，未敢相觸，夜深情急，透死忘生。僕乃詠曰：「千看千意密，一\n見\n一憐深。但當把手子，寸斬亦甘心。」　　十娘斂色卻行。五嫂詠曰：「他家解事在，\n未肯輒相嗔。逕須剛捉著，遮莫造精神\n。」　　余時把著手子，忍心不得。又詠曰：「千思千腸熱，一念一心焦。若為求守得\n，暫\n借可憐腰。」十娘又不肯，余捉手挽，兩人爭力。　　五嫂詠曰：「巧將衣障口，能用\n被遮身。定知心肯在，方便故邀人。」　　十娘失聲成笑，婉轉入懷中。當時腹裡癲狂\n，心中沸亂。又詠曰：「腰支一遇勒，\n心中百處傷。但若得口子，餘事不承望。」　　十娘嗔詠曰：「手子從君把，腰支亦任\n回。人家不中物，漸漸逼他來。」　　十娘曰：「雖作拒張，又不免輸他口子。」口子\n鬱鬱，鼻似薰穿，舌子芬芳，頰疑\n鑽破。　　五嫂詠曰：「自隱風流到，人前法用多。計時應拒得，佯作不禁他。」　　\n十娘曰：「昔日曾經自弄他，今朝並悉從人弄。」　　下官起，諮請曰：「十娘有一思\n事，亦擬申論，猶自不敢即道，請五嫂處分。」　　五嫂曰：「但道！不須避諱。」\n　　余因詠曰：「藥草俱嘗遍，並悉不相宜。惟須一個物，不道自應知。」　　十娘答\n詠曰：「素手曾經捉，纖腰又被將。即今輸口子，餘事可平章。」　　下官斂手而答曰\n：「向來惶惑，實畏參差。十娘憐憫客人，存其死命，可謂白骨再\n肉，枯樹重花。伏地叩頭，慇懃死罪。」　　五嫂因起謝曰：「新婦曾聞：線因針而達\n，不因針而?；女因媒而嫁，不因媒而親。\n新婦向來專心為勾當，已後之事，不敢預知。娘子安穩，新婦向房臥去也。」　　於時\n夜久更深，情急意密。魚燈四面照，蠟燭兩邊明。十娘即喚桂心，並呼芍藥，\n與少府脫靴履，疊袍衣，閣襆頭，掛腰帶。然後自與十娘施綾被，解羅裙，脫紅衫，去\n綠襪。花容滿目，香風裂鼻。心去無人制，情來不自禁。插手紅褌，交腳翠被。兩唇對\n口，一臂支頭。拍搦奶房間，摩挲髀子上。一齧一快意，一勒一傷心，鼻裡痠，心中結\n繚。少時眼華耳熱，脈脹筋舒。始知難逢難見，可貴可重。俄頃中間，數回相接。誰知\n可憎病鵲，夜半驚人；薄媚狂雞，三更唱曉。遂則披衣對坐，泣淚相看。　　下官拭淚\n而言曰：「所恨別易會難，去留乖隔，王事有限，不敢稽停。每一尋思，\n痛深骨髓。」　　十娘曰：「兒與少府，平生未展，邂逅新交，未盡歡娛，忽嗟別離，\n人生聚散，知\n復如何！」因詠曰：「元來不相識，判自斷知聞，天公強多事，今遣若為分！」　　僕\n乃詠曰：「積愁腸已斷，懸望眼應穿。今宵莫閉戶，夢裡向渠邊。」　　少時，天曉已\n後，兩人俱泣，心中哽咽，不能自勝。侍婢數人，並皆噓唏，不能仰\n視。　　五嫂曰：「有同必異，自惜攸然；樂盡哀生，古來常事。願娘子稍自割捨。」\n下官\n乃將衣袖與娘子拭淚。十娘乃作別詩曰：「別時終是別，春心不值春。羞見孤鸞影，悲\n看一騎塵。翠柳開眉色，紅桃亂臉新。此時君不在，嬌鶯弄殺人。」　　五嫂詠曰：「\n此時經一去，誰知隔幾年！雙鳧傷別緒，獨鶴慘離弦。怨起移酲後，\n愁生落醉前。若使人心密，莫惜馬蹄穿。」　　下官詠曰：「忽然聞道別，愁來不自禁\n。眼下千行淚，腸懸一寸心。兩劍俄分匣，\n雙鳧忽異林。慇懃惜玉體，勿使外人侵。」　　十娘小名瓊英，下官因詠曰：「卞和山\n未斲，羊雍地不耕。自憐無玉子，何日見瓊\n英？」　　十娘應聲詠曰：「鳳錦行須贈，龍梭久絕聲。自恨無機杼，何日見文成？」\n　　下官瞿然，破愁成笑。遂喚奴曲琴，取「相思枕」留與十娘，以為記念。因詠曰：\n「南國傳椰子，東家賦石榴。聊將代左腕，長夜枕渠頭。」　　十娘報以雙履，報詩曰\n：「雙鳧乍失伴，兩燕還相屬。聊以當兒心，竟日承君足。\n」下官又遣曲琴取「揚州青銅鏡」，留與十娘，並贈詩曰：「仙人好負局，隱士屢潛觀\n。映水菱光散，臨風竹影寒。月下時驚鵲，池邊獨舞鸞。若道人心變，從渠照膽看。」\n　　十娘又贈手中扇，詠曰：「合歡游璧水，同心侍華闕。颯颯似朝風，團團如夜月。\n鸞姿侵霧起，鶴影排空發。希君掌中握，勿使恩情歇！」　　下官辭謝訖，因遣左右取\n「益州新樣錦」一匹，直奉五嫂，因贈詩曰：「今留片子\n信，可以贈佳期。裁為八幅被，時復一相思。」　　五嫂遂抽金釵送張郎，因報詩曰：\n「兒今贈君別，情知後會難。莫言釵意小，可以\n掛渠冠。」　　更取「滑州小綾子」一匹，留與桂心、香兒數人共分。桂心已下，或脫\n銀釵，落金\n釧，解帛子，施羅巾，皆自送張郎曰：「好去。若因行李，時復相過。」香兒因詠曰：\n「大夫存行跡，慇懃為數來。莫作浮萍草，逐浪不知回！」　　下官拭淚而言曰：「犬\n馬何識，尚解傷離；鳥獸無情，由知怨別。心非木石，豈忘\n深恩！」　　十娘報詠曰：「他道愁勝死，兒言死勝愁。愁來百處痛，死去一時休。」\n又詠曰：\n「他道愁勝死，兒言死勝愁。日夜懸心憶，知隔幾年秋。」　　下官詠曰：「人去悠悠\n隔兩天，未審迢迢度幾年？縱使身游萬里外，終歸意在十娘\n邊。」　　十娘詠曰：「天涯地角知何處，玉體紅顏難再遇！但令翅羽為人生，會些高\n飛共君\n去。」　　下官不忍相看，忽把十娘手子而別。　　行至二三里，回頭看數人，猶在舊\n處立。余時漸漸去遠，聲沉影滅，顧瞻不見，惻\n愴而去。行到山口，浮舟而過。夜耿耿而不寐，心煢煢而靡托。既悵恨於啼猿，又淒傷\n於別鵠。飲氣吞聲；天道人情，有別必怨，有怨必盈。去日一何短，來宵一何長！比目\n絕對，雙鳧失伴，日日衣寬，朝朝帶緩。口上唇裂，胸間氣滿，淚臉千行，愁腸寸斷。\n端坐橫琴，涕血流襟，千思競起，百慮交侵。獨顰眉而永結，空抱膝而長吟。望神仙兮\n不可見，普天地兮知余心；思神仙兮不可得，覓十娘兮斷知聞；欲聞此兮腸亦亂，更見\n此兮惱余心。\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "a6c3ae8ca147f83e70ea8df3c687357b9aef7c48e215ae036007ea4b2037b23c",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Prose and verse fictional encounter narrative, Zhang visits Shi Niang and Wu Sao, banquet and verse exchanges, departure and lament. Embedded poetry retained as part of tale.",
+        "boundary": "Begins 若夫積石山者, ends 更見此兮惱余心. Contains post-START Produced by credit. No scan available to certify print completeness.",
+        "reasons": [
+          "post_start_producer_credit_in_body",
+          "23_ascii_question_marks_inside_words_require_scan_collation"
+        ]
+      },
+      "completeness_review": "Opening/closing and samples every 1500 LF-body chars reviewed; 52238 entire short tale read. Structural and full-byte evidence retained; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 5,
+      "historical_first_contribution": 5,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 1,
+      "stored_bibliographic_links": 0,
+      "stored_question_mark_phrase_links": 4,
+      "stored_any_identified_defect_links": 4,
+      "body_samples": [
+        {
+          "lf_body_offset": 0,
+          "text": "\n\n\n\n\nProduced by Pei-Hsuan Yan\n\n\n\n\n遊仙窟\n\n張鷟著\n\n若夫積石山者，在乎金城西南，河所經也。《書》云：「導河積石，至於龍門。」即此\n山也。僕從汧隴，奉使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，十萬里之波濤\n；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天，刀削崗巒之勢。煙\n霞子細，泉石分明。實天上之靈奇，乃人"
+        },
+        {
+          "lf_body_offset": 1500,
+          "text": "無便投膠漆。園裡華開不避人，閨中面\n子翻羞出。如今寸步阻天津，伊處留心更覓新。莫言長有千金面，終歸變作一抄塵。生\n前有日但為樂，死後無春更著人。只可倡佯一生意，何須負持百年身？」　　少時，坐\n睡，則夢見十娘。驚覺攬之，忽然空手。心中悵怏，復何可論！余因詠曰\n：「夢中疑是實，覺後忽非真。誠知腸欲斷，窮鬼故調人。」　　十娘見詩，並不肯讀\n，即欲燒卻。僕即詠曰：「"
+        },
+        {
+          "lf_body_offset": 3000,
+          "text": "之間\n，五嫂則至。羅綺繽紛\n，丹青暐曄。裙前麝散，髻後龍盤。珠繩絡彩衫，金薄涂丹履。　　余乃詠曰：「奇異\n妍雅，貌特驚新。眉間月出疑爭夜，頰上華開似鬥春。細腰偏愛\n轉，笑臉特宜嚬。真成物外奇稀物，實是人間斷絕人。自然能舉止，可念無比方。能令\n公子百重生，巧使王孫千回死。黑雲裁兩鬢，白雪分雙齒。織成綿袖麒麟兒，刺繡裙腰\n鸚鵡子。觸處盡開懷，何曾有不佳！機關太雅"
+        },
+        {
+          "lf_body_offset": 4500,
+          "text": "曰：「不見復關，\n泣涕漣漣；既見復關，載笑載言。」　　次，十娘曰：「女也不爽，士二其行。士也罔\n極，二三其德。」　　次，下官曰：「谷則異室，死則同穴；謂余不信，有如曒日。」\n　　五嫂笑曰：「張郎心專，賦詩大有道理。俗諺曰：『心欲專，鑿石穿。』誠能思之\n，何遠之有！」　　其時，綠竹彈箏。五嫂詠箏曰：「天生素面能留客，發意關情並在\n渠。莫怪向者頻\n聲戰，良由得伴"
+        },
+        {
+          "lf_body_offset": 6000,
+          "text": "夫人娘子，\n本不相識，暫緣公使，邂逅相遇。玉饌珍奇，非常\n厚重，粉身灰骨，不能酬謝。」　　五嫂曰：「親則不謝，謝則不親。幸願張郎，莫為\n形跡。」　　下官曰：「既奉恩命，不敢辭遜。」當此之時，氣便欲絕，不覺轉眼，時\n復偷看十\n娘。　　十娘曰：「少府莫看兒！」　　五嫂曰：「還相弄！」　　下官詠曰：「忽然\n心裡愛，不覺眼中憐。未關雙眼曲，直是寸心偏。」　　十娘詠曰"
+        },
+        {
+          "lf_body_offset": 7500,
+          "text": "出柳，旱地生蓮』，總是相弄也。」\n　　下官答曰：「十娘面上非春，翻生柳葉。」　　十娘應聲曰：「少府頭中有水，那\n不生蓮華？」　　下官笑曰：「十娘機警，異同著便。」　　十娘答曰：「得便不能與\n，明年知有何處？」　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉須磨\n。所以研難竟，良由\n水太多。」　　十娘忽見鴨頭鐺子，因詠曰：「嘴長非為嗍，項曲不由攀。但令腳"
+        },
+        {
+          "lf_body_offset": 9000,
+          "text": "紅衫窄裹小擷臂，綠袂帖亂細纏腰；時將帛子拂，還投和香燒；妍華天性足，\n由來能裝束；斂笑正金釵，含嬌累繡褥；梁家妄稱梳髮緩，京兆何曾畫眉曲。　　十娘\n因在後，沉吟久不來。余問五嫂曰：「十娘何處去，應有別人邀？」　　五嫂曰：「女\n人羞自嫁，方便待渠招。」言語未畢，十娘則到。　　僕問曰：「旦來披霧，香處尋花\n，忽遇狂風，蓮中失藕。十娘何處漫行來？」　　十娘回頭笑曰"
+        },
+        {
+          "lf_body_offset": 10500,
+          "text": "惜玉體，勿使外人侵。」　　十娘小名瓊英，下官因詠曰：「卞和山\n未斲，羊雍地不耕。自憐無玉子，何日見瓊\n英？」　　十娘應聲詠曰：「鳳錦行須贈，龍梭久絕聲。自恨無機杼，何日見文成？」\n　　下官瞿然，破愁成笑。遂喚奴曲琴，取「相思枕」留與十娘，以為記念。因詠曰：\n「南國傳椰子，東家賦石榴。聊將代左腕，長夜枕渠頭。」　　十娘報以雙履，報詩曰\n：「雙鳧乍失伴，兩燕還相"
+        }
+      ],
+      "question_mark_contexts": [
+        "使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，十萬里之波濤\n；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天，刀削崗巒之勢。煙\n霞子細，泉石分明。實天上",
+        "笑蛾眉不是眉。見許實\n娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，??眼子長長馨。巧兒\n舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎風帔子",
+        "蛾眉不是眉。見許實\n娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，??眼子長長馨。巧兒\n舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎風帔子鬱",
+        "，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，??眼子長長馨。巧兒\n舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎風帔子鬱金香，照日裙裾\n石榴色。",
+        "出，忍笑嫈嫇返卻回。」　　余遂止之曰：「既有好意，何須卻\n入？」然後逶迤回面，婭?向前。　　十娘斂手而再拜向下官，下官亦低頭盡禮而言曰\n：「向見稱揚，謂言虛假；誰",
+        "！」\n　　五嫂回頭笑向十娘曰：「朝聞鳥鵲語，真成好客來。」　　下官曰：「昨夜眼皮?\n，今朝見好人。」　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。\n",
+        "見好人。」　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。\n八尺象牙?，緋綾\n帖薦褥。車渠等寶，俱映優曇之花；瑪瑙真珠，並貫頗梨之線。文柏榻子，俱寫豹",
+        "環，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲器；觴則兕觥\n犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細辛酌酒，並不肯先\n提。　　五",
+        "，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲器；觴則兕觥\n犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細辛酌酒，並不肯先\n提。　　五嫂",
+        "腸忽欲斷，憶眼已先開；渠未相撩撥，嬌從何處\n來？」　　下官當見此詩，心膽俱碎。下?起謝曰：「向來唯睹十娘面，如今始見十娘\n心；足\n使班婕妤扶輪，曹大家閣筆，豈可同",
+        "　少時，桂心將下酒物來：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚\n；雁醢荇菹，\n鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。　　十娘曰\n：「少",
+        "：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚\n；雁醢荇菹，\n鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。　　十娘曰\n：「少府亦應太饑。」喚桂心盛",
+        "珍羞，備川原之果菜，肉則龍肝\n鳳髓，酒則玉醴瓊漿。城南雀噪之禾，江上蟬鳴之稻。雞?雉臛，鱉醢鶉羹，椹下肥肫，\n荷間細鯉；鵝子鴨卵，照曜於銀盤；麟脯豹胎，紛綸於玉疊",
+        "胎，紛綸於玉疊。熊腥純白，蟹醬純黃；鮮\n膾共紅縷爭輝，冷肝與青絲亂色。蒲桃甘蔗，?棗石榴，河東紫鹽，嶺南丹橘；敦煌八\n子柰，青門五色瓜；太谷張公之梨，房陵朱仲之李",
+        "：「雙眉碎客膽，兩眼判君心。誰能用一笑，賤價買千金\n。」　　當時有一破銅熨鬥在於?側，十娘忽詠曰：「舊來心肚熱，無端強熨他。即今\n形勢\n冷，誰肯重相磨！」　　下官",
+        "知曲節。欲似蟠龍宛轉，野鵠低昂。回面則日照蓮花，翻身則風吹弱\n柳。斜眉盜盼，異種?姑，緩步急行，窮奇造鑿。羅衣熠耀，似彩鳳之翔雲；錦袖紛披，\n若青鸞之映水。千嬌眼",
+        "舞，著詞曰：「從來巡繞四邊，忽逢兩個神\n仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若其不得，剩\n命\n過與黃泉。」又一時大笑。　　舞畢，因謝曰",
+        "從來巡繞四邊，忽逢兩個神\n仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若其不得，剩\n命\n過與黃泉。」又一時大笑。　　舞畢，因謝曰：「僕實庸才，",
+        "十娘機警，異同著便。」　　十娘答曰：「得便不能與\n，明年知有何處？」　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉須磨\n。所以研難竟，良由\n水太多。」　　",
+        "泉，流岩鑿磴。無\n冬無夏，嬌鶯亂於錦枝；非古非今，花魴躍於銀池。婀娜蓊茸，清冷飋?；鵝鴨分飛，\n芙\n蓉間出。大竹小竹，誇渭南之千畝；花合花開，笑河陽之一縣。青青岸",
+        "處子習桑間。若非由一箭，誰能為解顏？」　　僕答曰\n：「心緒恰相當，誰能護短長；一?無兩好，半丑亦何妨。」　　五嫂曰：「張郎射長\n垛如何？」　　僕答曰：「且得不闕事",
+        "枕席，亂彩疊衣箱。相隨入房裡，縱橫照羅綺，蓮花起鏡台，翡翠生金履；帳口銀虺\n裝，?頭玉獅子，十重蛩駏氈，八疊鴛鴦被；數個袍褲，異種妖嬈；姿質天生有，風流\n本性饒；",
+        "重花。伏地叩頭，慇懃死罪。」　　五嫂因起謝曰：「新婦曾聞：線因針而達\n，不因針而?；女因媒而嫁，不因媒而親。\n新婦向來專心為勾當，已後之事，不敢預知。娘子安穩，新"
+      ],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_producer_credit_in_body",
+        "23_ascii_question_marks_inside_words_require_scan_collation"
+      ]
+    },
+    {
+      "record_id": "gutenberg:25231",
+      "title": "遊仙窟",
+      "metadata": {
+        "record_id": "gutenberg:25231",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/25231",
+        "title": "遊仙窟",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/25231.txt",
+        "format": "gutenberg_text",
+        "sha256": "707fcd65661b9b87f2612bed392cb9e2b51e68099724cbb2232cc954fa81c096",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:25231",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:25231",
+        "catalog_release_date": "2008-04-29",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Zhang, Zhuo, 660?-740?"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "25231",
+        "source_url": "https://www.gutenberg.org/ebooks/25231",
+        "story_family_id": null,
+        "subjects": "Chinese fiction -- Tang dynasty, 618-907",
+        "title": "遊仙窟",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/25231",
+      "asset_sha256": "707fcd65661b9b87f2612bed392cb9e2b51e68099724cbb2232cc954fa81c096",
+      "raw_bytes": 53878,
+      "header": "The Project Gutenberg eBook of 遊仙窟\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 遊仙窟\n\nAuthor: Zhuo Zhang\n\n\n        \nRelease date: April 29, 2008 [eBook #25231]\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/25231\n\nCredits: Produced by Jun-Bi Lai\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 遊仙窟 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 735,
+      "lf_body_end": 12311,
+      "lf_body_sha256": "9dc76df84f1a2399849fbdd155fb26b28ed42853a8fd6584853bf0ad493100fb",
+      "full_body": "\n\n\n\n\nProduced by Jun-Bi Lai\n\n\n\n\n\t遊仙窟\n\n\n若夫積石山者，在乎金城西南，河所經也。《書》云：「導河積石，至於龍門。\n」即此山也。僕從汧隴，奉使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，\n十萬里之波濤；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天\n，刀削崗巒之勢。煙霞子細，泉石分明。實天上之靈奇，乃人間之妙絕。目所不\n見，耳所不聞。日晚途遙，馬疲人乏。行至一所，險峻非常。向上則有青壁萬尋\n，直下則有碧潭千仞。古老相傳云：「此是神仙窟也。人跡罕及，鳥路纔通。每\n有香果瓊枝，天衣錫缽，自然浮出，不知從何而至。」余乃端仰一心，潔齋三日\n。緣細葛，泝輕舟。身體若飛，精靈似夢。須臾之間，忽至松柏岩，桃華澗，香\n風觸地，光彩遍天。\n　　見一女子向水側浣衣，余乃問曰：「承聞此處有神仙之窟宅，故來祗候。山\n川阻隔，疲頓異常，欲投娘子，片時停歇。賜惠交情，幸垂聽許。」\n　　女子答曰：「兒家堂舍淺陋，供給單疏，只恐不堪，終無吝惜。」\n　　余答曰：「下官是客，觸事卑微，但避風塵，則為幸甚。」\n　　遂止余於門側草亭中，良久乃出。余問曰：「此誰家舍也？」\n　　女子答曰：「此是崔女郎之舍耳。」\n　　余問曰：「崔女郎何人也？」\n　　女子答曰：「博陵王之苗裔，清河公之舊族。容貌似舅，潘安仁之外甥；氣\n調如兄，崔季珪之小妹。華容婀娜，天上無儔；玉體逶迤，人間少匹。輝輝面子\n，荏苒畏彈穿；細細腰支，參差疑勒斷。韓娥宋玉，見則愁生；絳樹青琴，對之\n羞死。千嬌百媚，造次無可比方；弱體輕身，談之不能備盡。」\n　　須臾之間，忽聞內裡調箏之聲，僕因詠曰：「自隱多姿則，欺他獨自眠。故\n故將纖手，時時弄小弦。耳聞猶氣絕，眼見若為憐。從渠痛不肯，人更別求天。\n」\n　　片時，遣婢桂心傳語，報余詩曰：「面非他舍面，心是自家心。何處關天事\n，辛苦漫追尋！」\n　　余讀詩訖，舉頭門中，忽見十娘半面，余即詠曰：「斂笑偷殘靨，含羞露半\n唇。一眉猶叵耐，雙眼定傷人。」\n　　又遣婢桂心報余詩曰：「好是他家好，人非著意人；何須漫相弄，幾許費精\n神。」\n\n\n　　於時夜久更深，沉吟不睡，彷徨徙倚，無便披陳。彼誠既有來意，此間何能\n不答！遂申懷抱，因以贈書曰：\n　　「余以少娛聲色，早慕佳期，歷訪風流，遍遊天下。彈鶴琴於蜀郡，飽見文\n君；吹鳳管於秦樓，熟看弄玉。雖復贈蘭解佩，未甚關懷；合巹橫陳，何曾愜意\n！昔日雙眠；恒嫌夜短；今宵獨臥，實怨更長。一種天公，兩般時節。遙聞香氣\n，獨傷韓壽之心；近聽琴聲，似對文君之面。向來見桂心談說十娘，天上無雙，\n人間有一。依依弱柳，束作腰支；燄燄橫波，翻成眼尾。纔舒兩頰，孰疑地上無\n華；乍出雙眉，漸覺天邊失月。能使西施掩面，百遍燒妝；南國傷心，千回撲鏡\n。洛川回雪，只堪使疊衣裳；巫峽仙雲，未敢為擎靴履。忿秋胡之眼拙，枉費黃\n金；念交甫之心狂，虛當白玉。下官寓游勝境，旅泊閒亭，忽遇神仙，不勝迷亂\n。芙蓉生於澗底，蓮子實深；木棲出於山頭，相思日遠。未曾飲炭，腸熱如燒；\n不憶吞刃，腹穿似割。無情明月，故故臨窗；多事春風，時時動帳。愁人對此，\n將何自堪！空懸欲斷之腸，請救臨終之命。元來不見，他自尋常；無故相逢，卻\n交煩惱。敢陳心素，幸願照知！若得見其光儀，豈敢論其萬一！」\n　　書達之後，十娘斂色謂桂心曰：「向來劇戲相弄，真成欲逼人。」\n　　余更又贈詩一首，其詞曰：\n　　「今朝忽見渠姿首，不覺慇懃著心口；令人頻作許叮嚀，渠家太劇難求守。\n端坐剩心驚，愁來益不平。看時未必相看死，難時那許太難生。沉吟坐幽室，相\n思轉成疾。自恨往還疏，誰肯交遊密！夜夜空知心失眼，朝朝無便投膠漆。園裡\n華開不避人，閨中面子翻羞出。如今寸步阻天津，伊處留心更覓新。莫言長有千\n金面，終歸變作一抄塵。生前有日但為樂，死後無春更著人。只可倡佯一生意，\n何須負持百年身？」\n　　少時，坐睡，則夢見十娘。驚覺攬之，忽然空手。心中悵怏，復何可論！余\n因詠曰：「夢中疑是實，覺後忽非真。誠知腸欲斷，窮鬼故調人。」\n　　十娘見詩，並不肯讀，即欲燒卻。僕即詠曰：「未必由詩得，將詩故表憐。\n聞渠擲入火，定是欲相燃。」\n　　十娘讀詩，悚息而起。匣中取鏡，箱裡拈衣。袨服靚妝，當階正履。\n　　余又為詩曰：「薰香四面合，光色兩邊披。錦障划然卷，羅帷垂半欹。紅顏\n雜綠黛，無處不相宜。豔色浮妝粉，含香亂口脂。鬢欺蟬鬢非成鬢，眉笑蛾眉不\n是眉。見許實娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，\n??眼子長長馨。巧兒舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎\n風帔子鬱金香，照日裙裾石榴色。口上珊瑚耐拾取，頰裡芙蓉堪摘得。聞名腹肚\n已猖狂，見面精神更迷惑。心肝恰欲摧，踴躍不能裁。徐行步步香風散，欲語時\n時媚子開。靨疑織女留星去，眉似姮娥送月來。含嬌窈窕迎前出，忍笑嫈嫇返卻\n回。」\n　　余遂止之曰：「既有好意，何須卻入？」然後逶迤回面，婭?向前。\n　　十娘斂手而再拜向下官，下官亦低頭盡禮而言曰：「向見稱揚，謂言虛假；\n誰知對面，恰是神仙。此是神仙窟也！」\n　　十娘曰：「向見詩篇，謂是凡俗，今逢玉貌，更勝文章。此是文章窟也！」\n　　僕因問曰：「主人姓望何處？夫主何在？」\n　　十娘答曰：「兒是清河崔公之末孫，適弘農楊府君之長子。成就大禮，隨父\n住於河西。蜀生狡猾，屢屢侵境，兄及夫主，棄筆從戎，身死寇場，煢魂莫返。\n兒年十七，死守一夫；嫂年十九，誓不再醮。兄即清河崔公之第五息，嫂即太原\n公之第三女。別宅於此，積有歲年。室宇荒涼，家途翦弊。不知上客從何而至？\n」\n　　僕斂容而答曰：「下官望屬南陽，住居西鄂。得黃石之靈術，控白水之餘波\n。在漢則七葉貂蟬，居韓則五重卿相。鳴鐘食鼎，積代衣纓；長戟高門，因循禮\n樂。下官堂構不紹，家業淪湑。青州刺史博望侯之孫，廣武將軍鉅鹿侯之子。不\n能免俗，沉跡下寮。非隱非遁，逍遙鵬鷃之間；非吏非俗，出入是非之境。暫因\n驅使，至於此間。卒爾干煩，實為傾仰。」\n　　十娘問曰：「上客見任何官？」\n　　下官答曰：「幸屬太平，恥居貧賤。前被賓貢，已入甲科；後屬搜揚，又蒙\n高第。奉敕授關內道小縣尉，見筦河源道行軍總管記室。頻繁上命，徒想報恩。\n馳騁下寮，不遑寧處。」\n　　十娘曰：「少府不因行使，豈肯相過？」\n　　下官答曰：「比不相知，闕為參展。今日之後，不敢差違。」\n　　十娘遂回頭喚桂心曰：「料理中堂，將少府安置。」\n　　下官逡巡而謝曰：「遠客卑微，此間幸甚。才非賈誼，豈敢升堂？」\n　　十娘答曰：「向者承聞，謂言凡客，拙為禮貺，深覺面慚。兒意相當，事須\n引接。此間疏陋，未免風塵。入室不合推辭，升堂何須進退？」遂引入中堂。\n　　於時，金台銀闕，蔽日干雲。或似銅雀之新開，乍如靈光之且敞。梅梁桂棟\n，疑飲澗之長虹；反宇雕甍，若排天之嬌鳳。水精浮柱，的皪含星；雲母飾窗，\n玲瓏映日。長廊四注，爭施玳瑁之椽；高閣三重，悉用琉璃之瓦。白銀為壁，照\n耀於魚鱗；碧玉緣階，參差於雁齒。入穹崇之室宇，步步心驚；見儻閬之門庭，\n看看眼磣。遂引少府升階。\n　　下官答曰：「客主之間，豈無先後？」\n　　十娘曰：「男女之禮，自有尊卑。」\n　　下官遷延而退曰：「向來有罪過，忘不通五嫂。」\n　　十娘曰：「五嫂亦應自來，少府遣通，亦是周匝。」\n　　則遣桂心通，暫參屈五嫂。十娘共少府語話片時，須臾之間，五嫂則至。羅\n綺繽紛，丹青暐曄。裙前麝散，髻後龍盤。珠繩絡彩衫，金薄涂丹履。\n　　余乃詠曰：「奇異妍雅，貌特驚新。眉間月出疑爭夜，頰上華開似鬥春。細\n腰偏愛轉，笑臉特宜嚬。真成物外奇稀物，實是人間斷絕人。自然能舉止，可念\n無比方。能令公子百重生，巧使王孫千回死。黑雲裁兩鬢，白雪分雙齒。織成綿\n袖麒麟兒，刺繡裙腰鸚鵡子。觸處盡開懷，何曾有不佳！機關太雅妙，行步絕娃\n。傍人一一丹羅襪，侍婢三三綠線鞋。黃龍透入黃金釧，白燕飛來白玉釵。」\n　　相見既畢，五嫂曰：「少府跋涉山川，深疲道路，行途屆此，不及傷神。」\n\n　　下官答曰：「黽勉王事，豈敢辭勞！」\n　　五嫂回頭笑向十娘曰：「朝聞鳥鵲語，真成好客來。」\n　　下官曰：「昨夜眼皮?，今朝見好人。」\n　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。八尺象牙?，\n緋綾帖薦褥。車渠等寶，俱映優曇之花；瑪瑙真珠，並貫頗梨之線。文柏榻子，\n俱寫豹頭；蘭草燈芯，並燒魚腦。管弦寥亮，分張北戶之間；杯盞交橫，列坐南\n窗之下。各自相讓，俱不肯先坐。\n　　僕曰：「十娘主人，下官是客。請主人先坐。」\n　　五嫂為人饒劇，掩口而笑曰：「娘子既是主人母，少府須作主人公。」\n　　下官曰：「僕是何人，敢當此事！」\n　　十娘曰：「五嫂向來戲語，少府何須漫怕！」\n　　下官答曰：「必其不免，只須身當。」\n　　五嫂笑曰：「只恐張郎不能禁此事。」\n　　眾人皆大笑。一時俱坐。即喚香兒取酒。俄爾中間，擎一大缽，可受三升已\n來。金釵銅環，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲\n器；觴則兕觥犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細\n辛酌酒，並不肯先提。\n　　五嫂曰：「張郎門下賤客，必不肯先提。娘子逕須把取。」\n　　十娘則斜眼佯嗔曰：「少府初到此間，五嫂會些頻頻相弄！」\n　　五嫂曰：「娘子把酒莫嗔，新婦更亦不敢。」\n　　酒巡到下官，飲乃不盡。五嫂曰：「胡為不盡？」\n　　下官答曰：「性飲不多，恐為顛沛。」\n　　五嫂罵曰：「何由叵耐！女婿是婦家狗，打殺無文。但終須傾使盡，莫漫造\n眾諸！」\n　　十娘謂五嫂曰：「向來正首病發耶？」\n　　五嫂起謝曰：「新婦錯大罪過。」因回頭熟視下官曰：「新婦細見人多矣，\n無如少府公者；少府公乃是仙才，本非凡俗。」\n　　下官起謝曰：「昔卓王之女，聞琴識相如之器量；山濤之妻，鑿壁知阮籍為\n賢人。誠如所言，不敢望德。」\n　　十娘曰：「遣綠竹取琵琶彈，兒與少府公送酒。」\n　　琵琶入手，未彈中間，僕乃詠曰：「心虛不可測，眼細強關情；回身已入抱\n，不見有嬌聲。」\n　　十娘應聲即詠曰：「憐腸忽欲斷，憶眼已先開；渠未相撩撥，嬌從何處來？\n」\n　　下官當見此詩，心膽俱碎。下?起謝曰：「向來唯睹十娘面，如今始見十娘心\n；足使班婕妤扶輪，曹大家閣筆，豈可同年而語，共代而論哉！」請索筆硯，抄\n寫置於懷袖。\n　　抄詩訖，十娘弄曰：「少府公非但詞句妙絕，亦自能書。筆似青鸞，人同白\n鶴。」\n　　下官曰：「十娘非直才情，實能吟詠。誰知玉貌，恰有金聲。」\n　　十娘曰：「兒近來患嗽，聲音不徹。」\n　　下官答曰：「僕近來患手，筆墨未調。」\n　　五嫂笑曰：「娘子不是故誇，張郎復能應答。」\n　　十娘語五嫂曰：「向來純當漫劇，元來無次第，請五嫂當作酒章。」\n　　五嫂答曰：「奉命不敢，則從娘子；不是賦古詩云，斷章取意，唯須得情，\n若不愜當，罪有科罰。」\n　　十娘即遵命曰：「關關雎鳩，在河之洲。窈窕淑女，君子好逑。」\n　　次，下官曰：「南有樛木，不可休息。漢有游女，不可求思。」\n　　五嫂曰：「折薪如之何？匪斧不克。娶妻如之何？匪媒不得。」\n　　又次，五嫂曰：「不見復關，泣涕漣漣；既見復關，載笑載言。」\n　　次，十娘曰：「女也不爽，士二其行。士也罔極，二三其德。」\n　　次，下官曰：「谷則異室，死則同穴；謂余不信，有如曒日。」\n　　五嫂笑曰：「張郎心專，賦詩大有道理。俗諺曰：『心欲專，鑿石穿。』誠\n能思之，何遠之有！」\n　　其時，綠竹彈箏。五嫂詠箏曰：「天生素面能留客，發意關情並在渠。莫怪\n向者頻聲戰，良由得伴乍心虛。」\n　　十娘曰：「五嫂詠箏，兒詠尺八：『眼多本自令渠愛，口少元來每被侵；無\n事風聲徹他耳，教人氣滿自填心。』」\n　　下官又謝曰：「盡善盡美，無處不佳；此是下愚，預聞高唱。」\n　　少時，桂心將下酒物來：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚；雁醢\n荇菹，鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。\n　　十娘曰：「少府亦應太饑。」喚桂心盛飯。\n　　下官曰：「向來眼飽，不覺身饑。」\n　　十娘笑曰：「莫相弄！且取雙六局來，共少府公睹酒。」\n　　僕答曰：「下官不能賭酒，共娘子賭宿。」\n　　十娘問曰：「若為賭宿？」\n　　余答曰：「十娘輸籌，則共下官臥一宿；下官輸籌，則共十娘臥一宿。」\n　　十娘笑曰：「漢騎驢則胡步行，胡步行則漢騎驢，總悉輸他便點。兒遞換作\n，少府公太能生。」\n　　五嫂曰：「新婦報娘子，不須賭來賭去，今夜定知娘子不免。」\n　　十娘曰：「五嫂時時漫語，浪與少府作消息。」\n　　下官起謝曰：「元來知劇，未敢承望。」\n　　局至，十娘引手向前，眼子盱瞜，手子膃腯。一雙臂腕，切我肝腸；十個指\n頭，刺人心髓。\n　　下官因詠局曰：「眼似星初轉，眉如月欲消，先須捺後腳，然後勒前腰。」\n　　十娘則詠曰：「勒腰須巧快，捺腳更風流，但令細眼合，人自分輸籌。」\n　　須臾之間，有一婢名琴心，亦有姿首，到下官處，時復偷眼看，十娘欲似不\n快。五嫂大語嗔曰：「知足不辱，人生有限。娘子欲似皺眉，張郎不須斜眼。」\n　　十娘佯作色嗔曰：「少府關兒何事，五嫂頻頻相惱！」\n　　五嫂曰：「娘子向來頻盼少府，若非情想有所交通，何因眼詠朝來頓引？」\n　　十娘曰：「五嫂自隱心偏，兒復何曾眼引！」\n　　五嫂曰：「娘子不能，新婦自取。」\n　　十娘答曰：「自問少府，兒亦不知。」\n　　五嫂遂詠曰：「新華髮兩樹，分香遍一林。迎風轉細影，向日動輕陰。戲蜂\n時隱見，飛蝶遠追尋。承聞欲採摘，若個動君心？」\n　　下官謂：「為性貪多，欲兩華俱彩。」\n　　五嫂答曰：「暫游雙樹下，遙見兩枝芳；向日俱翻影，迎風並散香。戲蝶扶\n丹萼，游蜂入紫房。人今總摘取，各著一邊廂。」\n　　五嫂曰：「張郎太貪生，一箭射兩垛。」\n　　十娘則謂曰：「遮三不得一，覓兩都盧失。」\n　　五嫂曰：「娘子莫分疏，兔入狗突裡，知復欲何如！」\n　　下官即起謝曰：「乞漿得酒，舊來伸口，打兔得獐，非意所望。」\n　　十娘曰：「五嫂如許大人，專擬調合此事。少府謂言兒是九泉下人，明日在\n外處，談道兒一錢不值。」\n　　下官答曰：「向來承顏色，神氣頓盡；又見清談，心膽俱碎。豈敢在外談說\n，妄事加諸？忝預人流，寧容如此！伏願歡樂盡情，死無所恨。」\n　　少時，飲食俱到。薰香滿室，赤白兼前，窮海陸之珍羞，備川原之果菜，肉\n則龍肝鳳髓，酒則玉醴瓊漿。城南雀噪之禾，江上蟬鳴之稻。雞?雉臛，鱉醢鶉羹\n，椹下肥肫，荷間細鯉；鵝子鴨卵，照曜於銀盤；麟脯豹胎，紛綸於玉疊。熊腥\n純白，蟹醬純黃；鮮膾共紅縷爭輝，冷肝與青絲亂色。蒲桃甘蔗，?棗石榴，河東\n紫鹽，嶺南丹橘；敦煌八子柰，青門五色瓜；太谷張公之梨，房陵朱仲之李；東\n王公之仙桂，西王母之神桃；南燕牛乳之椒，北趙雞心之棗。千名萬種，不可具\n論。\n　　下官起謝曰：「予與夫人娘子，本不相識，暫緣公使，邂逅相遇。玉饌珍奇\n，非常厚重，粉身灰骨，不能酬謝。」\n　　五嫂曰：「親則不謝，謝則不親。幸願張郎，莫為形跡。」\n　　下官曰：「既奉恩命，不敢辭遜。」當此之時，氣便欲絕，不覺轉眼，時復\n偷看十娘。\n　　十娘曰：「少府莫看兒！」\n　　五嫂曰：「還相弄！」\n　　下官詠曰：「忽然心裡愛，不覺眼中憐。未關雙眼曲，直是寸心偏。」\n　　十娘詠曰：「眼心非一處，心眼舊分離。直令渠眼見，誰遣報心知！」\n　　下官詠曰：「舊來心使眼，心思眼即傳。由心使眼見，眼亦共心憐。」\n　　十娘詠曰：「眼心俱憶念，心眼共追尋。誰家解事眼，副著可憐心？」\n　　於時五嫂遂向果子上作機警曰：「但問意如何，相知不在棗。」\n　　十娘曰：「兒今正意密，不忍即分梨。」\n　　下官曰：「忽遇深恩，一生有杏。」\n　　五嫂曰：「當此之時，誰能忍柰！」\n　　十娘曰：「暫借少府刀子割梨。」\n　　下官詠刀子曰：「自憐膠漆重，相思意不窮。可惜尖頭物，終日在皮中。」\n　　十娘詠鞘曰：「數捺皮應緩，頻磨快轉多；渠今拔出後，空鞘欲如何！」\n　　五嫂曰：「向來漸漸入深也。」即索棋局，共少府賭酒。下官得勝。\n　　五嫂曰：「圍棋出於智慧，張郎亦復太能。」\n　　下官曰：「智者千慮，必有一失；愚者千慮，亦有一得。且休卻。」\n　　五嫂曰：「何為即休？」\n　　下官詠曰：「向來知道逕，生平不忍欺。但令守行跡，何用數圍棋！」\n　　五嫂詠曰：「娘子為性好圍棋，逢人劇戲不尋思；氣欲斷絕先挑眼，既得速\n罷即須遲。」\n　　十娘見五嫂頻弄，佯嗔不笑。余詠曰：「千金此處有，一笑待渠為；不望全\n露齒，請為暫顰眉。」\n　　十娘詠曰：「雙眉碎客膽，兩眼判君心。誰能用一笑，賤價買千金。」\n　　當時有一破銅熨鬥在於?側，十娘忽詠曰：「舊來心肚熱，無端強熨他。即\n今形勢冷，誰肯重相磨！」\n　　下官詠曰：「若冷頭面在，生平不熨空，即今雖冷惡，人自覓殘銅。」眾人\n皆笑。十娘喚香兒為少府設樂，金石並奏，簫管間響。蘇合彈琵琶，綠竹吹篳篥\n，仙人鼓瑟，玉女吹笙。玄鶴俯而聽琴，白魚躍而應節。清音叨咷，片時則樑上\n塵飛；雅韻鏗鏘，卒爾則天邊雪落。一時忘味，孔丘留滯不虛；三日繞樑，韓娥\n餘音是實。\n　　十娘曰：「少府稀來，豈不盡樂！五嫂大能作舞，且勸作一曲。」亦不辭憚\n。遂即逶迤而起，婀娜徐行。蟲蛆面子，妒殺陽城；蠶賊容儀，迷傷下蔡。舉手\n頓足，雅合宮商；顧後窺前，深知曲節。欲似蟠龍宛轉，野鵠低昂。回面則日照\n蓮花，翻身則風吹弱柳。斜眉盜盼，異種?姑，緩步急行，窮奇造鑿。羅衣熠耀，\n似彩鳳之翔雲；錦袖紛披，若青鸞之映水。千嬌眼子，天上失其流星；一搦腰支\n，洛浦愧其回雪。光前豔後，難遇難逢；進退去來，希聞希見。兩人俱起舞，共\n勸下官。\n　　下官遂作而謝曰：「滄海之中難為水，霹靂之後難為雷。不敢推辭，定為丑\n拙。」遂起作舞。桂心咥咥然低頭而笑。\n　　十娘問曰：「笑何事？」\n　　桂心曰：「笑兒等能作音聲。」\n　　十娘曰：「何處有能？」\n　　答曰：「若其不能，何因百獸率舞？」\n　　下官笑曰：「不是百獸率舞，乃是鳳凰來儀。」一時大笑。\n　　五嫂謂桂心曰：「莫令曲誤！張郎頻顧。」\n　　桂心曰：「不辭歌者苦，但傷知音稀。」\n　　下官曰：「路逢西施，何必須識！」遂舞，著詞曰：「從來巡繞四邊，忽逢\n兩個神仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若\n其不得，剩命過與黃泉。」又一時大笑。\n　　舞畢，因謝曰：「僕實庸才，得陪清賞，賜垂音樂，慚荷不勝。」\n　　十娘詠曰：「得意似鴛鴦，情乖若胡越。不向君邊盡，更知何處歇！」\n　　十娘曰：「兒等並無可收彩，少府公雲『冬天出柳，旱地生蓮』，總是相弄\n也。」\n　　下官答曰：「十娘面上非春，翻生柳葉。」\n　　十娘應聲曰：「少府頭中有水，那不生蓮華？」\n　　下官笑曰：「十娘機警，異同著便。」\n　　十娘答曰：「得便不能與，明年知有何處？」\n　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉須磨。所以研難竟，\n良由水太多。」\n　　十娘忽見鴨頭鐺子，因詠曰：「嘴長非為嗍，項曲不由攀。但令腳直上，他\n自眼雙翻。」\n　　五嫂曰：「向來大大不遜，漸漸深入也。」\n　　於時乃有雙燕子，梁間相逐飛。僕因詠曰：「雙燕子，聯翩幾萬回。強知人\n是客，方便惱他來。」\n　　十娘詠曰：「雙燕子，可可事風流。即令人得伴，更亦不相求。」\n　　酒巡到十娘，下官詠酒杓子曰：「尾動惟須急，頭低則不平。渠今合把爵，\n深淺任君情。」\n　　十娘詠盞曰：「發初先向口，欲竟漸伸頭；從君中道歇，到底即須休。」\n　　下官翕然起謝曰：「十娘詞句，事盡入神；乃是天生，不關人學。」\n　　五嫂曰：「張郎新到，無可散情，且游後園，暫適懷抱。」\n　　其時園內：雜果萬株，含青吐綠；叢花四照，散紫翻紅。激石鳴泉，流岩鑿\n磴。無冬無夏，嬌鶯亂於錦枝；非古非今，花魴躍於銀池。婀娜蓊茸，清冷飋?\n；鵝鴨分飛，芙蓉間出。大竹小竹，誇渭南之千畝；花合花開，笑河陽之一縣。\n青青岸柳，絲條拂於武昌；赫赫山楊，箭幹稠於董澤。\n　　余乃詠花曰：「風吹遍樹紫，日照滿池丹。若為交暫折，擎就掌中看。」\n　　十娘詠曰：「映水俱知笑，成蹊竟不言。即今無自在，高下任渠攀。」\n　　下官即起謝曰：「君子不出遊言，意言不勝再；娘子恩深，請五嫂等各制一\n篇。」\n　　下官詠曰：「昔時過小苑，今朝戲後園。兩歲梅花匝，三春柳色繁。水明魚\n影靜，林翠鳥歌喧。何須杏樹嶺，即是桃花源。」\n　　十娘詠曰：「梅蹊命道士，桃澗佇神仙。舊魚成大劍，新龜類小錢。水湄唯\n見柳，池曲且生蓮。欲知賞心處，桃花落眼前。」\n　　五嫂詠曰：「極目游芳苑，相將對花林。露淨山光出，池鮮樹影沉。落花時\n泛酒，歌鳥惑鳴琴。是時日將夕，攜樽就樹陰。」\n　　當時，樹上忽有一李子落下官懷中，下官詠曰：「問李樹，如何意不同？應\n來主手裡，翻入客懷中？」\n　　五嫂即報詩曰：「李樹子，元來不是偏，巧知娘子意，擲果到渠邊。」\n　　於時，忽有一蜂子飛上十娘面上，十娘詠曰：「問蜂子：蜂子太無情，飛來\n蹈人面，欲似意相輕？」下官代蜂子答曰：「觸處尋芳樹，都盧少物華，試從香\n處覓，正值可憐花。」眾人皆拊掌而笑。\n　　其時，園中忽有一雉，下官命弓箭射之，應弦而倒。五嫂笑曰：「張郎才器\n，乃是曹植天然。今見武功，又復子南夫也。今共娘子相配，天下惟有兩人耳。\n」\n　　十娘因見射雉，詠曰：「大夫巡麥隴，處子習桑間。若非由一箭，誰能為解\n顏？」\n　　僕答曰：「心緒恰相當，誰能護短長；一?無兩好，半丑亦何妨。」\n　　五嫂曰：「張郎射長垛如何？」\n　　僕答曰：「且得不闕事而已。」遂射之，三發皆繞遮齊，眾人稱好。\n　　十娘詠弓曰：「平生好須弩，得挽即低頭。聞君把提快，更乞五三籌。」\n　　下官答曰：「縮乾全不到，抬頭則大過。若令臍下入，百放故籌多。」\n　　於時，日落西淵，月臨東渚。五嫂曰：「向來調謔，無處不佳；時既曛黃，且\n還房室。庶張郎共娘子安置。」\n　　十娘曰：「人生相見，且論杯酒，房中小小，何暇匆匆！」遂引少府向十娘臥\n處：屏風十二扇，畫障五三張，兩頭安彩幔，四角垂香囊；檳榔荳蔻子，蘇合綠沉\n香，織文安枕席，亂彩疊衣箱。相隨入房裡，縱橫照羅綺，蓮花起鏡台，翡翠生金\n履；帳口銀虺裝，?頭玉獅子，十重蛩駏氈，八疊鴛鴦被；數個袍褲，異種妖嬈；\n姿質天生有，風流本性饒；紅衫窄裹小擷臂，綠袂帖亂細纏腰；時將帛子拂，還投\n和香燒；妍華天性足，由來能裝束；斂笑正金釵，含嬌累繡褥；梁家妄稱梳髮緩，\n京兆何曾畫眉曲。\n　　十娘因在後，沉吟久不來。余問五嫂曰：「十娘何處去，應有別人邀？」\n　　五嫂曰：「女人羞自嫁，方便待渠招。」言語未畢，十娘則到。\n　　僕問曰：「旦來披霧，香處尋花，忽遇狂風，蓮中失藕。十娘何處漫行來？」\n　　十娘回頭笑曰：「星留織女，遂處人間；月待姮娥，暫歸天上。少府何須苦相\n怪！」\n　　於時兩人對坐，未敢相觸，夜深情急，透死忘生。僕乃詠曰：「千看千意密，\n一見一憐深。但當把手子，寸斬亦甘心。」\n　　十娘斂色卻行。五嫂詠曰：「他家解事在，未肯輒相嗔。逕須剛捉著，遮莫造\n精神。」\n　　余時把著手子，忍心不得。又詠曰：「千思千腸熱，一念一心焦。若為求守得\n，暫借可憐腰。」十娘又不肯，余捉手挽，兩人爭力。\n　　五嫂詠曰：「巧將衣障口，能用被遮身。定知心肯在，方便故邀人。」\n　　十娘失聲成笑，婉轉入懷中。當時腹裡癲狂，心中沸亂。又詠曰：「腰支一遇\n勒，心中百處傷。但若得口子，餘事不承望。」\n　　十娘嗔詠曰：「手子從君把，腰支亦任回。人家不中物，漸漸逼他來。」\n　　十娘曰：「雖作拒張，又不免輸他口子。」口子鬱鬱，鼻似薰穿，舌子芬芳，\n頰疑鑽破。\n　　五嫂詠曰：「自隱風流到，人前法用多。計時應拒得，佯作不禁他。」\n　　十娘曰：「昔日曾經自弄他，今朝並悉從人弄。」\n　　下官起，諮請曰：「十娘有一思事，亦擬申論，猶自不敢即道，請五嫂處分。\n」\n　　五嫂曰：「但道！不須避諱。」\n　　余因詠曰：「藥草俱嘗遍，並悉不相宜。惟須一個物，不道自應知。」\n　　十娘答詠曰：「素手曾經捉，纖腰又被將。即今輸口子，餘事可平章。」\n　　下官斂手而答曰：「向來惶惑，實畏參差。十娘憐憫客人，存其死命，可謂白\n骨再肉，枯樹重花。伏地叩頭，慇懃死罪。」\n　　五嫂因起謝曰：「新婦曾聞：線因針而達，不因針而?；女因媒而嫁，不因媒\n而親。新婦向來專心為勾當，已後之事，不敢預知。娘子安穩，新婦向房臥去也。\n」\n　　於時夜久更深，情急意密。魚燈四面照，蠟燭兩邊明。十娘即喚桂心，並呼芍\n藥，與少府脫靴履，疊袍衣，閣襆頭，掛腰帶。然後自與十娘施綾被，解羅裙，脫\n紅衫，去綠襪。花容滿目，香風裂鼻。心去無人制，情來不自禁。插手紅褌，交腳\n翠被。兩唇對口，一臂支頭。拍搦奶房間，摩挲髀子上。一齧一快意，一勒一傷心\n，鼻裡痠，心中結繚。少時眼華耳熱，脈脹筋舒。始知難逢難見，可貴可重。俄頃\n中間，數回相接。誰知可憎病鵲，夜半驚人；薄媚狂雞，三更唱曉。遂則披衣對坐\n，泣淚相看。\n　　下官拭淚而言曰：「所恨別易會難，去留乖隔，王事有限，不敢稽停。每一尋\n思，痛深骨髓。」\n　　十娘曰：「兒與少府，平生未展，邂逅新交，未盡歡娛，忽嗟別離，人生聚散\n，知復如何！」因詠曰：「元來不相識，判自斷知聞，天公強多事，今遣若為分！\n」\n　　僕乃詠曰：「積愁腸已斷，懸望眼應穿。今宵莫閉戶，夢裡向渠邊。」\n　　少時，天曉已後，兩人俱泣，心中哽咽，不能自勝。侍婢數人，並皆噓唏，不\n能仰視。\n　　五嫂曰：「有同必異，自惜攸然；樂盡哀生，古來常事。願娘子稍自割捨。」\n下官乃將衣袖與娘子拭淚。十娘乃作別詩曰：「別時終是別，春心不值春。羞見孤\n鸞影，悲看一騎塵。翠柳開眉色，紅桃亂臉新。此時君不在，嬌鶯弄殺人。」\n　　五嫂詠曰：「此時經一去，誰知隔幾年！雙鳧傷別緒，獨鶴慘離弦。怨起移酲\n後，愁生落醉前。若使人心密，莫惜馬蹄穿。」\n　　下官詠曰：「忽然聞道別，愁來不自禁。眼下千行淚，腸懸一寸心。兩劍俄分\n匣，雙鳧忽異林。慇懃惜玉體，勿使外人侵。」\n　　十娘小名瓊英，下官因詠曰：「卞和山未斲，羊雍地不耕。自憐無玉子，何日\n見瓊英？」\n　　十娘應聲詠曰：「鳳錦行須贈，龍梭久絕聲。自恨無機杼，何日見文成？」\n　　下官瞿然，破愁成笑。遂喚奴曲琴，取「相思枕」留與十娘，以為記念。因詠\n曰：「南國傳椰子，東家賦石榴。聊將代左腕，長夜枕渠頭。」\n　　十娘報以雙履，報詩曰：「雙鳧乍失伴，兩燕還相屬。聊以當兒心，竟日承君\n足。」下官又遣曲琴取「揚州青銅鏡」，留與十娘，並贈詩曰：「仙人好負局，隱\n士屢潛觀。映水菱光散，臨風竹影寒。月下時驚鵲，池邊獨舞鸞。若道人心變，從\n渠照膽看。」\n　　十娘又贈手中扇，詠曰：「合歡游璧水，同心侍華闕。颯颯似朝風，團團如夜\n月。鸞姿侵霧起，鶴影排空發。希君掌中握，勿使恩情歇！」\n　　下官辭謝訖，因遣左右取「益州新樣錦」一匹，直奉五嫂，因贈詩曰：「今留\n片子信，可以贈佳期。裁為八幅被，時復一相思。」\n　　五嫂遂抽金釵送張郎，因報詩曰：「兒今贈君別，情知後會難。莫言釵意小，\n可以掛渠冠。」\n　　更取「滑州小綾子」一匹，留與桂心、香兒數人共分。桂心已下，或脫銀釵，\n落金釧，解帛子，施羅巾，皆自送張郎曰：「好去。若因行李，時復相過。」香兒\n因詠曰：「大夫存行跡，慇懃為數來。莫作浮萍草，逐浪不知回！」\n　　下官拭淚而言曰：「犬馬何識，尚解傷離；鳥獸無情，由知怨別。心非木石，\n豈忘深恩！」\n　　十娘報詠曰：「他道愁勝死，兒言死勝愁。愁來百處痛，死去一時休。」又詠\n曰：「他道愁勝死，兒言死勝愁。日夜懸心憶，知隔幾年秋。」\n　　下官詠曰：「人去悠悠隔兩天，未審迢迢度幾年？縱使身游萬里外，終歸意在\n十娘邊。」\n　　十娘詠曰：「天涯地角知何處，玉體紅顏難再遇！但令翅羽為人生，會些高飛\n共君去。」\n　　下官不忍相看，忽把十娘手子而別。\n　　行至二三里，回頭看數人，猶在舊處立。余時漸漸去遠，聲沉影滅，顧瞻不見\n，惻愴而去。行到山口，浮舟而過。夜耿耿而不寐，心煢煢而靡托。既悵恨於啼猿\n，又淒傷於別鵠。飲氣吞聲；天道人情，有別必怨，有怨必盈。去日一何短，來宵\n一何長！比目絕對，雙鳧失伴，日日衣寬，朝朝帶緩。口上唇裂，胸間氣滿，淚臉\n千行，愁腸寸斷。端坐橫琴，涕血流襟，千思競起，百慮交侵。獨顰眉而永結，空\n抱膝而長吟。望神仙兮不可見，普天地兮知余心；思神仙兮不可得，覓十娘兮斷知\n聞；欲聞此兮腸亦亂，更見此兮惱余心。\n\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "3966bda5e548dad1925aecb40c44ff82d966d55c17b51e9b6915f13a0976436c",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Another provider edition of 遊仙窟; same characters, narrative sequence and embedded verse, not an additional independent work.",
+        "boundary": "Same opening/ending as 24295, different line wrapping and paragraph layout, credit Jun-Bi Lai. Contains matching unresolved question-mark contexts.",
+        "reasons": [
+          "post_start_producer_credit_in_body",
+          "23_ascii_question_marks_inside_words_require_scan_collation"
+        ]
+      },
+      "completeness_review": "Opening/closing and samples every 1500 LF-body chars reviewed; 52238 entire short tale read. Structural and full-byte evidence retained; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 5,
+      "historical_first_contribution": 5,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 1,
+      "stored_bibliographic_links": 0,
+      "stored_question_mark_phrase_links": 4,
+      "stored_any_identified_defect_links": 4,
+      "body_samples": [
+        {
+          "lf_body_offset": 0,
+          "text": "\n\n\n\n\nProduced by Jun-Bi Lai\n\n\n\n\n\t遊仙窟\n\n\n若夫積石山者，在乎金城西南，河所經也。《書》云：「導河積石，至於龍門。\n」即此山也。僕從汧隴，奉使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，\n十萬里之波濤；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天\n，刀削崗巒之勢。煙霞子細，泉石分明。實天上之靈奇，乃人間之妙絕。目"
+        },
+        {
+          "lf_body_offset": 1500,
+          "text": "，朝朝無便投膠漆。園裡\n華開不避人，閨中面子翻羞出。如今寸步阻天津，伊處留心更覓新。莫言長有千\n金面，終歸變作一抄塵。生前有日但為樂，死後無春更著人。只可倡佯一生意，\n何須負持百年身？」\n　　少時，坐睡，則夢見十娘。驚覺攬之，忽然空手。心中悵怏，復何可論！余\n因詠曰：「夢中疑是實，覺後忽非真。誠知腸欲斷，窮鬼故調人。」\n　　十娘見詩，並不肯讀，即欲燒卻。僕即"
+        },
+        {
+          "lf_body_offset": 3000,
+          "text": "。十娘共少府語話片時，須臾之間，五嫂則至。羅\n綺繽紛，丹青暐曄。裙前麝散，髻後龍盤。珠繩絡彩衫，金薄涂丹履。\n　　余乃詠曰：「奇異妍雅，貌特驚新。眉間月出疑爭夜，頰上華開似鬥春。細\n腰偏愛轉，笑臉特宜嚬。真成物外奇稀物，實是人間斷絕人。自然能舉止，可念\n無比方。能令公子百重生，巧使王孫千回死。黑雲裁兩鬢，白雪分雙齒。織成綿\n袖麒麟兒，刺繡裙腰鸚鵡子。觸處盡開"
+        },
+        {
+          "lf_body_offset": 4500,
+          "text": "何？匪斧不克。娶妻如之何？匪媒不得。」\n　　又次，五嫂曰：「不見復關，泣涕漣漣；既見復關，載笑載言。」\n　　次，十娘曰：「女也不爽，士二其行。士也罔極，二三其德。」\n　　次，下官曰：「谷則異室，死則同穴；謂余不信，有如曒日。」\n　　五嫂笑曰：「張郎心專，賦詩大有道理。俗諺曰：『心欲專，鑿石穿。』誠\n能思之，何遠之有！」\n　　其時，綠竹彈箏。五嫂詠箏曰：「天生"
+        },
+        {
+          "lf_body_offset": 6000,
+          "text": "牛乳之椒，北趙雞心之棗。千名萬種，不可具\n論。\n　　下官起謝曰：「予與夫人娘子，本不相識，暫緣公使，邂逅相遇。玉饌珍奇\n，非常厚重，粉身灰骨，不能酬謝。」\n　　五嫂曰：「親則不謝，謝則不親。幸願張郎，莫為形跡。」\n　　下官曰：「既奉恩命，不敢辭遜。」當此之時，氣便欲絕，不覺轉眼，時復\n偷看十娘。\n　　十娘曰：「少府莫看兒！」\n　　五嫂曰：「還相弄！」\n　　下"
+        },
+        {
+          "lf_body_offset": 7500,
+          "text": "似鴛鴦，情乖若胡越。不向君邊盡，更知何處歇！」\n　　十娘曰：「兒等並無可收彩，少府公雲『冬天出柳，旱地生蓮』，總是相弄\n也。」\n　　下官答曰：「十娘面上非春，翻生柳葉。」\n　　十娘應聲曰：「少府頭中有水，那不生蓮華？」\n　　下官笑曰：「十娘機警，異同著便。」\n　　十娘答曰：「得便不能與，明年知有何處？」\n　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉"
+        },
+        {
+          "lf_body_offset": 9000,
+          "text": "翡翠生金\n履；帳口銀虺裝，?頭玉獅子，十重蛩駏氈，八疊鴛鴦被；數個袍褲，異種妖嬈；\n姿質天生有，風流本性饒；紅衫窄裹小擷臂，綠袂帖亂細纏腰；時將帛子拂，還投\n和香燒；妍華天性足，由來能裝束；斂笑正金釵，含嬌累繡褥；梁家妄稱梳髮緩，\n京兆何曾畫眉曲。\n　　十娘因在後，沉吟久不來。余問五嫂曰：「十娘何處去，應有別人邀？」\n　　五嫂曰：「女人羞自嫁，方便待渠招。」"
+        },
+        {
+          "lf_body_offset": 10500,
+          "text": "若使人心密，莫惜馬蹄穿。」\n　　下官詠曰：「忽然聞道別，愁來不自禁。眼下千行淚，腸懸一寸心。兩劍俄分\n匣，雙鳧忽異林。慇懃惜玉體，勿使外人侵。」\n　　十娘小名瓊英，下官因詠曰：「卞和山未斲，羊雍地不耕。自憐無玉子，何日\n見瓊英？」\n　　十娘應聲詠曰：「鳳錦行須贈，龍梭久絕聲。自恨無機杼，何日見文成？」\n　　下官瞿然，破愁成笑。遂喚奴曲琴，取「相思枕」留與十娘"
+        }
+      ],
+      "question_mark_contexts": [
+        "使河源。嗟命運之迍邅，歎鄉關之眇邈。張騫古蹟，\n十萬里之波濤；伯禹遺蹤，二千年之?墱。深谷帶地，鑿穿崖岸之形；高領橫天\n，刀削崗巒之勢。煙霞子細，泉石分明。實天上",
+        "蛾眉不\n是眉。見許實娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，\n??眼子長長馨。巧兒舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎\n風帔子",
+        "眉不\n是眉。見許實娉婷，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，\n??眼子長長馨。巧兒舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎\n風帔子鬱",
+        "，何處不輕盈！可憐嬌裡面，可愛語中聲。婀娜腰支細細許，\n??眼子長長馨。巧兒舊來?未得，畫匠迎生摸不成。相看未相識，傾城復傾國。迎\n風帔子鬱金香，照日裙裾石榴色。",
+        "，忍笑嫈嫇返卻\n回。」\n　　余遂止之曰：「既有好意，何須卻入？」然後逶迤回面，婭?向前。\n　　十娘斂手而再拜向下官，下官亦低頭盡禮而言曰：「向見稱揚，謂言虛假；\n",
+        "」\n　　五嫂回頭笑向十娘曰：「朝聞鳥鵲語，真成好客來。」\n　　下官曰：「昨夜眼皮?，今朝見好人。」\n　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。八",
+        "見好人。」\n　　既相隨上堂。珠玉驚心，金銀曜眼。五彩龍鬚席，銀繡緣邊氈。八尺象牙?，\n緋綾帖薦褥。車渠等寶，俱映優曇之花；瑪瑙真珠，並貫頗梨之線。文柏榻子，\n俱寫",
+        "環，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲\n器；觴則兕觥犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細\n辛酌酒，並不肯先提。\n　　",
+        "，金盞銀杯，江螺海蚌；竹根細眼，樹癭蠍唇；九曲酒池，十盛飲\n器；觴則兕觥犀角，??然置於座中；杓則鵝項鴨頭，泛泛焉浮於酒上。遣小婢細\n辛酌酒，並不肯先提。\n　　五",
+        "忽欲斷，憶眼已先開；渠未相撩撥，嬌從何處來？\n」\n　　下官當見此詩，心膽俱碎。下?起謝曰：「向來唯睹十娘面，如今始見十娘心\n；足使班婕妤扶輪，曹大家閣筆，豈可同年",
+        "　　少時，桂心將下酒物來：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚；雁醢\n荇菹，鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。\n　　十娘曰：「少",
+        "來：東海鯔條，西山鳳脯；鹿尾鹿舌，乾魚炙魚；雁醢\n荇菹，鶉?〕桂糝；熊掌兔髀，雉?豺唇；百味五辛，談之不能盡，說之不能窮。\n　　十娘曰：「少府亦應太饑。」喚桂心盛",
+        "珍羞，備川原之果菜，肉\n則龍肝鳳髓，酒則玉醴瓊漿。城南雀噪之禾，江上蟬鳴之稻。雞?雉臛，鱉醢鶉羹\n，椹下肥肫，荷間細鯉；鵝子鴨卵，照曜於銀盤；麟脯豹胎，紛綸於玉疊",
+        "胎，紛綸於玉疊。熊腥\n純白，蟹醬純黃；鮮膾共紅縷爭輝，冷肝與青絲亂色。蒲桃甘蔗，?棗石榴，河東\n紫鹽，嶺南丹橘；敦煌八子柰，青門五色瓜；太谷張公之梨，房陵朱仲之李",
+        "：「雙眉碎客膽，兩眼判君心。誰能用一笑，賤價買千金。」\n　　當時有一破銅熨鬥在於?側，十娘忽詠曰：「舊來心肚熱，無端強熨他。即\n今形勢冷，誰肯重相磨！」\n　　下官",
+        "知曲節。欲似蟠龍宛轉，野鵠低昂。回面則日照\n蓮花，翻身則風吹弱柳。斜眉盜盼，異種?姑，緩步急行，窮奇造鑿。羅衣熠耀，\n似彩鳳之翔雲；錦袖紛披，若青鸞之映水。千嬌眼",
+        "舞，著詞曰：「從來巡繞四邊，忽逢\n兩個神仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若\n其不得，剩命過與黃泉。」又一時大笑。\n　　舞畢，因謝曰",
+        "從來巡繞四邊，忽逢\n兩個神仙。眉上冬天出柳，頰中旱地生蓮。千看千處?媚，萬看萬種?妍。今宵若\n其不得，剩命過與黃泉。」又一時大笑。\n　　舞畢，因謝曰：「僕實庸才，",
+        "娘機警，異同著便。」\n　　十娘答曰：「得便不能與，明年知有何處？」\n　　於時硯在?頭，下官因詠筆硯曰：「摧毛任便點，愛色轉須磨。所以研難竟，\n良由水太多。」\n　　",
+        "泉，流岩鑿\n磴。無冬無夏，嬌鶯亂於錦枝；非古非今，花魴躍於銀池。婀娜蓊茸，清冷飋?\n；鵝鴨分飛，芙蓉間出。大竹小竹，誇渭南之千畝；花合花開，笑河陽之一縣。\n青青岸",
+        "子習桑間。若非由一箭，誰能為解\n顏？」\n　　僕答曰：「心緒恰相當，誰能護短長；一?無兩好，半丑亦何妨。」\n　　五嫂曰：「張郎射長垛如何？」\n　　僕答曰：「且得不闕",
+        "枕席，亂彩疊衣箱。相隨入房裡，縱橫照羅綺，蓮花起鏡台，翡翠生金\n履；帳口銀虺裝，?頭玉獅子，十重蛩駏氈，八疊鴛鴦被；數個袍褲，異種妖嬈；\n姿質天生有，風流本性饒；",
+        "重花。伏地叩頭，慇懃死罪。」\n　　五嫂因起謝曰：「新婦曾聞：線因針而達，不因針而?；女因媒而嫁，不因媒\n而親。新婦向來專心為勾當，已後之事，不敢預知。娘子安穩，新"
+      ],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_producer_credit_in_body",
+        "23_ascii_question_marks_inside_words_require_scan_collation"
+      ]
+    }
+  ],
+  "isolated_replay": [
+    {
+      "record_id": "gutenberg:24295",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "release_ready": 0
+    },
+    {
+      "record_id": "gutenberg:25231",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 5,
+      "release_ready": 0
+    },
+    {
+      "record_id": "gutenberg:52238",
+      "state": "complete",
+      "valid_segments": 1,
+      "new_segments": 1,
+      "release_ready": 0
+    }
+  ],
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "production_queue_modified": false,
+  "production_code_modified": false,
+  "worker_restart_required": false,
+  "catalog_refresh": [
+    {
+      "checked_at": "2026-11-22T04:56:00.534341+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "checked_at": "2026-11-22T04:56:20.625706+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "official_web_checks": {
+    "checked_at": "2026-11-22T04:56:41.408410+00:00",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+      "https://www.gutenberg.org/help/mirroring.html"
+    ],
+    "result": "Both web open HTTP503; catalog delta unknown, no alternate mirror used."
+  },
+  "per_language_verified": true,
+  "language_count": 42,
+  "language_note": "Versions and associations, not independent works; multilingual associations cannot be added as globally unique segments.",
+  "benchmark_ready_segments": 0,
+  "verification": {
+    "source_hashes": true,
+    "source_span_exact_nonoverlap_complete_blocks": true,
+    "isolated_idempotent": true,
+    "isolated_integrity_check": "ok",
+    "length_500_2400": true
+  },
+  "refusal_scope": "Replay reproduces existing defects only; no production deletion, resegmentation or re-enqueue.",
+  "next_action": "Next route other. Obtain scan-backed rights and edition evidence; versioned extraction fixes require real regressions and safe worker restart. Initial Wikisource three remain unsupported and unadmitted.",
+  "edition_comparison": {
+    "ids": [
+      "gutenberg:24295",
+      "gutenberg:25231"
+    ],
+    "diagnostic_only_no_generated_samples": true,
+    "method": "From literal narrative opening 若夫積石山者 through body end; remove whitespace for comparison only. Production text untouched.",
+    "chars": [
+      10669,
+      10670
+    ],
+    "sha256": [
+      "a0827523e9410c3ed9c0b7b21c6bec1e35b586cab3aec42f35fe1776d3ba45ee",
+      "c316b588813f51703d351d60867bdaa125adeb2b4041973096894cf5f1ebfa04"
+    ],
+    "equal": false,
+    "differences": [
+      {
+        "operation": "replace",
+        "a_start": 909,
+        "a_end": 910,
+        "b_start": 909,
+        "b_end": 911,
+        "a": "合巹橫陳，何曾愜意！昔日雙眠；痗夜短；今宵獨臥，實怨更長。一種",
+        "b": "合巹橫陳，何曾愜意！昔日雙眠；恒嫌夜短；今宵獨臥，實怨更長。一種"
+      }
+    ],
+    "conclusion": "Same-tale edition relationship, not two independent works; not a near-duplicate clearance or scan collation."
+  },
+  "tests": {
+    "full": {
+      "count": 89,
+      "result": "passed",
+      "log": "dataset_sources/work/chinese-audit-20261122-batch2/full-tests.log"
+    },
+    "catalog": {
+      "count": 9,
+      "result": "passed",
+      "log": "dataset_sources/work/chinese-audit-20261122-batch2/catalog-tests.log"
+    },
+    "relevant": {
+      "count": 9,
+      "result": "passed",
+      "log": "dataset_sources/work/chinese-audit-20261122-batch2/relevant-tests.log"
+    },
+    "distinct_tests": 98,
+    "note": "Relevant 9 overlap full suite. IncompleteRead output is mocked test fixture."
+  },
+  "worker_observation": {
+    "checked_at": "2026-11-22T04:57:06.293246+00:00",
+    "pid": 31515,
+    "ps_confirmed": true,
+    "command": "python -u -m dataset_sources.worker --config worker.config.json run --until-target",
+    "initial_sandbox_ps": "operation not permitted",
+    "escalated_readonly_ps": "success"
+  },
+  "identified_defect_segment_links": 9,
+  "evidence_script_sha256": "560ea1ada0f51d9d6d133a027fcacd7ed966f8febc6298efeb76e2304121c4ab",
+  "route_record_correction": {
+    "checked_at": "2026-11-22T04:57:38.839093+00:00",
+    "field": "evidence",
+    "previous_typo": "/Users/niuniuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/chinese-inventory-audit-2026-11-22-batch2.json",
+    "corrected": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/chinese-inventory-audit-2026-11-22-batch2.json",
+    "completed_runs_unchanged": 8
+  },
+  "routing_next": {
+    "completed_runs": 8,
+    "cycle_position": 2,
+    "preferred_language": "other"
+  },
+  "final_readonly_counter_check": {
+    "checked_at": "2026-11-22T04:57:38.839791+00:00",
+    "counters": {
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959
+  }
+}

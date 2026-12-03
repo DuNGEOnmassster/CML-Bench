@@ -1,0 +1,97 @@
+{
+  "dataset": "doi:10.7910/DVN/GDYFAG",
+  "version": "1.1",
+  "completed_utc": "2026-12-01T18:58:02.001572+00:00",
+  "cache_measurement": {
+    "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.1?persistentId=doi:10.7910/DVN/GDYFAG",
+    "version": "1.1",
+    "published_files": 906,
+    "counts": {
+      "verified_source_files": 541,
+      "verified_literary_candidates": 498,
+      "literary_candidates": 498,
+      "literary_files_with_replacement_characters": 132,
+      "replacement_characters_in_literary_files": 1356,
+      "literary_files_with_possible_modern_apparatus": 86,
+      "literary_files_with_possible_source_notices": 5,
+      "exact_duplicate_literary_files_after_removing_record_markers_and_whitespace": 0
+    },
+    "directly_cleared_harvard_editions": 0,
+    "directly_cleared_basis": "Harvard and Dataverse file-level evidence alone do not establish worldwide grants from the contributors of the upstream transcription.",
+    "chapter_measure": "The depositor's START fields can be physical chunks inside a historical chapter. Marker counts do not establish complete chapter or work counts.",
+    "rights_reference": "rights/rights-audit.json",
+    "manifest": "body-review.jsonl",
+    "last_bundle_attempt": {
+      "checked_at_epoch": 1796151482.0015721,
+      "status": "complete",
+      "verified_literary_candidates": 498
+    }
+  },
+  "local_audit_sha256": "1295a981cfd3f89bc93ac7df4463c50c8359fc16bac1a4e4f412933184af4573",
+  "file_doi_rights_blank": 906,
+  "original_finding": "Dataverse grants CC0 for the deposit. At the original predeposit site, the compiler disclaims its own rights and states almost all electronic texts came from third-party transcription and proofreading, without auditing all third-party rights. Identical source text and historical directory metadata establish lineage, not a global waiver by a third party. Existing independently open editions require their own source, license, and complete text or exact source-span match, then duplicate check.",
+  "upstream_links": {
+    "version": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.1?persistentId=doi:10.7910/DVN/GDYFAG",
+    "dataset_doi": "https://doi.org/10.7910/DVN/GDYFAG"
+  },
+  "notice_file_ids": [
+    {
+      "id": 2795643,
+      "title": "孤山再梦",
+      "sha256": "04718d1dd0f6194b4b08c00924752f1a6a932d5580e90e86e23930bcd4ee5f10",
+      "locations": [
+        39190
+      ]
+    },
+    {
+      "id": 2795565,
+      "title": "济公全传",
+      "sha256": "a6cdbae0fc7c536b606e5e81e81ac60cce9b18e9f91b9484d382b3ebc0483a28",
+      "locations": [
+        307750,
+        316503,
+        365234,
+        396076,
+        409532,
+        449620,
+        469770,
+        532447,
+        570480
+      ]
+    },
+    {
+      "id": 2795903,
+      "title": "走马春秋",
+      "sha256": "a595f1e6fe45a80765a86deb88ab0657ce37a8cfcfdbdb2cdd5956bcdb8b4a33",
+      "locations": [
+        64183
+      ]
+    },
+    {
+      "id": 2795684,
+      "title": "锋剑春秋",
+      "sha256": "d5fa82eda84e54888c53fecdd3be0b97db48396db3244e32e8522a8b2974dcc1",
+      "locations": [
+        117138
+      ]
+    },
+    {
+      "id": 2795310,
+      "title": "雪鸿泪史",
+      "sha256": "7c00cd55b3f3c6d5e78a683fe5a2c397ff10acf82f2d38bb3d2fd7862c1e9de6",
+      "locations": [
+        30693
+      ]
+    }
+  ],
+  "shared_passage_check": {
+    "compared_at": "2026-12-01T18:58:18.381413+00:00",
+    "active_atlas_edition_records": 729,
+    "reference_samples_including_deposit": 269974,
+    "candidates": 498,
+    "verified_candidate_bodies_compared": 498,
+    "pending_file_ids": [],
+    "files_with_at_least_50pct_input_windows_matching_one_atlas_version": 223,
+    "files_with_at_least_50pct_input_windows_matching_another_deposit_file": 91
+  }
+}

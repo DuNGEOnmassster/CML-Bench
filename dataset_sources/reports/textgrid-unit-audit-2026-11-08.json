@@ -1,0 +1,510 @@
+{
+  "time": "2026-11-08T01:42:18.907384+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261108-lrakmoim",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1450",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1450",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/bf342379efecd79e16b555874c40d22cf67eced863758cae616b66c21fa51737.xml",
+      "sha256": "ce41be40de10b2a5db6c93e39bd9d2df0067f4de266d35ef8eb465d15e590b8e",
+      "bytes": 658182,
+      "xml_id": "tg1450",
+      "title": "Die Wahlverwandtschaften",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "novel",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "66075b9cbd1af5945287906e91bce3be2773a34dc35cfdb6cc0d5ec8076440b0",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Romane/Die Wahlverwandtschaften",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1534",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1534",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/733ca78a4a19c748032f37470fc308acee0ed887cca135f637f569ce9adc27e8.xml",
+      "sha256": "9313c4a5354182c7fe2ddd978c2b4aa6f2604101ad5e389a6a3dd296f95c6bbe",
+      "bytes": 1592474,
+      "xml_id": "tg1534",
+      "title": "Wilhelm Meisters Lehrjahre",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "novel",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "de4d9ab852b804e2885d32e2abe7952cae20797eb99d9581fb9f4984ae6567dd",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Romane/Wilhelm Meisters Lehrjahre",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1450",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Romane/Die Wahlverwandtschaften",
+      "front_title_genre": "Johann Wolfgang Goethe Die Wahlverwandtschaften Ein Roman",
+      "parts": [
+        "Erster Teil",
+        "Zweiter Teil"
+      ],
+      "chapter_names_in_reading_order": [
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel",
+          "Funfzehntes Kapitel",
+          "Sechzehntes Kapitel",
+          "Siebzehntes Kapitel",
+          "Achtzehntes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel",
+          "Funfzehntes Kapitel",
+          "Sechzehntes Kapitel",
+          "Siebzehntes Kapitel",
+          "Achtzehntes Kapitel"
+        ]
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Erster Teil",
+          "opening": "Erster Teil Erstes Kapitel Erstes Kapitel Eduard – so nennen wir einen reichen Baron im besten Mannesalter – Eduard hatte in seiner Baumschule die schönste Stunde eines Aprilnachmittags zugebracht, um frisch erhaltene Pfropfreiser auf junge Stämme zu bringen. Sein Geschäft war eben vollendet; er legte die Gerätschaften in das Fu",
+          "closing": "und der Sieg gewiß. Ottilie, nachdem auch ihr Charlottens Geheimnis bekannt geworden, betroffen wie Eduard, und mehr, ging in sich zurück. Sie hatte nichts weiter zu sagen. Hoffen konnte sie nicht, und wünschen durfte sie nicht. Einen Blick jedoch in ihr Inneres gewährt uns ihr Tagebuch, aus dem wir einiges mitzuteilen gedenken."
+        },
+        {
+          "part": "Zweiter Teil",
+          "opening": "Zweiter Teil Erstes Kapitel Erstes Kapitel Im gemeinen Leben begegnet uns oft, was wir in der Epopöe als Kunstgriff des Dichters zu rühmen pflegen, daß nämlich, wenn die Hauptfiguren sich entfernen, verbergen, sich der Untätigkeit hingeben, gleich sodann schon ein Zweiter, Dritter, bisher kaum Bemerkter den Platz füllt und, inde",
+          "closing": "chte sie für Kirche und Schule, für den Geistlichen und den Schullehrer ansehnliche Stiftungen. So ruhen die Liebenden nebeneinander. Friede schwebt über ihrer Stätte, heitere, verwandte Engelsbilder schauen vom Gewölbe auf sie herab, und welch ein freundlicher Augenblick wird es sein, wenn sie dereinst wieder zusammen erwachen."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Erster Teil Erstes Kapitel Erstes Kapitel Eduard – so nennen wir einen reichen Baron im besten Mannesalter – Eduard hatte in seiner Baumschule die schönste Stunde eines Aprilnachmittags zugebracht, um frisch erhaltene Pfropfreiser auf junge Stämme zu bringen. Sein Geschäft war eben vollendet; er legte die Gerätschaften in das Futteral zusammen und betrachtete seine Arbeit mit Vergnügen, als der Gä",
+      "closing": " man wohl ihn selig nennen. Charlotte gab ihm seinen Platz neben Ottilien und verordnete, daß niemand weiter in diesem Gewölbe beigesetzt werde. Unter dieser Bedingung machte sie für Kirche und Schule, für den Geistlichen und den Schullehrer ansehnliche Stiftungen. So ruhen die Liebenden nebeneinander. Friede schwebt über ihrer Stätte, heitere, verwandte Engelsbilder schauen vom Gewölbe auf sie herab, und welch ein freundlicher Augenblick wird es sein, wenn sie dereinst wieder zusammen erwachen.",
+      "edition_metadata": "Erstdruck: Tübingen (Cotta) 1809 Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 242- Hamburg prose",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated complete novel edition with ordered parts and chapter boundaries; no claim of critical-edition textual completeness",
+      "language": "de",
+      "kind": "novel",
+      "underlying_edition_rights": "Provider explicitly describes underlying text as public domain; jurisdiction and editorial contribution review remain pending; research-only route=review"
+    },
+    {
+      "xml_id": "tg1534",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Romane/Wilhelm Meisters Lehrjahre",
+      "front_title_genre": "Johann Wolfgang Goethe Wilhelm Meisters Lehrjahre",
+      "parts": [
+        "Erstes Buch",
+        "Zweites Buch",
+        "Drittes Buch",
+        "Viertes Buch",
+        "Fünftes Buch",
+        "Sechstes Buch",
+        "Siebentes Buch",
+        "Achtes Buch"
+      ],
+      "chapter_names_in_reading_order": [
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel",
+          "Fünfzehntes Kapitel",
+          "Sechzehntes Kapitel",
+          "Siebzehntes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel",
+          "Funfzehntes Kapitel",
+          "Sechzehntes Kapitel",
+          "Siebzehntes Kapitel",
+          "Achtzehntes Kapitel",
+          "Neunzehntes Kapitel",
+          "Zwanzigstes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel",
+          "Eilftes Kapitel",
+          "Zwölftes Kapitel",
+          "Dreizehntes Kapitel",
+          "Vierzehntes Kapitel",
+          "Funfzehntes Kapitel",
+          "Sechzehntes Kapitel"
+        ],
+        [
+          "Bekenntnisse einer schönen Seele"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel"
+        ],
+        [
+          "Erstes Kapitel",
+          "Zweites Kapitel",
+          "Drittes Kapitel",
+          "Viertes Kapitel",
+          "Fünftes Kapitel",
+          "Sechstes Kapitel",
+          "Siebentes Kapitel",
+          "Achtes Kapitel",
+          "Neuntes Kapitel",
+          "Zehntes Kapitel"
+        ]
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Erstes Buch",
+          "opening": "Erstes Buch Erstes Kapitel Erstes Kapitel Das Schauspiel dauerte sehr lange. Die alte Barbara trat einigemal ans Fenster und horchte, ob die Kutschen nicht rasseln wollten. Sie erwartete Marianen, ihre schöne Gebieterin, die heute im Nachspiele, als junger Offizier gekleidet, das Publikum entzückte, mit größerer Ungeduld als son",
+          "closing": "mm' ich Dir nach. Höre, tu mir nicht wieder die schwarzgrünbraune Jacke an, Du siehst drin aus wie die Hexe von Endor. Hab' ich Dir nicht das weiße Negligé darum geschickt, daß ich ein weißes Schäfchen in meinen Armen haben will? Schick' mir Deine Zettel immer durch die alte Sibylle; die hat der Teufel selbst zur Iris bestellt.«"
+        },
+        {
+          "part": "Zweites Buch",
+          "opening": "Zweites Buch Erstes Kapitel Erstes Kapitel Jeder, der mit lebhaften Kräften vor unsern Augen eine Absicht zu erreichen strebt, kann, wir mögen seinen Zweck loben oder tadeln, sich unsre Teilnahme versprechen; sobald aber die Sache entschieden ist, wenden wir unser Auge sogleich von ihm weg; alles, was geendigt, was abgetan dalie",
+          "closing": " Gesichte. – »Mein Vater!« rief sie, »du willst mich nicht verlassen! willst mein Vater sein! – Ich bin dein Kind!« Sanft fing vor der Türe die Harfe an zu klingen; der Alte brachte seine herzlichsten Lieder dem Freunde zum Abendopfer, der, sein Kind immer fester in Armen haltend, des reinsten, unbeschreiblichsten Glückes genoß."
+        },
+        {
+          "part": "Drittes Buch",
+          "opening": "Drittes Buch Erstes Kapitel Erstes Kapitel Kennst du das Land, wo die Zitronen blühn, Im dunkeln Laub die Goldorangen glühn, Ein sanfter Wind vom blauen Himmel weht, Die Myrte still und hoch der Lorbeer steht, Kennst du es wohl? Dahin! Dahin Möcht' ich mit dir, o mein Geliebter, ziehn! Kennst du das Haus? auf Säulen ruht sein Da",
+          "closing": "n nahm und ihn mit einem unbeschreiblichen Blicke ansah, setzte sie mit der lieblichsten Stimme hinzu: »Fliehen Sie mich, wenn Sie mich lieben!« Wilhelm war aus dem Zimmer und wieder auf seiner Stube, eh' er wußte, wo er sich befand. Die Unglücklichen! Welche sonderbare Warnung des Zufalls oder der Schickung riß sie auseinander?"
+        },
+        {
+          "part": "Viertes Buch",
+          "opening": "Viertes Buch Erstes Kapitel Erstes Kapitel Laertes stand nachdenklich am Fenster und blickte, auf seinen Arm gestützt, in das Feld hinaus. Philine schlich über den großen Saal herbei, lehnte sich auf den Freund und verspottete sein ernsthaftes Ansehen. »Lache nur nicht«, versetzte er, »es ist abscheulich, wie die Zeit vergeht, w",
+          "closing": "g durch den Ballen gerade unter dem Daumen teilte die Lebenslinie und lief gegen den kleinen Finger aus. Sie verband ihn still und mit einer nachdenklichen Bedeutsamkeit in sich gekehrt. Er fragte einigemal: »Beste, wie konnten Sie Ihren Freund verletzen?« »Still«, erwiderte sie, indem sie den Finger auf den Mund legte; »still!«"
+        },
+        {
+          "part": "Fünftes Buch",
+          "opening": "Fünftes Buch Erstes Kapitel Erstes Kapitel So hatte Wilhelm zu seinen zwei kaum geheilten Wunden abermals eine frische dritte, die ihm nicht wenig unbequem war. Aurelie wollte nicht zugeben, daß er sich eines Wundarztes bediente; sie selbst verband ihn unter allerlei wunderlichen Reden, Zeremonien und Sprüchen und setzte ihn dad",
+          "closing": " der Sonne Lauf Die finstre Nacht, und sie muß sich erhellen; Der harte Fels schließt seinen Busen auf, Mißgönnt der Erde nicht die tiefverborgnen Quellen. Ein jeder sucht im Arm des Freundes Ruh', Dort kann die Brust in Klagen sich ergießen; Allein ein Schwur drückt mir die Lippen zu, Und nur ein Gott vermag sie aufzuschließen."
+        },
+        {
+          "part": "Sechstes Buch",
+          "opening": "Sechstes Buch Bekenntnisse einer schönen Seele Bekenntnisse einer schönen Seele Bis in mein achtes Jahr war ich ein ganz gesundes Kind, weiß mich aber von dieser Zeit so wenig zu erinnern als von dem Tage meiner Geburt. Mit dem Anfange des achten Jahres bekam ich einen Blutsturz, und in dem Augenblick war meine Seele ganz Empfin",
+          "closing": "dieses Glück schuldig bin und daß ich an diese Vorzüge nur mit Demut denken darf. Denn niemals werde ich in Gefahr kommen, auf mein eignes Können und Vermögen stolz zu werden, da ich so deutlich erkannt habe, welch Ungeheuer so in jedem menschlichen Busen, wenn eine höhere Kraft uns nicht bewahrt, sich erzeugen und nähren könne."
+        },
+        {
+          "part": "Siebentes Buch",
+          "opening": "Siebentes Buch Erstes Kapitel Erstes Kapitel Der Frühling war in seiner völligen Herrlichkeit erschienen; ein frühzeitiges Gewitter, das den ganzen Tag gedrohet hatte, ging stürmisch an den Bergen nieder, der Regen zog nach dem Lande, die Sonne trat wieder in ihrem Glanze hervor, und auf dem grauen Grunde erschien der herrliche ",
+          "closing": "ie Arme und drückte ihn an sein Herz. »Ja, ich fühl's«, rief er aus, »du bist mein! Welche Gabe des Himmels habe ich meinen Freunden zu verdanken! Wo kommst du her, mein Kind, gerade in diesem Augenblick?« »Fragen Sie nicht!« sagte der Abbé. »Heil dir, junger Mann! deine Lehrjahre sind vorüber; die Natur hat dich losgesprochen.«"
+        },
+        {
+          "part": "Achtes Buch",
+          "opening": "Achtes Buch Erstes Kapitel Erstes Kapitel Felix war in den Garten gesprungen, Wilhelm folgte ihm mit Entzücken, der schönste Morgen zeigte jeden Gegenstand mit neuen Reizen, und Wilhelm genoß den heitersten Augenblick. Felix war neu in der freien und herrlichen Welt, und sein Vater nicht viel bekannter mit den Gegenständen, nach",
+          "closing": "wenn ich dich ansehe: du kommst mir vor wie Saul, der Sohn Kis, der ausging, seines Vaters Eselinnen zu suchen, und ein Königreich fand.« »Ich kenne den Wert eines Königreichs nicht«, versetzte Wilhelm, »aber ich weiß, daß ich ein Glück erlangt habe, das ich nicht verdiene, und das ich mit nichts in der Welt vertauschen möchte.«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Erstes Buch Erstes Kapitel Erstes Kapitel Das Schauspiel dauerte sehr lange. Die alte Barbara trat einigemal ans Fenster und horchte, ob die Kutschen nicht rasseln wollten. Sie erwartete Marianen, ihre schöne Gebieterin, die heute im Nachspiele, als junger Offizier gekleidet, das Publikum entzückte, mit größerer Ungeduld als sonst, wenn sie ihr nur ein mäßiges Abendessen vorzusetzen hatte; diesmal",
+      "closing": "ke des höchsten Glücks an jene Zeiten!« »Deren Ihr Euch nicht schämen solltet, so wenig man sich seiner Abkunft zu schämen hat. Die Zeiten waren gut, und ich muß lachen, wenn ich dich ansehe: du kommst mir vor wie Saul, der Sohn Kis, der ausging, seines Vaters Eselinnen zu suchen, und ein Königreich fand.« »Ich kenne den Wert eines Königreichs nicht«, versetzte Wilhelm, »aber ich weiß, daß ich ein Glück erlangt habe, das ich nicht verdiene, und das ich mit nichts in der Welt vertauschen möchte.«",
+      "edition_metadata": "Erstdruck: Berlin (Unger) 1795–1796. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 9- Hamburg prose",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated complete novel edition with ordered parts and chapter boundaries; no claim of critical-edition textual completeness",
+      "language": "de",
+      "kind": "novel",
+      "underlying_edition_rights": "Provider explicitly describes underlying text as public domain; jurisdiction and editorial contribution review remain pending; research-only route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1446",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": [
+        {
+          "locator": "body/div[2]/div[1]/div[5]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        }
+      ],
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "retry_condition": "Versioned extractor fix tested before any admission; no selective chapter omission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Verne,-Jules.xml:tg3",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": [
+        {
+          "locator": "body/div[2]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[3]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[4]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        }
+      ],
+      "leaked_heading_count": 21,
+      "source_member_sha256": "c3265a0f0761c9cf9eade0286013037064c957596bbc32b2d4337ec407a9b7ce",
+      "retry_condition": "Versioned extractor fix tested before any admission; no selective chapter omission"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Verne,-Jules.xml:tg110",
+      "reason": "footnote_section_headings_leak_into_current_body_extractor",
+      "evidence": [
+        {
+          "locator": "body/div[9]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[10]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[33]/div[1]/div[1]/head[0]",
+          "text": "Fußnoten",
+          "type": "source_text",
+          "speaker": null
+        }
+      ],
+      "leaked_heading_count": 7,
+      "source_member_sha256": "c3265a0f0761c9cf9eade0286013037064c957596bbc32b2d4337ec407a9b7ce",
+      "retry_condition": "Versioned extractor fix tested before any admission; no selective chapter omission"
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-08",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official page opened successfully via web on this run; subsequent urllib, curl and web re-fetch attempts timed out. Saved HTML bytes remain the hash-pinned 2026-11-07 snapshot.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1450",
+      "title": "Die Wahlverwandtschaften",
+      "source_internal_new_segments": 235,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 1088
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1534",
+      "title": "Wilhelm Meisters Lehrjahre",
+      "source_internal_new_segments": 560,
+      "quality_rejections": {},
+      "source_block_count": 2706
+    }
+  ],
+  "temporary_validated_research_segments": 795,
+  "existing_global_exact_overlap_at_audit": 547,
+  "potential_new_global_segments_at_audit": 248,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6120803,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-08T01:42:30.713991+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "b611b53e01be2052981b4c4eccef3ddc54e0b4c510e615e20b4a2a7365277e95",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373549,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "6c432f8dd1e713b450e82d90f7b43061fedfe9bc8ab0ee9a45365bbf128aa9de",
+      "full-tests.log": "7df42db0f61238b3edd8b6972a59da226a356d301070230a5499e00762e1fed7"
+    }
+  },
+  "free_bytes_at_publication": 511025205248,
+  "source_manifest_receipt_count_after": 8,
+  "live_import_verified_at": "2026-11-08T01:44:15.109691+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1450",
+      "state": "complete",
+      "valid_segments": 235,
+      "new_segments": 94,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1534",
+      "state": "complete",
+      "valid_segments": 560,
+      "new_segments": 154,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121051,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 248,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "e7ad17a3337268e707540a4cdaedebb0952039ddef0ab69371a48bdb21e233a4",
+    "publish_batch.py": "953297d61146d1a23caa79e059f2453f9c666f54e973dccd1a65ea6f6ca4bd19",
+    "finalize_batch.py": "f35e9e39a1ec9032f968aa6e0470739ebc73f694772a5cc81a7f544f20a692da"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-08T01:44:15.111096+00:00",
+  "free_bytes_after_run": 511007367168
+}

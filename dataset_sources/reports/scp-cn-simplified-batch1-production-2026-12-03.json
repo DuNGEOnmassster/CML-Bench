@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-03T08:51:02.784224+00:00",
+  "run_id": "scp-cn-simplified-batch1-2026-12-03-run27",
+  "baseline_global_segments": 6249059,
+  "after_global_segments": 6253723,
+  "net_new_global_segments": 4664,
+  "benchmark_ready_segments": 0,
+  "target_segments": 10000000,
+  "remaining_segments": 3746277,
+  "primary_zh": {
+    "records": 1794,
+    "processed_records": 1785,
+    "valid_segment_links": 48824,
+    "unique_segments_first_seen": 48005
+  },
+  "scp_cn_fiction_summary": {
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "native_simplified_only": true,
+    "no_script_conversion": true,
+    "min_rating": 25,
+    "by_state": {
+      "complete": {
+        "records": 998,
+        "valid_segments": 4664,
+        "new_segments": 4664
+      },
+      "rejected": {
+        "records": 2,
+        "valid_segments": 0,
+        "new_segments": 0
+      }
+    },
+    "rejected_records": [
+      {
+        "record_id": "scp_cn_fiction:another-login@ba065c726983",
+        "error": "no_quality_segments:{\"low_letter_ratio\": 2}"
+      },
+      {
+        "record_id": "scp_cn_fiction:memetic-storm@8f2f78a13541",
+        "error": "malformed XML"
+      }
+    ]
+  },
+  "reconciliation": {
+    "count_segments": 6253723,
+    "sum_record_new_segments": 6253723,
+    "counters": {
+      "validated_research_segments": 6253723,
+      "benchmark_ready_segments": 0
+    },
+    "segment_stats_validated": 6253723
+  }
+}

@@ -1,0 +1,801 @@
+{
+  "schema_version": "1.0",
+  "policy": "worldwide-open-training-and-evaluation",
+  "implementation_flags": {
+    "implemented_discovery": "A reproducible connector is tracked in this repository for candidate metadata discovery.",
+    "implemented_acquisition": "A reproducible full-text transfer path is tracked in dataset_sources/acquire.py; this does not mean the asset is rights-cleared or release-ready. Local gitignored one-off audits do not set this flag."
+  },
+  "sources": [
+    {
+      "id": "gutenberg",
+      "name": "Project Gutenberg",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play",
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Predominantly US public-domain text; individual copyrighted exceptions. Catalog metadata public domain.",
+      "access_method": "Official bulk CSV/RDF and designated mirrors/robot interface; do not crawl ebook landing pages.",
+      "evidence_urls": [
+        "https://www.gutenberg.org/policy/permission",
+        "https://www.gutenberg.org/policy/license",
+        "https://www.gutenberg.org/policy/robot_access.html",
+        "https://www.gutenberg.org/ebooks/offline_catalogs.html"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Check original, translation, edition and jurisdiction. Issued date is ebook release date, not original publication.",
+      "implemented_discovery": true,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "dracor",
+      "name": "DraCor (24 live corpora observed; per-corpus licenses)",
+      "kinds": [
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Most corpora advertise CC0; exceptions include Folger-derived CC BY-NC material. Encoding license does not settle all underlying rights.",
+      "access_method": "Official API v1 /corpora and /corpora/{name}; reviewed TEI from pinned repositories.",
+      "evidence_urls": [
+        "https://dracor.org/doc/corpora",
+        "https://github.com/dracor-org/dracor-api/blob/main/api.yaml",
+        "https://github.com/dracor-org/shakedracor"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Resolve every corpus and play license; never inherit the platform default blindly. Live French corpus declares CC BY-NC-SA 4.0; keep it out of the default open training track.",
+      "implemented_discovery": true
+    },
+    {
+      "id": "eltec",
+      "name": "European Literary Text Collection",
+      "kinds": [
+        "novel"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "English corpus states original texts public domain, markup CC BY 4.0; inspect each language collection and edition.",
+      "access_method": "Official per-language GitHub metadata TSV; pin commit before text ingestion.",
+      "evidence_urls": [
+        "https://www.distant-reading.net/eltec/",
+        "https://github.com/COST-ELTeC/ELTeC-eng"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Curated multilingual novels. Existing digitizations include different providers; avoid double counting Gutenberg/other mirrors.",
+      "implemented_discovery": true
+    },
+    {
+      "id": "standardebooks",
+      "name": "Standard Ebooks",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Source text believed public domain in US; producer dedicates its own work to public domain.",
+      "access_method": "Commit-pinned official GitHub source repositories; verify complete saved source tree, OPF spine, LICENSE and per-file hashes.",
+      "evidence_urls": [
+        "https://standardebooks.org/about",
+        "https://github.com/standardebooks"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "High-quality editions; worker admits only unambiguous OPF prose-fiction bodymatter and rejects mixed/incomplete books. Often same works as Gutenberg. Global underlying copyright still needs assessment.",
+      "implemented_discovery": true
+    },
+    {
+      "id": "wikisource",
+      "name": "Wikisource (including Chinese and multilingual editions)",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play",
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Public-domain works and individually licensed contributions/translations; not one license for every text.",
+      "access_method": "Official MediaWiki revision API with explicitly audited work plan; saved per-response SHA and manifest-derived version ID. No general site crawl.",
+      "evidence_urls": [
+        "https://wikisource.org/wiki/Help:Copyright",
+        "https://dumps.wikimedia.org/"
+      ],
+      "checked_on": "2026-11-19",
+      "review_note": "Chinese route: explicit item audit only; pinned work/Index/Page revisions, quality3/4, complete direct scan-page ranges, strict offline TEI derivation and source offsets. Unknown markup, partial ranges, missing/low-quality pages rejected. CC BY-SA contribution layer plus underlying edition/jurisdiction review; never benchmark release approval.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "aozora",
+      "name": "Aozora Bunko",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Copyright-expired works and works made available with author permission coexist.",
+      "access_method": "Official catalog and sanctioned source files.",
+      "evidence_urls": [
+        "https://www.aozora.gr.jp/guide/kijyunn.html",
+        "https://www.aozora.gr.jp/guide/shuuroku.html"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Japanese public-domain determination is not worldwide clearance; author permission to host is not permission to redistribute.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "soranoha",
+      "name": "Soranoha (rights-assessed Aozora Bunko TEI editions)",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "The corpus admits Aozora works after an item-level rights assessment; Soranoha's TEI, plaintext, catalog and manifests are CC0, while any underlying CC BY work retains that license.",
+      "access_method": "Versioned bulk TEI/plaintext archives, catalog and signed release manifest from the project site or its archived release deposit.",
+      "evidence_urls": [
+        "https://soranoha.org/start-here",
+        "https://soranoha.org/rights",
+        "https://soranoha.org/history"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "The 2026-11-06 local snapshot contains 17,308 catalog records and paired TEI/plaintext payloads; one TEI body is empty and two records share a source-content hash. Retain every work's underlying rights statement and release hash; Japanese public-domain status still needs the distribution jurisdiction decision required by this project.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "tcp_eebo",
+      "name": "Early English Books Online - Text Creation Partnership",
+      "kinds": [
+        "stage_play",
+        "prose_fiction",
+        "historical_text"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "TCP states that both EEBO phases are public-domain transcriptions with no use restrictions; commercial page images are not included and remain separately restricted.",
+      "access_method": "Officially documented bulk P4 XML archive; preserve TCP identifiers, TEI headers and archive provenance.",
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://www.textpartnership.net/pages/about-the-tcp.html",
+        "https://github.com/textcreationpartnership/Texts"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "About 65,000 manually keyed monographic texts, not 65,000 novels. Classify genre after acquisition, exclude incomplete/unreleased files from quality-passed counts, and do not fetch or redistribute the underlying ProQuest images.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "tcp_ecco",
+      "name": "Eighteenth Century Collections Online - Text Creation Partnership",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "prose_fiction",
+        "historical_text"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "TCP distributes the transcriptions without use restrictions; its public P5 repository is CC0. Underlying commercial page images are outside the release.",
+      "access_method": "Officially documented bulk XML archive or pinned CC0 public repository.",
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://github.com/Text-Creation-Partnership/ECCO-TCP"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "Roughly 3,000 complete transcriptions across many genres; record literary classification separately from the source collection identity.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "tcp_evans",
+      "name": "Evans Early American Imprints - Text Creation Partnership",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "prose_fiction",
+        "historical_text"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "TCP distributes the transcriptions without use restrictions; its public P5 repository is CC0. Underlying Readex page images are outside the release.",
+      "access_method": "Officially documented bulk XML archive or pinned CC0 public repository.",
+      "evidence_urls": [
+        "https://www.textpartnership.net/pages/faq.html",
+        "https://github.com/Text-Creation-Partnership/Evans-TCP"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "Roughly 5,000 complete transcriptions across many genres; preserve edition metadata and distinguish monographs, pamphlets and literary works.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "textgrid",
+      "name": "TextGrid Repository",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Per-object licensing and upstream edition review required; no platform-wide text clearance assumed.",
+      "access_method": "Repository metadata and TEI export.",
+      "evidence_urls": [
+        "https://www.textgridrep.org/?lang=en",
+        "https://textgridrep.de/browse/47bv7.0",
+        "https://textgridrep.org/docs/shelf"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "The specific Digital Library literature v2 archive declares its TEI annotations and metadata CC BY 3.0 (TextGrid/Editura attribution) and describes the underlying plain texts as public domain. Its provider work markers include poems, letters and short forms, so they are text units rather than books. Other TextGrid collections still require per-object review.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "dta",
+      "name": "Deutsches Textarchiv",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Inspect each TEI availability statement; no inferred license from documentation or repository code.",
+      "access_method": "DTA/TEI downloads after per-edition access and license review.",
+      "evidence_urls": [
+        "https://www.deutschestextarchiv.de/",
+        "https://deutschestextarchiv.github.io/dtabf/einfuehrung.html",
+        "https://github.com/deutschestextarchiv/DiBiLit-Korpus"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "The acquired DiBiLit repository is explicitly CC BY-SA 4.0 and contains 2,084 genre-labelled text TEI files; it derives from the same Digital Library lineage as TextGrid and must be treated as an edition variant rather than 2,084 automatically new works. Other DTA holdings still require item-level verification.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "perseus",
+      "name": "Perseus Digital Library canonical Greek and Latin literature",
+      "kinds": [
+        "stage_play",
+        "prose_fiction",
+        "historical_text"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Canonical repositories are generally CC BY-SA 4.0 unless otherwise indicated, while the provider states that individual materials have varying copyright status; inspect each edition header and retain attribution/ShareAlike obligations.",
+      "access_method": "Commit-pinned official PerseusDL canonical Git repositories; retain only parseable, nonempty edition XML after per-file review.",
+      "evidence_urls": [
+        "https://github.com/PerseusDL/canonical-greekLit",
+        "https://github.com/PerseusDL/canonical-latinLit"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "The repositories contain multiple languages and editions of the same canonical work plus CTS metadata. Legacy files may require external entities or be malformed; alternate editions are not additional intellectual works.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "blender",
+      "name": "Blender Studio open films",
+      "kinds": [
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Studio content generally CC BY; exact script asset, credits and exceptions must be checked.",
+      "access_method": "Official film project and script asset download, where available.",
+      "evidence_urls": [
+        "https://studio.blender.org/remixing/",
+        "https://studio.blender.org/projects/sintel/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Modern authored film material, small yield. A film license or visible Script tab is not proof of an accessible licensed screenplay. Some access may require subscription.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "rightsholder",
+      "name": "Direct rightsholder/film-school/playwright contributions",
+      "kinds": [
+        "screenplay",
+        "stage_play",
+        "novel"
+      ],
+      "route": "permission",
+      "priority": "P0",
+      "rights_summary": "Obtain worldwide public license from all necessary owners for the exact edition, translations and contributions.",
+      "access_method": "Voluntary delivered files with hash-bound public grant; no outreach sent by this tool.",
+      "evidence_urls": [
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Priority route for contemporary screenplays and new unseen evaluation works; commissioning and incentives require separate budget.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "loc",
+      "name": "Library of Congress / National Screening Room",
+      "kinds": [
+        "film",
+        "screenplay",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Item-specific rights; no known US restrictions on much of the film collection, with exceptions and possible foreign rights.",
+      "access_method": "Official JSON API/catalog and authorized assets.",
+      "evidence_urls": [
+        "https://www.loc.gov/collections/national-screening-room/about-this-collection/rights-and-access/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Film is not screenplay. Keep derived ASR/subtitles and original script assets separate; do not infer script rights from film rights.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "internet_archive",
+      "name": "Internet Archive / Prelinger and text collections",
+      "kinds": [
+        "film",
+        "screenplay",
+        "novel",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Uploader license declarations are not guaranteed by the Archive.",
+      "access_method": "Official metadata API; open files only after independent provenance review.",
+      "evidence_urls": [
+        "https://archivesupport.zendesk.com/hc/en-us/articles/360014759692-Rights"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "No borrowing, DRM, controlled lending or login-gated copies in this pipeline. Film/subtitle content is a separate auxiliary track.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "common_pile_pre1929",
+      "name": "Common Pile Pre-1929 Books (Internet Archive OCR)",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "prose_fiction",
+        "historical_text"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "The collection identifies US-published pre-1929 public-domain volumes through HathiFiles and supplies OCR fetched from Internet Archive; its maintainers explicitly warn that source metadata or license assignment can still be wrong.",
+      "access_method": "Versioned Hugging Face JSONL-GZIP shards with the Internet Archive identifier and bibliographic provenance retained per volume.",
+      "evidence_urls": [
+        "https://huggingface.co/datasets/common-pile/pre_1929_books",
+        "https://huggingface.co/datasets/common-pile/pre_1929_books_filtered",
+        "https://arxiv.org/abs/2506.05209"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "Prefer the provider's filtered/deduplicated snapshot (card: 124,898 documents; pinned plan: 26 shards and about 16.6 GB compressed) over the raw snapshot (about 137,000 records; 77 shards and about 25.3 GB compressed). Both remain OCR volumes across all subjects, not novels. Keep this Bronze tier separate from keyed/proofread text; run item-level rights review, genre classification, completeness/OCR scoring and edition/work deduplication before any release count.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "gallica",
+      "name": "BnF / Gallica",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P2",
+      "rights_summary": "Metadata open-license terms and digitized-document reuse conditions are different; commercial reuse may require permission/fees.",
+      "access_method": "BnF metadata API/OAI; item-level rights and acquisition review before text.",
+      "evidence_urls": [
+        "https://www.bnf.fr/fr/conditions-de-reutilisations-des-donnees-de-la-bnf",
+        "https://www.bnf.fr/fr/faire-une-utilisation-commerciale-dune-reproduction"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "No blanket public-domain-to-global-reuse conversion.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "hathitrust",
+      "name": "HathiTrust / HTRC",
+      "kinds": [
+        "novel",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P2",
+      "rights_summary": "Rights and access depend on volume, geography, digitizer and institution; research access is not redistribution permission.",
+      "access_method": "Bibliographic metadata; approved dataset request/API where eligible.",
+      "evidence_urls": [
+        "https://htrc.atlassian.net/wiki/spaces/COM/pages/43293057/HTRC%20data%20access"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Non-consumptive or institution-only access cannot be exported as open text.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "folger",
+      "name": "Folger Digital Texts / ShakeDraCor",
+      "kinds": [
+        "stage_play"
+      ],
+      "route": "permission",
+      "priority": "P2",
+      "rights_summary": "CC BY-NC 3.0 for these edited Shakespeare texts.",
+      "access_method": "Obtain a different applicable grant or choose another independently cleared edition.",
+      "evidence_urls": [
+        "https://www.folger.edu/copyright-policy/",
+        "https://github.com/dracor-org/shakedracor"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Not eligible for the default commercial-capable open track; do not strip edition license because Shakespeare is old.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "imsdb",
+      "name": "IMSDb",
+      "kinds": [
+        "screenplay"
+      ],
+      "route": "permission",
+      "priority": "P2",
+      "rights_summary": "No general worldwide redistribution/training grant established.",
+      "access_method": "Discovery and rightsholder permission only; no default crawler.",
+      "evidence_urls": [
+        "https://imsdb.com/",
+        "https://imsdb.com/submit.html"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "A public reading copy does not establish ownership or onward dataset rights.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "dailyscript",
+      "name": "Daily Script",
+      "kinds": [
+        "screenplay"
+      ],
+      "route": "permission",
+      "priority": "P2",
+      "rights_summary": "Homepage limits scripts to educational purposes.",
+      "access_method": "Contact rightsholder for suitable grant; no default crawler.",
+      "evidence_urls": [
+        "https://www.dailyscript.com/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Excluded from open training/full-text release absent a separate grant.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "simplyscripts",
+      "name": "SimplyScripts",
+      "kinds": [
+        "screenplay",
+        "stage_play"
+      ],
+      "route": "permission",
+      "priority": "P2",
+      "rights_summary": "Links to professional, amateur, unproduced scripts and transcripts; permissions vary per author/host.",
+      "access_method": "Find authors/official studio assets; obtain exact-edition grant.",
+      "evidence_urls": [
+        "https://www.simplyscripts.com/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Potential author recruitment channel, not a globally licensed corpus.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "scriptslug",
+      "name": "Script Slug",
+      "kinds": [
+        "screenplay"
+      ],
+      "route": "excluded",
+      "priority": "P2",
+      "rights_summary": "Current Terms sections 2 and 9 restrict copying and prohibit automated collection/AI dataset creation without written permission.",
+      "access_method": "No automated collection.",
+      "evidence_urls": [
+        "https://www.scriptslug.com/legal"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Checked current terms, not merely ai.txt. Reconsider only through a documented policy change and explicit grant.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "kinds": [
+        "metadata"
+      ],
+      "route": "metadata",
+      "priority": "P0",
+      "rights_summary": "Structured entity data CC0; no screenplay/novel text rights.",
+      "access_method": "SPARQL, entity APIs or dumps.",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Wikidata:Licensing",
+        "https://www.wikidata.org/wiki/Help:Data_access"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Identity and film–novel–play adaptation graph; do not use descriptions as script targets.",
+      "implemented_discovery": true
+    },
+    {
+      "id": "openlibrary",
+      "name": "Open Library",
+      "kinds": [
+        "metadata"
+      ],
+      "route": "metadata",
+      "priority": "P1",
+      "rights_summary": "Bibliographic discovery; book-file rights independent.",
+      "access_method": "Official APIs for limited lookups, monthly dumps for bulk.",
+      "evidence_urls": [
+        "https://openlibrary.org/developers/api"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Work/edition/author identity; a readable or borrowable book is not an open-data grant.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana",
+      "kinds": [
+        "metadata"
+      ],
+      "route": "metadata",
+      "priority": "P1",
+      "rights_summary": "Metadata CC0; linked digital objects governed by their own edm:rights.",
+      "access_method": "Official API (key required); no content permission inferred.",
+      "evidence_urls": [
+        "https://www.europeana.eu/en/rights/usage-guidelines-for-metadata",
+        "https://www.europeana.eu/en/apis"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Discover institutions and authoritative item rights; partition metadata from text.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo research deposits",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P2",
+      "rights_summary": "Per-record licenses required; uploader must have underlying rights.",
+      "access_method": "Official records API and version DOI after review.",
+      "evidence_urls": [
+        "https://about.zenodo.org/policies/",
+        "https://support.zenodo.org/help/en-gb/2-content/21-can-i-get-permission-to-use-a-specific-record"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Search for deposited drama/literary corpora; a permissive dataset label cannot relicense third-party scripts.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "osf",
+      "name": "OSF research deposits",
+      "kinds": [
+        "novel",
+        "stage_play",
+        "screenplay"
+      ],
+      "route": "review",
+      "priority": "P2",
+      "rights_summary": "Project/file license and depositor authority must be reviewed independently.",
+      "access_method": "Official public project metadata; approved files only.",
+      "evidence_urls": [
+        "https://osf.io/terms-of-use/"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "Repository discovery, not a new independent source when duplicating another corpus.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "dta_dibilit",
+      "name": "DTA DiBiLit",
+      "kinds": [
+        "novel",
+        "prose_fiction",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Official corpus declares CC BY-SA 4.0; retain attribution, ShareAlike, item identity and release review.",
+      "access_method": "Commit-pinned official deutschestextarchiv/DiBiLit-Korpus TEI files with manifest SHA-256.",
+      "evidence_urls": [
+        "https://github.com/deutschestextarchiv/DiBiLit-Korpus"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "Provider genre directories distinguish literary candidates from essays and scientific texts. Overlaps TextGrid; global content dedup remains required.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "dta_nschatz",
+      "name": "DTA Neuer Deutscher Novellenschatz",
+      "kinds": [
+        "prose_fiction"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Official TEI corpus declares CC BY-SA 4.0; corrected OCR and item/release review remain distinct.",
+      "access_method": "Commit-pinned official deutschestextarchiv/nschatz_deu TEI files with manifest SHA-256.",
+      "evidence_urls": [
+        "https://github.com/deutschestextarchiv/nschatz_deu"
+      ],
+      "checked_on": "2026-11-06",
+      "review_note": "70 novella texts; overlap and alternate-edition checks remain required. No benchmark release approval inferred.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "moviesum",
+      "name": "MovieSum (legacy only)",
+      "kinds": [
+        "screenplay"
+      ],
+      "route": "excluded",
+      "priority": "P2",
+      "rights_summary": "Not a source for this expansion, by project scope.",
+      "access_method": "Legacy comparison/decontamination inventory only.",
+      "evidence_urls": [
+        "https://github.com/DuNGEOnmassster/CML-Bench/pull/1"
+      ],
+      "checked_on": "2026-10-12",
+      "review_note": "No new acquisition or inclusion, even if a manifest labels it approved.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "kanripo",
+      "name": "Kanseki Repository (漢籍リポジトリ)",
+      "kinds": [
+        "prose_fiction"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Selected historical Wenyuange WYG texts; Kanripo electronic transcription credited under CC BY-SA 4.0.",
+      "access_method": "Official commit snapshots, SHA-256 per original volume and derived TEI, persistent page/line concordance.",
+      "evidence_urls": [
+        "https://github.com/kanripo",
+        "https://github.com/kanripo/KR-Catalog"
+      ],
+      "checked_on": "2026-12-02",
+      "review_note": "Only individually selected narrative transcriptions with edition and attribution evidence.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "shiqu",
+      "name": "石渠 Shiqu · Wikisource edition snapshots",
+      "kinds": [
+        "prose_fiction",
+        "novel"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Premodern originals with CC BY-SA 4.0 Wikisource transcription and credited immutable edition/reading sequence.",
+      "access_method": "Pinned catalog, source notices, SHA-256 per HTML page, oldid source locator and per-edition determinate parser.",
+      "evidence_urls": [
+        "https://github.com/yysun/shiqu",
+        "https://zh.wikisource.org/wiki/Wikisource:版权信息"
+      ],
+      "checked_on": "2026-12-02",
+      "review_note": "Only reviewed historical fiction under explicit per-edition attribution and share-alike terms.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "openguji",
+      "name": "開源古籍 OpenGuji",
+      "kinds": [
+        "prose_fiction",
+        "novel",
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Source/version-specific historical original rights and digital CC BY-SA evidence. Noncommercial/unknown licenses and OCR excluded.",
+      "access_method": "Pinned upstream Git manifest, reading index, raw chapter blobs, credits and chapter source revisions, preserved edition SHA-256.",
+      "evidence_urls": [
+        "https://github.com/open-guji/book-text",
+        "https://www.openguji.com/"
+      ],
+      "checked_on": "2026-12-02",
+      "review_note": "Keep curated genre, chapter order, version identity and exact text hashes; never count inventories.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "textcourt",
+      "name": "Oxford TEXTCOURT Drama Scripts",
+      "kinds": [
+        "stage_play"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Edition-specific Oxford CC BY-SA 4.0 XML with contributor attribution, historical source and changes.",
+      "access_method": "Offline review of immutable Oxford DOI versions and cached XML/metadata hashes.",
+      "evidence_urls": [
+        "https://portal.sds.ox.ac.uk/Textcourt_Drama_Scripts",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "checked_on": "2026-12-02",
+      "review_note": "Only explicitly reviewed complete script editions and their performance lines.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "wikimedia_facsimile",
+      "name": "Independently transcribed historical Chinese facsimiles held on Wikimedia Commons",
+      "kinds": [
+        "prose_fiction"
+      ],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Individual public-domain historical imprints and scan rights are bound to cached page evidence. The diplomatic transcription is independently made from the page image.",
+      "access_method": "Checked historical imprints, immutable PDF, source page and an edition-specific transcript receipt for every included span.",
+      "evidence_urls": [
+        "https://commons.wikimedia.org/wiki/Template:PD-scan",
+        "https://commons.wikimedia.org/wiki/Commons:Licensing"
+      ],
+      "checked_on": "2026-12-02",
+      "review_note": "The cleared title, numbered pages and transcribed scope are verified per edition.",
+      "implemented_discovery": false
+    },
+    {
+      "id": "harvard_dataverse_gdyfag",
+      "name": "Harvard Dataverse · Vierthaler Chinese literary source files",
+      "kinds": ["prose_fiction", "stage_play"],
+      "route": "review",
+      "priority": "P1",
+      "rights_summary": "Public bibliographic metadata from the released Dataverse deposit. Transcription and edition status await item review.",
+      "access_method": "Version 1.1 file DOIs, original file IDs, publisher MD5 checksums and file-level provenance.",
+      "evidence_urls": ["https://doi.org/10.7910/DVN/GDYFAG"],
+      "checked_on": "2026-12-02",
+      "review_note": "Each catalog entry represents one source file. Catalog-only records contribute zero reading editions and research segments.",
+      "implemented_discovery": false,
+      "implemented_acquisition": false
+    },
+    {
+      "id": "zh_wikisource_editions",
+      "name": "中文維基文庫 · 固定修訂戲曲與公版小說",
+      "kinds": [
+        "stage_play",
+        "novel",
+        "prose_fiction"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Globally public-domain originals (premodern or authors deceased <= 1955) with CC BY-SA 4.0 zh.wikisource transcription layer and revision-pinned oldid attribution.",
+      "access_method": "Official zh.wikisource MediaWiki parse/revision API with pinned oldid per section, raw SHA-256 receipts, and deterministic TEI derivation.",
+      "evidence_urls": [
+        "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "checked_on": "2026-12-03",
+      "review_note": "Audited Chinese stage plays (Yuan zaju, Ming chuanqi) and globally public-domain Chinese novels; release review remains pending.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    },
+    {
+      "id": "scp_cn_fiction",
+      "name": "SCP 基金會中文分部 · 原生簡體原創故事（CC BY-SA 3.0）",
+      "kinds": [
+        "prose_fiction"
+      ],
+      "route": "review",
+      "priority": "P0",
+      "rights_summary": "Community-authored native Simplified Chinese original fiction published under CC BY-SA 3.0 with explicit per-story author attribution and source URL.",
+      "access_method": "Public Crom GraphQL API snapshots with per-story rating/tag filtering, native Simplified Chinese detection (no conversion), SHA-256 receipts, and deterministic TEI derivation.",
+      "evidence_urls": [
+        "https://scp-wiki-cn.wikidot.com/licensing-guide",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "checked_on": "2026-12-03",
+      "review_note": "Strictly excludes non-narrative hubs/guides/art/joke/adult/translated pages and Traditional Chinese conversions; retains per-story author credit and CC BY-SA 3.0 notice.",
+      "implemented_discovery": false,
+      "implemented_acquisition": true
+    }
+  ]
+}

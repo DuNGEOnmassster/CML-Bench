@@ -1,0 +1,31 @@
+{
+  "openguji:d59f2mpi84xu-default@07a30b7963ca": {
+    "expected_file_sha256": "3df249e83a2651b0f4cf3d02307fbc56318a0ecd206e6052cf1961d3b311269b",
+    "reason": "現有修訂是記西湖時、地、墅、物的遊覽隨筆，與四卷十六回同名小說不同。",
+    "category": "travel_prose",
+    "evidence_urls": [
+      "https://zh.wikisource.org/w/index.php?title=%E8%A5%BF%E6%B9%96%E5%B0%8F%E5%8F%B2&oldid=2079824",
+      "https://github.com/open-guji/book-index/blob/d4119e760dfbf9fecbefeb67f59536209b9bda9a/Work/4/x/u/d59f2mpi84xu-西湖小史.json",
+      "https://github.com/open-guji/book-text/blob/5ae404c08d7bee37ee6f3629633b99419dd99106/Work/4/x/u/d59f2mpi84xu/default/index.json"
+    ]
+  },
+  "openguji:d59f2njzqmtd-wikisource-2@0878e8ecbf97": {
+    "expected_file_sha256": "f0e5cb6c05857203f43cd4abac11ebd8c235189eea3a3d6e54aa02e8602e8ea4",
+    "reason": "現有修訂收悟一子百回評點，未收《西遊記》敘事正文。",
+    "category": "literary_commentary",
+    "evidence_urls": [
+      "https://zh.wikisource.org/wiki/%E8%A5%BF%E9%81%8A%E7%9C%9F%E8%A9%AE",
+      "https://github.com/open-guji/book-index/blob/d4119e760dfbf9fecbefeb67f59536209b9bda9a/Work/m/t/d/d59f2njzqmtd-西遊記.json",
+      "https://github.com/open-guji/book-text/blob/5ae404c08d7bee37ee6f3629633b99419dd99106/Work/m/t/d/d59f2njzqmtd/wikisource-2/index.json"
+    ]
+  },
+  "openguji:d59f2mwamy9s-default-historical-text@590e0065377f": {
+    "expected_file_sha256": "01b21f7257ffa5b2714f6da3e1b9e7a2c9267ee90205c95031e1649703d2a809",
+    "category": "superseded_derivative",
+    "reason": "正文第一段混入侯芝序。此歷史版本的原始快照保留，重建的正文派生另立版本識別碼，只計原作敘事。",
+    "evidence_urls": [
+      "https://zh.wikisource.org/w/index.php?title=%E5%86%8D%E7%94%9F%E7%B7%A3&oldid=824020",
+      "https://zh.wikisource.org/wiki/Special:PermanentLink/796853"
+    ]
+  }
+}

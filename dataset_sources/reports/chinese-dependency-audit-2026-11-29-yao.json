@@ -1,0 +1,959 @@
+{
+  "run_id": "cml-zh-dependencies-yao-20261129",
+  "completed_at": "2026-11-29T05:11:02.649305+00:00",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "fallback_reason": null,
+  "status": "dependencies_and_layout_fixed_work_refused",
+  "before": {
+    "at": "2026-11-29T05:07:28.969824+00:00",
+    "counters": {
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "free_bytes": 463968411648,
+    "queue_sha256": "df5acb9ea7b9a663437e75049222ff7ae33d680ecdcb21947c4722d40bcb1c07",
+    "files": {
+      "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+      "dataset_sources/acquire.py": "0468e95e9c17b98bd564f26c3e6f5195a6f7499adedaa519142f311792438962",
+      "dataset_sources/chinese_audit.py": "d4f452d4dd39eca83a202673f54464761f206ff1ea2ed652db4dac3ad73c8071",
+      "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+      "dataset_sources/discover.py": "daf29a51cb9cb97451e968ec063849600e4008d640a1ba7af99467ce3560aa1f",
+      "dataset_sources/wikisource.py": "337386aca8dca76cb21561cfcf46150fb0c36f5934550ada7b5756bcfcf9bd68",
+      "dataset_sources/__init__.py": "436a5edcc468b02572e4f7cc70a858593b8633d574092e8d08fed5b496fd5cc4",
+      "dataset_sources/standardebooks.py": "27daa0a8745b9f3bfebe5a034e128c54f8ec607a542aaa91383196888014a007",
+      "dataset_sources/worker_service.py": "821748e755b59b80b464f823b94b658cd7da2e9d2c2d66e4787e2fbdcfcbab5e",
+      "dataset_sources/common.py": "fc760c12f3eefc7ea50a93f3cd520dd3ab0f1bc7d9606aed43f2f0c4b6fd73a8",
+      "dataset_sources/routing.py": "e10ae9c57bcf241ee4eb15e28daf57899ae0700c4dcd141b1df3d9535a237807",
+      "dataset_sources/rights.py": "120fae923357a0a38ea685d9f2facb135eeeaeaead8151cbc43980aa829f9f65",
+      "dataset_sources/splits.py": "617e1d882225356f835ea2a349d26aab525e43bf373d691539bf0a754b59ddbe",
+      "dataset_sources/parse.py": "54234c3f85cfdb9ec37eb29ebfac1cc9461932d9abcffd0f61d7a25dd9cf6889",
+      "dataset_sources/prepare.py": "b9d98a926418dd39f549e3a615b67a501a5b849724312e47d70c30bed79e75e7",
+      "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+    },
+    "receipts": {
+      "dataset_sources/work/corpus/manifests/textgrid-work-units.jsonl": "d2c47560373994edb3aba6f5ea81a3456b94991def145cc1ea0f65811cb801d3"
+    }
+  },
+  "after": {
+    "counters": {
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-29T05:09:52.559018+00:00",
+      "pid": 6006,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64016,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "database_inode": 52246959,
+    "free_bytes": 465283186688
+  },
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "remaining_to_target": 3877704,
+  "work": {
+    "title": "藥",
+    "author": "魯迅",
+    "kind": "prose_fiction",
+    "language": "zh",
+    "work_revision": 2523886,
+    "index_revision": 7912162,
+    "scan_url": "https://commons.wikimedia.org/wiki/File:魯迅全集01_(1948).pdf",
+    "page_replay": {
+      "pages": [
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/319",
+          "revision": 2571423,
+          "quality": 4,
+          "raw_start": 118,
+          "raw_end": 404,
+          "body_sha256": "6561a01499a6197d0519a5af79dd0c93b75ff4010a8a547cb23042b10c71d723",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/320",
+          "revision": 2571424,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 547,
+          "body_sha256": "15d7279b645a40e26efa7f1ad9acebad0c1826da1bcc673978571c0fbd591746",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/321",
+          "revision": 2571454,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 524,
+          "body_sha256": "e806ba78bfec4132768883d93fe09c35901cd2372845fe1c6f25020841157ec9",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/322",
+          "revision": 2571427,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 467,
+          "body_sha256": "ce329d7b5799e7205dc3da8446a1a3d4f6bff6bce4fd8681b3b92335dd4a605d",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/323",
+          "revision": 2571453,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 568,
+          "body_sha256": "0376e18f7f49e50de0171ae5c5d7a8449edb67587abf7fd6182d3026edbad354",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/324",
+          "revision": 2571455,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 391,
+          "body_sha256": "e9fd9b596482098bbb71b9b5507ae61ea238d749189a9bacb236dacf7fc9d9f3",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/325",
+          "revision": 2571436,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 590,
+          "body_sha256": "0dae13da882e3ab1284c49e6c7f6f3a74c64fe574cf5af75ac8843847688b05c",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/326",
+          "revision": 2571440,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 635,
+          "body_sha256": "206afed7078dc0cddb0579beda13dd403ab2f518e832f1479b8959745ac3babf",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/327",
+          "revision": 2571441,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 525,
+          "body_sha256": "9ee4424e5074aeaf83749fee85baa2c00a3840fc18f2198273b91cc09bcce494",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/328",
+          "revision": 2571445,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 463,
+          "body_sha256": "eb26d0d4296b367268d0dd4d1e91c41d2233fe669e6d136e2385db6b0165a547",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/329",
+          "revision": 2571448,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 561,
+          "body_sha256": "972d76e978d84c4e3110b66a91684dfd7af0cd58154bedae4c1ef3ad91a61aef",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/330",
+          "revision": 2571449,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 530,
+          "body_sha256": "ae9d49241fc71cc923d871231d53ca2763aad6d5896055cc004526383fbe4377",
+          "refusal": "unsupported_wikitext_or_corruption"
+        },
+        {
+          "title": "Page:魯迅全集01 (1948).pdf/331",
+          "revision": 2571620,
+          "quality": 4,
+          "raw_start": 64,
+          "raw_end": 244,
+          "body_sha256": "83770757f968dcd05fdcca067dfc7b7b38294c318fe076d508b230e98f745a26",
+          "refusal": "unsupported_wikitext_or_corruption"
+        }
+      ],
+      "old_audit": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261125-yao/snapshot-audit.json",
+      "source_reused": true
+    },
+    "source_note": "Original work/Index/Page HTTP and projection hashes replayed from prior saved source audit, not newly fetched body snapshots."
+  },
+  "dependency_snapshots": [
+    {
+      "title": "Template:Div end",
+      "revision": 1778892,
+      "timestamp": "2020-04-01T23:17:19Z",
+      "last_editor": "Njzjz",
+      "comment": "建立内容为“<includeonly></div></includeonly><noinclude> {{documentation}} </noinclude>”的新页面",
+      "content_sha256": "837908f936829164761552bf0fe857100d0e2405ba73410dd2cbe7206224025a",
+      "content": "<includeonly></div></includeonly><noinclude>\n{{documentation}}\n</noinclude>",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Template%3ADiv+end&oldid=1778892"
+    },
+    {
+      "title": "Template:Optional style",
+      "revision": 2322825,
+      "timestamp": "2023-10-14T02:42:06Z",
+      "last_editor": "Midleading",
+      "comment": "已从[[:en:Template:Optional_style]]导入1个版本",
+      "content_sha256": "ca010626fe400ebdcb2b53f27edcebf75f6ba0b92673abd2cd201e2bc0248132",
+      "content": "<includeonly>{{#invoke:Optional style|optional_style}}</includeonly><noinclude>\n{{documentation}}\n</noinclude>",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Template%3AOptional+style&oldid=2322825"
+    },
+    {
+      "title": "Template:Right/styles.css",
+      "revision": 9801350,
+      "timestamp": "2026-09-19T04:22:53Z",
+      "last_editor": "Midleading",
+      "comment": "已从[[:en:Template:Right/styles.css]]导入1个版本",
+      "content_sha256": "2a86305b9d12e07a9d1cb45276a63eeb80ceab57bed9cbfacaf5d017f2d39ba7",
+      "content": ".wst-right {\n\ttext-align:right;\n}",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Template%3ARight%2Fstyles.css&oldid=9801350"
+    },
+    {
+      "title": "Module:Optional style",
+      "revision": 2322827,
+      "timestamp": "2023-10-14T02:42:30Z",
+      "last_editor": "Midleading",
+      "comment": "已从[[:en:Module:Optional_style]]导入1个版本",
+      "content_sha256": "ce12640176bca9f552ecb78b68ced3c2ddaf963c630a4b3ae8caf43b06c05a9e",
+      "content": "--[=[\nSimple module to construct a style attribute with an undefined number (including\nzero) of CSS properties\n]=]\n\nlocal p = {} --p stands for package\nlocal getArgs = require('Module:Arguments').getArgs\n\n--[=[\nConstruct the string from the given table of property:values\n]=]\nfunction p.make_style_string(properties)\n\t\n\tlocal out  = ''\n\t\n\tlocal num_processed = 0\n\tfor k, v in pairs(properties) do\n\t\tif k ~= 'style' and v~= '' then\n\t\t\tout = out .. k .. ':' .. v .. ';'\n\t\tend\n\tend\n\t\n\tif properties.style ~= nil and properties.style ~= '' then\n\t\tout = out .. properties.style\t\n\tend\n\t\n\tif out == '' then\n\t\treturn ''\n\tend\n\t\n\treturn 'style=\"' .. out .. '\"'\nend\n\n--[=[\nThe main entry function from templates\n\nArguments are taken from both frame and parent argument lists\n]=]\nfunction p.optional_style(frame)\n\tlocal args = getArgs(frame)\n\treturn p.make_style_string(args)\nend\n\nreturn p",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Module%3AOptional+style&oldid=2322827"
+    },
+    {
+      "title": "Module:Arguments",
+      "revision": 7908914,
+      "timestamp": "2026-07-19T14:43:27Z",
+      "last_editor": "Midleading",
+      "comment": "已保护“[[Module:Arguments]]”：​高风险模板​（[编辑=仅允许自动确认用户]（无限期）​[移动=仅允许自动确认用户]（无限期））",
+      "content_sha256": "82a28e5ea4cad0406842b627c0865ce79b59401e79026b9a0f9164a83b755fd5",
+      "content": "--[=[\n\tThis module provides easy processing of arguments passed to Scribunto from #invoke.\n\tIt is intended for use by other Lua modules, and should not be called from #invoke directly.\n]=]\n\nlocal libraryUtil = require('libraryUtil')\nlocal checkType = libraryUtil.checkType\n\nlocal arguments = {}\n\n-- Generate four different tidyVal functions, so that we don't have to check the options every time we call it.\n\nlocal function tidyValDefault(key, val)\n\tif type(val) == 'string' then\n\t\tval = val:match('^%s*(.-)%s*$')\n\t\tif val == '' then\n\t\t\treturn nil\n\t\telse\n\t\t\treturn val\n\t\tend\n\telse\n\t\treturn val\n\tend\nend\n\nlocal function tidyValTrimOnly(key, val)\n\tif type(val) == 'string' then\n\t\treturn val:match('^%s*(.-)%s*$')\n\telse\n\t\treturn val\n\tend\nend\n\nlocal function tidyValRemoveBlanksOnly(key, val)\n\tif type(val) == 'string' then\n\t\tif val:find('%S') then\n\t\t\treturn val\n\t\telse\n\t\t\treturn nil\n\t\tend\n\telse\n\t\treturn val\n\tend\nend\n\nlocal function tidyValNoChange(key, val)\n\treturn val\nend\n\nlocal function matchesTitle(given, title)\n\tlocal tp = type( given )\n\treturn (tp == 'string' or tp == 'number') and mw.title.new( given ).prefixedText == title\nend\n\nlocal translate_mt = { __index = function(t, k) return k end }\n\nfunction arguments.getArgs(frame, options)\n\tcheckType('getArgs', 1, frame, 'table', true)\n\tcheckType('getArgs', 2, options, 'table', true)\n\tframe = frame or {}\n\toptions = options or {}\n\n\t--[[\n\t-- Set up argument translation.\n\t--]]\n\toptions.translate = options.translate or {}\n\tif getmetatable(options.translate) == nil then\n\t\tsetmetatable(options.translate, translate_mt)\n\tend\n\tif options.backtranslate == nil then\n\t\toptions.backtranslate = {}\n\t\tfor k,v in pairs(options.translate) do\n\t\t\toptions.backtranslate[v] = k\n\t\tend\n\tend\n\tif options.backtranslate and getmetatable(options.backtranslate) == nil then\n\t\tsetmetatable(options.backtranslate, {\n\t\t\t__index = function(t, k)\n\t\t\t\tif options.translate[k] ~= k then\n\t\t\t\t\treturn nil\n\t\t\t\telse\n\t\t\t\t\treturn k\n\t\t\t\tend\n\t\t\tend\n\t\t})\n\tend\n\n\t--[[\n\t-- Get the argument tables. If we were passed a valid frame object, get the\n\t-- frame arguments (fargs) and the parent frame arguments (pargs), depending\n\t-- on the options set and on the parent frame's availability. If we weren't\n\t-- passed a valid frame object, we are being called from another Lua module\n\t-- or from the debug console, so assume that we were passed a table of args\n\t-- directly, and assign it to a new variable (luaArgs).\n\t--]]\n\tlocal fargs, pargs, luaArgs\n\tif type(frame.args) == 'table' and type(frame.getParent) == 'function' then\n\t\tif options.wrappers then\n\t\t\t--[[\n\t\t\t-- The wrappers option makes Module:Arguments look up arguments in\n\t\t\t-- either the frame argument table or the parent argument table, but\n\t\t\t-- not both. This means that users can use either the #invoke syntax\n\t\t\t-- or a wrapper template without the loss of performance associated\n\t\t\t-- with looking arguments up in both the frame and the parent frame.\n\t\t\t-- Module:Arguments will look up arguments in the parent frame\n\t\t\t-- if it finds the parent frame's title in options.wrapper;\n\t\t\t-- otherwise it will look up arguments in the frame object passed\n\t\t\t-- to getArgs.\n\t\t\t--]]\n\t\t\tlocal parent = frame:getParent()\n\t\t\tif not parent then\n\t\t\t\tfargs = frame.args\n\t\t\telse\n\t\t\t\tlocal title = parent:getTitle():gsub('/sandbox$', '')\n\t\t\t\tlocal found = false\n\t\t\t\tif matchesTitle(options.wrappers, title) then\n\t\t\t\t\tfound = true\n\t\t\t\telseif type(options.wrappers) == 'table' then\n\t\t\t\t\tfor _,v in pairs(options.wrappers) do\n\t\t\t\t\t\tif matchesTitle(v, title) then\n\t\t\t\t\t\t\tfound = true\n\t\t\t\t\t\t\tbreak\n\t\t\t\t\t\tend\n\t\t\t\t\tend\n\t\t\t\tend\n\n\t\t\t\t-- We test for false specifically here so that nil (the default) acts like true.\n\t\t\t\tif found or options.frameOnly == false then\n\t\t\t\t\tpargs = parent.args\n\t\t\t\tend\n\t\t\t\tif not found or options.parentOnly == false then\n\t\t\t\t\tfargs = frame.args\n\t\t\t\tend\n\t\t\tend\n\t\telse\n\t\t\t-- options.wrapper isn't set, so check the other options.\n\t\t\tif not options.parentOnly then\n\t\t\t\tfargs = frame.args\n\t\t\tend\n\t\t\tif not options.frameOnly then\n\t\t\t\tlocal parent = frame:getParent()\n\t\t\t\tpargs = parent and parent.args or nil\n\t\t\tend\n\t\tend\n\t\tif options.parentFirst then\n\t\t\tfargs, pargs = pargs, fargs\n\t\tend\n\telse\n\t\tluaArgs = frame\n\tend\n\n\t-- Set the order of precedence of the argument tables. If the variables are\n\t-- nil, nothing will be added to the table, which is how we avoid clashes\n\t-- between the frame/parent args and the Lua args.\n\tlocal argTables = {fargs}\n\targTables[#argTables + 1] = pargs\n\targTables[#argTables + 1] = luaArgs\n\n\t--[[\n\t-- Generate the tidyVal function. If it has been specified by the user, we\n\t-- use that; if not, we choose one of four functions depending on the\n\t-- options chosen. This is so that we don't have to call the options table\n\t-- every time the function is called.\n\t--]]\n\tlocal tidyVal = options.valueFunc\n\tif tidyVal then\n\t\tif type(tidyVal) ~= 'function' then\n\t\t\terror(\n\t\t\t\t\"bad value assigned to option 'valueFunc'\"\n\t\t\t\t\t.. '(function expected, got '\n\t\t\t\t\t.. type(tidyVal)\n\t\t\t\t\t.. ')',\n\t\t\t\t2\n\t\t\t)\n\t\tend\n\telseif options.trim ~= false then\n\t\tif options.removeBlanks ~= false then\n\t\t\ttidyVal = tidyValDefault\n\t\telse\n\t\t\ttidyVal = tidyValTrimOnly\n\t\tend\n\telse\n\t\tif options.removeBlanks ~= false then\n\t\t\ttidyVal = tidyValRemoveBlanksOnly\n\t\telse\n\t\t\ttidyVal = tidyValNoChange\n\t\tend\n\tend\n\n\t--[[\n\t-- Set up the args, metaArgs and nilArgs tables. args will be the one\n\t-- accessed from functions, and metaArgs will hold the actual arguments. Nil\n\t-- arguments are memoized in nilArgs, and the metatable connects all of them\n\t-- together.\n\t--]]\n\tlocal args, metaArgs, nilArgs, metatable = {}, {}, {}, {}\n\tsetmetatable(args, metatable)\n\n\tlocal function mergeArgs(tables)\n\t\t--[[\n\t\t-- Accepts multiple tables as input and merges their keys and values\n\t\t-- into one table. If a value is already present it is not overwritten;\n\t\t-- tables listed earlier have precedence. We are also memoizing nil\n\t\t-- values, which can be overwritten if they are 's' (soft).\n\t\t--]]\n\t\tfor _, t in ipairs(tables) do\n\t\t\tfor key, val in pairs(t) do\n\t\t\t\tif metaArgs[key] == nil and nilArgs[key] ~= 'h' then\n\t\t\t\t\tlocal tidiedVal = tidyVal(key, val)\n\t\t\t\t\tif tidiedVal == nil then\n\t\t\t\t\t\tnilArgs[key] = 's'\n\t\t\t\t\telse\n\t\t\t\t\t\tmetaArgs[key] = tidiedVal\n\t\t\t\t\tend\n\t\t\t\tend\n\t\t\tend\n\t\tend\n\tend\n\n\t--[[\n\t-- Define metatable behaviour. Arguments are memoized in the metaArgs table,\n\t-- and are only fetched from the argument tables once. Fetching arguments\n\t-- from the argument tables is the most resource-intensive step in this\n\t-- module, so we try and avoid it where possible. For this reason, nil\n\t-- arguments are also memoized, in the nilArgs table. Also, we keep a record\n\t-- in the metatable of when pairs and ipairs have been called, so we do not\n\t-- run pairs and ipairs on the argument tables more than once. We also do\n\t-- not run ipairs on fargs and pargs if pairs has already been run, as all\n\t-- the arguments will already have been copied over.\n\t--]]\n\n\tmetatable.__index = function (t, key)\n\t\t--[[\n\t\t-- Fetches an argument when the args table is indexed. First we check\n\t\t-- to see if the value is memoized, and if not we try and fetch it from\n\t\t-- the argument tables. When we check memoization, we need to check\n\t\t-- metaArgs before nilArgs, as both can be non-nil at the same time.\n\t\t-- If the argument is not present in metaArgs, we also check whether\n\t\t-- pairs has been run yet. If pairs has already been run, we return nil.\n\t\t-- This is because all the arguments will have already been copied into\n\t\t-- metaArgs by the mergeArgs function, meaning that any other arguments\n\t\t-- must be nil.\n\t\t--]]\n\t\tif type(key) == 'string' then\n\t\t\tkey = options.translate[key]\n\t\tend\n\t\tlocal val = metaArgs[key]\n\t\tif val ~= nil then\n\t\t\treturn val\n\t\telseif metatable.donePairs or nilArgs[key] then\n\t\t\treturn nil\n\t\tend\n\t\tfor _, argTable in ipairs(argTables) do\n\t\t\tlocal argTableVal = tidyVal(key, argTable[key])\n\t\t\tif argTableVal ~= nil then\n\t\t\t\tmetaArgs[key] = argTableVal\n\t\t\t\treturn argTableVal\n\t\t\tend\n\t\tend\n\t\tnilArgs[key] = 'h'\n\t\treturn nil\n\tend\n\n\tmetatable.__newindex = function (t, key, val)\n\t\t-- This function is called when a module tries to add a new value to the\n\t\t-- args table, or tries to change an existing value.\n\t\tif type(key) == 'string' then\n\t\t\tkey = options.translate[key]\n\t\tend\n\t\tif options.readOnly then\n\t\t\terror(\n\t\t\t\t'could not write to argument table key \"'\n\t\t\t\t\t.. tostring(key)\n\t\t\t\t\t.. '\"; the table is read-only',\n\t\t\t\t2\n\t\t\t)\n\t\telseif options.noOverwrite and args[key] ~= nil then\n\t\t\terror(\n\t\t\t\t'could not write to argument table key \"'\n\t\t\t\t\t.. tostring(key)\n\t\t\t\t\t.. '\"; overwriting existing arguments is not permitted',\n\t\t\t\t2\n\t\t\t)\n\t\telseif val == nil then\n\t\t\t--[[\n\t\t\t-- If the argument is to be overwritten with nil, we need to erase\n\t\t\t-- the value in metaArgs, so that __index, __pairs and __ipairs do\n\t\t\t-- not use a previous existing value, if present; and we also need\n\t\t\t-- to memoize the nil in nilArgs, so that the value isn't looked\n\t\t\t-- up in the argument tables if it is accessed again.\n\t\t\t--]]\n\t\t\tmetaArgs[key] = nil\n\t\t\tnilArgs[key] = 'h'\n\t\telse\n\t\t\tmetaArgs[key] = val\n\t\tend\n\tend\n\n\tlocal function translatenext(invariant)\n\t\tlocal k, v = next(invariant.t, invariant.k)\n\t\tinvariant.k = k\n\t\tif k == nil then\n\t\t\treturn nil\n\t\telseif type(k) ~= 'string' or not options.backtranslate then\n\t\t\treturn k, v\n\t\telse\n\t\t\tlocal backtranslate = options.backtranslate[k]\n\t\t\tif backtranslate == nil then\n\t\t\t\t-- Skip this one. This is a tail call, so this won't cause stack overflow\n\t\t\t\treturn translatenext(invariant)\n\t\t\telse\n\t\t\t\treturn backtranslate, v\n\t\t\tend\n\t\tend\n\tend\n\n\tmetatable.__pairs = function ()\n\t\t-- Called when pairs is run on the args table.\n\t\tif not metatable.donePairs then\n\t\t\tmergeArgs(argTables)\n\t\t\tmetatable.donePairs = true\n\t\tend\n\t\treturn translatenext, { t = metaArgs }\n\tend\n\n\tlocal function inext(t, i)\n\t\t-- This uses our __index metamethod\n\t\tlocal v = t[i + 1]\n\t\tif v ~= nil then\n\t\t\treturn i + 1, v\n\t\tend\n\tend\n\n\tmetatable.__ipairs = function (t)\n\t\t-- Called when ipairs is run on the args table.\n\t\treturn inext, t, 0\n\tend\n\n\treturn args\nend\n\nreturn arguments",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Module%3AArguments&oldid=7908914"
+    }
+  ],
+  "missing_dependencies": [
+    {
+      "ns": 106,
+      "title": "Index:魯迅全集01 (1948).pdf/styles.css",
+      "missing": ""
+    }
+  ],
+  "layout_snapshot": {
+    "title": "Index talk:魯迅全集01 (1948).pdf",
+    "revision": 2676142,
+    "timestamp": "2026-03-23T01:28:53Z",
+    "last_editor": "David, but not Hilbert",
+    "comment": "/* 鲁迅全集PDF页码显示异常 */ 回复",
+    "content_sha256": "7c7d4100b655eab9ea417d55af6aa2292ec1ef5ea0a6caee11526eca236ffe9b",
+    "content": "== 录入转换脚本 ==\n\n这版书的体例与今日繁简都不完全一致，例如最外层引号用-{『』}-而非-{「」}-。如果不选择 (Google) OCR，而从网上版本修改录入，可先用以下脚本转换。（需安装 [https://github.com/chmln/sd sd]）\n\n<syntaxhighlight lang=\"pwsh\">\nGet-Clipboard\n| sd 「 『 | sd 」 』\n| sd 吃 喫 | sd 才 纔 | sd 真 眞 | sd 仿佛 彷彿\n| sd 於 于 | sd 腳 脚 | sd 著 着\n| sd '\\r\\n' '\\n' | sd -f m '\\n+$' '\\n'\n| sd -f m \"\\n\\n([^{=])\" '\\n\\n{{gap}}$1'\n| sd '([^{])([老小]栓|華大媽)([^}])' '$1{{专名号|$2}}$3'\n| Set-Clipboard\n</syntaxhighlight>\n\n这粗暴脚本未必适合所有人，使用前可能要略作修改，使用后也逃不开检查。因此将功能与缺陷一并介绍如下。\n\n* 引号全改为-{『』}-——解决大部分问题，但不会识别嵌套引号\n* 简→繁——通常适用，但有的字（如-{吃}-/-{喫}-）原文都用，且似有分化（拟声词/动词）\n* 繁→简——原文个别字是如今简体，但容易误伤\n* 段首加 {{tl|gap}}——始终假设换页时未换段，每页首段不加 {{tl|gap}}，并不管前页结尾是否有 {{tl|nop}}\n* 添加专名号——需手动录入，且遇到“红眼睛阿义”“阿义”“红眼睛”“义哥”这种变化多端的，只能“人工”智能修改了\n[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年1月31日 (五) 15:00 (UTC)\n\n:加 gap 不是必需，當代網頁已有段前後間距，而段前後間距與段首縮進僅需其一即可。 [[User:TianSalt|TianSalt]]（[[User talk:TianSalt|留言]]） 2025年6月18日 (三) 08:30 (UTC)\n\n== 從校對頁錄入時…… ==\n\n{{移動自|Wikisource:写字间#重写维基文库方针和说明文档|sign=[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年6月7日 (六) 13:23 (UTC)}}\n\n::* 從校對頁錄入時，目前共識是盡量使用原文用字。但是，古籍用字複雜，Unicode 編碼并不完美，很難制定一句話指引。\n::* 直排標點在[[w:標點符號]]有列出。如錄入原文標點，請與原文一致。如自行加標點，無用法限制。\n::* 引号和句号连一起：請與原文一致。\n::* 首行缩进：社群可能共識不足或沒有指定樣式。既往討論有[[:Wikisource:写字间/存档/2023#要加gap吗？]]個人認爲只要整部作品一致即可，無需全站統一。如需要縮進，個人建議用{{tl|gap}}或類似的不添加額外字符的模板，避免使用空格。\n::* {{tl|nop}}用於校對頁錄入時頁面正文的結尾，讓下一頁另開新段。\n::[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月18日 (二) 16:21 (UTC)\n:::感谢回复！（我不确定在这里讨论是否合适，不合适的话我新建个话题挪过去。）\n:::* Unicode 编码并不完美\n:::: 是啊，-{值 ≠ 値}-，可右边的的“直”似乎只有一个码？真是令人裂开……\n:::* 缩进\n:::: 请看[[Page:魯迅全集01_(1948).pdf/323]]。全文无段间距，每段首行缩进；但是-{『小栓——你坐着，不要到這裏來。』}-这句似乎是插在段中间，它自己这行缩进两字，下一行打头写。\n:::: 我在此用了<code>&lt;br&gt;</code>和{{tl|gap}}，不知是否合适？（我在段首加{{tl|gap}}是沿用这部作品既有做法，并非有所偏好。）\n:::* 标点与原文一致\n:::: 请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』 。原文用直角引号，但并非-{「『』」}-，而是-{『「」』}-。在“不转换”和“繁体”模式，与原文一致，我没有疑问；可在“简体”模式时，引号会转换成-{‘“”’}-，既不合原文，又与今日习惯相反。\n:::: 有无办法在特定页面关闭引号转换？\n:::* 引号和句号连一起\n:::: 也请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』。原文标点二维排布，引号、省略号作为行内标点依次放在“人”下方，句号作为行间标点放在“人”右方。\n:::: 然而录入时只有一维，<code>-{。」……}-</code>、<code>-{」。……}-</code>、<code>-{」……。}-</code>选哪个？\n:::* {{tl|nop}}\n:::: 我看也有给末段套<code>&lt;p&gt;</code>的（暂时未翻到是哪里），请问有区别吗？\n:::[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月18日 (二) 17:16 (UTC)\n::::*値的右方部件可以是直(U+2F940)，在擴充區F區，目前主流閱讀環境應該都沒有字型原生支援，或乾脆直接映射到直(U+76F4)。<br>其實我也給忘了有這個碼位，我都用直錄直。這下可好了...\n::::*[[Page:魯迅全集01_(1948).pdf/323]]像這類有著[[w:原稿紙|原稿紙]]版型風格的作品，每段開頭都有空格，故可以直接交給[[Index:魯迅全集01_(1948).pdf/styles.css]]負責縮排即可<br><syntaxhighlight lang=\"css\" line>\n::::p {\n::::    text-indent: 2em; /* 每段開頭縮排2字元 */\n::::}</syntaxhighlight><br>之後即可直接一段一段錄入，無須手工縮排。每段(p元素)會自動縮排。\n::::*[[Page:魯迅全集01_(1948).pdf/361]]是一個很好的早期標點風格舉例。在橫書顯示時，最終輸出應渲染為<br><u>八一嫂</u>也發怒，大聲說，『<u>七斤嫂</u>，你「恨棒打人。」……』<br><code>。」……』</code>，即引號與句點相連。<br>在簡體模式，受限於自帶的轉換規則。需要用<nowiki>-{}-</nowiki>對符號進行行內跳脫處理，或是套用頁面轉換規則如<nowiki>-{H|}-</nowiki>、模板{{tl|noteTA}}等。<br>不過這些處置應做為推薦性或補充性即可。為維基的繁簡體轉換適配這件事，甚至不屬於貢獻者的本務範疇，而是編輯性質的低優先度事項。 \n::::*{{tl|nop}}：來細說nop好了。維基的校對頁擴展會將跨頁內容接合避免中斷，又由於Wikitext用的雙換行以換段，這會導致雙換行被解析器視作空行並裁切掉，換段失敗。故需要插入一個塊元素(如<nowiki><div></nowiki>)之類的實體來確保解析器理解文本到這兒到底了，要對當前段落(如p元素)閉合，再來處理空的塊元素(nop)。<br>故如果貢獻者欲確保段落(p)或行內元素(span)正常收尾，就可用{{tl|nop}}，或是你有時會看到的<code><nowiki></p></nowiki></code>直接提示解析器對p元素作閉合。<br>先前說到我的情況是因我多編輯古籍，常用<code><nowiki><ul></nowiki></code>等塊元素排版，通常能自帶正常閉合。所以{{tl|nop}}對我來說更多是註釋用途。屬於個人寫作風格，不應做為方針。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月19日 (三) 02:52 (UTC)\n::::*對縮排及[[Page:魯迅全集01_(1948).pdf/323]]再行補充：維基解析器通常會對頁面第一行另起新p元素，所以該CSS樣式很可能會縮在不該縮的跨頁後第一行(因為被當成新段落開頭了)。<br>英語文庫那邊我看到比較多的作法是用{{tl|ti/s}}(樣式起始)、{{tl|ti/m}}(跨頁頁首)、{{tl|ti/e}}(頁尾、樣式結束)來處理跨頁縮排。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月19日 (三) 03:21 (UTC)\n:::*直排符號，原文無標點的可以先用{{tl|ia}}加點錄入。原文為旁注標點或字距間插入標點的這兩種，我也還在苦思中。\n:::*同意Unicode 編碼并不完美。故先求有再求好，行有餘力再盡量保留足夠的元數據，如結構等。以待未來Unicode擴充可能性。<s>不期不待，不受傷害</s>\n:::*對於標點，比較會出問題的是引號的部分。這會隨著錄入者而有所不同，又無法依靠轉換表去達成轉換。(好吧是可以，非常之冗餘)\n:::**另外就是對於日、朝的漢文作品該如何標點？如一件日人無読点（、）的漢文作品是該用標點符號，抑是依所在地按[[:w:ja:約物|約物]]、[[:w:諺文正寫法]]標點？\n:::*引号和句号连一起：同意，但最好參閱一下[https://www.w3.org/TR/clreq/#prohibition_rules_for_line_start_end W3C草案對於連續標點的處理]。我看中國好像存在相關的國標，或許會需要對習慣中國方案的編輯者做釐清說明。\n:::*首行缩进：個人建議使用{{tl|dent}}、{{tl|hi}}及子模板{{tl|dent/s}}、{{tl|dent/e}}等等來達成，或是從樣式表下手，配合<code><nowiki><ul></nowiki></code>, <code><nowiki><li></nowiki></code>等元素做縮排。我也用過{{tl|gap}}排版面，現在只悔不當初，通篇贅模板。<br>如果存在使用困難再來使用{{tl|gap}}，這不失為一個新手友好的方式，也總強過用全形空白<code>　</code>做縮排、抬頭、挪抬等等。\n:::*{{tl|nop}}按需使用，我是僅加在序、卷、跋等結構的結尾作收。至於內文段落若收在頁面末端，需就語意跨頁另起新行時，我會用<code><nowiki><p></nowiki></code>手動開新段。\n:::*割注：結尾採日式規範，不加標點，避免出現雙句號或是雙重引号句号結構。\n:::還有一些，想到再補充。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月18日 (二) 17:16 (UTC)\n::::<blockquote>我也用过{{tl|gap}}排版面，现在只悔不当初，通篇赘模板。</blockquote>\n::::同意。模板太多除了人难读，还可能干扰机器生成 diff。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月18日 (二) 17:32 (UTC)\n::打扰诸位，我计划将我这条“另外(＆)建议”以下的所有回复（不含“另外(＆)建议”本身）存档至[[Index_talk:魯迅全集01_(1948).pdf#魯迅全集01_(1948).pdf錄入的異體字和格式問題]]，存档后会在此放置{{tl|移动至}}。\n::如不合适，请尽快反馈给我。（我会至少等待一天） [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年6月5日 (四) 14:42 (UTC)\n:::感謝閣下的維護，此處分支討論單獨存檔與否均可：文庫不限制討論是否離題，也沒有對同一討論存檔次數有限制：完全可以存檔到多個其他討論頁；或不移動，只存檔到寫字間。\n:::如要存檔，請在目標頁另開章節，例如，如果按閣下意見，從本人的「從校對頁錄入時……」一回復截斷存檔，可保存到 [[Index_talk:魯迅全集01_(1948).pdf#從校對頁錄入時……]]，這樣一望而知章節名為存檔時後加。\n:::另外存檔時請勿手動修復討論内容，如加連結，改錯字等，除非有影響顯示的技術問題。維基媒體網站存檔頁結構不佳，是沉疴已久，手動修改不是解決辦法。參照[[:w:Wikipedia:討論頁指引#別人的意見]]，除少數情況，請避免編輯別人的意見，即使是顯然的出於善意，也有可能惹上麻煩。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年6月6日 (五) 08:17 (UTC)\n\n== [[索引:魯迅全集01 (1948).pdf|魯迅全集01 (1948).pdf]]錄入的異體字和格式問題 ==\n\n{{移動自|Wikisource:写字间|sign=[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年6月5日 (四) 14:31 (UTC)}}\n\n@[[User:David, but not Hilbert|David, but not Hilbert]]，@[[User:Aerotinge|Aerotinge]]，感謝各位在[[#重写维基文库方针和说明文档]]話題下補充問題和貢獻討論。上面的討論可能已經偏離原話題，我的初始回答也未解決David閣下的問題。提請後續討論在此話題下繼續。[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:18 (UTC)\n\n=== 錄入異體字的原則 ===\n承上討論，此問題包括「識讀原字」和「確定編碼」。前者需要編者熟悉傳承字寫法，有時還需要熟悉書法，但求助社群通常可以得到解決。後者則是技術問題。Unicode 非爲古籍錄入設計，其「[[w:中日韓統一表意文字#漢字等同|認同原則]]」和「[[w:中日韓統一表意文字#漢字等同|原字集分離原則]]」矛盾，後續的[[w:变体_(Unicode)|變體序列]]也僅考慮了字體渲染，文庫未曾使用且未必能適應本地架構。簡要的編者規則很難制定。[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:57 (UTC)\n\n==== 異體字查詢 ====\n幾個外部查詢來源並請補充：\n* [https://dict.variants.moe.edu.tw/ 教育部異體字字典] 收字多且有來源，用例和影印（拓本）圖像。\n* https://glyphwiki.org 字形為使用者生成，通常可以查到同一個編碼對應的各地不同字形。\n** 例如[https://glyphwiki.org/wiki/u76f4 「直」] 的不同變體。個人認爲，現階段按Unicode 認同原則有同一編碼的異體字不需要以模板額外標注，除非字形於原文特別重要。\n* [[:en:wikt:Main page]]，英文維基詞典。\n* [https://ctext.org/dictionary.pl 中國哲學書電子化計劃]的字典功能。其優點是對古籍用字有典籍用例，適合不確定原字是否是筆誤的情況。\n<small>—以上[[w:Wikipedia:在對話頁上簽名|未簽名]]的留言由[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|對話]]｜[[Special:Contributions/Andayunxiao|貢獻]]）於2025年2月19日 (三) 08:19加入。</small>\n\n* [https://www.zdic.net/ 漢典网]（例：[https://www.zdic.net/hans/为 为]）在宽屏界面会显示简繁和异体字，来源不明。\n* [https://www.unicode.org/charts/unihan.html Unihan 数据库]会列出 variants（例：[https://www.unicode.org/cgi-bin/GetUnihanData.pl?codepoint=%E5%80%BC 值]），由Unicode维护，可靠但缺漏严重。该网站搜索较慢，可先用 [https://r12a.github.io/uniview/ UniView] 搜索（例：[https://r12a.github.io/uniview/?charlist=值 值]），再选字，view data in Unihan database。UniView 的开发者[https://www.w3.org/staff/#rishida 隶属于W3C]，应该也比较可靠。\n[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月19日 (三) 08:51 (UTC)\n\n我慣用IDS結構去查字，提供幾個外部工具\n* [https://www.cns11643.gov.tw/searchI.jsp? CNS全字庫]：CNS標準，可以由此反查教育部異體字典等台灣工具網站。\n* [https://hc.jsecs.org/irg/ws2024/app/index.php? IRG工作組]：就是搞Unicode規範的小組，會收不少提交上來的異體字\n* [https://zi.tools/ 字統网]：作者好像也是IRG的小組成員。支援結構模糊查找，功能強大。附帶一個類似GlyphWiki的組字引擎，習慣筆畫輸入的用戶可以組合出各種可能性。\n[[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月19日 (三) 09:04 (UTC)\n\n====  值 ≠ 値 ====\n{{Talk quote block|text=-{值 ≠ 値}-，可右边的的“直”似乎只有一个码？|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n\n=== 段落縮進 ===\n{{Talk quote block|text=请看[[Page:魯迅全集01_(1948).pdf/323]]。全文无段间距，每段首行缩进；但是-{『小栓——你坐着，不要到這裏來。』}-这句似乎是插在段中间，它自己这行缩进两字，下一行打头写。<br/>我在此用了<code>&lt;br&gt;</code>和{{tl|gap}}，不知是否合适？（我在段首加{{tl|gap}}是沿用这部作品既有做法，并非有所偏好。）|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n\n:我覺得這是印工失誤產生的的瑕疵。因不涉文字内容，閣下可自由決定。如要求完美，可比較[[Page:Sandbox.djvu/30]]所示的，<code><nowiki><br></nowiki></code>單個，兩個，與兩個<code><nowiki>\\n</nowiki></code>（效果是<code><nowiki><p></nowiki></code>標簽)，三種換行的間距在本站各不相同。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月22日 (六) 15:55 (UTC)\n:依愚見，這或許是編輯刻意為之的排版，造就一種像是台本的風格，強化對白感。當然更可能是我想多了。\n:如果要我來1:1復刻這樣的效果的話，我會\n:*於文本用<code><nowiki><br class=\"shifted-dial\"></nowiki></code>換行，接<code><nowiki><span>『</span></nowiki>喫下去</code>...錄入該行剩下內容。\n:*於[[Index:魯迅全集01 (1948).pdf/styles.css|樣式]]上個<code>.shifted-dial + span { margin-inline-start: 2em; }</code> 。讓這種特殊的br後跟著的span(夾起來的『符號)縮進兩個字元，達到排版效果。\n:但就是麻煩，說真的。好險我少錄現代作品。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月22日 (六) 16:23 (UTC)\n::找到相關說明了，在[https://www.w3.org/TR/jlreq/ W3C日文排版需求]中 §3.5.1一節有提到。魯迅全集這裡用的是一種變體風格，見 §3.1.5一節裡「圖72」的示例。\n::不過轉成橫排後還要不要、能不能保留這樣的風格，這我就不清楚了，因我印象也只在直排書中看過這樣的排版。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月24日 (一) 13:06 (UTC)\n::{{Talk_quote_block|text=这是印工失误产生的的瑕疵}}\n::{{Talk_quote_block|text=这或许是编辑刻意为之的排版}}\n::我找了人民文学出版社的横排简化字版（ISBN 7-02-005834-5，2006年12月第1次印刷），31页对应此处，保留了这种特殊缩进。看来人民文学出版社的编辑认为是刻意为之，而非印工失误。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月28日 (五) 11:57 (UTC)\n:::感謝兩位的指點。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月28日 (五) 17:19 (UTC)\n\n=== 直角引號用法 ===\n{{Talk quote block|text=请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』 。原文用直角引号，但并非-{「『』」}-，而是-{『「」』}-。在“不转换”和“繁体”模式，与原文一致，我没有疑问；可在“简体”模式时，引号会转换成-{‘“”’}-，既不合原文，又与今日习惯相反。<br/>有无办法在特定页面关闭引号转换？|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n\n:同樣還是請見[[Wikisource:沙盒|沙盒]]示例，頁首的\n:<syntaxhighlight lang=\"moin\">-{H|「=>zh-hans:「;」=>zh-hans:」;『=>zh-hans:『;』=>zh-hans:』}-</syntaxhighlight >\n:可用於強制指定“简体”模式的轉換規則。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月20日 (四) 03:40 (UTC)\n\n=== 行間排版的標點和引號的順序 ===\n{{Talk quote block|text=也请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』。原文标点二维排布，引号、省略号作为行内标点依次放在“人”下方，句号作为行间标点放在“人”右方。<br/>然而录入时只有一维，<code>-{。」……}-</code>、<code>-{」。……}-</code>、<code>-{」……。}-</code>选哪个？|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n\n:感謝[[:User:David, but not Hilbert]]閣下舉例，此問題可能并不簡單。行内樣式的早期新式標點，標準可能已經和今日相同，即直接引文的句號在引號内，但强調語匯的引號内無末尾句號。還請熟悉標點歷史的編者賜教。幾個可能相關的文獻：\n:* [[:File:CADAL3008526_紅樓夢（一）.djvu]]。1927年亞東圖書館，汪原放標點本《紅樓夢》。\n:* [[:File:SSID-13427406_標點符號使用法.pdf]]。見其59頁起「句號無形的消滅」的解釋，可能一窺當日的理解：[https://commons.wikimedia.org/w/index.php?title=File:SSID-13427406_標點符號使用法.pdf&page=59 ]。\n:[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 08:34 (UTC)\n::我还听说过一种说法（没有确切来源了），与胡怀琛“句号无形的消灭”的解释不同：句号表示停顿，而引号读不出来，所以二者没有严格先后；但句号点在汉字旁边更美观，便如此布置。\n::无论当时标准与今日相同，还是当时只考虑美观性而无标准，在模棱两可的地方，我认为可以按今日标准录入。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月19日 (三) 13:21 (UTC)\n:::以本作品的排版，我試著弄了個高仿[[Page:Sandbox.djvu/4|P.361]]，並錄到[[Wikisource:沙盒|沙盒]]呈現嵌入後效果。\n:::從模板展開嵌入後的狀態，標點順序您看來，有何不妥適處？\n:::這種有影像供校對的，只要忠實還原行文方式，將其邏輯理清後，最後展開便是該作品的原標點順序。\n:::或許會稍與今日的[[:GB/T 15834-2011|标准]]/[https://language.moe.gov.tw/001/upload/files/site_content/m0001/hau/h6.htm 標準]有所出入，竊以為還是忠實於原文較佳，也較為方便。 \n:::至於沒有原件來源供校對的作品，或是用戶自行加點的文字。理當可以按[[:GB/T 15834-2011|标准]]/[https://language.moe.gov.tw/001/upload/files/site_content/m0001/hau/h6.htm 標準]編輯並錄入。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月19日 (三) 16:30 (UTC)\n::::原来还能这样，感谢您演示这种方法！\n::::不过我可能没表达清楚，我也支持忠于原文——我之所以建议按今日标准录入，是因为认为三种方法都不忠于原文。打个比方，人类（原文）有左右两只手，外星人（录入版）发明了三种克隆方法，但都是把双手放到同一胳膊上，区别仅在左右手串联方式。在这种情况下，选择外星人的天然生长方式比较好。\n::::关于{{tl|ip}}，我认为<code><nowiki>」{{ip|。}}</nowiki></code>与<code><nowiki>{{ip|。}}」</nowiki></code>在直排时应渲染成相同样子，现在不同属于 bug。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月19日 (三) 18:19 (UTC)\n::::高仿不錯，如果可以支持文本複製帶標點就更好了。 [[User:Liouxiao|Liouxiao]]（[[User talk:Liouxiao|留言]]） 2025年2月20日 (四) 01:33 (UTC)\n:::::{{ping|Aerotinge|Liouxiao}}我用AI写了{{tl|Interlinear punctuation auto}}，无需每个标点添加模板，只需要在页眉添加<nowiki>{{Interlinear punctuation auto|</nowiki>，在页脚添加}}即可实现相同效果：[[Page:Sandbox.djvu/5]]。--[[User:維基小霸王|維基小霸王]]（[[User talk:維基小霸王|留言]]） 2025年2月20日 (四) 02:44 (UTC)\n::::::感謝[[User:Aerotinge|Aerotinge]]，[[User:維基小霸王|維基小霸王]]的貢獻！對從校對頁嵌入時替換所有中文標點的方案，我和之前文庫[[Wikisource:写字间/存档/2024#如何讓<pages>嵌入的頁面被模組解析並處理？|討論]]一樣，有維護和穩健性的擔憂，更希望獲得 MediaWiki 原生的支持。但此處如只替換幾個只用於行外的標點，[[Module:Interlinear punctuation auto]]的方案更利於維護，也可兼顧讓原始 WikiText 更易讀。如社群有共識和需求，可協助整合到其他校對頁使用的頁眉頁脚模板以作爲參數選項。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月20日 (四) 06:52 (UTC)\n:::::::您好，我恰好剛剛創建了兩個模板，見下面的討論。 [[User:維基小霸王|維基小霸王]]（[[User talk:維基小霸王|留言]]） 2025年2月20日 (四) 04:20 (UTC)\n:::::::如果内容長了，圖片就無法顯示，如[[Page:Sandbox.djvu/4]]。請問如何修改？我嘗試了chatgpt很多次都不行。 [[User:維基小霸王|維基小霸王]]（[[User talk:維基小霸王|留言]]） 2025年2月20日 (四) 06:53 (UTC)\n::::::::您是說校對頁右邊的書影圖片嗎？我看還是有的。會不會是所用的Skin、用戶自訂樣式，或是裝置畫面大小導致？ [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月20日 (四) 08:05 (UTC)\n:::::::::我的chrome浏览器显示成这样：[https://files.catbox.moe/kzwite.JPG]。为了避免自定样式的影像，使用的是匿名模式。 [[User:維基小霸王|維基小霸王]]（[[User talk:維基小霸王|留言]]） 2025年2月20日 (四) 08:25 (UTC)\n::::::::::是了，Chrome開起來的確是這樣。我原先用的火狐還能看到，到了Chrome圖片便被擠出畫面了。不知是哪條樣式跟Chrome犯沖。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月20日 (四) 09:00 (UTC)\n:::::::同意[[User:Andayunxiao|Andayunxiao]]君所言。[[Module:Interlinear punctuation auto|Interlinear punctuation auto模組]]在其本分工作上實在相當出色。往後若有編輯手冊，可將其作為錄入該時代圖書標點版型的推薦方式。 [[User:Aerotinge|Aerotinge]]（[[User talk:Aerotinge|留言]]） 2025年2月20日 (四) 08:03 (UTC)\n::::::::也感謝閣下創作並分享模板。即使是英文文庫，据我有限的體驗，校對頁面的模板也是五花八門，少有强制標準。當然，西文編者更容易接受模板，而本地尚有語言障礙，非中文字符太多，或模板選擇太多，難免勸退新手，這也是我不希望原始代碼過複雜的一點點擔憂。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月20日 (四) 08:55 (UTC)\n::::模板[[Template:Interlinear_punctuation/styles.css|樣式]]如允許<code>user-select:all;</code>可允許選擇文本時包括行間標點，可幫助需要直接複製文本的讀者。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月22日 (六) 15:43 (UTC)\n:我找了人民文学出版社的横排简化字版（ISBN 7-02-005834-5，2006年12月第1次印刷，下文简称《人》），查了几处。这当然对录入原文意义有限，但参考一下还是可以的吧。\n:以下每个例子中，{{Color|red|标红}}的字符在[[Index:魯迅全集01_(1948).pdf|魯迅全集01_(1948).pdf]]中对齐。\n:* [[Page:魯迅全集01_(1948).pdf/315]]，《人》23页：\n:  <blockquote>-{什么“君子固}-{{Color|red|-{穷}-}}-{”}-{{Color|red|-{，}-}}-{什么“者乎”之类}-</blockquote>\n:* [[Page:魯迅全集01_(1948).pdf/320]]，《人》29页：\n:  <blockquote>-{“倒高}-{{Color|red|-{兴}-}}-{……}-{{Color|red|-{。}-}}-{”}-</blockquote>\n:* [[Page:魯迅全集01_(1948).pdf/331]]，《人》37页：\n:  <blockquote>-{“这是怎么一回事}-{{Color|red|-{呢？}-}}-{……”}-</blockquote>\n:* [[Page:魯迅全集01_(1948).pdf/336]]，《人》41页：\n:  <blockquote>-{“怎样…}-{{Color|red|-{…？}-}}-{”}-</blockquote>\n:* [[Page:魯迅全集01_(1948).pdf/354]]，《人》56页：\n:  <blockquote>-{“这老不死}-{{Color|red|-{的！}-}}-{”}-</blockquote>\n:* [[Page:魯迅全集01_(1948).pdf/361]]，《人》61页：（删除了行间的“{{Color|red|。}}”）\n:  <blockquote>-{“七斤嫂，你‘恨棒打}-{{Color|red|-{人}-}}-{’……”}-</blockquote> [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年2月28日 (五) 12:31 (UTC)\n::感謝閣下的示例。我還沒有新的看法，但本人無意參與錄入此作品，因此可不必等待本人的意見。\n::之前列出胡懷琛的解釋，我也非要論證哪種解釋更正確，而是以爲，可以按原書出版同時代的行内標點規則錄入。以閣下的比喻，更接近是外星人按人類自己的方式克隆人類。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年3月1日 (六) 16:55 (UTC)\n\n=== {{tl|nop}} 模板的使用場景 === \n{{Talk quote block|text=我看也有给末段套<code>&lt;p&gt;</code>的（暂时未翻到是哪里），请问有区别吗？|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n\n:補充[[User:Aerotinge]]閣下的説明：維基文庫使用[[:mw:Extension:Proofread Page|Extension:Proofread Page]] 擴展處理校對（page）頁嵌入，其原理很不巧是單獨解析（parse）每個頁面，故每個page 頁面内模板必須成對或閉合，禁止模板跨頁。見英文維基文庫的指南：[[:en:Help:Page_breaks]]。很遺憾尚未翻譯為中文。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 08:47 (UTC)\n\n[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:18 (UTC)\n\n== 提案：關於漢字碼位選用的提案 ==\n\n@[[User:Aerotinge|Aerotinge]] 說到\n<blockquote>値的右方部件可以是直(U+2F940)，在擴充區F區，目前主流閱讀環境應該都沒有字型原生支援，或乾脆直接映射到直(U+76F4)。\n其實我也給忘了有這個碼位，我都用直錄直。這下可好了...</blockquote>\n該說法有誤，事實上，<span style=\"color:orange\">U+2F940不在擴充F（CJK Unified Ideographs Extension F），而是在兼容區（CJK Compatibility Ideographs）</span>。兼容區的漢字是用於和原字集（各語言的本地編碼標準）兼容才開闢的碼位，不同地區的字體對U+2F940設計不盡相同，事實上，韓語版本的思源系列字體，以及文鼎明體、文鼎黑體等某些專業印刷品上的字體，'''U+76F4的字形便是値的右側'''。<span style=\"color:orange\">兼容區碼位在錄入時應當避免使用</span>。\n\n在下對於異體字碼位較爲熟悉，且已錄入數篇《吶喊》文章，現窮舉在本書中可能會遇到的「本書中與繁體中文常用字形不同，而兩種字形在 Unicode 分開編碼，且兩個碼位不涉及兼容區」的所有字如下（「敎」「査」這種不合本書字形，亦非繁体中文常用碼位者不列）：\n\n# 含有「开」部件：开→幵　妍→姸　研→硏　訮→詽　豜→豣　邢→郉　鈃→銒\n# 含有「并」部件：并→幷　併→倂　屏→屛　帡→帲　瓶→甁　箳→簈　胼→腁　軿→輧　迸→逬　餅→餠　駢→騈\n# 含有「俞」部件：俞→兪　偷→偸　喻→喩　媮→婾　榆→楡\n# 含有「直」部件：值→値　惪→悳\n# 含有「真」部件：真→眞　巔→巓　慎→愼　槙→槇　填→塡　鎮→鎭　顛→顚　鷏→鷆\n# 含有「皀」部件：即→卽　唧→喞　鄉→鄕\n# 含有「冊」部件（本書中使用的是現今中國大陸常用的字形）：冊→册　刪→删　姍→姗　柵→栅\n# 含有「青」部件：青→靑　清→淸\n# 含有「為」部件：為→爲　偽→僞　媯→嬀　溈→潙　蒍→蔿\n# 其他：緒→緖　郎→郞　飲→飮　尚→尙　俱→倶　告→吿　吞→呑　嚏→嚔\n# 不太算字形差別（僅列舉一些差異較小的例子）：廄/厩→廐　汙/污→汚　麼→麽　冤→寃\n\n此外，含「既」部件的字，不同字體的字形十分不一致。注意到有人會使用 U+65E3旣 錄入，但大部分字體 U+65E3旣 從「皀」，與本書中的字形（[[File:Ufa42.svg|frameless|20px]]）不符。許多舊字形字體一般會將本書此形置於常用的 U+65E2既。是故，在下建議統一使用常用的碼位：既塈暨概溉（而非：旣墍曁槪漑）。\n\n我在錄入時儘量嚴格地遵循以上轉換規則，不過個人認爲並非必需，這些說白了也衹是原規格分離原則的貽害而已。[[User:TianSalt|TianSalt]]（[[User talk:TianSalt|留言]]） 2025年6月18日 (三) 09:45 (UTC)\n\n:感謝閣下的分享。U+2F940準確地說在[[:w:中日韓兼容表意文字補充]]。不管怎樣，兼容區和兼容補充區的字都無法在MediaWiki錄入，各位可實驗，保存時會自動轉換為正字。\n:民國以來書籍中同一本書的字形通常一致，所以特別適合脚本或小工具批量修改，免除編者逐字查看的煩惱。 [[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年6月23日 (一) 16:10 (UTC)\n:[[Page:魯迅全集01_(1948).pdf/389]]出现了同一页、同一字、相同字义，但字形不同的情况。\n:* -{罵聲、打聲、'''脚'''步聲}-\n:* -{似乎也挨了幾拳幾'''腳'''似的}-\n:这种情况我之前也遇到过，不过当时没专门记录具体位置。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年12月6日 (六) 06:30 (UTC)\n\n== 錄入的異體字和格式問題（2）==\n\n===  值 ≠ 値 ===\n{{Talk quote block|\ntext={{Talk quote block|text=-{值 ≠ 値}-，可右边的的“直”似乎只有一个码？|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n|by=Andayunxiao}}\n\n:我針對此項新開了討論，請有意者前往：[[Index_talk:魯迅全集01_(1948).pdf#提案：關於漢字碼位選用的提案]]。[[User:TianSalt|TianSalt]]（[[User talk:TianSalt|留言]]） 2025年6月18日 (三) 09:58 (UTC)\n::感謝閣下提議。此整段討論自寫字間存檔而來，可能新開討論爲佳。冒昧移動並重構了閣下的發言，如有不當尚祈見諒。[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年6月23日 (一) 16:00 (UTC)\n\n=== 段落縮進 ===\n{{Talk quote block|\ntext={{Talk quote block|text=请看[[Page:魯迅全集01_(1948).pdf/323]]。全文无段间距，每段首行缩进；但是-{『小栓——你坐着，不要到這裏來。』}-这句似乎是插在段中间，它自己这行缩进两字，下一行打头写。<br/>我在此用了<code>&lt;br&gt;</code>和{{tl|gap}}，不知是否合适？（我在段首加{{tl|gap}}是沿用这部作品既有做法，并非有所偏好。）|by=David, but not Hilbert}}[[User:Andayunxiao|Andayunxiao]]（[[User talk:Andayunxiao|留言]]） 2025年2月19日 (三) 07:43 (UTC)\n|by=Andayunxiao}}\n:由於我校對的時候棄用了gap，這裏我暫且改成兩個<code>&lt;br&gt;</code>了。暫時沒有想到更好的處理方法。[[User:TianSalt|TianSalt]]（[[User talk:TianSalt|留言]]） 2025年6月20日 (五) 02:54 (UTC)\n\n== 如何处理表示分节的“空一行”？ ==\n{{移動自|Wikisource:寫字間}}\n像[[Page:魯迅全集01_(1948).pdf/436]]的“至于……”两段，与前一段多空一行表示分节，这种应如何处理？\n\n我目前加了{{tl|換行頂格}}。这样且不谈语义不对，就是效果也很怪：现在里外里空了得有三行（一行空白加两个段间距），其实两行就够了。（间距的怪在校对页可能不太明显，可查看在[[阿Q正傳]]结尾的效果。）我试过加<code>&lt;p&gt;&lt;/p&gt;</code>，发现直接被 display: none 了，也不行。\n\n另外，此处两个空行应该不是印刷失误。从内容看，前文到这两段的时间依次延后，空间依次远离泛化，确实稍微隔离。从其它版本看，人民文学出版社的简体本（ISBN 978-7-02-005487-9）在这里也空行了。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年12月15日 (一) 03:31 (UTC)\n\n:@[[User:David, but not Hilbert|David, but not Hilbert]]：1、这确实不是印刷失误，此排版在各类文章并不罕见，不赘。2、我直接改成回了两次车，不知是否合意（我自己没太看出来差别）？ [[User:银色雪莉|银色雪莉]]（[[User talk:银色雪莉|留言]]） 2025年12月15日 (一) 04:03 (UTC)\n::诶，那改成这样就挺好，谢谢。我之前误以为<code>\\n</code>超过两个就全都和两个等同了。（markdown/latex/typst 的思维惯性） [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2025年12月15日 (一) 04:18 (UTC)\n\n== 鲁迅全集PDF页码显示异常 ==\n\n{{移动自|Wikisource:写字间|sign=[[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2026年3月21日 (六) 10:37 (UTC)}}\n\n例如《[[故鄉]]》使用 <nowiki><pages/></nowiki> 导入[[Index:魯迅全集01_(1948).pdf|魯迅全集01_(1948).pdf]]，目前第四段左侧显示 -{[351]}-，单击会转到[[Page:魯迅全集01_(1948).pdf/366]]，该页图像底部却是345。\n\n这种影印PDF都至少有两套页码概念，一种是纸书上的页码（此例为345），另一种是PDF图像顺序号（此例为366）。-{[351]}- 这里显示纸书页码更合理。我记得以前（一直到今年春节前吧）就是如此。\n\n这次页码变动的原因大概是 [[Index:魯迅全集01_(1948).pdf]] 页面[https://zh.wikisource.org/w/index.php?title=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_(1948).pdf&diff=2673248&oldid=2524034 3月8–13日的修改]，不过并非一次到位，而是 22 → 21 → 16。我准备回退修改，以防万一，@[[User:XXTEACUP|XXTEACUP]] 一下。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2026年3月16日 (一) 06:51 (UTC)\n\n:我已回退修改。[[Index:魯迅全集01_(1948).pdf]] 显示的页码已经恢复；[[故鄉]]显示的页码如旧，可能服务器那边有缓存，需要等等。更正：[[故鄉]]也已恢复。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2026年3月16日 (一) 06:59 (UTC)\n:抱歉😓，我修改的原因是因为卷一有额外添加序言、插圖總目、目錄，而其他卷并没有，所以改了页码到15，但是并没有看到页码是跟书上的页码相同。<br>感谢您的提问并撤销本人的错误编辑。 [[User:XXTEACUP|XXTEACUP]]（[[User talk:XXTEACUP|留言]]） 2026年3月22日 (日) 16:05 (UTC)\n::噢，原来你当时写的编辑摘要是这个意思……我回退时只恢复了后面的页码偏移量，保留了你的其它修改，那应该没问题了。 [[User:David, but not Hilbert|David, but not Hilbert]]（[[User talk:David, but not Hilbert|留言]]） 2026年3月23日 (一) 01:28 (UTC)",
+    "revision_url": "https://zh.wikisource.org/w/index.php?title=Index+talk%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf&oldid=2676142"
+  },
+  "layout_excerpts": [
+    {
+      "revision": 2676142,
+      "raw_start": 1654,
+      "raw_end": 2304,
+      "text": "请看[[Page:魯迅全集01_(1948).pdf/323]]。全文无段间距，每段首行缩进；但是-{『小栓——你坐着，不要到這裏來。』}-这句似乎是插在段中间，它自己这行缩进两字，下一行打头写。\n:::: 我在此用了<code>&lt;br&gt;</code>和{{tl|gap}}，不知是否合适？（我在段首加{{tl|gap}}是沿用这部作品既有做法，并非有所偏好。）\n:::* 标点与原文一致\n:::: 请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』 。原文用直角引号，但并非-{「『』」}-，而是-{『「」』}-。在“不转换”和“繁体”模式，与原文一致，我没有疑问；可在“简体”模式时，引号会转换成-{‘“”’}-，既不合原文，又与今日习惯相反。\n:::: 有无办法在特定页面关闭引号转换？\n:::* 引号和句号连一起\n:::: 也请看[[Page:魯迅全集01_(1948).pdf/361]]的『七斤嫂，你「恨棒打人」。……』。原文标点二维排布，引号、省略号作为行内标点依次放在“人”下方，句号作为行间标点放在“人”右方。\n:::: 然而录入时只有一维，<code>-{。」……}-</code>、<code>-{」。……}-</code>、<code>-{」……。}-</code>选哪个？\n:::* {{tl|nop}}\n:::: 我看也有给末段套<code>&lt;p&gt;</code>的（暂时未翻到是哪里），请问有区别吗？"
+    },
+    {
+      "revision": 2676142,
+      "raw_start": 2539,
+      "raw_end": 3189,
+      "text": "[[Page:魯迅全集01_(1948).pdf/323]]像這類有著[[w:原稿紙|原稿紙]]版型風格的作品，每段開頭都有空格，故可以直接交給[[Index:魯迅全集01_(1948).pdf/styles.css]]負責縮排即可<br><syntaxhighlight lang=\"css\" line>\n::::p {\n::::    text-indent: 2em; /* 每段開頭縮排2字元 */\n::::}</syntaxhighlight><br>之後即可直接一段一段錄入，無須手工縮排。每段(p元素)會自動縮排。\n::::*[[Page:魯迅全集01_(1948).pdf/361]]是一個很好的早期標點風格舉例。在橫書顯示時，最終輸出應渲染為<br><u>八一嫂</u>也發怒，大聲說，『<u>七斤嫂</u>，你「恨棒打人。」……』<br><code>。」……』</code>，即引號與句點相連。<br>在簡體模式，受限於自帶的轉換規則。需要用<nowiki>-{}-</nowiki>對符號進行行內跳脫處理，或是套用頁面轉換規則如<nowiki>-{H|}-</nowiki>、模板{{tl|noteTA}}等。<br>不過這些處置應做為推薦性或補充性即可。為維基的繁簡體轉換適配這件事，甚至不屬於貢獻者的本務範疇，而是編輯性質的低優先度事項。 \n::::*{{tl|nop}}：來細說nop好了。維基的校對頁擴展會將跨頁內容接合避免中斷，又由於Wikitext用的雙換行以換段，"
+    }
+  ],
+  "policy_snapshot": [
+    {
+      "title": "Wikisource:版权信息",
+      "revision": 12827785,
+      "timestamp": "2026-11-12T10:42:18Z",
+      "last_editor": "Midleading",
+      "comment": "",
+      "content_sha256": "583de2fcad6aa3810530b23207b3e1e0256c13bcff553304160282d20f6b46b6",
+      "content": "{{noteTA\n|1 = zh-hans:信息; zh-hant:資訊;\n}}\n{{Policy}}\n{{process header\n | title    = 版权信息\n | section  =\n | previous = [[Wikisource:投票|投票]]\n | next     = [[Wikisource:版權討論|版權討論]]\n | notes    ={{Shortcut|WS:COPY|WS:CV}}\n}}\n{| style=\"width:100%; margin-top:0px; border:1px solid #86BCD7; background-color: #E8F1F7; text-align:center\"\n|-\n| <br/>请注意您对维基文库的所有贡献都被认为是在CC BY-SA 4.0和GFDL下发布，请查看在版权信息的细节。\n|-\n| <big><big>[[Wikisource:版权信息/简明|简要的维基文库版权信息]]</big></big>　或　<big><big>[[Wikisource:版权信息/全文|全部的维基文库版权信息]]</big></big><br/>\n|\n|}\n{{About Wikisource}}\n参见更多：\n== 著作權協議 ==\n* [[w:Wikipedia:CC BY-SA 4.0协议文本|CC BY-SA 4.0协议文本]]\n* [[w:Wikipedia:GNU自由文档许可证文本|GNU自由文档许可证文本]]\n\n== 兩岸四地法規 ==\n* 中華民國《[[著作權法 (中華民國)|著作權法]]》（臺灣地區通用）\n* 《[[中华人民共和国著作权法]]》（中国大陆地区通用）\n* 《香港法例》第528章《[https://www.elegislation.gov.hk/hk/cap528!sc 版權條例]》（香港地區通用）\n* 《[[第43/99/M號法令]]》（澳門地區通用）\n\n== 其他站點 ==\n* [[w:Wikipedia:版权信息|维基百科的版权信息]]\n* [[Wikipedia:Copyright issues]]\n* [[m:Wikipedia and copyright issues]]\n* [[m:Avoid Copyright Paranoia]]\n* [[m:Permission grant extent]]\n* [[oldwikisource:Wikisource:Copyright]]\n\n{{维基文库方针与指引}}\n\n[[Category:維基文庫著作權]]",
+      "revision_url": "https://zh.wikisource.org/w/index.php?title=Wikisource%3A%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF&oldid=12827785"
+    }
+  ],
+  "attribution": {
+    "revisions": [
+      {
+        "title": "藥",
+        "revision": 2523886,
+        "timestamp": "2025-01-31T11:07:20Z",
+        "last_editor": "David, but not Hilbert",
+        "comment": "替换为 [[Index:魯迅全集01_(1948).pdf]]",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=%E8%97%A5&action=history"
+      },
+      {
+        "title": "Index:魯迅全集01 (1948).pdf",
+        "revision": 7912162,
+        "timestamp": "2026-08-04T17:00:23Z",
+        "last_editor": "PacmanD",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/319",
+        "revision": 2571423,
+        "timestamp": "2025-06-20T02:09:22Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F319&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/331",
+        "revision": 2571620,
+        "timestamp": "2025-06-20T09:29:15Z",
+        "last_editor": "TianSalt",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F331&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/320",
+        "revision": 2571424,
+        "timestamp": "2025-06-20T02:12:31Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F320&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/321",
+        "revision": 2571454,
+        "timestamp": "2025-06-20T03:25:19Z",
+        "last_editor": "TianSalt",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F321&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/322",
+        "revision": 2571427,
+        "timestamp": "2025-06-20T02:20:04Z",
+        "last_editor": "TianSalt",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F322&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/323",
+        "revision": 2571453,
+        "timestamp": "2025-06-20T03:24:49Z",
+        "last_editor": "TianSalt",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F323&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/324",
+        "revision": 2571455,
+        "timestamp": "2025-06-20T03:25:31Z",
+        "last_editor": "TianSalt",
+        "comment": "",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F324&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/325",
+        "revision": 2571436,
+        "timestamp": "2025-06-20T03:02:03Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F325&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/326",
+        "revision": 2571440,
+        "timestamp": "2025-06-20T03:06:11Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F326&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/327",
+        "revision": 2571441,
+        "timestamp": "2025-06-20T03:08:51Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F327&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/328",
+        "revision": 2571445,
+        "timestamp": "2025-06-20T03:13:09Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F328&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/329",
+        "revision": 2571448,
+        "timestamp": "2025-06-20T03:17:34Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F329&action=history"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/330",
+        "revision": 2571449,
+        "timestamp": "2025-06-20T03:20:40Z",
+        "last_editor": "TianSalt",
+        "comment": "/* 已確認 */",
+        "history_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F330&action=history"
+      }
+    ],
+    "note": "Last editors only; not full contribution histories or complete attribution certification."
+  },
+  "semantic_findings": [
+    "Pinned Div end1778892, Optional style2322825, Right/styles.css9801350, Optional style Lua2322827 and Arguments7908914. Lua is saved but never executed; Arguments uses Scribunto libraryUtil and mw runtime, not a certified closed dependency graph.",
+    "Layout discussion2676142 successfully captured on retry after a genuine truncated response. Page323 discussion considers br and indentation via Index styles.css; source-offset excerpts retained. Referenced Index:魯迅全集01 (1948).pdf/styles.css currently missing per official API, not silently ignored.",
+    "All 13 source Page revisions date to June2025; Right/styles.css9801350 dates September2026 and Arguments7908914 dates July2026. Current dependency snapshots cannot certify historical page rendering. A new declared dependency bundle or timestamp-aware historical dependency policy is required before a versioned parser can admit this work.",
+    "15 exact source revision metadata records preserve last editor/comment/history URLs; these are not complete contributor histories. Contribution attribution and original/1948 edition/jurisdiction rights remain pending.",
+    "Copyright policy12827785 saved as fixed revision: contribution license notice is evidence only and cannot settle underlying original/edition rights.",
+    "Existing 校 arguments 有/街 and 瘦/瘐 preserved without selecting suggested characters. Entire work still fails strict unsupported-markup gate; no TEI, receipt or enqueue created."
+  ],
+  "network": [
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Template%3AOptional+style%7CTemplate%3ARight%2Fstyles.css%7CTemplate%3ADiv+end",
+      "file": "remaining-discovery.json",
+      "attempted_at": "2026-11-29T05:07:29.043161+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=1778892%7C2322825%7C9801350",
+      "file": "remaining-pinned.json",
+      "attempted_at": "2026-11-29T05:07:31.995202+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Index+talk%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+      "file": "layout-discovery.json",
+      "attempted_at": "2026-11-29T05:07:33.804868+00:00",
+      "error": "IncompleteRead: IncompleteRead(32768 bytes read)"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Wikisource%3A%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF",
+      "file": "policy-discovery.json",
+      "attempted_at": "2026-11-29T05:07:36.895115+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=12827785",
+      "file": "policy-pinned.json",
+      "attempted_at": "2026-11-29T05:07:38.383361+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2523886%7C7912162%7C2571423%7C2571424%7C2571454%7C2571427%7C2571453%7C2571455%7C2571436%7C2571440%7C2571441%7C2571445%7C2571448%7C2571449%7C2571620",
+      "file": "source-attribution-pinned.json",
+      "attempted_at": "2026-11-29T05:07:41.804734+00:00",
+      "error": "IncompleteRead: IncompleteRead(32768 bytes read)"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Template%3AOptional+style%7CTemplate%3ARight%2Fstyles.css%7CTemplate%3ADiv+end",
+      "file": "remaining-discovery.json",
+      "attempted_at": "2026-11-29T05:08:06.674070+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=1778892%7C2322825%7C9801350",
+      "file": "remaining-pinned.json",
+      "attempted_at": "2026-11-29T05:08:06.674639+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Module%3AOptional+style",
+      "file": "module-discovery.json",
+      "attempted_at": "2026-11-29T05:08:06.675245+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2322827",
+      "file": "module-pinned.json",
+      "attempted_at": "2026-11-29T05:08:08.904780+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Index+talk%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+      "file": "layout-discovery.json",
+      "attempted_at": "2026-11-29T05:08:10.543815+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2676142",
+      "file": "layout-pinned.json",
+      "attempted_at": "2026-11-29T05:08:13.039647+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Wikisource%3A%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF",
+      "file": "policy-discovery.json",
+      "attempted_at": "2026-11-29T05:08:15.897636+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=12827785",
+      "file": "policy-pinned.json",
+      "attempted_at": "2026-11-29T05:08:15.898448+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccomment&revids=2523886%7C7912162%7C2571423%7C2571424%7C2571454%7C2571427%7C2571453%7C2571455%7C2571436%7C2571440%7C2571441%7C2571445%7C2571448%7C2571449%7C2571620",
+      "file": "source-attribution-pinned.json",
+      "attempted_at": "2026-11-29T05:08:15.906078+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "2219b9add20083ae4662b351b92b6b33f7393a0169007843946eea662daa4f90"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Template%3AOptional+style%7CTemplate%3ARight%2Fstyles.css%7CTemplate%3ADiv+end",
+      "file": "remaining-discovery.json",
+      "attempted_at": "2026-11-29T05:08:40.170262+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=1778892%7C2322825%7C9801350",
+      "file": "remaining-pinned.json",
+      "attempted_at": "2026-11-29T05:08:40.171317+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Module%3AOptional+style",
+      "file": "module-discovery.json",
+      "attempted_at": "2026-11-29T05:08:40.172797+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2322827",
+      "file": "module-pinned.json",
+      "attempted_at": "2026-11-29T05:08:40.173504+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Module%3AArguments%7CIndex%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2Fstyles.css",
+      "file": "support-discovery.json",
+      "attempted_at": "2026-11-29T05:08:40.174796+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "a93fc6a13783718867b525d6ec95b3fec33d98b2c4cb57493fcec4b46840d9df"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=7908914",
+      "file": "support-pinned.json",
+      "attempted_at": "2026-11-29T05:08:43.233732+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "b2ad56ddb248798d0ac1aa953a4dcb6708e4f86e7c9ffbc6673805ca76b85175"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Index+talk%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+      "file": "layout-discovery.json",
+      "attempted_at": "2026-11-29T05:08:47.104679+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2676142",
+      "file": "layout-pinned.json",
+      "attempted_at": "2026-11-29T05:08:47.105839+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Wikisource%3A%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF",
+      "file": "policy-discovery.json",
+      "attempted_at": "2026-11-29T05:08:47.114148+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=12827785",
+      "file": "policy-pinned.json",
+      "attempted_at": "2026-11-29T05:08:47.115175+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Cuser%7Ccomment&revids=2523886%7C7912162%7C2571423%7C2571424%7C2571454%7C2571427%7C2571453%7C2571455%7C2571436%7C2571440%7C2571441%7C2571445%7C2571448%7C2571449%7C2571620",
+      "file": "source-attribution-pinned.json",
+      "attempted_at": "2026-11-29T05:08:47.116191+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "2219b9add20083ae4662b351b92b6b33f7393a0169007843946eea662daa4f90"
+    }
+  ],
+  "decision": "refuse_entire_work_unsupported_markup_and_pending_rights",
+  "queued": false,
+  "derived_tei": null,
+  "route": "review",
+  "release_ready": false,
+  "benchmark_ready_segments": 0,
+  "inventory": {
+    "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-dependency-audit-20261129/inventory.json",
+    "version_count_not_work_count": 180,
+    "primary_zh_versions": 179,
+    "integrity_failures": 0,
+    "new_catalog_delta": null,
+    "network_evidence": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+        "result": "web.open503"
+      },
+      {
+        "url": "https://www.gutenberg.org/help/mirroring.html",
+        "result": "web.open503"
+      }
+    ],
+    "note": "Hash/packaging checks and metadata/volume grouping are not full-work genre or rights approval; unavailable new catalog means unknown delta."
+  },
+  "per_language": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28910,
+      "processed_records": 21243,
+      "valid_segment_links": 664587,
+      "unique_segments_first_seen": 487016
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "language_note": "Version records and multilingual links are not independent works; links cannot be added as global distinct spans.",
+  "tests": {
+    "full": {
+      "count": 91,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-dependency-audit-20261129/full-tests.log",
+      "sha256": "85dd944835e10cb81606b246f893f78fdddb81928d6fefcb81c790f8c2ab7049"
+    },
+    "catalog": {
+      "count": 11,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-dependency-audit-20261129/catalog-tests.log",
+      "sha256": "06ba7e0bad2268cc5174fc59ffa194ad798a97c1f9d1b635c1b55f30def7c4cb"
+    },
+    "real": {
+      "count": 4,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-dependency-audit-20261129/real-tests.log",
+      "sha256": "88240ec8c86f333deb337ae36c82842888f6320dfbe7b2fcdeffd9979862db80"
+    }
+  },
+  "distinct_tests": 106,
+  "e2e_note": "91-test full suite includes temporary catalog/bootstrap/worker/SQLite E2E, dedup/idempotence/offsets/integrity/benchmark0. No real refused work passed to worker. Mock IncompleteRead(7 bytes) is separate from real API truncations. Initial real-evidence test assumed referenced CSS existed; official missing response exposed it; corrected test asserts missing evidence and initial failed log retained.",
+  "production_queue_modified": false,
+  "production_database_replaced": false,
+  "production_implementation_modified": false,
+  "worker_restarted": false,
+  "next_action": "Define fixed dependency bundle semantics including Lua/runtime and missing Index styling, finish contribution/original-edition rights review, then versioned parser real regressions and isolated E2E/full tests before any acceptance or safe worker reload. Other three initial Chinese works also remain unadmitted.",
+  "evidence_files": {
+    "policy-discovery.json": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028",
+    "audit.py": "63e66755667fa58f477167614cd8a3c7fcd4e2f922abd9b807cca537a2c05ba1",
+    "page-replay.json": "53bf299644818f933a47a1a81181cfdccf7095f08091d9bead5f3e361ee42dbf",
+    "module-pinned.json": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f",
+    "support-review.json": "709ca7c5b86a8783b226e286380487dfb32bc6bdc16f40a60938dad3ccbe9c5d",
+    "layout-review.json": "e45a46ca41d94f2ac3af5ef99d7384f32e942d0b0734906b4db38cbd1b276b42",
+    "finalize.py": "61cff5f45c536d862b7441333ce1b42ced926fca754d3ae93c504d5fa93d3c3a",
+    "remaining-discovery.json": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf",
+    "policy-pinned.json": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028",
+    "remaining-review.json": "120d1320bc9e85d43b77ec1b0f7a04bf7327b3b6a15c5a42244501f2f97bffdf",
+    "module-discovery.json": "8d0ff2588a0884d47f4dd6fa21dc1a40e1ec46eac4aadb5c330a8bd057f0340f",
+    "attribution-review.json": "a0cbfa7b338a229a565c6c0ec0ef658385fa463e84bc33148de6a4a27e56915e",
+    "audit.log": "34bb54358afd3ea76cf7b984bfd93532c28625c6c86771f978414c5e547e2c79",
+    "support-discovery.json": "a93fc6a13783718867b525d6ec95b3fec33d98b2c4cb57493fcec4b46840d9df",
+    "baseline.json": "c5d12f1caeb861e95f3b785930081950751a33029fae76eb39d465cd617b2187",
+    "full-tests.log": "85dd944835e10cb81606b246f893f78fdddb81928d6fefcb81c790f8c2ab7049",
+    "real-tests.log": "88240ec8c86f333deb337ae36c82842888f6320dfbe7b2fcdeffd9979862db80",
+    "layout-discovery.json": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612",
+    "finalize.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "layout-excerpts.json": "0e3ba487cdcfcf6995bff5ebf39dc098ed63f336a1c80da42cafe906f6b98d8e",
+    "network.json": "22c0493120409adab0ceb8db8869cdfb5c3b800b5fb13698a80ad510dd8d26b4",
+    "inventory.json": "bdb0fccb4fe037e5a7b462313d6d328ff7053fa7e60529ae1742cf73009bcacb",
+    "remaining-pinned.json": "9872c81b23dff7505b80d796ae2be6f95213eefa6bfd10da083365994778e1cf",
+    "policy-review.json": "aeee8829a86122d8a03d8f34b6ceb96db97b907b036fc050f379982b872a3411",
+    "real-tests-initial-assumption-failure.log": "e9d46a16a67506ee9c07b6a6cd52216771b6d079116639704324cde5fec46827",
+    "verify.py": "663f2bdb83e923ea5000f58595e737aad3652ec2511f5608175f5c4e1323fafb",
+    "catalog-tests.log": "06ba7e0bad2268cc5174fc59ffa194ad798a97c1f9d1b635c1b55f30def7c4cb",
+    "source-attribution-pinned.json": "2219b9add20083ae4662b351b92b6b33f7393a0169007843946eea662daa4f90",
+    "layout-pinned.json": "ab028c202c7b104f7760e5222041c623c97cfe1ba1a3592a561a5628c0752612",
+    "module-review.json": "d36db56c7e92d294ea68686d609e17711d7e40cc4f7eecd282e0528153d097e2",
+    "support-pinned.json": "b2ad56ddb248798d0ac1aa953a4dcb6708e4f86e7c9ffbc6673805ca76b85175"
+  },
+  "routing_completion": {
+    "run_id": "cml-zh-dependencies-yao-20261129",
+    "completed_runs_before": 18,
+    "after": {
+      "completed_runs": 19,
+      "cycle_position": 1,
+      "preferred_language": "zh"
+    },
+    "idempotence_verified": true
+  }
+}

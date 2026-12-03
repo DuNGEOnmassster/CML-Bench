@@ -1,0 +1,68 @@
+{
+  "checked_on": "2026-12-02",
+  "source_name": "中国京剧戏考",
+  "scope": "现有开放研究语料及公开 Atlas 的来源准入审计",
+  "decision": {
+    "current_open_training_and_evaluation_release": "当前不收录网站转写正文",
+    "current_dashboard": "可展示事实书目、逐本录入署名以及原站全文链接",
+    "separate_noncommercial_exhibition": "站方许可允许附条件的复制、修改和再发布。独立采用前须确定展陈为非商业，保留网站及录入人的署名、完整版权信息原文和链接，并对发布的版本采用站方相同许可。每条还需核实原作、演出改编、编辑或校订等适用权利层。",
+    "training_and_evaluation": "条款没有逐项授予模型训练、评估或权重公开许可。仅凭本页无法确认现有项目要求的商业使用及全球训练、评估、再分发权利。单独的非商业研究或法定例外需按具体用法判断。",
+    "source_grants_worldwide_commercial_use": false,
+    "source_releases_under_named_creative_commons_license": false,
+    "new_records_queued": 0,
+    "new_validated_research_segments": 0,
+    "new_benchmark_ready_segments": 0
+  },
+  "first_party_sources": {
+    "terms": "https://scripts.xikao.com/copyleft",
+    "editorial_scope": "https://scripts.xikao.com/about",
+    "bulk_packages": "https://scripts.xikao.com/download",
+    "catalog": "https://scripts.xikao.com/list/comprehensive",
+    "statistics": "https://scripts.xikao.com/statistic",
+    "historical_editions": "https://blog.xikao.com/2015/04/14/1292"
+  },
+  "catalog_snapshot": {
+    "unit_notes": "站方分别报告完成的版本条目、涉及剧目和所有目录条目。原站字数、PDF 页数均非本项目去重片段数。",
+    "completed_scripts": 1590,
+    "completed_repertoire_titles": 1166,
+    "catalogued_scripts": 2605,
+    "reported_text_characters": 14115821,
+    "contributors_reported_by_provider": 420,
+    "collection_package_example": {
+      "name": "《戏考》",
+      "package_id": "01000000",
+      "listed_size": "160.45 MB",
+      "listed_package_date": "2022-11-02",
+      "listed_completed": 448,
+      "listed_total": 527,
+      "note": "打包页说明 ZIP 更新不定期。其余集合另含演出记录、现代整理本与艺人文集，不能把这一包的数字当作全站数字。"
+    }
+  },
+  "sample": {
+    "provider_id": "01024008",
+    "title": "佛门点元",
+    "scope_as_labeled_by_provider": "全本",
+    "source_volume_as_labeled": "《戏考》第二十四册",
+    "digital_transcriber": "心欤",
+    "provider_url": "https://scripts.xikao.com/play/01024008",
+    "transcriber_index_url": "https://scripts.xikao.com/search?q=typist%3A%E5%BF%83%E6%AC%A4",
+    "provider_pdf_url": "https://scripts.xikao.com/plays/pdf/01024008_%E4%BD%9B%E9%97%A8%E7%82%B9%E5%85%83%E3%80%90%E5%85%A8%E6%9C%AC%E3%80%91.pdf",
+    "provider_reported_characters": 15963,
+    "provider_html_last_update": "2018-05-04",
+    "provider_pdf_footer_date": "2018-08-24",
+    "provider_pdf_pages": 18,
+    "boundary_observations": "网站将角色、情节和注释与剧本正文分列。正文从第一场开始，有角色、唱词、念白与舞台提示；网页最后一场结束后有完结标志。PDF 首页另列底本。没有逐页对照第二十四册原版影印件。",
+    "original_work_and_edition": "站方考证文章说明中华图书馆编辑部于 1917 年起陆续刊行四十册，由王大错述考、燧初校订，上海大东书局于 1933 年开始再版。文章没有指认这条转写使用的具体印次或该剧原作者，也没有逐项授予底本的全球权利。",
+    "authority_of_transcription_source": "逐本网页及录入人索引均注明心欤；该项只能证明录入署名。"
+  },
+  "project_evidence": [
+    "dataset_sources/rights.py — 公开轨逐层要求原作及版本经核实、全球可用、允许再分发、衍生、商业、训练与评估。",
+    "dataset_sources/WORKER.zh.md — 受限商业用途的来源不自动进入当前研究池。"
+  ],
+  "evidence_quality": {
+    "method": "逐项阅读提供者的版权、总目、统计、打包、剧本网页、录入人索引、官方剧本 PDF 和编者文章。通过当前网页访问工具核对公开页面。执行环境 urllib 对 download、copyleft、play/01024008 的直接请求均返回 HTTP 403。",
+    "raw_http_source_body_sha256": null,
+    "provider_zip_downloaded": false,
+    "public_full_text_hosted_from_this_audit": false
+  }
+}

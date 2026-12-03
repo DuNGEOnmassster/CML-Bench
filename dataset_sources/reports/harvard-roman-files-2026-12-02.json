@@ -1,0 +1,175 @@
+{
+  "dataset_doi": "https://doi.org/10.7910/DVN/GDYFAG",
+  "dataset_version": "1.1",
+  "frozen_file_count": 91,
+  "checked_bytes_and_md5": 91,
+  "full_digital_texts_published_from_deposit": 0,
+  "real_direct_harvard_net_new": 0,
+  "observed_titles": {
+    "literary_label": 69,
+    "other_label": 22,
+    "literary_initial_title_match": 62,
+    "additional_literary_alias_matches": 3,
+    "literary_with_existing_witness_test": 65,
+    "literary_same_length_after_boundary_and_Han_normalization": 54,
+    "existing_normalized_whole_body_equal": 0
+  },
+  "all_candidate_source_pairs_tested": 114,
+  "decisions": {
+    "outside_deposit_fiction_drama_labels": 22,
+    "substantial_overlap_with_existing_text_do_not_readmit": 58,
+    "missing_existing_title_or_version_check_primary_edition": 4,
+    "variant_or_fragment_requires_transcription_rights_and_extent": 7
+  },
+  "comparison_method": "Compare every 32-Han-character consecutive query window with exact windows in each indicated source. The numerator counts positions in the Harvard query covered by ≥1 exact match, with overlap counted only once. The denominator is the full bounded Harvard Han string. han=NFKC and Han-only; fold adds first single-character mapping from OpenCC TSCharacters (not phrase substitution). Equal whole sequences are identified separately. Chapter boundaries use first evidenced first-heading, with notes flagged for manual review. Non-Han text and punctuation are not comparable under this metric. Similarity never establishes redistribution permission or the identity of a printed edition.",
+  "source_assignment": "The depositor identifies wenxian.fanren8.com (most texts) and Project Gutenberg (some texts) at the collection level. RomanNamedFiles.tsv identifies titles and genres only. Modern punctuation and digital-transcription ownership are not assigned per edition. CC0 dataset-level terms are documented. For works where independently reviewed originals exist, use those independent sources and attribution.",
+  "official_manifest": "https://dataverse.harvard.edu/api/datasets/export?exporter=dataverse_json&persistentId=doi:10.7910/DVN/GDYFAG",
+  "individual_file_review": "dataset_sources/work/harvard-zh-fiction/roman-audit/records.json",
+  "individual_file_review_sha256": "b57cdb86a4721bce9154875ad869c9616fea6bbc83a5fd28463fd3f5de2265ae",
+  "yizhenqi": {
+    "roman": 2796034,
+    "han": 2795461,
+    "scope": "二卷八回；汉字命名文本自述《鴛鴦針》前二卷，卷首说明、目录和标记均已剔除。",
+    "evidence": "dataset_sources/work/harvard-zh-fiction/roman-audit/yizhenqi-han-vs-roman.json"
+  },
+  "independent_gengsi_source": {
+    "evidence": "dataset_sources/work/harvard-zh-fiction/roman-audit/gengsi-independent.json",
+    "source_scope": "Ten fixed digital volumes collated; separate approved narrative selection attributed to OpenGuji/Wikisource. Any production credit is recorded under that source, outside this Harvard audit."
+  },
+  "fixed_independent_sources": {
+    "2796004": {
+      "title": "樵史通俗演義",
+      "author": "江左樵子編次；錢塘拗生批點",
+      "evidence": "40 numbered chapters with individually pinned page histories. Initial root was a catalogue placeholder. The first and final chapter creation histories attribute the batch to LiouxiaoBot, with no source edition/transcription named. Neither the root nor the 40 downloaded page records names the witness to the existing punctuation or the source of the bot import.",
+      "source_origins": "work/harvard-zh-fiction/roman-audit/wikimedia-transcription-origins.json",
+      "recovery": "A source statement naming the bot's source and its reuse authority, or a demonstrably same-edition historical scan with contiguous verified chapter/segment ranges. Continue from fixed chapter content with established SHA-1/256 and boundary-safe TEI.",
+      "candidate_manifest": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/immutable-candidates/2796004/manifest-5fdec8cde7f22e44.json",
+      "candidate_manifest_sha256": "5fdec8cde7f22e44633438197e2c8faca7237f2dc92de4c1e6db5568a9c68258",
+      "wikisource_revision": 861108,
+      "fixed_root": "https://zh.wikisource.org/wiki/Special:PermanentLink/861108",
+      "source_chapter_count": 40,
+      "dry_run_distinct": 87,
+      "replayed_runs": 2,
+      "research_access": "Private edition comparison and exact repeatable source-span dry run",
+      "validated_historical_source_metric_eligible": false,
+      "public_self_host_eligible": false,
+      "public_catalog_metadata_and_fixed_link_eligible": true,
+      "new_production_links": 0,
+      "new_global_distinct": 0,
+      "additional_creation_evidence": "Earliest Wikisource root revision 209562 is a copy-from-open-lit.com template. The 2017 bot import provides no specific permission from the originating digital text or individually identified print witness. Do not infer that all digital contributions came from the 2017 wiki edits.",
+      "original_source_pointer": "http://open-lit.com",
+      "earliest_root": "https://zh.wikisource.org/wiki/Special:PermanentLink/209562",
+      "creation_record": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/creation-page-source-statements.json",
+      "credited_histories": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/first-party-credited-revisions.json",
+      "earliest_copy_scope": "The historical root template establishes a third-party source pointer. It does not by itself prove that every 2017 chapter was copied from that website."
+    },
+    "2795914": {
+      "title": "金瓶梅詞話（萬曆本）",
+      "author": "蘭陵笑笑生（署名）",
+      "evidence": "Snaketong identifies the Dai-an reproduction of the Wanli edition as the comparator for correcting a pre-existing text and explains restorations were supplied by context. The editor uploaded the facsimile in 2021. Its file page identifies two earlier prints with a major modern reader's annotations; page images and their annotations have not been copied. Twenty-nine full raw lines with visible interventions/markup were withheld and split the TEI. The source pages have no line-to-facsimile alignment for remaining text. The pre-existing digital text's edition and contribution rights are not specified. The separately linked National Palace Museum Wanli print's machine OCR had no shared 32-Han-character window across 213,389 OCR Han characters, which diagnoses that OCR and supports no printable span. These facts identify a modern digital witness for comparison but cannot distinguish every unmarked addition in retained paragraphs.",
+      "source_origins": "work/harvard-zh-fiction/roman-source-crosscheck/first-party-credited-revisions.json",
+      "actual_scan_test": "work/harvard-zh-fiction/roman-audit/wanli-ocr-witness-comparison.json",
+      "scans": [
+        "https://zh.wikisource.org/wiki/File:金瓶梅詞話_第一至六十回_萬曆本.djvu",
+        "https://archive.org/details/20210217_20210217_1959"
+      ],
+      "recovery": "Collate source paragraphs against the named Dai-an facsimile, retaining line/page coordinates and text-specific exclusions for later handwritten annotations, supplied characters and gaps; or establish an attributable, reusable starting transcription and publish explicitly as the digitally corrected witness. The separate Taipei OCR cannot substitute for image collation.",
+      "candidate_manifest": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/immutable-candidates/2795914/manifest-1e654218eec77586.json",
+      "candidate_manifest_sha256": "1e654218eec77586dd09425ac94df3fd3563d1a4e8945d83995c8178937b67af",
+      "wikisource_revision": 12723391,
+      "fixed_root": "https://zh.wikisource.org/wiki/Special:PermanentLink/12723391",
+      "source_chapter_count": 100,
+      "dry_run_distinct": 423,
+      "replayed_runs": 2,
+      "research_access": "Private edition comparison and exact repeatable source-span dry run",
+      "validated_historical_source_metric_eligible": false,
+      "public_self_host_eligible": false,
+      "public_catalog_metadata_and_fixed_link_eligible": true,
+      "new_production_links": 0,
+      "new_global_distinct": 0,
+      "initial_root": "https://zh.wikisource.org/wiki/Special:PermanentLink/2017175",
+      "creation_record": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/creation-page-source-statements.json",
+      "credited_histories": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/first-party-credited-revisions.json",
+      "similarity_to_existing_editions": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/wanli-versus-existing-witnesses.json",
+      "creator_correction_statement": "https://zh.wikisource.org/wiki/Special:PermanentLink/2017506",
+      "creator_correction_statement_note": "In 2021 originating contributor Snaketong explicitly credited the two Dai-an reproduction scans for collation and identified corrections, lacunae and contextual supplementation. This strengthens identification of the comparator but does not supply a paragraph alignment with the historical print or the initial digital transcript."
+    }
+  },
+  "other_candidates": [
+    {
+      "file_id": 2795339,
+      "title": "清忠譜",
+      "harvard_md5": "0b31865d195783bdc3c07afe575e4171",
+      "file_doi": "https://doi.org/10.7910/DVN/GDYFAG/FZ2JHT",
+      "local_source_path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/files/2795339",
+      "wikisource_exact_title_missing": true,
+      "direct_extent_evidence": [
+        "●谱概",
+        "●第一折  傲雪",
+        "●第二折  书闹",
+        "●第三回  述珰",
+        "●第四折  创祠",
+        "●第五折  缔姻",
+        "●第六折  骂像",
+        "●第七折  闺训",
+        "●第八折  忠梦",
+        "●第九折  就逮",
+        "●第十折  义愤",
+        "●第十一折  闹诏",
+        "●第十二折  哭追",
+        "●第十三折  捕义",
+        "●第十四折  荫吴",
+        "●第十五折  叱勘",
+        "●第十六折  血奏",
+        "●第十七折  囊首",
+        "●第十八折  戮义",
+        "●第十九折  泣遣",
+        "●第二十折  魂遇",
+        "●第二十一折  报败",
+        "●第二十二折  毁祠",
+        "●第二十三折  吊墓",
+        "●第二十四折  锄奸",
+        "●第二十五折  表忠"
+      ],
+      "extent": "25 extant dramatic units plus 譜概; 3 is labeled 回 while others are labeled 折.",
+      "decision": "hold_for_licensed_source_identity",
+      "actual_added": 0,
+      "reason": "Wikisource queries for traditional and simplified title do not return a page. CText states its print-witness field is 暫缺. Distinct 25/26-scene versions and at least one modern collated print edition are documented. Scene count alone cannot verify a licensed transcription.",
+      "evidence_urls": [
+        "https://ctext.org/wiki.pl?if=gb&res=425427",
+        "https://ci.nii.ac.jp/ncid/BA59006329",
+        "https://ctext.org/faq"
+      ]
+    },
+    {
+      "file_id": 2795226,
+      "title": "魏忠賢小說斥奸書",
+      "harvard_md5": "aa753902d0eab4a1685c6c1291789ad3",
+      "file_doi": "https://doi.org/10.7910/DVN/GDYFAG/MQBBNN",
+      "local_source_path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/files/2795226",
+      "wikisource_exact_title_missing": true,
+      "direct_extent_evidence": [
+        "（第十三回至第二十一回缺文存目）",
+        "（第三十五回至四十回缺文存目）",
+        "（此下第十三回至第二十一回原缺）",
+        "（此下第三十五回至第四十回原缺）"
+      ],
+      "extent": "25 surviving of 40 in deposit. 1–12, 22–34 have text. 13–21 and 35–40 explicitly missing.",
+      "decision": "hold_for_licensed_source_identity",
+      "actual_added": 0,
+      "reason": "Fixed Harvard file twice marks chapters 13–21 and 35–40 as text missing. Of 40 chapter titles, 25 have body text. CText describes its own scan-linked transcription. No witness-specific redistribution evidence for Harvard digital words was established.",
+      "evidence_urls": [
+        "https://ctext.org/wiki.pl?if=gb&res=653891",
+        "https://ctext.org/wiki.pl?chapter=896849&if=gb",
+        "https://ge.nii.ac.jp/ncid/BN11824181",
+        "https://ctext.org/faq"
+      ]
+    }
+  ],
+  "excluded_examples": {
+    "2795226": "《魏忠賢小說斥奸書》13—21、35—40回缺文，仅1—12、22—34共25回有文。",
+    "2795339": "《清忠譜》数字稿含25折与谱概。CText同题资料没有指定底本，未获证据把该转录的版权和排校来源追溯到Harvard文件。"
+  },
+  "catalog_only_frozen_rows": "This report provides the named fixed source URLs for optional catalogue-only display, without body, source offsets, viewer highlights, benchmark labels or segment credit unless a later edition review approves them.",
+  "scope_at_freeze": "Two independent digital editions remain recoverable local research candidates. Neither is part of the production source-span count or public text bundle for this freeze."
+}

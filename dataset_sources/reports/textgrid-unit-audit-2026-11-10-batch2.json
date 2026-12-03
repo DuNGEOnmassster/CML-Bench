@@ -1,0 +1,320 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 492107882496,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-10T15:40Z; saved HTML explicitly reused from 2026-11-07",
+    "observations": [
+      "Version II fixed download confirmed",
+      "CC BY3.0 DE TextGrid/Editura attribution confirmed",
+      "Known conversion and boundary issues require individual audit"
+    ]
+  },
+  "run_started_at": "2026-11-10T15:40:41.856112+00:00",
+  "time": "2026-11-10T15:41:05.990329+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261110-batch2-9kax2mq4",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg608",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg608",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/323ca74c0df57d0ff9640e5be417afab44a3c1de6a8fbd3c01d4187452235681.xml",
+      "sha256": "94a1da1b1a0c564667b208d39bc3ea6d6d7b1967e93a975ab702e4d4089a4635",
+      "bytes": 148094,
+      "xml_id": "tg608",
+      "title": "Der Teufelsbauer",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "31ce44fa87e4e800c2a1d9cae49198bfdd484e81c0438232f46b6c30d759340c",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Teufelsbauer",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg628",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg628",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/77bf4bf147d6742cdda00b04a9a033ab4cbe541d9314c38c3057dc68644d7336.xml",
+      "sha256": "931b16faa81d9bbc901cd4df5976fbb5e9b7bc6b4ef67ce06ecbfd44235c3d47",
+      "bytes": 85227,
+      "xml_id": "tg628",
+      "title": "Der Gichtmüller",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "af742bc6cf4025e92c9efbf532f2412a4a4721cf7e63e5767e4d8ac178b2f60f",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Gichtmüller",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg608",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Teufelsbauer",
+      "front_title_genre": "Der Teufelsbauer Originalerzählung aus dem Erzgebirge von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. I. »Reißt aus, reißt aus, der Teufelsbauer kommt!« rief es unter einem Trupp von Schuljungen, welche sich mit ihren Spielen auf der Dorfstraße breit gemacht hatten, und kaum war der ängstliche Ruf erschollen, so stob die Schaar lautlos nach allen Richtungen auseinander. »Macht rasch die Thür'n zu und schlagt drei Kreuze; der ",
+          "middle": "ne Erlaubniß in meinen Gart'n kommt, den darf ich niederschlag'n. Wer des Nachts gemordet hat, geg'n den muß man sich auch bei Tage wehr'n!« »Nein, Wies'nbauer,« erwiderte Haubold, indem er sich mit Gewalt zur Ruhe zwang und die Hand vom Zaune nahm. »Du bist mir net gewachs'n trotz Deiner Hack'; dies waaßt Du eben so gut wie ich",
+          "closing": "ch aan einzig' Mal möcht' ich Dich seh'n und wiss'n, wie Dir's geht! Aan einzig' Mal nur möcht'st Du zu mir kommen, um zu erfahr'n, wie treue Lieb' ich hab' gehegt und Alles hier in Deiner Stub' gelass'n, g'rad' wie es war, als Du gegangen bist! Aber Du kommst nimmer wieder, und ich – ich hab' vergebens an Deine Lieb' geglaubt!«"
+        },
+        {
+          "part": "2.",
+          "opening": "2. II. Die letzten Halme waren zusammengeharkt, und Kathrine steckte den Rechen in die Garben, mit denen der Leiterwagen hoch beladen war. »Nun, was soll's, daß Du Dir's so bequem mach'n willst?« fragte der Wiesenbauer, indem er nach den Zügeln griff. »Darf ich net noch aan wenig außen bleib'n, Vater? Es ist Sonntag heut', und D",
+          "middle": "lhabenden Bauern saßen, während oben die reichen Vierspänner ihren Platz behaupteten. »Ich hab' ganz genau Acht gegeb'n; er strich die Küh' nur so über den Leib und hat sich seinen Spruch dabei gedacht, und davon sind sie schon bis zum Abend so besser 'word'n, daß ich glaub', ich werd' sie noch erhalt'n. Das mit den Düt'n ist ja",
+          "closing": "'s net eher, als bis ich das Feuer gesehen hab', was Du mir heut' versprachst!« in seinem Ohre klingen, und als er jetzt forschend aufblickte, um zu bestimmen, wo es brenne, ergriff ihn ein heiliges Grauen vor der Sicherheit seiner eigenen unwillkürlichen Prophezeiung. Es war kein Zweifel möglich; der Wiesenhof stand in Flammen!"
+        },
+        {
+          "part": "3.",
+          "opening": "3. III. Als Heinemann in die Nähe seiner Wohnung kam, drohten ihm die Kniee zusammen zu brechen. Er war nächst dem Tannenbauer als der reichste Mann im Dorfe bekannt und hatte auf den Mammon gepocht, ohne für Unglücksfälle, wie der jetzt ihn treffende einer war, die gewöhnlichen Vorkehrungsmaßregeln zur Sicherung seiner Habe zu ",
+          "middle": "sie zwei menschliche Gestalten in derselben liegen, deren eine den Oberkörper so weit wie möglich hervorgeschoben hatte, um eine Gelegenheit zur Rettung zu erforschen. »Wer ist da drüb'n?« fragte Gustav mit lauter Stimme. »Ich bin's!« antwortete es matt und kaum vernehmlich. »Wer denn?« »Der Heinemann!« »Und wer ist der Andere?«",
+          "closing": "er Meinung frag'n, so erinnere sie an die Wort', die ich im Saal gesproch'n hab': ›Du darfst nur dann an sie denk'n, wenn ich auch im Fels'nbruch lieg'!‹ Der Haß hat mich hineingeschleudert, und die Lieb' hat mich daraus erlöst. Das Wort ist eingetroff'n, und wenn sie sich gern hab'n, so ist aan Theil von meiner Schuld bezahlt!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. I. »Reißt aus, reißt aus, der Teufelsbauer kommt!« rief es unter einem Trupp von Schuljungen, welche sich mit ihren Spielen auf der Dorfstraße breit gemacht hatten, und kaum war der ängstliche Ruf erschollen, so stob die Schaar lautlos nach allen Richtungen auseinander. »Macht rasch die Thür'n zu und schlagt drei Kreuze; der Einsiedel geht durchs Dorf!« klang es in den Häusern. Die Fenster und ",
+      "closing": "Zeit in seiner Stub', und als dieser ihn verlass'n hatte, rief er mich zu sich und sagt': Wenn Du den Gustav und die Kathrin' beisammen siehst und sie Dich etwa nach meiner Meinung frag'n, so erinnere sie an die Wort', die ich im Saal gesproch'n hab': ›Du darfst nur dann an sie denk'n, wenn ich auch im Fels'nbruch lieg'!‹ Der Haß hat mich hineingeschleudert, und die Lieb' hat mich daraus erlöst. Das Wort ist eingetroff'n, und wenn sie sich gern hab'n, so ist aan Theil von meiner Schuld bezahlt!«",
+      "edition_metadata": "Der Teufelsbauer May, Karl: Element 00332 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Originalerzählung aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 2. Jg. 1878. Heft 17–18. Nr. 33–36. S. 516, 518–520, 533–536, 548–552 u. 564–569. – Dresden: Adolph Wolf (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VII: Beiträge in der Zeitschrift »Weltspiegel« (1877–1879). Hamburg: Karl-May-Gesellschaft 1974. Der Teufelsbauer. Originalerzählung aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 2. Jg. 1878. Heft 17–18. Nr. 33–36. S. 516, 518–520, 533–536, 548–552 u. 564–569. – Dresden: Adolph Wolf (1878). May, Karl 516- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl May; original 1878/1879 and 1974 reprint metadata preserved literally; editorial and jurisdiction review pending",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg628",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Gichtmüller",
+      "front_title_genre": "Der Gichtmüller Originalerzählung aus dem Erzgebirge von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. I. »Horch, wie die Tannen rauschen und das Strauchwerk so lind und heimlich flüstert! Da unten im Grunde hör' ich den Bach vom Felsen springen; er kennt noch immer das alte Lied, welches er mir so oft vorgesungen hat. Der Specht klopft an die hohen Stämme, um sich sein Frühstück zu suchen, und der Fink schlägt in den Wipfeln.",
+          "middle": "gen Mannes, noch dessen Unterredung mit dem Müller bemerkt. Er trat herbei und fragte besorgt: »Ist's wieder schlimmer geworden? Da unten kommt der Niedermüller. Wollt Ihr hier vor dem Haus mit ihm reden, oder soll ich Euch hinein in die Stube fahren?« »In die Stube!« antwortete der Gefragte mit Anstrengung. »Der Ferdinand ist d",
+          "closing": "trägst Du die Schuld, daß ich zur Grube fahr'. Schwör' Deinen Glauben ab; die Straf' wird auch Dich zertreten, so wie Du ihn zertrittst!« Er ging. Klaus sah ihm mit höhnischem, giftigem Blicke nach und nahm dann in seinem Räderstuhle mit einer Bewegung Platz, die für einen Gichtkranken mindestens sehr unvorsichtig zu nennen war."
+        },
+        {
+          "part": "2.",
+          "opening": "2. II. Es war am Spätnachmittage und fast dunkel, als Ferdinand erwachte. Er fühlte sich in Schweiß gebadet; ein fürchterlicher Traum hatte ihn auf dem Lager hin und her geworfen und die Angsttropfen aus allen seinen Poren gepreßt. Er konnte sich der Einzelheiten desselben nicht mehr erinnern; er wußte nur, daß er von einem Unge",
+          "middle": "ehr alt, aber der Schmutz, welcher an ihnen hing und mit welchem besonders die Stiefel bedeckt waren, schien noch nicht vollständig vertrocknet zu sein. Sie waren erst vor Kurzem, vielleicht am vorigen Abende, in Gebrauch gewesen. Er blies die Lampe aus und verließ unter unbeschreiblichen Gefühlen den räthselhaften Ort. Auf dem ",
+          "closing": "r in ihm ebenso finster, wie in der Natur um ihn her, und dieses innere Dunkel wurde durch die Lichter, welche das bald erscheinende Dorf ihm entgegenwarf, nicht aufgehellt. Wie ganz anders sah es doch jetzt in ihm aus, als vor den wenigen Stunden, da er gemeint hatte: »Daheim ist's doch am schönsten; ich komme nie wieder fort!«"
+        },
+        {
+          "part": "3.",
+          "opening": "3. III. »Der Gichtmüller hat die Niedermühl' ersubhastirt, und die Nachbarn sollen nach dem Gasthof kommen. Er giebt dort den Freitanz und das Einstandsbier!« So lautete die Kunde, welche der Dorfwächter von Haus zu Haus getragen hatte, und Jeder, der nicht durch eine Nothwendigkeit zurückgehalten wurde, war ihr gern und willig ",
+          "middle": "Segen auf der Obermühl'!« »Zurückerstatten? Schau doch, was Du sagst! Ist's denn wirklich so gewiß, daß ich der ›Marder‹ bin? Wart's ruhig ab, und red' nicht eher, als bis Du es verstehst!« Er machte sich von der Hand Ferdinand's los und versuchte, an diesem vorüber zu kommen. »Vater, ich darf Dich nicht fortlassen, ich muß Dich",
+          "closing": ", mehr als Ihr glaubt und wißt. Laßt mich jetzt meine Leich' begraben; vielleicht wird mir das Herz dann wieder leicht, und nachher soll die Bertha die Erste sein, die mich lachen hört. Ihr seid jetzt gut zu mir; vergebt auch dem Vater. Die Elendsmühl' bleibt Euch erspart, und er ist ja dahin gegangen, wo man Vergebung braucht!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. I. »Horch, wie die Tannen rauschen und das Strauchwerk so lind und heimlich flüstert! Da unten im Grunde hör' ich den Bach vom Felsen springen; er kennt noch immer das alte Lied, welches er mir so oft vorgesungen hat. Der Specht klopft an die hohen Stämme, um sich sein Frühstück zu suchen, und der Fink schlägt in den Wipfeln. Da drüben vom Schlag her ertönt die Axt der Abholzer, und in der Tief",
+      "closing": " Aber wenn der Vater auf dem Sarg liegt, so ziemt es sich schlecht für den Sohn, an Freud' und Fröhlichkeit zu denken. Ich hab' seit meiner Heimkehr viel Trauriges erlebt, mehr als Ihr glaubt und wißt. Laßt mich jetzt meine Leich' begraben; vielleicht wird mir das Herz dann wieder leicht, und nachher soll die Bertha die Erste sein, die mich lachen hört. Ihr seid jetzt gut zu mir; vergebt auch dem Vater. Die Elendsmühl' bleibt Euch erspart, und er ist ja dahin gegangen, wo man Vergebung braucht!«",
+      "edition_metadata": "Der Gichtmüller May, Karl: Element 00336 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Originalerzählung aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 19–20. Nr. 37–40. S. 590–592, 606–608, 622–624 u. 638–639. – Dresden: Adolph Wolf (1879). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VII: Beiträge in der Zeitschrift »Weltspiegel« (1877–1879). Hamburg: Karl-May-Gesellschaft 1974. Der Gichtmüller. Originalerzählung aus dem Erzgebirge von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Heft 19–20. Nr. 37–40. S. 590–592, 606–608, 622–624 u. 638–639. – Dresden: Adolph Wolf (1879). May, Karl 590- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl May; original 1878/1879 and 1974 reprint metadata preserved literally; editorial and jurisdiction review pending",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg583",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die Laubthaler",
+      "reason": "narrative_opening_in_front_would_be_lost",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 2756,
+      "front_opening": "Die Laubthaler Humoreske von Karl May Kennt Ihr den alten Bäckermeister Franz Halbermann auf der Obergasse? Nicht? – Nun, das ist jammerschade, denn er ist ein gar lieber, wackerer Kumpan, was Einen eigentlich gar nicht Wunder nehmen kann, denn er ist ein Sachse, da aus der Gegend von Dresden oder gar von Potschappel her, und Ihr wißt ja Alle, daß ",
+      "edition_metadata": "Die Laubthaler May, Karl: Element 00326 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoreske von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Nr. 12–14. Heft 6–7. S. 184–186, 200–202 u. 216–218. – Dresden: Adolph Wolf (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VIII: Beiträge in der Zeitschrift »Weltspiegel« (1877–1879). Hamburg: Karl-May-Gesellschaft 1974. Die Laubthaler. Humoreske von Karl May. In: Weltspiegel. Illustrirte Zeitschrift zur Unterhaltung und Belehrung für Jedermann. 3. Jg. 1879. Nr. 12–14. Heft 6–7. S. 184–186, 200–202 u. 216–218. – Dresden: Adolph Wolf (1878). May, Karl 184- Dresden other",
+      "body_closing": "aben mehr zu thun; es wird gegessen und getrunken, geschwatzt und gelacht, gejubelt und – Geld gezählt, und als ich endlich aufbrach, da haben sich die beiden Teigpanzermänner umärmelt, und der Obermeister hat gemeint: »Potschappler Franz, ich habe mich sehr in Ihm geirrt; ich glaub', es muß da hinten doch recht wackere Leute geben! Was meinst Du, Jakob?« »Hm, bin ja auch dort gewesen und habe zwei volle Jahre da in der Gegend von Potschappel in Arbeit gestanden. War eine schöne Zeit und hab' sie nie vergessen. Jetzt aber komme Er, Franz; meine Alte muß auch erfahren, wie Er zu der Emma und der Obermeister zu seinen Laubthalern gekommen ist!«",
+      "body_parts": [
+        "1.",
+        "2."
+      ],
+      "footnotes_containers": 0,
+      "admitted": false
+    },
+    {
+      "xml_id": "tg677",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Fürst-Marschall als Bäcker",
+      "reason": "edition_explicitly_missing_issues_4_and_12_and_footnote_container_leak",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 102,
+      "front_opening": "Ein Fürst-Marschall als Bäcker Humoristische Episode aus dem Leben des »alten Dessauers« von Karl May.",
+      "edition_metadata": "Ein Fürst-Marschall als Bäcker May, Karl: Element 00349 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoristische Episode aus dem Leben des »alten Dessauers« von Karl May. In: Deutsche Gewerbeschau. Central-Organ für die gewerblichen Vereine Deutschlands. 4. Jg. 1882. Neue Folge. Nr. 1–18. S. 9–12, 25–27, 41–44, (Nr. 4 fehlt!), 73–75, 89–90, 105–108, 121–124, 137–139, 153–155, 169–171, (Nr. 12 fehlt!), 201–203, 217–219, 233–236, 249–251, 265–268 u. 281–285. – Dresden: Wilhelm Hoffmann (1882). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1986). Ein Fürst-Marschall als Bäcker. Humoristische Episode aus dem Leben des »alten Dessauers« von Karl May. In: Deutsche Gewerbeschau. Central-Organ für die gewerblichen Vereine Deutschlands. 4. Jg. 1882. Neue Folge. Nr. 1–18. S. 9–12, 25–27, 41–44, (Nr. 4 fehlt!), 73–75, 89–90, 105–108, 121–124, 137–139, 153–155, 169–171, (Nr. 12 fehlt!), 201–203, 217–219, 233–236, 249–251, 265–268 u. 281–285. – Dresden: Wilhelm Hoffmann (1882). May, Karl 9- Dresden other",
+      "body_closing": "wen sie sich zu halten hat: Sie, Auguste von Liebau, bekommt den Herrn Hauptmann Ernst von Hartegg, und Sie, Anna Grunert, erhält den Seconde-Lieutenant Wilhelm Goldschmidt. Und damit Ihr das nicht vergeßt, werde ich schon baldigst für die schriftliche Zufertigung sorgen!« »Durchlaucht!« riefen acht Lippen zu gleicher Zeit. »Na, so schreit mich nur nicht über den Haufen! Jedem Das, was er verdient! Und damit Er es weiß, Goldschmidt, es wird sich wohl Einer finden, der Sorge trägt für Seine Equipirung und für die Ausstattung Seiner Braut. Punktum, Pasta, Sela!« – – – [Fußnoten] 1 [Heft Nr. 4 fehlt, A.d.H.] 2 [Heft Nr. 12 fehlt, A.d.H.] 3 Geld.",
+      "body_parts": [
+        "Beim »Alten«",
+        "Incognito's",
+        "Ein guter Fang"
+      ],
+      "footnotes_containers": 1,
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-10",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-10. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg608",
+      "title": "Der Teufelsbauer",
+      "source_internal_new_segments": 49,
+      "quality_rejections": {},
+      "source_block_count": 449
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg628",
+      "title": "Der Gichtmüller",
+      "source_internal_new_segments": 28,
+      "quality_rejections": {},
+      "source_block_count": 201
+    }
+  ],
+  "temporary_validated_research_segments": 77,
+  "existing_global_exact_overlap_at_audit": 36,
+  "potential_new_global_segments_at_audit": 41,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121848,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-10T15:41:36.430748+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "79af69f94942d967401f9e5620f5863b30c14040f535245522ff0a4b1aff8b36",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373307,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "225eb99bbc47b91e7542aedf4aa510b95217a6573338cf2c6d9b11131eebdad0",
+      "full-tests.log": "3934489a0f12d1423591bd254e577673d11ec413093d3355c863d87b38955712"
+    }
+  },
+  "free_bytes_at_publication": 492118732800,
+  "source_manifest_receipt_count_after": 18,
+  "live_import_verified_at": "2026-11-10T15:42:41.197531+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg608",
+      "state": "complete",
+      "valid_segments": 49,
+      "new_segments": 29,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg628",
+      "state": "complete",
+      "valid_segments": 28,
+      "new_segments": 12,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121889,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 41,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "7919b006182c12d1c396bf0b20753b53483146957b07fab8ab594748c4945fbb",
+    "publish_batch.py": "27102d6f0b64137ae4728023b9e914799680f4eca47f4bff0aaa96ca3d396ed2",
+    "finalize_batch.py": "c6f33b8f443a747bc5b00fe4037d5d57a76efa6b5c5e2f665bb78a0e3b61e91f"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-10T15:42:41.198113+00:00",
+  "free_bytes_after_run": 492118589440
+}

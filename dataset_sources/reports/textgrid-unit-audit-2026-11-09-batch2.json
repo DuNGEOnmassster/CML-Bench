@@ -1,0 +1,342 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 499111690240,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-09",
+    "observations": [
+      "Version II download and author/work distinctions confirmed",
+      "CC BY 3.0 DE annotation/database attribution TextGrid/Editura confirmed",
+      "Known upstream conversion errors require individual boundary checks"
+    ]
+  },
+  "deferred_candidates": [
+    {
+      "xml_id": "tg640",
+      "reason": "small batch cap; boundary inventory only; not admitted"
+    }
+  ],
+  "time": "2026-11-09T15:38:31.746850+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261109-batch2-znjbug2c",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg620",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg620",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/23465aedb4b5b9f94372c24e957c55bc37d33d94a5aa9dede825cb35caf93add.xml",
+      "sha256": "4b0151a2d7c65f168bed91f69551e395c86a984148730fdf19e61ecf4c9c40ea",
+      "bytes": 349450,
+      "xml_id": "tg620",
+      "title": "Der Waldkönig",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "41c140039311965ec82300f21bc198d8a9aaed8312db2d25a063a26698df300d",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Waldkönig",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg660",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg660",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/8d4ea93676248a016921d4e641800abf20906b185fc002dbdddf6e5b413d11ee.xml",
+      "sha256": "d7b85e2dc196b63daacc1851076f1e8d79cd61e9967e492f1df1286924bcc288",
+      "bytes": 224995,
+      "xml_id": "tg660",
+      "title": "Husarenstreiche",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "ab9f26d8ef8eccac4bedc1b618ce37ddfb157f11fe6dcc67a0c0ed8f4a5463a0",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Husarenstreiche",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg620",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Waldkönig",
+      "front_title_genre": "Der Waldkönig Eine Erzählung aus dem Erzgebirge von Karl May",
+      "parts": [
+        "1. Der Goliath",
+        "2. Die erste Spur",
+        "3. Der Buschwebel",
+        "4. In der Falle",
+        "5. Herzenskampf",
+        "6. Im Schachte",
+        "7. Schluß"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Der Goliath",
+          "opening": "1. Der Goliath I. Der Goliath Auf der hoch im Gebirge gelegenen Endstation war der aus der Kreishauptstadt kommende Zug signalisirt. Die in saubere Hausknechtskleidung gehüllten Gasthofshyänen, welche auch dieser Erdenwinkel aufzuweisen hatte, schritten, erwartungsvoll auf ihre Beute lauernd und einander mit mißgünstigen Blicken",
+          "closing": "in schon zum Empfange bereit. »Komm her, Anna, und nimm den Sohn wohl auf,« meinte der Blinde. »Er hat die grüne Mütz und die Klunker abgelegt und will für immer bei uns bleib'n. Ich sag' Dir, daß er ein Bachbauer werd'n wird, wie's noch keinen gegeb'n hat, denn der Mensch ist ein Ries', noch dreimal größer als der Goliath!« – –"
+        },
+        {
+          "part": "2. Die erste Spur",
+          "opening": "2. Die erste Spur II. Die erste Spur Es war am nächsten Sonntag. Der Gottesdienst ging zu Ende, und die Kirchgänger traten auf den Kirchhof heraus, um den gewohnten Umgang durch die Gräber zu halten und dabei die Neuigkeiten der vergangenen Woche zu besprechen. Die Stadt hat ihre Kränzchen und Brunnenversammlungen, das Dorf sein",
+          "closing": " da die Untersuchung des Trichters nur am Tage vorgenommen werden konnte. »Waldkönig, Deine Herrschaft neigt sich zum End'. Dein größter Find ist hinter Dir her, und Du entgehst ihm net, denn der Zweig am Hut bringt ihm Glück und Schutz!« Dieselbe Vorsicht wie vorher anwendend, kehrte er in das Dorf und zum Bachhof zurück. – – –"
+        },
+        {
+          "part": "3. Der Buschwebel",
+          "opening": "3. Der Buschwebel III. Der Buschwebel Eine volle Woche war vergangen; sie hatte Abwechslung in das Dorf gebracht. Die Kunde von der Ermordung Franzens und der Blendung seines Vaters war bis zu der obersten Behörde gedrungen, welche einsah, daß mit den bisher verfügbaren Kräften dem Treiben der Verbrecher nur schwerlich Einhalt g",
+          "closing": "f'n und mit der Martha tanz'n, wenn mir's paßt. Jetzt aber geh ich nach Haus', und wer nur die Mien' verzieht, mich d'ran zu hindern, der wird sogleich seh'n, was passirt. Ich lass' mich weder zur Schießhütt' noch ins Bockshorn jag'n. Merkts, und nun gut' Nacht!« Er ging, und Keiner getraute sich, ihm den Weg zu vertreten. – – –"
+        },
+        {
+          "part": "4. In der Falle",
+          "opening": "4. In der Falle IV. In der Falle Der Buschwebel hatte doch die Anzeige gemacht und eingesandt, und die Folge davon war, daß Frieder vom Amte einen Bestellzettel erhalten hatte und heut in die Stadt geritten und im Verhör gewesen war. Dieses schien einen für ihn befriedigenden Verlauf genommen zu haben, wie die Miene zeigte, mit ",
+          "closing": "rei, befestigte ihn aber mittelst einer Kette an die Mauer. Den Inhalt seiner Taschen hatte man ihm schon vorher genommen. Nachdem für Wasser und Brod gesorgt worden war, schloß sich die Thür hinter ihm. Er blieb zurück, und zwar mit ganz andern Gefühlen als diejenigen waren, mit denen er seinen heutigen Gang angetreten hatte. –"
+        },
+        {
+          "part": "5. Herzenskampf",
+          "opening": "5. Herzenskampf V. Herzenskampf Noch ehe es völlig dunkel war, hatte sich Frieder wieder hinauf zur Zeche begeben. Er trug ein ziemlich umfangreiches Paket bei sich, welches mehrere vollständig neue und sehr lange Leinen enthielt. Sie waren schwach, um nicht viel Raum wegzunehmen, aber er hatte sie erprobt und wußte, daß sie ihn",
+          "closing": "itt ihre Einreden dadurch ab, daß er sich erhob. »Gut, gut, ich weiß All's, was Ihr sag'n wollt, aber ich weich' net ab von meiner Forderung. Ich bin noch immer der Goliath, wißt Ihr's, und hab keinen Grund, mich vor dem Waldkönig zu fürcht'n, wenn er off'n vor mir steht. Ich geh hinaus; dabei bleibts, und nun gut' Nacht!« – – –"
+        },
+        {
+          "part": "6. Im Schachte",
+          "opening": "6. Im Schachte VI. Im Schachte Am andern Morgen lief eine Nachricht durch das Dorf, welche selbst die Unbetheiligten in nicht geringe Aufregung versetzte. Der Buschwebel wurde vermißt. Der Lieutenant war schon am frühen Morgen in dienstlicher Angelegenheit in Finsterwalde gewesen und nach dem Feldhof gegangen, um seinen Untergeb",
+          "closing": ". Der Knecht fuhr schleunigst nach der Stadt, nicht anders glaubend, als der Bachbauer sei plötzlich unwohl geworden; die Kranke wurde in weiche Federn gebettet, und Martha ließ es sich nicht nehmen, bei ihr zu bleiben. Die Andern aber sahen mit Ungeduld den Aufklärungen entgegen, welche sie von Frieder zu erwarten hatten. – – –"
+        },
+        {
+          "part": "7. Schluß",
+          "opening": "7. Schluß VII. Schluß Die Feldbäuerin war erwacht; der Arzt hatte erklärt, ihr Schwächezustand sei eine Folge langer innerer Seelenleiden und auf's Höchste gesteigert durch den heut über sie hereingebrochenen Jammer. Er hatte die größte Ruhe und Schonung befohlen, vor jeder Aufregung gewarnt und stärkende Arzneien verschrieben. ",
+          "closing": "er auf dem Baume sitzend, Beide mit Kirschen bombardirt, giebt alle Hoffnung, daß das Geschlecht der Riesen vom Bachhofe auch ferner gedeihen werde. Der Buschwebel hat den Abschied nehmen müssen und ist mit seinem Erbtheile nach Amerika gegangen. Niemand weiß etwas Näheres über ihn, sein Scheiden hat kein armes Herz gebrochen. –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Der Goliath I. Der Goliath Auf der hoch im Gebirge gelegenen Endstation war der aus der Kreishauptstadt kommende Zug signalisirt. Die in saubere Hausknechtskleidung gehüllten Gasthofshyänen, welche auch dieser Erdenwinkel aufzuweisen hatte, schritten, erwartungsvoll auf ihre Beute lauernd und einander mit mißgünstigen Blicken musternd, auf dem Perron auf und ab, während einige biedere Gebirgsbe",
+      "closing": "edürftigen. Das kleine Töchterchen, welches an ihrer Hand durch das Gras des Gartens zappelt, ist bis auf die großen, blauen Augen ganz ihr Ebenbild, und der Junge, welcher auf dem Baume sitzend, Beide mit Kirschen bombardirt, giebt alle Hoffnung, daß das Geschlecht der Riesen vom Bachhofe auch ferner gedeihen werde. Der Buschwebel hat den Abschied nehmen müssen und ist mit seinem Erbtheile nach Amerika gegangen. Niemand weiß etwas Näheres über ihn, sein Scheiden hat kein armes Herz gebrochen. –",
+      "edition_metadata": "Der Waldkönig May, Karl: Element 00335 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Eine Erzählung aus dem Erzgebirge von Karl May. In: All-Deutschland! Illustrirtes Hausblatt. 3. Jg. 1879. Heft 11–16. Nr. 22–32. S. 347–350, 363–367, 379–382, 395–398, 412–414, 427–430, 443–446, 459–462, 475–478, 492–494 u. 500–503. – Stuttgart: Göltz und Rühling (1879). Reprint in: Karl May: Der Waldkönig. Erzählungen aus den Jahren 1879 und 1880. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft 1980. Der Waldkönig. Eine Erzählung aus dem Erzgebirge von Karl May. In: All-Deutschland! Illustrirtes Hausblatt. 3. Jg. 1879. Heft 11–16. Nr. 22–32. S. 347–350, 363–367, 379–382, 395–398, 412–414, 427–430, 443–446, 459–462, 475–478, 492–494 u. 500–503. – Stuttgart: Göltz & Rühling (1879). May, Karl 347- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Karl May narrative edition; modern reprint bibliographic metadata excluded with header",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg660",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Husarenstreiche",
+      "front_title_genre": "Husarenstreiche Ein Schwank aus dem Jugendleben des alten »Feldmarschall Vorwärts« von Karl May",
+      "parts": [
+        "1. Kapitel",
+        "2. Kapitel",
+        "3. Kapitel"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Kapitel",
+          "opening": "1. Kapitel Erstes Kapitel Wer hat den hochwohlehrbaren Herrn Stadtkassirer Pappermann in Stolp gekannt? Wohl Niemand, denn der ist nun schon seit langer Zeit zum großen, ewigen Apell gegangen; aber wer ihn kannte, damals, als er noch lebte, der konnte gewiß nicht ohne Respect an ihn denken, und wer nun gar mit ihm persönlich zu ",
+          "closing": "ahm Wildebrandt vorsichtig den Degen in den Arm und schlich unhörbar davon. Pappermann ahnte nicht, daß die Tochter, welche er sich »so gut dressirt« hatte, daß sie »nicht einen Mux wagen durfte«, zu einer Widersetzlichkeit entschlossen war, die ganz ohne Beispiel dastand seit damals, »als er noch bei den Belling-Husaren stand«."
+        },
+        {
+          "part": "2. Kapitel",
+          "opening": "2. Kapitel Zweites Kapitel Jungfer Adelheid stand am Fenster und schaute sehnsüchtigen Blickes hinüber nach dem Laden, hinter dessen Glasscheiben zuweilen ein hageres, gelbbleiches Gesicht vorüberhuschte, momentan und eilfertig, als hätte es nicht Zeit, einen raschen oder auch nur halben Blick hinauszuwerfen auf die Straße. Lang",
+          "closing": ". Kauft Euch dafür, was Ihr wollt, einen Apfelschimmel, einen Rappen, einen Fuchs, meinetwegen auch einen Orang-Utang oder eine Seeschlange. Aber das Wiehern auf meinem Grabe könnt Ihr bleiben lassen. Wenn mir hier oben auch auf eine so schauderhafte Weise mitgespielt wird, so will ich wenigstens dann da unten meine Ruhe haben!«"
+        },
+        {
+          "part": "3. Kapitel",
+          "opening": "3. Kapitel Drittes Kapitel Es hatte während der Nacht heftig und anhaltend geregnet und das Stolpeflüßchen trieb seine trüben, angeschwollenen Wasser durch die leise Dämmerung des anbrechenden Morgens. Die Straßen und Gassen der Stadt schwammen im Wasser und die Wege vor derselben waren fast bis zur Bodenlosigkeit aufgeweicht. W",
+          "closing": " Meinen, nämlich den Apfelschimmel, und der ist mir lieber als alle Medaillen, die ich bekommen habe; sie sind mir doch wieder verloren gegangen. Wenn ich Etwas zu befehlen hätte, Herr Lieutenant, so wären Sie in zwei Jahren Oberst, in vier Jahren General und in sechs Jahren Feldmarschall. Der richtige Kerl sind Sie dazu. Amen!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Kapitel Erstes Kapitel Wer hat den hochwohlehrbaren Herrn Stadtkassirer Pappermann in Stolp gekannt? Wohl Niemand, denn der ist nun schon seit langer Zeit zum großen, ewigen Apell gegangen; aber wer ihn kannte, damals, als er noch lebte, der konnte gewiß nicht ohne Respect an ihn denken, und wer nun gar mit ihm persönlich zu thun hatte, oder sonst irgend wie in seine Nähe kam, der empfand ganz ",
+      "closing": "auch Offiziere, die sich gewaschen hatten, aber wie den Herrn von Blücher habe ich keinen gekannt. Der Hiller hat Seine, der Wildebrandt hat Seine und ich – ich habe auch Meinen, nämlich den Apfelschimmel, und der ist mir lieber als alle Medaillen, die ich bekommen habe; sie sind mir doch wieder verloren gegangen. Wenn ich Etwas zu befehlen hätte, Herr Lieutenant, so wären Sie in zwei Jahren Oberst, in vier Jahren General und in sechs Jahren Feldmarschall. Der richtige Kerl sind Sie dazu. Amen!«",
+      "edition_metadata": "Husarenstreiche May, Karl: Element 00344 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Ein Schwank aus dem Jugendleben des alten »Feldmarschall Vorwärts« von Karl May. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 32–39. S. 503–504, 517–519, 533–536, 549–552, 565–568, 581–584, 597–600 u. 613–616. – Dresden, Leipzig: Bruno Radelli (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VI: Beiträge in der Zeitschrifft »Frohe Stunden« (1877/78). Hamburg: Karl-May-Gesellschaft 1971. Husarenstreiche. Ein Schwank aus dem Jugendleben des alten »Feldmarschall Vorwärts« von Karl May. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 32–39. S. 503–504, 517–519, 533–536, 549–552, 565–568, 581–584, 597–600 u. 613–616. – Dresden, Leipzig: Bruno Radelli (1878). May, Karl 503- Leipzig other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Karl May narrative edition; modern reprint bibliographic metadata excluded with header",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg632",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Giftheiner",
+      "reason": "narrative_opening_in_front_body_starts_at_chapter_3",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 44024,
+      "front_opening": "Der Giftheiner Eine Erzählung aus dem Erzgebirge von Karl Hohenthal Es war ein wunderschöner Frühlingsmorgen, so warm und sonnig wie nur selten einer im Gebirge. Der freundliche Sonnenstrahl trank die glänzenden Thautropfen von den jungen Pflanzenspitzen und ließ die Nebelballen in wunderlichen Gestalten von Thal zu Berge steigen. Die schon längst ",
+      "body_parts": [
+        "3.",
+        "4.",
+        "5.",
+        "6.",
+        "7."
+      ],
+      "footnotes_containers": 0,
+      "admitted": false
+    },
+    {
+      "xml_id": "tg668",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Fürst des Schwindels",
+      "reason": "footnotes_container_heading_leaks_into_body",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 72,
+      "front_opening": "Ein Fürst des Schwindels von Ernst von Linden Nach authentischen Quellen",
+      "body_parts": [
+        "1. Aqua benedetta",
+        "2. Der Krondiamant",
+        "3. Aqua maledetta"
+      ],
+      "footnotes_containers": 1,
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-09",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-09. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg620",
+      "title": "Der Waldkönig",
+      "source_internal_new_segments": 109,
+      "quality_rejections": {},
+      "source_block_count": 1218
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg660",
+      "title": "Husarenstreiche",
+      "source_internal_new_segments": 69,
+      "quality_rejections": {},
+      "source_block_count": 826
+    }
+  ],
+  "temporary_validated_research_segments": 178,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 178,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121491,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-09T15:39:31.105226+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "abc21b83d1d3f56d84ef761eb87cade8bf45711c0bc9463e48c97cf2bd9e9f93",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373299,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "cf6bc6eb589a64ae645122a06c4d11919a0201b4e77e22df9089c23c443ccfd3",
+      "full-tests.log": "c766ae989a438648debbf8b8ea5405cc8071d61f7546268965f27de9468700f5"
+    }
+  },
+  "free_bytes_at_publication": 499098267648,
+  "source_manifest_receipt_count_after": 14,
+  "live_import_verified_at": "2026-11-09T15:40:45.366515+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg620",
+      "state": "complete",
+      "valid_segments": 109,
+      "new_segments": 109,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg660",
+      "state": "complete",
+      "valid_segments": 69,
+      "new_segments": 69,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121669,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 178,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "f347db4000966268e14cdcfd6a0fa572af482c38e9885a515c7c3f3cc4daf02f",
+    "publish_batch.py": "8db377436adbd1c7da1bb4df401dd0efaa20d509708eebfb235bb442249e781d",
+    "finalize_batch.py": "42414bc1eaa13cb5b439638364c38f4af1a39eb047fc74ce2a2be612a9115c6e"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-09T15:40:45.367550+00:00",
+  "free_bytes_after_run": 499098902528
+}

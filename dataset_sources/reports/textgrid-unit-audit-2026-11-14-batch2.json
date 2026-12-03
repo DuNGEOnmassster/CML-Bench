@@ -1,0 +1,756 @@
+{
+  "run_started_at": "2026-11-14T15:56:08.588083+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 495428120576,
+  "time": "2026-11-14T15:57:38.158017+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261114-batch2-apy7tl9b",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1269",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1269",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/ed0da684b2d8405f2187cfc52d6ca7a0bad7976a200b5adf9a934776427f8512.xml",
+      "sha256": "e82524b44296d994c7cf5003e59ccd26407cbe40ff6f3b81f73e4f10c8180e83",
+      "bytes": 327285,
+      "xml_id": "tg1269",
+      "title": "Der Bürgergeneral",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "223bee6197f1c67ca5546f66497261a4ef57747a8f8eb1c1d273592ba43a30c9",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Der Bürgergeneral",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1652",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1652",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/daf45aaed96911ef6b7bceb985e43a9d3c38b102b97263666c28bceeb850dd9a.xml",
+      "sha256": "96ebd3395580ad2503e1d3817b9b2b6f273e4343a7d93a92bd066466848ab8af",
+      "bytes": 61810,
+      "xml_id": "tg1652",
+      "title": "Novelle",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "d3d7b117a88ca3ed40be4b2946c66cdc08389170f76d447079a46d57a8acbe46",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Erzählungen/Novelle",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1269",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Der Bürgergeneral",
+      "front_title_genre": "Johann Wolfgang Goethe Der Bürgergeneral Ein Lustspiel in einem Aufzuge Zweite Fortsetzung der »Beiden Billetts«",
+      "parts": [
+        "Personen",
+        "1. Szene",
+        "2. Szene",
+        "3. Szene",
+        "4. Szene",
+        "5. Szene",
+        "6. Szene",
+        "7. Szene",
+        "8. Szene",
+        "9. Szene",
+        "10. Szene",
+        "11. Szene",
+        "12. Szene",
+        "13. Szene",
+        "14. Szene"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Personen",
+          "opening": "Personen Personen. Röse Görge Märten Der Edelmann Schnaps Der Richter Bauern",
+          "middle": "er Edelmann Schnaps Der Richter Bauern",
+          "closing": "Personen Personen. Röse Görge Märten Der Edelmann Schnaps Der Richter Bauern"
+        },
+        {
+          "part": "1. Szene",
+          "opening": "1. Szene Erster Auftritt Der Schauplatz ist vor Märtens Hause, wie in den vorigen Stücken. Röse. Görge. GÖRGE der zum Hause mit einem Rechen herauskommt, spricht zurück. Hörst du, liebe Röse? RÖSE die unter die Türe tritt. Recht wohl, lieber Görge! GÖRGE. Ich gehe auf die Wiese und ziehe Maulwurfshaufen auseinander. RÖSE. Gut. G",
+          "middle": ". Höre, Röse! – die Leute reden kein wahr Wort. RÖSE. Selten wenigstens. Wieso? GÖRGE. Sie sagen: als Mann und Frau hätte man sich nicht mehr so lieb wie vorher. Es ist nicht wahr, Röse. Wie lange haben wir uns schon? Wart! RÖSE. Zwölf Wochen. GÖRGE. Wahrhaftig! Und da ist immer noch Görge und Röschen, und Röschen und Görge wie ",
+          "closing": "n und finden. GÖRGE stille stehend. Das ist eine Lust! RÖSE. Ich komme gleich nach. Leb wohl! GÖRGE gehend. Leb wohl! RÖSE unter der Türe. Görge! GÖRGE zurückkommend. Was gibt's? RÖSE. Du hast was vergessen. GÖRGE sich ansehend. Was denn? RÖSE ihm entgegenspringend. Noch einen Kuß! GÖRGE. Liebe Röse! RÖSE. Lieber Görge! Küssend."
+        },
+        {
+          "part": "2. Szene",
+          "opening": "2. Szene Zweiter Auftritt Die Vorigen. Der Edelmann. EDELMANN. Brav, ihr Kinder! Brav! an euch merkt man nicht, daß die Zeit vergeht. GÖRGE. Wir merken's auch nicht, gnädiger Herr. RÖSE bedeutend. Sie werden's auch bald nicht mehr merken. EDELMANN. Wieso? RÖSE. Machen Sie nur kein Geheimnis daraus! – Sie ist ja so hübsch. EDELMA",
+          "middle": "nn der Alte sich betrübt, daß es draußen so wild zugeht, dann rücken wir näher zusammen und freuen uns, daß es bei uns so friedlich und ruhig ist. EDELMANN. Das Beste, was ihr tun könnt. RÖSE. Und wenn der Vater gar nicht begreifen kann, wie er die französische Nation aus den Schulden retten will, da sag ich: »Görge, wir wollen ",
+          "closing": "e ein bißchen älter ist als der Ihrige; da kann er desto besser auf den Junker achthaben. RÖSE. Das wird hübsch sein, wenn sie zusammen spielen. Sie dürfen doch? EDELMANN. Wenn sie nur schon da wären. Ja! – meine Kinder sollen mit den eurigen aufwachsen, wie ich mit euch. RÖSE. Das wird eine Lust sein! GÖRGE. Ich sehe sie schon."
+        },
+        {
+          "part": "3. Szene",
+          "opening": "3. Szene Dritter Auftritt Die Vorigen. Märten am Fenster. MÄRTEN. Röse! Röse! Wo bleibt das Frühstück? RÖSE. Gleich! Gleich! MÄRTEN. Muß ich schon wieder warten! Das Fenster zu. RÖSE. Den Augenblick! GÖRGE. Mach nur, Röse. RÖSE. Da werd ich ausgeschmält. EDELMANN. Daran ist der Kuß schuld, über dem ich euch ertappte. Ich vergaß ",
+          "middle": "rtappte. Ich vergaß auch darüber mein Wildpret. GÖRGE. Ihre Freundlichkeit ist schuld, gnädiger Herr! RÖSE. Jawohl. Ich vergaß darüber den Vater. GÖRGE. Und ich Wiese, Acker und Krautland. EDELMANN. Nun denn jedes auf seinen Weg. Unter wechselseitigen Begrüßungen an verschiedenen Seiten ab, und Röse ins Haus.",
+          "closing": " über dem ich euch ertappte. Ich vergaß auch darüber mein Wildpret. GÖRGE. Ihre Freundlichkeit ist schuld, gnädiger Herr! RÖSE. Jawohl. Ich vergaß darüber den Vater. GÖRGE. Und ich Wiese, Acker und Krautland. EDELMANN. Nun denn jedes auf seinen Weg. Unter wechselseitigen Begrüßungen an verschiedenen Seiten ab, und Röse ins Haus."
+        },
+        {
+          "part": "4. Szene",
+          "opening": "4. Szene Vierter Auftritt Märtens Stube, mit einem Kamin, einigen Schränken, einem Tisch mit Stühlen. An der Seite ein Fenster. Gegenüber eine angelehnte Leiter. Märten. Röse. MÄRTEN. Röse, wo bist du? RÖSE. Hier, Vater. MÄRTEN. Wo bleibst du? RÖSE. Der gnädige Herr kam gegangen, und wie er so gut ist, schwatzte er mit uns. MÄRT",
+          "middle": "wiß. Hier ist der Kaffee. MÄRTEN. Bist du alle Morgen gleich bei der Hand wie sonst? RÖSE. Hier ist die Milch. Sie läuft wieder nach dem Schranke. MÄRTEN. Und muß ich nicht auf alles warten? RÖSE. Hier die Tasse! der Löffel! der Zucker! Wollt Ihr auch ein Butterbrot? MÄRTEN. Nein, nein. – Du bleibst mir die Antwort schuldig. RÖS",
+          "closing": "nders. RÖSE. Wie meint Ihr? MÄRTEN. Vater und Mutter verlaßt ihr und folgt dem Manne nach. RÖSE. So soll's ja sein. MÄRTEN. Geh nur. RÖSE. Zu Mittag sollt Ihr ein gut Essen haben; ich sage nicht was. MÄRTEN. Schon recht. RÖSE. Seid nicht verdrießlich. MÄRTEN. Nein doch! RÖSE. So lebt wohl. MÄRTEN. Geh nur! Ich komme auch hinaus."
+        },
+        {
+          "part": "5. Szene",
+          "opening": "5. Szene Fünfter Auftritt MÄRTEN allein, sitzend und trinkend. Es ist gut, daß sie geht. Schnaps sagte mir gestern im Vorbeigehn: wenn die Kinder im Felde wären, wollte er mich besuchen und mir viel Neues erzählen. – Ein vertrackter Kerl, der Schnaps! Alles weiß er! – Wenn er nur mit Görgen besser stände! Aber der hat geschworen",
+          "middle": "r! – Wenn er nur mit Görgen besser stände! Aber der hat geschworen, wenn er ihn wieder im Hause trifft, will er ihn lederweich schlagen. Und Görge hält sein Wort. – Ein guter Bursch! Ein heftiger Bursch! – Ich höre was. An der Türe. Ha! Ha! Schnaps! – Da ist er ja.",
+          "closing": "Neues erzählen. – Ein vertrackter Kerl, der Schnaps! Alles weiß er! – Wenn er nur mit Görgen besser stände! Aber der hat geschworen, wenn er ihn wieder im Hause trifft, will er ihn lederweich schlagen. Und Görge hält sein Wort. – Ein guter Bursch! Ein heftiger Bursch! – Ich höre was. An der Türe. Ha! Ha! Schnaps! – Da ist er ja."
+        },
+        {
+          "part": "6. Szene",
+          "opening": "6. Szene Sechster Auftritt Märten. Schnaps. SCHNAPS hereinsehend. Seid Ihr allein, Vater Martin? MÄRTEN. Nur herein! SCHNAPS einen Fuß hereinsetzend. Görgen sah ich gehen; ist Röse nach? MÄRTEN. Ja, Gevatter Schnaps. Wie immer. SCHNAPS. Da bin ich. MÄRTEN. Ihr seid vorsichtig. SCHNAPS. Das ist die erste Tugend. MÄRTEN. Wo kommt ",
+          "middle": "möglich? SCHNAPS. Schaue her! MÄRTEN. Laßt sehen! SCHNAPS. Eins nach dem andern. MÄRTEN. Nur zu! SCHNAPS nach einer Pause. Erstlich umarmt er mich nochmals. MÄRTEN. Ein höflicher Herr! SCHNAPS. Das dank ihm der Henker! MÄRTEN. Ich wüßte nicht – SCHNAPS. Dann bracht er – Er bringt eine rote Mütze hervor. MÄRTEN. Das rote Käppchen",
+          "closing": "ck her! Er nimmt den Barbiersack auf. MÄRTEN. Fort! Fort! SCHNAPS indem er die Leiter hinaufsteigt. Verratet mich ja nicht. MÄRTEN. Nein, nein. SCHNAPS. Und denkt nicht, daß ich mich fürchte. MÄRTEN. Nicht doch! SCHNAPS. Lauter Klugheit! MÄRTEN. Die ist zu loben. Nur zu! SCHNAPS ganz oben, indem er hineinsteigt. Lauter Klugheit!"
+        },
+        {
+          "part": "7. Szene",
+          "opening": "7. Szene Siebenter Auftritt Märten. Görge mit einem Stock. GÖRGE. Wo ist der Schurke? MÄRTEN. Wer? GÖRGE. Ist es wahr, Vater? MÄRTEN. Was denn? GÖRGE. Röse sagte mir, sie hätte, da sie weggegangen wäre, Schnapsen ins Haus schleichen sehen. MÄRTEN. Er kam; ich habe ihm aber gleich die Wege gewiesen. GÖRGE. Da habt Ihr wohlgetan. ",
+          "middle": "Was braucht er's wiederzusagen? Nein, es sind lauter Lügen. MÄRTEN. Wahrscheinlich. GÖRGE. Da kommt er einmal und sagt: »Der Fremde, der auf dem Schlosse gewohnt hat, der hat Euch recht gelobt. Wollt Ihr ihn in der Stadt besuchen? Es wird ihm recht lieb sein. Er wohnt in der Langen Straße Numero 636.« MÄRTEN. Das heißt man ja ku",
+          "closing": "So böse ist er doch nicht. Er spaßt nur. GÖRGE. Ein schöner Spaß! Ich will ihn aber treffen. MÄRTEN. Nimm dich in acht! das kostet Strafe. GÖRGE. Die bezahl ich gern. Und ich will's ihm gedenken, daß er mich jetzt von Rösen weggesprengt hat. Wenn er nur nicht gar draußen bei ihr ist! Geschwind, geschwind! ich muß fort. Eilig ab."
+        },
+        {
+          "part": "8. Szene",
+          "opening": "8. Szene Achter Auftritt Märten. Hernach Schnaps. MÄRTEN. Ein Glück, daß er ihn nicht vermutet! Das hätte schöne Händel gesetzt! Am Fenster. Wie er läuft! Er ist schon am Berge. Nun kann mein General wieder aus dem Hinterhalte hervorkommen. Es ist doch kurios, daß jetzt die schlimmsten Leute immer in die Höhe kommen! Man liest's",
+          "middle": "edeckt. Ich komme schon. MÄRTEN. Ihr seht verzweifelt aus, General Schnaps. SCHNAPS auf der Leiter sich reinigend. Das ist im Felde nicht anders; man kann nicht alles sauber haben. MÄRTEN. Kommt nur herunter. SCHNAPS. Ist er wirklich fort? MÄRTEN. Schon weit weg. Er war besorgt, Ihr möchtet indessen zu Rösen schleichen, und lief",
+          "closing": "end. Vortrefflich! Nun schließt mir aber die Haustür zu. MÄRTEN. Das sieht verdächtig aus. SCHNAPS. Besser verdächtig als ertappt. Schließt zu, Vater Martin. Mit wenig Worten sag ich Euch alles. MÄRTEN gehend. Nun gut. SCHNAPS. Wenn jemand pocht, pack ich ein und schleiche mich zur Hintertür hinaus; und Ihr macht, was Ihr wollt."
+        },
+        {
+          "part": "9. Szene",
+          "opening": "9. Szene Neunter Auftritt Schnaps. Nachher Märten. SCHNAPS. Wenn ich ihm nur erst ein Frühstück abgewonnen hätte! Eine rechte Schande! ein reicher Mann und immer so knauserig! Er schleicht an den Schränken herum. Alles verschlossen, wie gewöhnlich, und Röse hat wieder die Schlüssel mit. – Hernach brauch ich noch ein paar Laubtal",
+          "middle": "isten wieder annageln. SCHNAPS. Keinesweges. Die Rede ist, daß Ihr begreift, warum man mich zum General gemacht hat. MÄRTEN. Das seh ich freilich nicht so deutlich ein. SCHNAPS. Also exempli gratia. MÄRTEN. Noch ein Exempel? SCHNAPS. Wir haben ja noch keins gehabt. MÄRTEN. Nur zu viel. SCHNAPS. Ich sage also – Er holt einen groß",
+          "closing": "e sauersüße Milch der Freiheit und Gleichheit fertig. MÄRTEN am Fenster, leise. Es war nichts. SCHNAPS. Kommt her! Was macht Ihr am Fenster? MÄRTEN. Ich dachte, es käme jemand. SCHNAPS. Görge kömmt doch nicht? Er steht auf. MÄRTEN. Es ist alles stille. SCHNAPS. Laßt einmal sehen. Er tritt an das Fenster und legt sich auf Märten."
+        },
+        {
+          "part": "10. Szene",
+          "opening": "10. Szene Zehnter Auftritt Die Vorigen. Görge, der zur Hintertür hereinschleicht. GÖRGE leise. Wer zum Henker ist beim Vater? Sollte das Schnaps sein? MÄRTEN am Fenster. Drückt mich nicht so! SCHNAPS. Ich muß ja sehen. Lehnt sich hinaus. MÄRTEN. Was denn? SCHNAPS. Wie sich meine Soldaten betragen. GÖRGE wie oben. Es ist seine St",
+          "middle": "sind alle gleich. MÄRTEN. Das merk ich. SCHNAPS. Ihr seid ein braver Bürger. MÄRTEN. Davon weiß ich kein Wort. SCHNAPS. Ihr sollt mein Korporal werden. MÄRTEN. Viel Ehre! SCHNAPS. Setzt Euch, mein Korporal! MÄRTEN. Ihr scherzt, mein General. SCHNAPS aufstehend und komplimentierend. Mein Korporal! MÄRTEN. Mein General! Görge, der",
+          "closing": "nach den Beinen, sie springen zurück. Da habt ihr's! GÖRGE. Warte nur! SCHNAPS. Wer ein Narr wäre! Springt zur Hintertür hinaus. GÖRGE. Ich hasche dich doch. Ihm nach. MÄRTEN steht und reibt das Bein, das der Stuhl getroffen hat, und hinkt den übrigen Teil des Stücks. Der Bösewicht! Mein Bein! Hat er's doch auch brav abgekriegt!"
+        },
+        {
+          "part": "11. Szene",
+          "opening": "11. Szene Elfter Auftritt Märten. Röse. Hernach Görge. RÖSE von außen. Vater! Vater! MÄRTEN. O weh! Röse! Was wird die zu der Geschichte sagen? RÖSE. Macht auf, Vater! Was ist das für ein Lärm? MÄRTEN am Fenster. Ich komme! Warte nur! GÖRGE zur Hintertür herein. Der verwünschte Kerl! Er hat sich in die Kammer eingesperrt; ich ha",
+          "middle": "RÖSE. Mein schöner Topf! GÖRGE. Er soll's bezahlen. MÄRTEN. Hört mich, Kinder, hört mich! Vergeßt Topf und alles! RÖSE. Warum nicht gar. MÄRTEN. Schweig und höre! Wir dürfen Schnapsen nicht verraten; wir müssen ihn verleugnen. GÖRGE. Das wäre schön! MÄRTEN. So höre doch! Wir sind alle verloren, wenn sie ihn finden. Er ist ein Ab",
+          "closing": "SE. Die verliert man nicht gleich. Ihr dürft ja nur sagen: wie Euch der Kerl hätte anwerben wollen, hätte ihn Görge brav durchgeprügelt. MÄRTEN. Das wäre vortrefflich! Warum ist dir's nicht gleich eingefallen? Nun ist Görge hinunter und verleugnet ihn; nun sind wir verdächtig. Es ist ein Unglück! Ein Unglück! RÖSE. O verwünscht!"
+        },
+        {
+          "part": "12. Szene",
+          "opening": "12. Szene Zwölfter Auftritt Die Vorigen. Der Richter. Görge. Bauern. RICHTER hereindringend. Nein, nein, ich muß die Sache untersuchen. GÖRGE ihn abhaltend. Es ist nichts. MÄRTEN. Muß ich den Richter in meinem Hause sehen? Ich unglücklicher Mann! RÖSE vortretend. Bemüh Er sich nicht, Herr Richter. RICHTER. Kein Bemühen! Es ist S",
+          "middle": "Was soll ich sagen? RICHTER. So werd ich's euch wohl erklären müssen. Das ist eine Freiheitsmütze. Das ist eine Nationalkokarde. Eine schöne Entdeckung! Nun steht ihr da und verstummt, weil es zu deutlich ist. – In diesem Hause ist also der Klub der Verschwornen, die Zusammenkunft der Verräter, der Sitz der Rebellen? – Das ist e",
+          "closing": "Hülfe! Zu Hülfe! RICHTER. Schweigt nur! Er wird euch nicht helfen; er wird froh sein, daß solche Bösewichter entdeckt sind. Und dann ist es eine Polizeisache, eine Kriminalsache; die gehört für mich, für den Gerichtshalter, für die Regierung, für den Fürsten! Es muß ein Exempel statuiert werden! MÄRTEN. Da haben wir das Exempel!"
+        },
+        {
+          "part": "13. Szene",
+          "opening": "13. Szene Dreizehnter Auftritt Die Vorigen. Der Edelmann. EDELMANN. Kinder, was gibt's? RÖSE. Helfen Sie uns, gnädiger Herr! RICHTER. Hier sehen Euer Gnaden, was sich im Hause findet. EDELMANN. Was denn? RICHTER. Eine Freiheitsmütze. EDELMANN. Sonderbar! RICHTER. Eine Nationalkokarde. EDELMANN. Was soll das heißen? RICHTER. Vers",
+          "middle": "lich, daß er die wichtigsten Sachen wisse. EDELMANN. Und hatte Euch zum besten. MÄRTEN. Wie es scheint. RÖSE. Es war ihm nur um ein Frühstück zu tun. Da sehen Sie nur, gnädiger Herr, welche schöne saure Milch er sich zurechtgemacht hat, mit geriebenem Brot und Zucker und allem. Das liebe Gut! man muß es nun wegwerfen; es kann's ",
+          "closing": "en auch anfangs zufielen, wo sie mit Schmeicheln und Versprechungen anfingen, mit Gewalt, Raub, Verbannung ehrlicher Leute und allen Arten böser Begegnung endigten. Dankt Gott, daß ihr so wohlfeil davonkommt! RÖSE. Sie schützen uns also, gnädiger Herr? EDELMANN. Es scheint, daß ihr nichts verschuldet habt. MÄRTEN. Da kommen sie."
+        },
+        {
+          "part": "14. Szene",
+          "opening": "14. Szene Vierzehnter Auftritt Die Vorigen. Görge. Der Richter. Schnaps, von den Bauern geführt, in der Uniform, mit Säbel und Schnurrbart. EDELMANN. Hervor, Herr General! RICHTER. Hier ist der Rädelsführer! Sehen Sie ihn nur an. Alles, wie die Zeitungen schreiben. Uniform! Säbel! Er setzt ihm Mütze und Hut auf. Mütze! Hut! So s",
+          "middle": "m nicht! EDELMANN. Ich weiß, was ich zu tun habe. Findet sich alles wahr, so muß eine solche Kleinigkeit nicht gerügt werden; sie erregt nur Schrecken und Mißtrauen in einem ruhigen Lande. Wir haben nichts zu befürchten. Kinder, liebt euch, bestellt euren Acker wohl und haltet gut Haus. RÖSE. Das ist unsre Sache. GÖRGE. Dabei bl",
+          "closing": "aben, einen Augenblick lachen konnten! RÖSE. Ja, recht lächerlich sieht Er aus, Herr Schnaps. GÖRGE. Ja, recht albern! SCHNAPS. Das muß ich mir wohl gefallen lassen. Nach der Milch schielend. Wenn ich nur vor meinem Abzug die andere Hälfte der patriotischen Kontribution zu mir nehmen dürfte! RÖSE. So gut soll's Ihm nicht werden!"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Personen Personen. Röse Görge Märten Der Edelmann Schnaps Der Richter Bauern 1. Szene Erster Auftritt Der Schauplatz ist vor Märtens Hause, wie in den vorigen Stücken. Röse. Görge. GÖRGE der zum Hause mit einem Rechen herauskommt, spricht zurück. Hörst du, liebe Röse? RÖSE die unter die Türe tritt. Recht wohl, lieber Görge! GÖRGE. Ich gehe auf die Wiese und ziehe Maulwurfshaufen auseinander. RÖSE.",
+      "closing": "alles gesagt. Er zieht Schnapsen hervor. Und wieviel will das schon heißen, daß wir über diese Kokarde, diese Mütze, diesen Rock, die so viel Übel in der Welt gestiftet haben, einen Augenblick lachen konnten! RÖSE. Ja, recht lächerlich sieht Er aus, Herr Schnaps. GÖRGE. Ja, recht albern! SCHNAPS. Das muß ich mir wohl gefallen lassen. Nach der Milch schielend. Wenn ich nur vor meinem Abzug die andere Hälfte der patriotischen Kontribution zu mir nehmen dürfte! RÖSE. So gut soll's Ihm nicht werden!",
+      "edition_metadata": "Der Bürgergeneral Goethe, Johann Wolfgang: Element 01023 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erstdruck: Berlin (Unger) 1793 (anonym). Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 118- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated complete literary edition; play every scene opening/middle/closing sampled; novella all 58 narrative paragraphs and 7 embedded verse groups opening/middle/closing sampled. Entire provider body and ordered atomic text coverage verified; not a critical-edition completeness certification.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "One-act comedy, first print Berlin (Unger) 1793 anonymously; Berliner Ausgabe edited by Siegfried Seidel, Aufbau 1960 ff. Subtitle identifies second continuation of Beiden Billetts, retained as edition metadata. Editorial and jurisdiction rights pending.",
+      "speech_count": 923,
+      "verse_line_count": 869,
+      "stage_element_count": 125,
+      "narrative_review": "Fourteen scenes progress from Roeses and Goerges household to Schnaps pretending revolutionary authority for food; the judge escalates suspicion, the nobleman uncovers the deception and resolves the comic intrigue. Final denial of Schnaps milk request closes the play.",
+      "completeness_phrase_review": "Header/front and complete body searched for fragment, missing-text and apparatus signals. Natural dialogue uses of fehlen are not source omission notices. No provider gap/damage/unclear markers.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 1972
+    },
+    {
+      "xml_id": "tg1652",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Erzählungen/Novelle",
+      "front_title_genre": null,
+      "parts": [
+        "tg1652.3"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "tg1652.3.6",
+          "opening": "Ein dichter Herbstnebel verhüllte noch in der Frühe die weiten Räume des fürstlichen Schloßhofes, als man schon mehr oder weniger durch den sich lichtenden Schleier die ganze Jägerei zu Pferde und zu Fuß durcheinander bewegt sah. Die eiligen Beschäftigungen der Nächsten ließen sich erkennen: man verlängerte, man verkürzte die St",
+          "middle": "ht, indes die Hunde ungeduldig am Riemen den Zurückhaltenden mit fortzuschleppen drohten. Auch hie und da gebärdete ein Pferd sich mutiger, von feuriger Natur getrieben oder von dem Sporn des Reiters angeregt, der selbst hier in der Halbhelle eine gewisse Eitelkeit, sich zu zeigen, nicht verleugnen konnte. Alle jedoch warteten a",
+          "closing": "en. Auch hie und da gebärdete ein Pferd sich mutiger, von feuriger Natur getrieben oder von dem Sporn des Reiters angeregt, der selbst hier in der Halbhelle eine gewisse Eitelkeit, sich zu zeigen, nicht verleugnen konnte. Alle jedoch warteten auf den Fürsten, der, von seiner jungen Gemahlin Abschied nehmend, allzulange zauderte."
+        },
+        {
+          "part": "tg1652.3.7",
+          "opening": "Erst vor kurzer Zeit zusammen getraut, empfanden sie schon das Glück übereinstimmender Gemüter; beide waren von tätig lebhaftem Charakter, eines nahm gern an des andern Neigungen und Bestrebungen Anteil. Des Fürsten Vater hatte noch den Zeitpunkt erlebt und genutzt, wo es deutlich wurde, daß alle Staatsglieder in gleicher Betrie",
+          "middle": " noch den Zeitpunkt erlebt und genutzt, wo es deutlich wurde, daß alle Staatsglieder in gleicher Betriebsamkeit ihre Tage zubringen, in gleichem Wirken und Schaffen jeder nach seiner Art erst gewinnen und dann genießen sollten.",
+          "closing": "tem Charakter, eines nahm gern an des andern Neigungen und Bestrebungen Anteil. Des Fürsten Vater hatte noch den Zeitpunkt erlebt und genutzt, wo es deutlich wurde, daß alle Staatsglieder in gleicher Betriebsamkeit ihre Tage zubringen, in gleichem Wirken und Schaffen jeder nach seiner Art erst gewinnen und dann genießen sollten."
+        },
+        {
+          "part": "tg1652.3.8",
+          "opening": "Wie sehr dieses gelungen war, ließ sich in diesen Tagen gewahr werden, als eben der Hauptmarkt sich versammelte, den man gar wohl eine Messe nennen konnte. Der Fürst hatte seine Gemahlin gestern durch das Gewimmel der aufgehäuften Waren zu Pferde geführt und sie bemerken lassen, wie gerade hier das Gebirgsland mit dem flachen La",
+          "middle": "aren zu Pferde geführt und sie bemerken lassen, wie gerade hier das Gebirgsland mit dem flachen Lande einen glücklichen Umtausch treffe; er wußte sie an Ort und Stelle auf die Betriebsamkeit seines Länderkreises aufmerksam zu machen.",
+          "closing": "Messe nennen konnte. Der Fürst hatte seine Gemahlin gestern durch das Gewimmel der aufgehäuften Waren zu Pferde geführt und sie bemerken lassen, wie gerade hier das Gebirgsland mit dem flachen Lande einen glücklichen Umtausch treffe; er wußte sie an Ort und Stelle auf die Betriebsamkeit seines Länderkreises aufmerksam zu machen."
+        },
+        {
+          "part": "tg1652.3.9",
+          "opening": "Wenn sich nun der Fürst fast ausschließlich in diesen Tagen mit den Seinigen über diese zudringenden Gegenstände unterhielt, auch besonders mit dem Finanzminister anhaltend arbeitete, so behielt doch auch der Landjägermeister sein Recht, auf dessen Vorstellung es unmöglich war, der Versuchung zu widerstehen, an diesen günstigen ",
+          "middle": " auf dessen Vorstellung es unmöglich war, der Versuchung zu widerstehen, an diesen günstigen Herbsttagen eine schon verschobene Jagd zu unternehmen, sich selbst und den vielen angekommenen Fremden ein eignes und seltnes Fest zu eröffnen.",
+          "closing": "dem Finanzminister anhaltend arbeitete, so behielt doch auch der Landjägermeister sein Recht, auf dessen Vorstellung es unmöglich war, der Versuchung zu widerstehen, an diesen günstigen Herbsttagen eine schon verschobene Jagd zu unternehmen, sich selbst und den vielen angekommenen Fremden ein eignes und seltnes Fest zu eröffnen."
+        },
+        {
+          "part": "tg1652.3.10",
+          "opening": "Die Fürstin blieb ungern zurück; man hatte sich vorgenommen, weit in das Gebirg hineinzudringen, um die friedlichen Bewohner der dortigen Wälder durch einen unerwarteten Kriegszug zu beunruhigen.",
+          "middle": "um die friedlichen Bewohner der dortigen Wälder durch einen unerwarteten Kriegszug zu beunruhigen.",
+          "closing": "Die Fürstin blieb ungern zurück; man hatte sich vorgenommen, weit in das Gebirg hineinzudringen, um die friedlichen Bewohner der dortigen Wälder durch einen unerwarteten Kriegszug zu beunruhigen."
+        },
+        {
+          "part": "tg1652.3.11",
+          "opening": "Scheidend versäumte der Gemahl nicht, einen Spazierritt vorzuschlagen, den sie im Geleit Friedrichs, des fürstlichen Oheims, unternehmen sollte. »Auch lasse ich«, sagte er, »dir unsern Honorio als Stall- und Hofjunker, der für alles sorgen wird.« Und im Gefolg dieser Worte gab er im Hinabsteigen einem wohlgebildeten jungen Mann ",
+          "middle": "all- und Hofjunker, der für alles sorgen wird.« Und im Gefolg dieser Worte gab er im Hinabsteigen einem wohlgebildeten jungen Mann die nötigen Aufträge, verschwand sodann bald mit Gästen und Gefolge.",
+          "closing": "n, den sie im Geleit Friedrichs, des fürstlichen Oheims, unternehmen sollte. »Auch lasse ich«, sagte er, »dir unsern Honorio als Stall- und Hofjunker, der für alles sorgen wird.« Und im Gefolg dieser Worte gab er im Hinabsteigen einem wohlgebildeten jungen Mann die nötigen Aufträge, verschwand sodann bald mit Gästen und Gefolge."
+        },
+        {
+          "part": "tg1652.3.12",
+          "opening": "Die Fürstin, die ihrem Gemahl noch in den Schloßhof hinab mit dem Schnupftuch nachgewinkt hatte, begab sich in die hintern Zimmer, welche nach dem Gebirg eine freie Aussicht ließen, die um desto schöner war, als das Schloß selbst von dem Flusse herauf in einiger Höhe stand und so vor- als hinterwärts mannigfaltige bedeutende Ans",
+          "middle": "erleihen konnten. Auch zeigte sich heute früh durch die annähernden Gläser recht auffallend die herbstliche Färbung jener mannigfaltigen Baumarten, die zwischen dem Gemäuer ungehindert und ungestört durch lange Jahre emporstrebten. Die schöne Dame richtete jedoch das Fernrohr etwas tiefer nach einer öden, steinigen Fläche, über ",
+          "closing": "eduld und betrog sich nicht, denn bei der Klarheit und Vergrößerungsfähigkeit des Instruments erkannten ihre glänzenden Augen deutlich den Fürsten und den Oberstallmeister; ja sie enthielt sich nicht, abermals mit dem Schnupftuche zu winken, als sie ein augenblickliches Stillhalten und Rückblicken mehr vermutete als gewahr ward."
+        },
+        {
+          "part": "tg1652.3.13",
+          "opening": "Fürst Oheim, Friedrich mit Namen, trat sodann, angemeldet, mit seinem Zeichner herein, der ein großes Portefeuille unter dem Arm trug. »Liebe Cousine,« sagte der alte, rüstige Herr, »hier legen wir die Ansichten der Stammburg vor, gezeichnet, um von verschiedenen Seiten anschaulich zu machen, wie der mächtige Trutz- und Schutzba",
+          "middle": "alten Zeiten her dem Jahr und seiner Witterung sich entgegenstemmte und wie doch hie und da sein Gemäuer weichen, da und dort in wüste Ruinen zusammenstürzen mußte. Nun haben wir manches getan, um diese Wildnis zugänglicher zu machen, denn mehr bedarf es nicht, um jeden Wanderer, jeden Besuchenden in Erstaunen zu setzen, zu entz",
+          "closing": "eiten her dem Jahr und seiner Witterung sich entgegenstemmte und wie doch hie und da sein Gemäuer weichen, da und dort in wüste Ruinen zusammenstürzen mußte. Nun haben wir manches getan, um diese Wildnis zugänglicher zu machen, denn mehr bedarf es nicht, um jeden Wanderer, jeden Besuchenden in Erstaunen zu setzen, zu entzücken.«"
+        },
+        {
+          "part": "tg1652.3.14",
+          "opening": "Indem nun der Fürst die einzelnen Blätter deutete, sprach er weiter: »Hier, wo man, den Hohlweg durch die äußern Ringmauern heraufkommend, vor die eigentliche Burg gelangt, steigt uns ein Felsen entgegen von den festesten des ganzen Gebirgs; hierauf nun steht gemauert ein Turm, doch niemand wüßte zu sagen, wo die Natur aufhört, ",
+          "middle": " Wo ihr euch an den Mauern andrängt, stellt sich der glatte Ahorn, die rauhe Eiche, die schlanke Fichte mit Schaft und Wurzeln entgegen; um diese müssen wir uns herumschlängeln und unsere Fußpfade verständig führen. Seht nur, wie trefflich unser Meister dies Charakteristische auf dem Papier ausgedrückt hat, wie kenntlich die ver",
+          "closing": "tamm- und Wurzelarten zwischen das Mauerwerk verflochten und die mächtigen Äste durch die Lücken durchgeschlungen sind! Es ist eine Wildnis wie keine, ein zufällig einziges Lokal, wo die alten Spuren längst verschwundener Menschenkraft mir der ewig lebenden und fortwirkender Natur sich in dem ernstesten Streit erblicken lassen.«"
+        },
+        {
+          "part": "tg1652.3.15",
+          "opening": "Ein anderes Blatt aber vorlegend, fuhr er fort: »Was sagt Ihr nun zum Schloßhofe, der, durch das Zusammenstürzen des alten Torturmes unzugänglich, seit undenklichen Jahren von niemand betreten ward? Wir suchten ihm von der Seite beizukommen, haben Mauern durchbrochen, Gewölbe gesprengt und so einen bequemen, aber geheimen Weg be",
+          "middle": "rzeln Glück und Gelegenheit gefunden; sie sind sachte, aber entschieden aufgewachsen, nun erstrecken sie ihre Äste bis in die Galerien hinein, auf denen der Ritter sonst auf und ab schritt, ja durch Türen durch und Fenster in die gewölbten Säle, aus denen wir sie nicht vertreiben wollen; sie sind eben Herr geworden und mögens bl",
+          "closing": "tter sonst auf und ab schritt, ja durch Türen durch und Fenster in die gewölbten Säle, aus denen wir sie nicht vertreiben wollen; sie sind eben Herr geworden und mögens bleiben. Tiefe Blätterschichten wegräumend, haben wir den merkwürdigsten Platz geebnet gefunden, dessengleichen in der Welt vielleicht nicht wieder zu sehen ist."
+        },
+        {
+          "part": "tg1652.3.16",
+          "opening": "Nach allem diesem aber ist es immer noch bemerkenswert und an Ort und Stelle zu beschauen, daß auf den Stufen, die in den Hauptturm hinaufführen, ein Ahorn Wurzel geschlagen und sich zu einem so tüchtigen Baume gebildet hat, daß man nur mit Not daran vorbeidringen kann, um die Zinne, der unbegrenzten Aussicht wegen, zu besteigen",
+          "middle": "an nur mit Not daran vorbeidringen kann, um die Zinne, der unbegrenzten Aussicht wegen, zu besteigen. Aber auch hier verweilt man bequem im Schatten, denn dieser Baum ist es, der sich über das Ganze wunderbar hoch in die Luft hebt.",
+          "closing": " hinaufführen, ein Ahorn Wurzel geschlagen und sich zu einem so tüchtigen Baume gebildet hat, daß man nur mit Not daran vorbeidringen kann, um die Zinne, der unbegrenzten Aussicht wegen, zu besteigen. Aber auch hier verweilt man bequem im Schatten, denn dieser Baum ist es, der sich über das Ganze wunderbar hoch in die Luft hebt."
+        },
+        {
+          "part": "tg1652.3.17",
+          "opening": "Danken wir also dem wackern Künstler, der uns so löblich in verschiedenen Bildern von allem überzeugt, als wenn wir gegenwärtig wären; er hat die schönsten Stunden des Tages und der Jahrszeit dazu angewendet und sich wochenlang um diese Gegenstände herumbewegt. In dieser Ecke ist für ihn und den Wächter, den wir ihm zugegeben, e",
+          "middle": "eitet hat! Nun aber, da alles so rein und charakteristisch umrissen ist, wird er es hier unten mit Bequemlichkeit ausführen. Wir wollen mit diesen Bildern unsern Gartensaal zieren, und niemand soll über unsere regelmäßige Parterre, Lauben und schattigen Gänge seine Augen spielen lassen, der nicht wünschte, dort oben in dem wirkl",
+          "closing": "tensaal zieren, und niemand soll über unsere regelmäßige Parterre, Lauben und schattigen Gänge seine Augen spielen lassen, der nicht wünschte, dort oben in dem wirklichen Anschauen des Alten und Neuen, des Starren, Unnachgiebigen, Unzerstörlichen und des Frischen, Schmiegsamen, Unwiderstehlichen seine Betrachtungen anzustellen.«"
+        },
+        {
+          "part": "tg1652.3.18",
+          "opening": "Honorio trat ein und meldete, die Pferde seien vorgeführt; da sagte die Fürstin, zum Oheim gewendet: »Reiten wir hinauf, und lassen Sie mich in der Wirklichkeit sehen, was Sie mir hier im Bilde zeigten! Seit ich hier bin, hör ich von diesem Unternehmen und werde jetzt erst recht verlangend, mit Augen zu sehen, was mir in der Erz",
+          "middle": "dt, eines Feldlagers angenommen hat. Es ist, als wären die Bedürfnisse und Beschäftigungen sämtlicher Familien des Landes umher nach außen gekehrt, in diesem Mittelpunkt versammelt, an das Tageslicht gebracht worden, denn hier sieht der aufmerksame Beobachter alles, was der Mensch leistet und bedarf; man bildet sich einen Augenb",
+          "closing": "prechen, was sie brauchen und was sie wünschen. Wie nun der Hochländer das Holz seiner Wälder in hundert Formen umzubilden weiß, das Eisen zu einem jeden Gebrauch zu vermannigfaltigen, so kommen jene drüben mit den vielfältigsten Waren ihm entgegen, an denen man den Stoff kaum unterscheiden und den Zweck oft nicht erkennen mag.«"
+        },
+        {
+          "part": "tg1652.3.19",
+          "opening": "»Ich weiß,« versetzte der Fürst, »daß mein Neffe hierauf die größte Aufmerksamkeit wendet, denn gerade zu dieser Jahreszeit kommt es hauptsächlich darauf an, daß man mehr empfange als gebe; dies zu bewirken, ist am Ende die Summe des ganzen Staatshaushaltes so wie der kleinsten häuslichen Wirtschaft. Verzeihen Sie aber, meine Be",
+          "middle": "ine Beste, ich reite niemals gern durch den Markt und Messe; bei jedem Schritt ist man gehindert und aufgehalten, und dann flammt mir das ungeheure Unglück wieder in die Einbildungskraft, das sich mir gleichsam in die Augen eingebrannt, als ich eine solche Güter- und Warenbreite in Feuer aufgehen sah. Ich hatte mich kaum –«",
+          "closing": "r, meine Beste, ich reite niemals gern durch den Markt und Messe; bei jedem Schritt ist man gehindert und aufgehalten, und dann flammt mir das ungeheure Unglück wieder in die Einbildungskraft, das sich mir gleichsam in die Augen eingebrannt, als ich eine solche Güter- und Warenbreite in Feuer aufgehen sah. Ich hatte mich kaum –«"
+        },
+        {
+          "part": "tg1652.3.20",
+          "opening": "»Lassen Sie uns die schönen Stunden nicht versäumen!« fiel ihm die Fürstin ein, da der würdige Mann sie schon einigemal mit ausführlicher Beschreibung jenes Unheil geängstigt hatte, wie er sich nämlich, auf einer großen Reise begriffen, abends im besten Wirtshause auf dem Markte, der eben von einer Hauptmesse wimmelte, höchst er",
+          "middle": "griffen, abends im besten Wirtshause auf dem Markte, der eben von einer Hauptmesse wimmelte, höchst ermüdet zu Bette gelegt und nachts durch Geschrei und Flammen, die sich gegen seine Wohnung wälzten, gräßlich aufgeweckt worden.",
+          "closing": "sführlicher Beschreibung jenes Unheil geängstigt hatte, wie er sich nämlich, auf einer großen Reise begriffen, abends im besten Wirtshause auf dem Markte, der eben von einer Hauptmesse wimmelte, höchst ermüdet zu Bette gelegt und nachts durch Geschrei und Flammen, die sich gegen seine Wohnung wälzten, gräßlich aufgeweckt worden."
+        },
+        {
+          "part": "tg1652.3.21",
+          "opening": "Die Fürstin eilte, das Lieblingspferd zu besteigen, und führte, statt zum Hintertore bergauf, zum Vordertore bergunter ihren widerwillig bereiten Begleiter; denn wer wäre nicht gern an ihrer Seite geritten, wer wäre ihr nicht gern gefolgt! Und so war auch Honorio von der sonst so ersehnten Jagd willig zurückgeblieben, um ihr aus",
+          "middle": "n an ihrer Seite geritten, wer wäre ihr nicht gern gefolgt! Und so war auch Honorio von der sonst so ersehnten Jagd willig zurückgeblieben, um ihr ausschließlich dienstbar zu sein.",
+          "closing": "gspferd zu besteigen, und führte, statt zum Hintertore bergauf, zum Vordertore bergunter ihren widerwillig bereiten Begleiter; denn wer wäre nicht gern an ihrer Seite geritten, wer wäre ihr nicht gern gefolgt! Und so war auch Honorio von der sonst so ersehnten Jagd willig zurückgeblieben, um ihr ausschließlich dienstbar zu sein."
+        },
+        {
+          "part": "tg1652.3.22",
+          "opening": "Wie vorauszusehen, durften sie auf dem Markte nur Schritt vor Schritt reiten; aber die schöne Liebenswürdige erheiterte jeden Aufenthalt durch eine geistreiche Bemerkung. »Ich wiederhole«, sagte sie, »meine gestrige Lektion, da denn doch die Notwendigkeit unsere Geduld prüfen will.« Und wirklich drängte sich die ganze Menschenma",
+          "middle": "ch die ganze Menschenmasse dergestalt an die Reitenden heran, daß sie ihren Weg nur langsam fortsetzen konnten. Das Volk schaute mit Freuden die junge Dame, und auf so viel lächelnden Gesichtern zeigte sich das entschiedene Behagen, zu sehen, daß die erste Frau im Lande auch die schönste und anmutigste sei.",
+          "closing": "nd wirklich drängte sich die ganze Menschenmasse dergestalt an die Reitenden heran, daß sie ihren Weg nur langsam fortsetzen konnten. Das Volk schaute mit Freuden die junge Dame, und auf so viel lächelnden Gesichtern zeigte sich das entschiedene Behagen, zu sehen, daß die erste Frau im Lande auch die schönste und anmutigste sei."
+        },
+        {
+          "part": "tg1652.3.23",
+          "opening": "Untereinander gemischt standen Bergbewohner, die zwischen Felsen, Fichten und Föhren ihre stillen Wohnsitze hegten, Flachländer von Hügeln, Auen und Wiesen her, Gewerbsleute der kleinen Städte, und was sich alles versammelt hatte. Nach einem ruhigen Überblick bemerkte die Fürstin ihrem Begleiter, wie alle diese, woher sie auch s",
+          "middle": " die Fürstin ihrem Begleiter, wie alle diese, woher sie auch seien, mehr Stoff als nötig zu ihren Kleidern genommen, mehr Tuch und Leinwand, mehr Band zum Besatz. »Ist es doch, als ob die Weiber nicht brauschig und die Männer nicht pausig genug sich gefallen könnten!«",
+          "closing": " alles versammelt hatte. Nach einem ruhigen Überblick bemerkte die Fürstin ihrem Begleiter, wie alle diese, woher sie auch seien, mehr Stoff als nötig zu ihren Kleidern genommen, mehr Tuch und Leinwand, mehr Band zum Besatz. »Ist es doch, als ob die Weiber nicht brauschig und die Männer nicht pausig genug sich gefallen könnten!«"
+        },
+        {
+          "part": "tg1652.3.24",
+          "opening": "»Wir wollen ihnen das ja lassen,« versetzte der Oheim; »wo auch der Mensch seinen Überfluß hinwendet, ihm ist wohl dabei, am wohlsten, wenn er sich damit schmückt und aufputzt.« Die schöne Dame winkte Beifall.",
+          "middle": "m ist wohl dabei, am wohlsten, wenn er sich damit schmückt und aufputzt.« Die schöne Dame winkte Beifall.",
+          "closing": "»Wir wollen ihnen das ja lassen,« versetzte der Oheim; »wo auch der Mensch seinen Überfluß hinwendet, ihm ist wohl dabei, am wohlsten, wenn er sich damit schmückt und aufputzt.« Die schöne Dame winkte Beifall."
+        },
+        {
+          "part": "tg1652.3.25",
+          "opening": "So waren sie nach und nach auf einen freiern Platz gelangt, der zur Vorstadt hinführte, wo am Ende vieler kleiner Buden und Kramstände ein größeres Brettergebäude in die Augen fiel, das sie kaum erblickten, als ein ohrzerreißendes Gebrülle ihnen entgegentönte. Die Fütterungsstunde der dort zur Schau stehenden wilden Tiere schien",
+          "middle": "Einöde sich so furchtbar verkündige. Zur Bude näher gelangt, durften sie die bunten, kolossalen Gemälde nicht übersehen, die mit heftigen Farben und kräftigen Bildern jene fremden Tiere darstellten, welche der friedliche Staatsbürger zu schauen unüberwindliche Lust empfinden sollte. Der grimmig ungeheure Tiger sprang auf einen M",
+          "closing": "tsbürger zu schauen unüberwindliche Lust empfinden sollte. Der grimmig ungeheure Tiger sprang auf einen Mohren los, im Begriff ihn zu zerreißen, ein Löwe stand ernsthaft majestätisch, als wenn er keine Beute seiner würdig vor sich sähe; andere wunderliche, bunte Geschöpfe verdienten neben diesen mächtigen weniger Aufmerksamkeit."
+        },
+        {
+          "part": "tg1652.3.26",
+          "opening": "»Wir wollen«, sagte die Fürstin, »bei unserer Rückkehr doch absteigen und die seltenen Gäste näher betrachten!« – »Es ist wunderbar,« versetzte der Fürst, »daß der Mensch durch Schreckliches immer aufgeregt sein will. Drinnen liegt der Tiger ganz ruhig in seinem Kerker, und hier muß er grimmig auf einen Mohren losfahren, damit m",
+          "middle": ", damit man glaube, dergleichen inwendig ebenfalls zu sehen; es ist an Mord und Totschlag noch nicht genug, an Brand und Untergang: die Bänkelsänger müssen es an jeder Ecke wiederholen. Die guten Menschen wollen eingeschüchtert sein, um hinterdrein erst recht zu fühlen, wie schön und löblich es sei, frei Atem zu holen.«",
+          "closing": "losfahren, damit man glaube, dergleichen inwendig ebenfalls zu sehen; es ist an Mord und Totschlag noch nicht genug, an Brand und Untergang: die Bänkelsänger müssen es an jeder Ecke wiederholen. Die guten Menschen wollen eingeschüchtert sein, um hinterdrein erst recht zu fühlen, wie schön und löblich es sei, frei Atem zu holen.«"
+        },
+        {
+          "part": "tg1652.3.27",
+          "opening": "Was denn aber auch Bängliches von solchen Schreckensbildern mochte übriggeblieben sein, alles und jedes war sogleich ausgelöscht, als man, zum Tore hinausgelangt, in die heiterste Gegend eintrat. Der Weg führte zuerst am Flusse hinan, an einem zwar noch schmalen, nur leichte Kähne tragenden Wasser, das aber nach und nach als grö",
+          "middle": "ärts lebhaft auf einmal reich entspringenden Quelle gewässert, empfing sie freundlich, und so zogen sie einem höheren, freieren Standpunkt entgegen, den sie, aus dem Walde sich bewegend, nach einem lebhaften Stieg erreichten, alsdann aber vor sich noch in bedeutender Entfernung über neuen Baumgruppen das alte Schloß, den Zielpun",
+          "closing": "n sie durch zufällige Lücken der hohen Bäume das fürstliche Schloß links, von der Morgensonne beleuchtet, den wohlgebauten höhern Teil der Stadt, von leichten Rauchwolken gedämpft, und so fort nach der Rechten zu die untere Stadt, den Fluß in einigen Krümmungen mit seinen Wiesen und Mühlen, gegenüber eine weite nahrhafte Gegend."
+        },
+        {
+          "part": "tg1652.3.28",
+          "opening": "Nachdem sie sich an dem Anblick ersättigt oder vielmehr, wie es uns bei dem Umblick auf so hoher Stelle zu geschehen pflegt, erst recht verlangend geworden nach einer weitern, weniger begrenzten Aussicht, ritten sie eine steinige, breite Fläche hinan, wo ihnen die mächtige Ruine als ein grüngekrönter Gipfel entgegenstand, wenig ",
+          "middle": "nder und schien dem Kühnsten jeden Angriff zu verbieten. Aber das Steile, Jähe scheint der Jugend zuzusagen; dies zu unternehmen, zu erstürmen, zu erobern, ist jungen Gliedern ein Genuß. Die Fürstin bezeigte Neigung zu einem Versuch, Honorio war bei der Hand, der fürstliche Oheim, wenn schon bequemer, ließ sichs gefallen und wol",
+          "closing": "h nicht unkräftig zeigen; die Pferde sollten am Fuß unter den Bäumen halten, und man wollte bis zu einem gewissen Punkte gelangen, wo ein vorstehender mächtiger Fels einen Flächenraum darbot, von wo man eine Aussicht hatte, die zwar schon in den Blick des Vogels überging, aber sich doch noch malerisch genug hintereinander schob."
+        },
+        {
+          "part": "tg1652.3.29",
+          "opening": "Die Sonne, beinahe auf ihrer höchsten Stelle, verlieh die klarste Beleuchtung; das fürstliche Schloß mit seinen Teilen, Hauptgebäuden, Flügeln, Kuppeln und Türmen erschien gar stattlich, die obere Stadt in ihrer völligen Ausdehnung; auch in die untere konnte man bequem hineinsehen, ja durch das Fernrohr auf dem Markte sogar die ",
+          "middle": "mmer gewohnt, ein so förderliches Werkzeug überzuschnallen; man schaute den Fluß hinauf und hinab, diesseits das bergartig terrassenweis unterbrochene, jenseits das aufgleitende flache und in mäßigen Hügeln abwechselnde fruchtbare Land, Ortschaften unzählige; denn es war längst herkömmlich, über die Zahl zu streiten, wieviel man",
+          "closing": "Werkzeug überzuschnallen; man schaute den Fluß hinauf und hinab, diesseits das bergartig terrassenweis unterbrochene, jenseits das aufgleitende flache und in mäßigen Hügeln abwechselnde fruchtbare Land, Ortschaften unzählige; denn es war längst herkömmlich, über die Zahl zu streiten, wieviel man deren von hier oben gewahr werde."
+        },
+        {
+          "part": "tg1652.3.30",
+          "opening": "Über die große Weite lag eine heitere Stille, wie es am Mittag zu sein pflegt, wo die Alten sagten, Pan schlafe und alle Natur halte den Atem an, um ihn nicht aufzuwecken.",
+          "middle": " Alten sagten, Pan schlafe und alle Natur halte den Atem an, um ihn nicht aufzuwecken.",
+          "closing": "Über die große Weite lag eine heitere Stille, wie es am Mittag zu sein pflegt, wo die Alten sagten, Pan schlafe und alle Natur halte den Atem an, um ihn nicht aufzuwecken."
+        },
+        {
+          "part": "tg1652.3.31",
+          "opening": "»Es ist nicht das erstemal,« sagte die Fürstin, »daß ich auf so hoher, weitumschauender Stelle die Betrachtung mache, wie doch die klare Natur so reinlich und friedlich aussieht und den Eindruck verleiht, als wenn gar nichts Widerwärtiges in der Welt sein könne, und wenn man denn wieder in die Menschenwohnung zurückkehrt, sie se",
+          "middle": "s Widerwärtiges in der Welt sein könne, und wenn man denn wieder in die Menschenwohnung zurückkehrt, sie sei hoch oder niedrig, weit oder eng, so gibts immer etwas zu kämpfen, zu streiten, zu schlichten und zurechtzulegen.«",
+          "closing": ", wie doch die klare Natur so reinlich und friedlich aussieht und den Eindruck verleiht, als wenn gar nichts Widerwärtiges in der Welt sein könne, und wenn man denn wieder in die Menschenwohnung zurückkehrt, sie sei hoch oder niedrig, weit oder eng, so gibts immer etwas zu kämpfen, zu streiten, zu schlichten und zurechtzulegen.«"
+        },
+        {
+          "part": "tg1652.3.32",
+          "opening": "Honorio, der indessen durch das Sehrohr nach der Stadt geschaut hatte, rief: »Seht hin! seht hin! auf dem Markte fängt es an zu brennen!« Sie sahen hin und bemerkten wenigen Rauch; die Flamme dämpfte der Tag. »Das Feuer greift weiter um sich!« rief man, immer durch die Gläser schauend; auch wurde das Unheil den guten, unbewaffne",
+          "middle": " sprach: »Laßt uns zurückkehren! Das ist nicht gut! Ich fürchtete immer, das Unglück zum zweiten Male zu erleben.« Als sie, herabgekommen, den Pferden wieder zugingen, sagte die Fürstin zu dem alten Herrn: »Reiten Sie hinein, eilig, aber nicht ohne den Reitknecht! Lassen Sie mir Honorio! Wir folgen sogleich.« Der Oheim fühlte da",
+          "closing": "erabgekommen, den Pferden wieder zugingen, sagte die Fürstin zu dem alten Herrn: »Reiten Sie hinein, eilig, aber nicht ohne den Reitknecht! Lassen Sie mir Honorio! Wir folgen sogleich.« Der Oheim fühlte das Vernünftige, ja das Notwendige dieser Worte und ritt, so eilig als der Boden erlaubte, den wüsten, steinigen Hang hinunter."
+        },
+        {
+          "part": "tg1652.3.33",
+          "opening": "Als die Fürstin aufsaß, sagte Honorio: »Reiten Euer Durchlaucht, ich bitte, langsam! In der Stadt wie auf dem Schloß sind die Feueranstalten in bester Ordnung, man wird sich durch einen so unerwartet außerordentlichen Fall nicht irre machen lassen. Hier aber ist ein böser Boden, kleine Steine und kurzes Gras, schnelles Reiten is",
+          "middle": "wird das Feuer schon nieder sein.« Die Fürstin glaubte nicht daran; sie sah den Rauch sich verbreiten, sie glaubte einen aufflammenden Blitz gesehen, einen Schlag gehört zu haben, und nun bewegten sich in ihrer Einbildungskraft alle die Schreckbilder, welche des trefflichen Oheims wiederholte Erzählung von dem erlebten Jahrmarkt",
+          "closing": "in glaubte nicht daran; sie sah den Rauch sich verbreiten, sie glaubte einen aufflammenden Blitz gesehen, einen Schlag gehört zu haben, und nun bewegten sich in ihrer Einbildungskraft alle die Schreckbilder, welche des trefflichen Oheims wiederholte Erzählung von dem erlebten Jahrmarktsbrande leider nur zu tief eingesenkt hatte."
+        },
+        {
+          "part": "tg1652.3.34",
+          "opening": "Fürchterlich wohl war jener Fall, überraschend und eindringlich genug, um zeitlebens eine Ahnung und Vorstellung wiederkehrenden Unglücks ängstlich zurückzulassen, als zur Nachtzeit auf dem großen, budenreichen Marktraum ein plötzlicher Brand Laden auf Laden ergriffen hatte, ehe noch die in und an diesen leichten Hütten Schlafen",
+          "middle": " da und dort aus den Gluten wieder auftauchen wollten. Dann aber mit kreischendem Geheul rettete jeder, was zur Hand lag; Diener und Knechte mit den Herren bemühten sich, von Flammen ergriffene Ballen fortzuschleppen, von dem brennenden Gestell noch einiges wegzureißen, um es in die Kiste zu packen, die sie denn doch zuletzt den",
+          "closing": "setzten sich grimmig dem grimmigen Feinde und retteten manches mit Verlust ihrer Augenbraunen und Haare. Leider nun erneuerte sich vor dem schönen Geiste der Fürstin der wüste Wirrwarr, nun schien der heitere morgendliche Gesichtskreis umnebelt, ihre Augen verdüstert; Wald und Wiese hatten einen wunderbaren, bänglichen Anschein."
+        },
+        {
+          "part": "tg1652.3.35",
+          "opening": "In das friedliche Tal einreitend, seiner labenden Kühle nicht achtend, waren sie kaum einige Schritte von der lebhaften Quelle des nahen fließenden Baches herab, als die Fürstin ganz unten im Gebüsche des Wiesentals etwas Seltsames erblickte, das sie alsobald für den Tiger erkannte; heranspringend, wie sie ihn vor kurzem gemalt ",
+          "middle": "ck auf ihre Füße zu stellen, auch das Pferd richtete sich auf, aber der Tiger nahte schon, obgleich nicht mit heftiger Schnelle; der ungleiche Boden, die scharfen Steine schienen seinen Antrieb zu hindern, und nur daß Honorio unmittelbar hinter ihm herflog, neben ihm gemäßigt heraufritt, schien seine Kraft aufs neue anzuspornen ",
+          "closing": "ingelspiel gesehen hatte. Ebenso traf in der Reitbahn seine Kugel im Vorbeisprengen den Türkenkopf auf dem Pfahl gerade unter dem Turban in die Stirne, ebenso spießte er, flüchtig heransprengend, mit dem blanken Säbel das Mohrenhaupt vom Boden auf. In allen solchen Künsten war er gewandt und glücklich, hier kam beides zustatten."
+        },
+        {
+          "part": "tg1652.3.36",
+          "opening": "»Gebt ihm den Rest,« sagte die Fürstin; »ich fürchte, er beschädigt Euch noch mit den Krallen.« – »Verzeiht!« erwiderte der Jüngling, »er ist schon tot genug, und ich mag das Fell nicht verderben, das nächsten Winter auf Eurem Schlitten glänzen soll.« – »Frevelt nicht!« sagte die Fürstin; »alles, was von Frömmigkeit im tiefen He",
+          "middle": "ten lebenslänglich rechnen könnt. Aber steht auf! Schon ist kein Leben mehr im Tiere. Bedenken wir das Weitere! Vor allen Dingen steht auf!« – »Da ich nun einmal kniee,« versetzte der Jüngling, »da ich mich in einer Stellung befinde, die mir auf jede andere Weise untersagt wäre, so laßt mich bitten, von der Gunst und von der Gna",
+          "closing": ". Reisende strömen von allen Orten her, und wenn von einer Stadt, von einem wichtigen Punkte irgendeines Weltteils gesprochen wird, ergeht an den Eurigen jedesmal die Frage, ob er daselbst gewesen sei. Niemanden traut man Verstand zu, als wer das alles gesehen hat; es ist, als wenn man sich nur für andere zu unterrichten hätte.«"
+        },
+        {
+          "part": "tg1652.3.37",
+          "opening": "»Steht auf!« wiederholte die Fürstin; »ich möchte nicht gern gegen die Überzeugung meines Gemahls irgend etwas wünschen und bitten; allein wenn ich nicht irre, so ist die Ursache warum er Euch bisher zurückhielt, bald gehoben. Seine Absicht war, Euch zum selbständigen Edelmann herangereift zu sehen, der sich und ihm auch auswärt",
+          "middle": "ht war, Euch zum selbständigen Edelmann herangereift zu sehen, der sich und ihm auch auswärts Ehre machte wie bisher am Hofe, und ich dächte, Eure Tat wäre ein so empfehlender Reisepaß, als ein junger Mann nur in die Welt mitnehmen kann.«",
+          "closing": "h nicht irre, so ist die Ursache warum er Euch bisher zurückhielt, bald gehoben. Seine Absicht war, Euch zum selbständigen Edelmann herangereift zu sehen, der sich und ihm auch auswärts Ehre machte wie bisher am Hofe, und ich dächte, Eure Tat wäre ein so empfehlender Reisepaß, als ein junger Mann nur in die Welt mitnehmen kann.«"
+        },
+        {
+          "part": "tg1652.3.38",
+          "opening": "Daß anstatt einer jugendlichen Freude eine gewisse Trauer über sein Gesicht zog, hatte die Fürstin nicht Zeit zu bemerken, noch er seiner Empfindung Raum zu geben; denn hastig den Berg herauf, einen Knaben an der Hand, kam eine Frau geradezu auf die Gruppe los, die wir kennen, und kaum war Honorio, sich besinnend, aufgestanden, ",
+          "middle": "eichnam herwarf und an dieser Handlung sowie an einer obgleich reinlich anständigen, doch bunten und seltsamen Kleidung sogleich erraten ließ, sie sei die Meisterin und Wärterin dieses dahingestreckten Geschöpfes, wie denn der schwarzaugige, schwarzlockige Knabe, der eine Flöte in der Hand hielt, gleich der Mutter weinend, wenig",
+          "closing": "n einer obgleich reinlich anständigen, doch bunten und seltsamen Kleidung sogleich erraten ließ, sie sei die Meisterin und Wärterin dieses dahingestreckten Geschöpfes, wie denn der schwarzaugige, schwarzlockige Knabe, der eine Flöte in der Hand hielt, gleich der Mutter weinend, weniger heftig, aber tief gerührt neben ihr kniete."
+        },
+        {
+          "part": "tg1652.3.39",
+          "opening": "Den gewaltsamen Ausbrüchen der Leidenschaft dieses unglücklichen Weibes folgte, zwar unterbrochen, stoßweise ein Strom von Worten, wie ein Bach sich in Absätzen von Felsen zu Felsen stürzt. Eine natürliche Sprache, kurz und abgebrochen, machte sich eindringlich und rührend. Vergebens würde man sie in unsern Mundarten übersetzen ",
+          "middle": "chönste deinesgleichen; wer hat je einen königlichen Tiger so herrlich ausgestreckt im Schlaf gesehen, wie du nun hier liegst, tot, um nicht wieder aufzustehen! Wenn du des Morgens aufwachtest beim frühen Tagschein und den Rachen aufsperrtest, ausstreckend die rote Zunge, so schienst du uns zu lächeln, und wenn schon brüllend, n",
+          "closing": "st du doch spielend dein Futter aus den Händen einer Frau, von den Fingern eines Kindes! Wie lange begleiteten wir dich auf deinen Fahrten, wie lange war deine Gesellschaft uns wichtig und fruchtbar! Uns, uns ganz eigentlich kam die Speise von den Fressern und süße Labung von den Starken. So wird es nicht mehr sein! Wehe! Wehe!«"
+        },
+        {
+          "part": "tg1652.3.40",
+          "opening": "Sie hatte nicht ausgeklagt, als über die mittlere Höhe des Bergs am Schlosse herab Reiter heransprengten, die alsobald für das Jagdgefolge des Fürsten erkannt wurden, er selbst voran. Sie hatten, in den hintern Gebirgen jagend, die Brandwolken aufsteigen sehen und durch Täler und Schluchten, wie auf gewaltsam hetzender Jagd, den",
+          "middle": "tert. So stand der Fürst vor dem seltsamen, unerhörten Ereignis, einen Kreis umher von Reitern und Nacheilenden zu Fuße. Unschlüssig war man nicht, was zu tun sei; anzuordnen, auszuführen war der Fürst beschäftigt, als ein Mann sich in den Kreis drängte, groß von Gestalt, bunt und wunderlich gekleidet wie Frau und Kind. Und nun ",
+          "closing": "n Schmerz und Überraschung zu erkennen. Der Mann aber, gefaßt, stand in ehrfurchtsvoller Entfernung vor dem Fürsten uns sagte: »Es ist nicht Klagenszeit; ach, mein Herr und mächtiger Jäger, auch der Löwe ist los, auch hier nach dem Gebirg ist er hin, aber schont ihn, habt Barmherzigkeit, daß er nicht umkomme wie dies gute Tier!«"
+        },
+        {
+          "part": "tg1652.3.41",
+          "opening": "»Der Löwe?« sagte der Fürst, »hast du seine Spur?« – »Ja, Herr! Ein Bauer dort unten, der sich ohne Not auf einen Baum gerettet hatte, wies mich weiter hier links hinauf, aber ich sah den großen Trupp Menschen und Pferde vor mir, neugierig und hülfsbedürftig eilt ich hierher.« – »Also,« beorderte der Fürst, »muß die Jagd sich au",
+          "middle": "reibt. – Aber am Ende, guter Mann, werden wir euer Geschöpf nicht schonen können; warum wart ihr unvorsichtig genug, sie entkommen zu lassen!« – »Das Feuer brach aus,« versetzte jener; »wir hielten uns still und gespannt; es verbreitete sich schnell, aber fern von uns. Wir hatten Wasser genug zu unserer Verteidigung, aber ein Pu",
+          "closing": "kommen zu lassen!« – »Das Feuer brach aus,« versetzte jener; »wir hielten uns still und gespannt; es verbreitete sich schnell, aber fern von uns. Wir hatten Wasser genug zu unserer Verteidigung, aber ein Pulverschlag flog auf und warf die Brände bis an uns heran, über uns weg; wir übereilten uns und sind nun unglückliche Leute.«"
+        },
+        {
+          "part": "tg1652.3.42",
+          "opening": "Noch war der Fürst mit Anordnungen beschäftigt, aber einen Augenblick schien alles zu stocken, als oben vom alten Schloß herab eilig ein Mann heranspringend gesehen ward, den man bald für den angestellten Wächter erkannte, der die Werkstätte des Malers bewachte, indem er darin seine Wohnung nahm und die Arbeiter beaufsichtigte. ",
+          "middle": "r der höhern Ringmauer habe sich der Löwe im Sonnenschein gelagert, am Fuße einer hundertjährigen Buche, und verhalte sich ganz ruhig. Ärgerlich aber schloß der Mann: »Warum habe ich gestern meine Büchse in die Stadt getragen, um sie ausputzen zu lassen! Hätte ich sie bei der Hand gehabt, er wäre nicht wieder aufgestanden, das F",
+          "closing": "jährigen Buche, und verhalte sich ganz ruhig. Ärgerlich aber schloß der Mann: »Warum habe ich gestern meine Büchse in die Stadt getragen, um sie ausputzen zu lassen! Hätte ich sie bei der Hand gehabt, er wäre nicht wieder aufgestanden, das Fell wäre doch mein gewesen, und ich hätte mich dessen, wie billig, zeitlebens gebrüstet.«"
+        },
+        {
+          "part": "tg1652.3.43",
+          "opening": "Der Fürst, dem seine militärischen Erfahrungen auch hier zustatten kamen, da er sich wohl schon in Fällen gefunden hatte, wo von mehreren Seiten unvermeidliches Übel herandrohte, sagte hierauf: »Welche Bürgschaft gebt Ihr mir, daß, wenn wir Eures Löwen schonen, er nicht im Lande unter den Meinigen Verderben anrichtet?«",
+          "middle": " Übel herandrohte, sagte hierauf: »Welche Bürgschaft gebt Ihr mir, daß, wenn wir Eures Löwen schonen, er nicht im Lande unter den Meinigen Verderben anrichtet?«",
+          "closing": "Der Fürst, dem seine militärischen Erfahrungen auch hier zustatten kamen, da er sich wohl schon in Fällen gefunden hatte, wo von mehreren Seiten unvermeidliches Übel herandrohte, sagte hierauf: »Welche Bürgschaft gebt Ihr mir, daß, wenn wir Eures Löwen schonen, er nicht im Lande unter den Meinigen Verderben anrichtet?«"
+        },
+        {
+          "part": "tg1652.3.44",
+          "opening": "»Hier diese Frau und dieses Kind«, erwiderte der Vater hastig, »erbieten sich, ihn zu zähmen, ihn ruhig zu erhalten, bis ich den beschlagenen Kasten heraufschaffe, da wir ihn denn unschädlich und unbeschädigt wieder zurückbringen werden.«",
+          "middle": "s ich den beschlagenen Kasten heraufschaffe, da wir ihn denn unschädlich und unbeschädigt wieder zurückbringen werden.«",
+          "closing": "»Hier diese Frau und dieses Kind«, erwiderte der Vater hastig, »erbieten sich, ihn zu zähmen, ihn ruhig zu erhalten, bis ich den beschlagenen Kasten heraufschaffe, da wir ihn denn unschädlich und unbeschädigt wieder zurückbringen werden.«"
+        },
+        {
+          "part": "tg1652.3.45",
+          "opening": "Der Knabe schien seine Flöte versuchen zu wollen, ein Instrument von der Art, das man sonst die sanfte, süße Flöte zu nennen pflegte; sie war kurz geschnäbelt wie die Pfeifen; wer es verstand, wußte die anmutigsten Töne daraus hervorzulocken. Indes hatte der Fürst den Wärtel gefragt, wie der Löwe hinaufgekommen. Dieser aber vers",
+          "middle": ": »Durch den Hohlweg, der, auf beiden Seiten vermauert, von jeher der einzige Zugang war und der einzige bleiben soll; zwei Fußpfade, die noch hinaufführten, haben wir dergestalt entstellt, daß niemand als durch jenen ersten engen Anweg zu dem Zauberschlosse gelangen könne, wozu es Fürst Friedrichs Geist und Geschmack ausbilden ",
+          "closing": "ch den Hohlweg, der, auf beiden Seiten vermauert, von jeher der einzige Zugang war und der einzige bleiben soll; zwei Fußpfade, die noch hinaufführten, haben wir dergestalt entstellt, daß niemand als durch jenen ersten engen Anweg zu dem Zauberschlosse gelangen könne, wozu es Fürst Friedrichs Geist und Geschmack ausbilden will.«"
+        },
+        {
+          "part": "tg1652.3.46",
+          "opening": "Nach einigem Nachdenken, wobei sich der Fürst nach dem Kinde umsah, das immer sanft gleichsam zu präludieren fortgefahren hatte, wendete er sich zu Honorio und sagte: »Du hast heute viel geleistet, vollende das Tagwerk! Besetze den schmalen Weg! – Haltet eure Büchsen bereit, aber schießt nicht eher, als bis ihr das Geschöpf nich",
+          "middle": "reit, aber schießt nicht eher, als bis ihr das Geschöpf nicht sonst zurückscheuen könnt; allenfalls macht ein Feuer an, vor dem er sich fürchtet, wenn er herunter will! Mann und Frau möge für das übrige stehen.« Eilig schickte Honorio sich an, die Befehle zu vollführen.",
+          "closing": " Tagwerk! Besetze den schmalen Weg! – Haltet eure Büchsen bereit, aber schießt nicht eher, als bis ihr das Geschöpf nicht sonst zurückscheuen könnt; allenfalls macht ein Feuer an, vor dem er sich fürchtet, wenn er herunter will! Mann und Frau möge für das übrige stehen.« Eilig schickte Honorio sich an, die Befehle zu vollführen."
+        },
+        {
+          "part": "tg1652.3.47",
+          "opening": "Das Kind verfolgte seine Melodie, die keine war, eine Tonfolge ohne Gesetz, und vielleicht eben deswegen so herzergreifend; die Umstehenden schienen wie bezaubert von der Bewegung einer liederartigen Weise, als der Vater mit anständigem Enthusiasmus zu reden anfing und fortfuhr:",
+          "middle": " schienen wie bezaubert von der Bewegung einer liederartigen Weise, als der Vater mit anständigem Enthusiasmus zu reden anfing und fortfuhr:",
+          "closing": "Das Kind verfolgte seine Melodie, die keine war, eine Tonfolge ohne Gesetz, und vielleicht eben deswegen so herzergreifend; die Umstehenden schienen wie bezaubert von der Bewegung einer liederartigen Weise, als der Vater mit anständigem Enthusiasmus zu reden anfing und fortfuhr:"
+        },
+        {
+          "part": "tg1652.3.48",
+          "opening": "»Gott hat dem Fürsten Weisheit gegeben und zugleich die Erkenntnis, daß alle Gotteswerke weise sind, jedes nach seiner Art. Seht den Felsen, wie er fest steht und sich nicht rührt, der Witterung trotzt und dem Sonnenschein! uralte Bäume zieren sein Haupt, und so gekrönt schaut er weit umher; stürzt aber ein Teil herunter, so wil",
+          "middle": "ücke und bedeckt die Seite des Hanges. Aber auch da wollen sie nicht verharren, mutwillig springen sie tief hinab, der Bach nimmt sie auf, zum Flusse trägt er sie. Nicht widerstehend, nicht widerspenstig, eckig, nein, glatt und abgerundet gewinnen sie schneller ihren Weg und gelangen von Fluß zu Fluß, endlich zum Ozean, wo die R",
+          "closing": "cht verharren, mutwillig springen sie tief hinab, der Bach nimmt sie auf, zum Flusse trägt er sie. Nicht widerstehend, nicht widerspenstig, eckig, nein, glatt und abgerundet gewinnen sie schneller ihren Weg und gelangen von Fluß zu Fluß, endlich zum Ozean, wo die Riesen in Scharen daherziehen und in der Tiefe die Zwerge wimmeln."
+        },
+        {
+          "part": "tg1652.3.49",
+          "opening": "Doch wer preist den Ruhm des Herrn, den die Sterne loben von Ewigkeit zu Ewigkeit! Warum seht ihr aber im Fernen umher? Betrachtet hier die Biene! noch spät im Herbst sammelt sie emsig und baut sich ein Haus, winkel- und waagerecht, als Meister und Geselle. Schaut die Ameise da! sie kennt ihren Weg und verliert ihn nicht, sie ba",
+          "middle": "enn der Herr hat das Roß zum Gesellen des Windes gemacht und zum Gefährten des Sturms, daß es den Mann dahin trage, wohin er will, und die Frau, wohin sie begehrt. Aber im Palmenwald trat er auf, der Löwe, ernsten Schrittes durchzog er die Wüste, dort herscht er über alles Getier, und nichts widersteht ihm. Doch der Mensch weiß ",
+          "closing": "hm. Doch der Mensch weiß ihn zu zähmen, und das grausamste der Geschöpfe hat Ehrfurcht vor dem Ebenbilde Gottes, wornach auch die Engel gemacht sind, die dem Herrn dienen und seinen Dienern. Denn in der Löwengrube scheute sich Daniel nicht; er blieb fest und getrost, und das wilde Brüllen unterbrach nicht seinen frommen Gesang.«"
+        },
+        {
+          "part": "tg1652.3.50",
+          "opening": "Diese mit dem Ausdruck eines natürlichen Enthusiasmus gehaltene Rede begleitete das Kind hie und da mit anmutigen Tönen; als aber der Vater geendigt hatte, fing es mit reiner Kehle, heller Stimme und geschickten Läufen zu intonieren an, worauf der Vater die Flöte ergriff, im Einklang sich hören ließ, das Kind aber sang:",
+          "middle": " es mit reiner Kehle, heller Stimme und geschickten Läufen zu intonieren an, worauf der Vater die Flöte ergriff, im Einklang sich hören ließ, das Kind aber sang:",
+          "closing": "Diese mit dem Ausdruck eines natürlichen Enthusiasmus gehaltene Rede begleitete das Kind hie und da mit anmutigen Tönen; als aber der Vater geendigt hatte, fing es mit reiner Kehle, heller Stimme und geschickten Läufen zu intonieren an, worauf der Vater die Flöte ergriff, im Einklang sich hören ließ, das Kind aber sang:"
+        },
+        {
+          "part": "tg1652.3.61",
+          "opening": "Der Vater fuhr fort, die Strophe mit der Flöte zu begleiten; die Mutter trat hie und da als zweite Stimme mit ein.",
+          "middle": "en; die Mutter trat hie und da als zweite Stimme mit ein.",
+          "closing": "Der Vater fuhr fort, die Strophe mit der Flöte zu begleiten; die Mutter trat hie und da als zweite Stimme mit ein."
+        },
+        {
+          "part": "tg1652.3.62",
+          "opening": "Eindringlich aber ganz besonders war, daß das Kind die Zeilen der Strophe nunmehr zu anderer Ordnung durcheinander schob und dadurch, wo nicht einen neuen Sinn hervorbrachte, doch das Gefühl in und durch sich selbst aufregend erhöhte.",
+          "middle": "hob und dadurch, wo nicht einen neuen Sinn hervorbrachte, doch das Gefühl in und durch sich selbst aufregend erhöhte.",
+          "closing": "Eindringlich aber ganz besonders war, daß das Kind die Zeilen der Strophe nunmehr zu anderer Ordnung durcheinander schob und dadurch, wo nicht einen neuen Sinn hervorbrachte, doch das Gefühl in und durch sich selbst aufregend erhöhte."
+        },
+        {
+          "part": "tg1652.3.86",
+          "opening": "Alles war still, hörte, horchte, und nur erst, als die Töne verhallten, konnte man den Eindruck bemerken und allenfalls beobachten. Alles war wie beschwichtigt, jeder in seiner Art gerührt. Der Fürst, als wenn er erst jetzt das Unheil übersähe, das ihn vor kurzem bedroht hatte, blickte nieder auf seine Gemahlin, die, an ihn gele",
+          "middle": "stickte Tüchlein hervorzuziehen und die Augen damit zu bedecken. Es tat ihr wohl, die jugendliche Brust von dem Druck erleichtert zu fühlen, mit dem die vorhergehenden Minuten sie belastet hatten. Eine vollkommene Stille beherrschte die Menge; man schien die Gefahren vergessen zu haben, unten den Brand und von oben das Erstehen ",
+          "closing": "und die Augen damit zu bedecken. Es tat ihr wohl, die jugendliche Brust von dem Druck erleichtert zu fühlen, mit dem die vorhergehenden Minuten sie belastet hatten. Eine vollkommene Stille beherrschte die Menge; man schien die Gefahren vergessen zu haben, unten den Brand und von oben das Erstehen eines bedenklich ruhenden Löwen."
+        },
+        {
+          "part": "tg1652.3.87",
+          "opening": "Durch einen Wink, die Pferde näher herbeizuführen, brachte der Fürst zuerst wieder in die Gruppe Bewegung; dann wendete er sich zu dem Weibe und sagte: »Ihr glaubt also, daß Ihr den entsprungenen Löwen, wo Ihr ihn antrefft, durch Euren Gesang, durch den Gesang dieses Kindes, mit Hülfe dieser Flötentöne beschwichtigen und ihn sod",
+          "middle": "inem Verschluß wieder zurückbringen könntet?« Sie bejahten es, versichern und beteuern; der Kastellan wurde ihnen als Wegweiser zugegeben. Nun entfernte der Fürst mit wenigen sich eiligst, die Fürstin folgte langsamer mit dem übrigen Gefolge; Mutter aber und Sohn stiegen, von dem Wärtel, der sich eines Gewehrs bemächtigt hatte, ",
+          "closing": "tet?« Sie bejahten es, versichern und beteuern; der Kastellan wurde ihnen als Wegweiser zugegeben. Nun entfernte der Fürst mit wenigen sich eiligst, die Fürstin folgte langsamer mit dem übrigen Gefolge; Mutter aber und Sohn stiegen, von dem Wärtel, der sich eines Gewehrs bemächtigt hatte, begleitet, steiler gegen den Berg hinan."
+        },
+        {
+          "part": "tg1652.3.88",
+          "opening": "Vor dem Eintritt in den Hohlweg, der den Zugang zu dem Schloß eröffnete, fanden sie die Jäger beschäftigt, dürres Reisig zu häufen, damit sie auf jeden Fall ein großes Feuer anzünden könnten. »Es ist nicht not,« sagte die Frau; »es wird ohne das alles in Güte geschehen.«",
+          "middle": "it sie auf jeden Fall ein großes Feuer anzünden könnten. »Es ist nicht not,« sagte die Frau; »es wird ohne das alles in Güte geschehen.«",
+          "closing": "Vor dem Eintritt in den Hohlweg, der den Zugang zu dem Schloß eröffnete, fanden sie die Jäger beschäftigt, dürres Reisig zu häufen, damit sie auf jeden Fall ein großes Feuer anzünden könnten. »Es ist nicht not,« sagte die Frau; »es wird ohne das alles in Güte geschehen.«"
+        },
+        {
+          "part": "tg1652.3.89",
+          "opening": "Weiter hin, auf einem Mauerstücke sitzend, erblickten sie Honorio, seine Doppelbüchse in den Schoß gelegt, auf einem Posten als wie zu jedem Ereignis gefaßt. Aber die Herankommenden schien er kaum zu bemerken; er saß wie in tiefen Gedanken versunken, er sah umher wie zerstreut. Die Frau sprach ihn an mit Bitte, das Feuer nicht a",
+          "middle": "prach ihn an mit Bitte, das Feuer nicht anzünden zu lassen; er schien jedoch ihrer Rede wenig Aufmerksamkeit zu schenken. Sie redete lebhaft fort und rief: »Schöner junger Mann, du hast meinen Tiger erschlagen, ich fluche dir nicht; schone meinen Löwen, guter junger Mann! ich segne dich.«",
+          "closing": "n, er sah umher wie zerstreut. Die Frau sprach ihn an mit Bitte, das Feuer nicht anzünden zu lassen; er schien jedoch ihrer Rede wenig Aufmerksamkeit zu schenken. Sie redete lebhaft fort und rief: »Schöner junger Mann, du hast meinen Tiger erschlagen, ich fluche dir nicht; schone meinen Löwen, guter junger Mann! ich segne dich.«"
+        },
+        {
+          "part": "tg1652.3.90",
+          "opening": "Honorio schaute gerad vor sich hin, dorthin, wo die Sonne auf ihrer Bahn sich zu senken begann. »Du schaust nach Abend,« rief die Frau; »du tust wohl daran, dort gibts viel zu tun; eile nur, säume nicht, du wirst überwinden. Aber zuerst überwinde dich selbst!« Hierauf schien er zu lächeln; die Frau stieg weiter, konnte sich aber",
+          "middle": "ch selbst!« Hierauf schien er zu lächeln; die Frau stieg weiter, konnte sich aber nicht enthalten, nach dem Zurückbleibenden nochmals umzublicken; eine rötliche Sonne überschien sein Gesicht, sie glaubte nie einen schönern Jüngling gesehen zu haben.",
+          "closing": "viel zu tun; eile nur, säume nicht, du wirst überwinden. Aber zuerst überwinde dich selbst!« Hierauf schien er zu lächeln; die Frau stieg weiter, konnte sich aber nicht enthalten, nach dem Zurückbleibenden nochmals umzublicken; eine rötliche Sonne überschien sein Gesicht, sie glaubte nie einen schönern Jüngling gesehen zu haben."
+        },
+        {
+          "part": "tg1652.3.91",
+          "opening": "»Wenn Euer Kind«, sagte nunmehr der Wärtel, »flötend und singend, wie Ihr überzeugt seid, den Löwen anlocken und beruhigen kann, so werden wir uns desselben sehr leicht bemeistern, da sich das gewaltige Tier ganz nah an die durchbrochenen Gewölbe hingelagert hat, durch die wir, da das Haupttor verschüttet ist, einen Eingang in d",
+          "middle": "ewonnen haben. Lockt ihn das Kind hinein, so kann ich die Öffnung mit leichte Mühe schließen, und der Knabe, wenn es ihm gut deucht, durch eine der kleinen Wendeltreppen, die er in der Ecke sieht, dem Tiere entschlüpfen. Wie wollen uns verbergen; aber ich werde mich so stellen, daß meine Kugel jeden Augenblick dem Kinde zu Hülfe",
+          "closing": " Lockt ihn das Kind hinein, so kann ich die Öffnung mit leichte Mühe schließen, und der Knabe, wenn es ihm gut deucht, durch eine der kleinen Wendeltreppen, die er in der Ecke sieht, dem Tiere entschlüpfen. Wie wollen uns verbergen; aber ich werde mich so stellen, daß meine Kugel jeden Augenblick dem Kinde zu Hülfe kommen kann.«"
+        },
+        {
+          "part": "tg1652.3.92",
+          "opening": "»Die Umstände sind alle nicht nötig; Gott und Kunst, Frömmigkeit und Glück müssen das Beste tun.« – »Es sei,« versetzte der Wärtel; »aber ich kenne meine Pflichten. Erst führ ich Euch durch einen beschwerlichen Stieg auf das Gemäuer hinauf, gerade dem Eingang gegenüber, den ich erwähnt habe; das Kind mag hinabsteigen, gleichsam ",
+          "middle": "Wendeltreppen hinunter in dem klaren Hofraum sich zeigte und in der düstern Öffnung gegenüber verschwand, aber sogleich seinen Flötenton hören ließ, der sich nach und nach verlor und verstummte. Die Pause war ahnungsvoll genug; den alten, mit Gefahr bekannten Jäger beengte der seltene menschliche Fall. Er sagte sich, daß er lieb",
+          "closing": "ch nach und nach verlor und verstummte. Die Pause war ahnungsvoll genug; den alten, mit Gefahr bekannten Jäger beengte der seltene menschliche Fall. Er sagte sich, daß er lieber persönlich dem gefährlichen Tiere entgegenginge; die Mutter jedoch, mit heiterem Gesicht, übergebogen horchend, ließ nicht die mindeste Unruhe bemerken."
+        },
+        {
+          "part": "tg1652.3.93",
+          "opening": "Endlich hörte man die Flöte wieder; das Kind trat aus der Höhle hervor mit glänzend befriedigten Augen, der Löwe hinter ihm drein, aber langsam und, wie es schien, mit einiger Beschwerde. Er zeigte hie und da Lust, sich niederzulegen; doch der Knabe führte ihn im Halbkreise durch die wenig entblätterten, buntbelaubten Bäume, bis",
+          "middle": "h die wenig entblätterten, buntbelaubten Bäume, bis er sich endlich in den letzten Strahlen der Sonne, die sie durch eine Ruinenlücke hereinsandte, wie verklärt niedersetzte und sein beschwichtigendes Lied abermals begann, dessen Wiederholung wir uns auch nicht entziehen können:",
+          "closing": "legen; doch der Knabe führte ihn im Halbkreise durch die wenig entblätterten, buntbelaubten Bäume, bis er sich endlich in den letzten Strahlen der Sonne, die sie durch eine Ruinenlücke hereinsandte, wie verklärt niedersetzte und sein beschwichtigendes Lied abermals begann, dessen Wiederholung wir uns auch nicht entziehen können:"
+        },
+        {
+          "part": "tg1652.3.105",
+          "opening": "Indessen hatte sich der Löwe ganz knapp an das Kind hingelegt und ihm die schwere rechte Vordertatze auf den Schoß gehoben, die der Knabe fortsingend anmutig streichelte, aber gar bald bemerkte, daß ein scharfer Dornzweig zwischen die Ballen eingestochen war. Sorgfältig zog er die verletzende Spitze hervor, nahm lächelnd sein bu",
+          "middle": "n buntseidenes Halstuch vom Nacken und verband die greuliche Tatze des Untiers, sodaß die Mutter sich vor Freuden mit ausgestreckten Armen zurückbog und vielleicht angewohnterweise Beifall gerufen und geklatscht hätte, wäre sie nicht durch einen derben Faustgriff des Wärtels erinnert worden, daß die Gefahr nicht vorüber sei.",
+          "closing": " sein buntseidenes Halstuch vom Nacken und verband die greuliche Tatze des Untiers, sodaß die Mutter sich vor Freuden mit ausgestreckten Armen zurückbog und vielleicht angewohnterweise Beifall gerufen und geklatscht hätte, wäre sie nicht durch einen derben Faustgriff des Wärtels erinnert worden, daß die Gefahr nicht vorüber sei."
+        },
+        {
+          "part": "tg1652.3.106",
+          "opening": "Glorreich sang das Kind weiter, nachdem es mit wenigen Tönen vorgespielt hatte:",
+          "middle": " es mit wenigen Tönen vorgespielt hatte:",
+          "closing": "Glorreich sang das Kind weiter, nachdem es mit wenigen Tönen vorgespielt hatte:"
+        },
+        {
+          "part": "tg1652.3.117",
+          "opening": "Ist es möglich zu denken, daß man in den Zügen eines so grimmigen Geschöpfes, des Tyrannen der Wälder, des Despoten des Tierreiches, einen Ausdruck von Freundlichkeit, von dankbarer Zufriedenheit habe spüren können, so geschah es hier, und wirklich sah das Kind in seiner Verklärung aus wie ein mächtiger, siegreicher Überwinder, ",
+          "middle": "mächtiger, siegreicher Überwinder, jener zwar nicht wie der Überwundene, denn seine Kraft blieb in ihm verborgen, aber doch wie der Gezähmte, wie der dem eigenen friedlichen Willen Anheimgegebene. Das Kind flötete und sang so weiter, nach seiner Art die Zeilen verschränkend und neue hinzufügend:",
+          "closing": " in seiner Verklärung aus wie ein mächtiger, siegreicher Überwinder, jener zwar nicht wie der Überwundene, denn seine Kraft blieb in ihm verborgen, aber doch wie der Gezähmte, wie der dem eigenen friedlichen Willen Anheimgegebene. Das Kind flötete und sang so weiter, nach seiner Art die Zeilen verschränkend und neue hinzufügend:"
+        },
+        {
+          "part": "verse",
+          "opening": "»Aus den Gruben, hier im Graben Hör ich des Propheten Sang; Engel schweben, ihn zu laben, Wäre da dem Guten bang? Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«",
+          "middle": " Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«",
+          "closing": "»Aus den Gruben, hier im Graben Hör ich des Propheten Sang; Engel schweben, ihn zu laben, Wäre da dem Guten bang? Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«"
+        },
+        {
+          "part": "verse",
+          "opening": "»Engel schwebten auf und nieder, Uns in Tönen zu erlaben, Welch ein himmlischer Gesang! In den Gruben, in dem Graben Wäre da dem Kinde bang? Diese sanften, frommen Lieder Lassen Unglück nicht heran; Engel schweben hin und wider, Und so ist es schon getan.«",
+          "middle": " Kinde bang? Diese sanften, frommen Lieder Lassen Unglück nicht heran; Engel schweben hin und wider, Und so ist es schon getan.«",
+          "closing": "»Engel schwebten auf und nieder, Uns in Tönen zu erlaben, Welch ein himmlischer Gesang! In den Gruben, in dem Graben Wäre da dem Kinde bang? Diese sanften, frommen Lieder Lassen Unglück nicht heran; Engel schweben hin und wider, Und so ist es schon getan.«"
+        },
+        {
+          "part": "verse",
+          "opening": "Hierauf mit Kraft und Erhebung begannen alle drei:",
+          "middle": "ebung begannen alle drei:",
+          "closing": "Hierauf mit Kraft und Erhebung begannen alle drei:"
+        },
+        {
+          "part": "verse",
+          "opening": "»Denn der Ewge herrscht auf Erden, Über Meere herrscht sein Blick; Löwen sollen Lämmer werden, Und die Welle schwankt zurück. Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«",
+          "middle": ". Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«",
+          "closing": "»Denn der Ewge herrscht auf Erden, Über Meere herrscht sein Blick; Löwen sollen Lämmer werden, Und die Welle schwankt zurück. Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«"
+        },
+        {
+          "part": "verse",
+          "opening": "»Aus den Gruben, hier im Graben Hör ich des Propheten Sang; Engel schweben, ihn zu laben, Wäre da dem Guten bang? Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«",
+          "middle": " Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«",
+          "closing": "»Aus den Gruben, hier im Graben Hör ich des Propheten Sang; Engel schweben, ihn zu laben, Wäre da dem Guten bang? Löw und Löwin, hin und wider, Schmiegen sich um ihn heran; Ja, die sanften, frommen Lieder Habens ihnen angetan!«"
+        },
+        {
+          "part": "verse",
+          "opening": "»Denn der Ew'ge herrscht auf Erden, Über Meere herrscht sein Blick; Löwen sollen Lämmer werden, Und die Welle schwankt zurück. Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«",
+          "middle": ". Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«",
+          "closing": "»Denn der Ew'ge herrscht auf Erden, Über Meere herrscht sein Blick; Löwen sollen Lämmer werden, Und die Welle schwankt zurück. Blankes Schwert erstarrt im Hiebe, Glaub und Hoffnung sind erfüllt; Wundertätig ist die Liebe, Die sich im Gebet enthüllt.«"
+        },
+        {
+          "part": "verse",
+          "opening": "»Und so geht mit guten Kindern Sel'ger Engel gern zu Rat, Böses Wollen zu verhindern, Zu befördern schöne Tat. So beschwören, fest zu bannen Liebem Sohn ans zarte Knie Ihn, des Waldes Hochtyrannen, Frommer Sinn und Melodie.«",
+          "middle": "o beschwören, fest zu bannen Liebem Sohn ans zarte Knie Ihn, des Waldes Hochtyrannen, Frommer Sinn und Melodie.«",
+          "closing": "»Und so geht mit guten Kindern Sel'ger Engel gern zu Rat, Böses Wollen zu verhindern, Zu befördern schöne Tat. So beschwören, fest zu bannen Liebem Sohn ans zarte Knie Ihn, des Waldes Hochtyrannen, Frommer Sinn und Melodie.«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Johann Wolfgang Goethe Novelle Ein dichter Herbstnebel verhüllte noch in der Frühe die weiten Räume des fürstlichen Schloßhofes, als man schon mehr oder weniger durch den sich lichtenden Schleier die ganze Jägerei zu Pferde und zu Fuß durcheinander bewegt sah. Die eiligen Beschäftigungen der Nächsten ließen sich erkennen: man verlängerte, man verkürzte die Steigbügel, man reichte sich Büchse und P",
+      "closing": "r Überwinder, jener zwar nicht wie der Überwundene, denn seine Kraft blieb in ihm verborgen, aber doch wie der Gezähmte, wie der dem eigenen friedlichen Willen Anheimgegebene. Das Kind flötete und sang so weiter, nach seiner Art die Zeilen verschränkend und neue hinzufügend: »Und so geht mit guten Kindern Sel'ger Engel gern zu Rat, Böses Wollen zu verhindern, Zu befördern schöne Tat. So beschwören, fest zu bannen Liebem Sohn ans zarte Knie Ihn, des Waldes Hochtyrannen, Frommer Sinn und Melodie.«",
+      "edition_metadata": "Novelle Goethe, Johann Wolfgang: Element 01042 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erstdruck in: Werke, Ausgabe letzter Hand, Stuttgart (Cotta) 1828. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 491- Hamburg prose",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Provider-demarcated complete literary edition; play every scene opening/middle/closing sampled; novella all 58 narrative paragraphs and 7 embedded verse groups opening/middle/closing sampled. Entire provider body and ordered atomic text coverage verified; not a critical-edition completeness certification.",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "First print Werke, Ausgabe letzter Hand, Stuttgart (Cotta) 1828. Hamburger Ausgabe edited by Erich Trunz, Christian Wegener 1948 ff.; provider page concordance to mixed 1959/1960 printing retained. Editorial and jurisdiction rights pending.",
+      "speech_count": 0,
+      "verse_line_count": 50,
+      "stage_element_count": 0,
+      "narrative_review": "Court outing and market fire lead to escaped tiger and lion. Honorio shoots the tiger; showman family pleads to spare the lion. Child flute, songs and removing thorn pacify the lion. Embedded songs are retained within prose narrative, never counted as separate works or emitted twice.",
+      "completeness_phrase_review": "Header/front and complete body searched for fragment, missing-text and apparatus signals. Natural dialogue uses of fehlen are not source omission notices. No provider gap/damage/unclear markers.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 108
+    }
+  ],
+  "refused_candidates": [],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-14",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Two current web.open requests timed out on 2026-11-14. Reused only the explicitly dated hash-pinned official HTML snapshot acquired 2026-11-07; no successful live recheck or fresh HTML fetch claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1269",
+      "title": "Der Bürgergeneral",
+      "source_internal_new_segments": 27,
+      "quality_rejections": {},
+      "source_block_count": 2001
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1652",
+      "title": "Novelle",
+      "source_internal_new_segments": 21,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 110
+    }
+  ],
+  "temporary_validated_research_segments": 48,
+  "existing_global_exact_overlap_at_audit": 20,
+  "potential_new_global_segments_at_audit": 28,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121970,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "isolated_audit_retry": {
+    "reason": "Report label formatting assumed div@n; novella div has xml:id only. Corrected report display fallback, with failed state/log preserved.",
+    "production_implementation_changed": false,
+    "quality_or_admission_rules_changed": false,
+    "evidence": "invocation-note.txt"
+  },
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "attempts": 2,
+    "outcome": "web.open timeout; no successful fresh retrieval",
+    "saved_evidence_date": "2026-11-07",
+    "saved_evidence_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540"
+  },
+  "published_at": "2026-11-14T15:58:22.817530+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "d86362e3ec9b474a2b4adb9cf55ba3110c17e599ecc59e88a92fc7aa05461b78",
+  "queue_sha256_after": "ed23a4777b26d0c6a18adb9514552349b6252f3184727ad28ae7e4efa2dfa668",
+  "queue_bytes_before": 71373541,
+  "queue_bytes_after": 71378503,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "5ccf3da964da674e441403a83a51154410ed7d8f4cb34eaab0ecbfb39c432cab",
+      "full-tests.log": "c11446d27920e827faf5c80f24f29bcd360e4bd1477dd122ccf9a6852db3a6cd"
+    }
+  },
+  "free_bytes_at_publication": 495393103872,
+  "source_manifest_receipt_count_after": 32,
+  "live_import_verified_at": "2026-11-14T16:00:09.745893+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1269",
+      "state": "complete",
+      "valid_segments": 27,
+      "new_segments": 27,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1652",
+      "state": "complete",
+      "valid_segments": 21,
+      "new_segments": 1,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121998,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 28,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "aaa8245ec18c62aa981279fa5977e2d26b31d7f994c07466a21118d31c5155f2",
+    "publish_batch.py": "c6b4d41f15ea8ecfe4dde30b283547823e690b30024054cca7bf2bc5d6371847",
+    "finalize_batch.py": "d9a69efce0aeb79a4fddc45dc5e3b8ab0224a2c180e8cef3bd26463349fe9311"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-14T16:00:09.746446+00:00",
+  "free_bytes_after_run": 495428038656
+}

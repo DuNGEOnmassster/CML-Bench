@@ -1,0 +1,954 @@
+{
+  "run_id": "cml-zh-tang-tales-inventory-20261122-three-versions",
+  "completed_at": "2026-11-21T17:01:06.761815+00:00",
+  "local_date": "2026-11-22 Asia/Shanghai",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "status": "audit_complete_no_admission",
+  "before": {
+    "checked_at": "2026-11-21T17:01:05.700313+00:00",
+    "counters": {
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "bf98071f7fa78f198183f2ab595788c7dd6bd0a27b1401115eebe4ae56bb8392",
+    "free_bytes": 448034996224,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-21T17:00:34.484891+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64013,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28907,
+        "processed_records": 21240,
+        "valid_segment_links": 664543,
+        "unique_segments_first_seen": 487013
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "after": {
+    "checked_at": "2026-11-21T17:01:06.388898+00:00",
+    "counters": {
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "bf98071f7fa78f198183f2ab595788c7dd6bd0a27b1401115eebe4ae56bb8392",
+    "free_bytes": 448034598912,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-21T17:00:34.484891+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122293,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64013,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28907,
+        "processed_records": 21240,
+        "valid_segment_links": 664543,
+        "unique_segments_first_seen": 487013
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "record_id": "gutenberg:23915",
+      "title": "虬髯客傳",
+      "metadata": {
+        "record_id": "gutenberg:23915",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/23915",
+        "title": "虬髯客傳",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/23915.txt",
+        "format": "gutenberg_text",
+        "sha256": "47b50384cd7ec82bf9be41714a5a3d62012616655711366f113008b79838436c",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:23915",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:23915",
+        "catalog_release_date": "2007-12-19",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Du, Guangting, 850-933"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "23915",
+        "source_url": "https://www.gutenberg.org/ebooks/23915",
+        "story_family_id": null,
+        "subjects": "Short stories, Chinese",
+        "title": "虬髯客傳",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/23915",
+      "asset_sha256": "47b50384cd7ec82bf9be41714a5a3d62012616655711366f113008b79838436c",
+      "raw_bytes": 27501,
+      "header": "The Project Gutenberg eBook of 虬髯客傳\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 虬髯客傳\n\nAuthor: Guangting Du\n\n\n        \nRelease date: December 19, 2007 [eBook #23915]\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/23915\n\nCredits: Produced by Wan-Wen Yang\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 虬髯客傳 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 745,
+      "lf_body_end": 3399,
+      "lf_body_sha256": "b40cb63b95ba2bb79feb6fc78b6973655593f6428c8ffd024df8de73f61b94bd",
+      "full_body": "\n\n\n\n\nProduced by Wan-Wen Yang\n\n\n\n\n虬髯客傳 \n\n隋煬帝之幸江都也，命司空楊素守西京。素驕貴，又以時亂，天下之權重望崇者\n莫我若也，奢貴自奉，禮異人臣。每公卿入言，賓客上謁，未嘗不踞床而見，令\n美人捧出，侍婢羅列，頗僭於上，末年益甚，無復知所負荷、有扶危持顛之心。\n\n一日，衛公李靖以布衣來謁，獻奇策，素亦踞見之。靖前揖曰：「天下方亂，英\n雄競起，公以帝室重臣，須以收羅豪傑為心，不宜踞見賓客。」素斂容而起，與\n語大悅，收其策而退。\n\n當靖之騁辯也，一妓有殊色，執紅拂立於前，獨目靖。靖既去，而執拂妓臨軒，\n指吏問曰：「去者處士第幾？住何處？」吏具以對，妓頷而去。\n\n靖歸逆旅，其夜五更初，忽聞叩門而聲低者，靖起問焉。乃紫衣戴帽人，杖揭一\n囊。靖問：「誰？」曰：「妾楊家之紅拂妓也。」靖遽延入。脫衣去帽，乃十八\n九佳麗人也。素面華衣而拜。靖驚，答曰：「妾侍楊司空久，閱天下之人多矣，\n未有如公者。絲蘿非獨生，願託喬木，故來奔耳。」靖曰：「楊司空權重京師，\n如何？」曰：「彼屍居餘氣，不足畏也。諸妓知其無成，去者眾矣。彼亦不甚逐\n也。計之詳矣。幸無疑焉。」問其姓，曰：「張。」問伯仲之次，曰：「最長。\n」觀其肌膚、儀狀、言詞、氣性，真天人也。靖不自意獲之，愈喜懼，瞬息萬慮\n不安，而窺戶者足無停屨。既數日，聞追訪之聲，意亦非峻，乃雄服乘馬，排闥\n而去，將歸太原。\n\n行次靈石旅舍，既設床，爐中烹肉且熟，張氏以髮長委地，立梳床前。靖方刷馬\n，忽有一人，中形，赤髯而虬，乘蹇驢而來，投革囊於爐前，取枕敧臥，看張氏\n梳頭。靖怒甚，未決，猶刷馬。張熟視其面，一手握髮，一手映身搖示，令勿怒\n。急急梳頭畢，斂衽前問其姓。臥客答曰：「姓張。」對曰：「妾亦姓張，合是\n妹。」遽拜之。問：「第幾？」曰：「第三。」問：「妹第幾？」曰：「最長。\n」遂喜曰：「今日多幸，遇一妹。」張氏遙呼曰：「李郎且來拜三兄！」靖驟拜\n之，遂環坐。曰：「煮者何肉？」曰：「羊肉，計已熟矣。」客曰：「飢甚！靖\n出市胡餅。客抽匕首，切肉共食。食竟，餘肉亂切送驢前食之，甚速。客曰：「\n觀李郎之行，貧士也，何以致斯異人。」曰：「靖雖貧，亦有心者焉。他人見問\n，固不言，兄之問，則無隱耳。」具言其由。曰：「然則將何之？」曰：「將避\n地太原耳。」曰：「然，吾故謂非君所能致也。」曰：「有酒乎？」曰：「主人\n西則酒肆也。」靖取酒一斗，酒既巡，客曰：「吾有少下酒物，李郎能同之乎？\n」靖曰：「不敢。」於是開革囊，取一人頭並心肝，卻收頭囊中，以匕首切心肝\n共食之。曰：「此人天下負心者，銜之十年，今始獲，吾憾釋矣。」又曰：「觀\n李郎儀形器宇，真丈夫也。亦知太原有異人乎？」曰：「嘗見一人，愚謂之真人\n也。其餘，將相而已。」曰：「何姓？」曰：「靖之同姓。」曰：「年幾？」曰\n：「近二十。」曰：「今何為？」曰：「州將之愛子也。」曰：「似矣，亦須見\n之，李郎能致吾一見否？」曰：「靖之友劉文靜者與之狎，因文靜見之可也。兄\n欲何為？」曰：「望氣者言太原有奇氣，使吾訪之。李郎明發，何日到太原？」\n靖計之。曰：「某日當到。」曰：「達之明日，方曙，候我於汾陽橋。」言訖，\n乘驢而去，其行若飛，回顧已遠。公與張氏且驚懼，久之，曰：「烈士不欺人，\n固無畏。」促鞭而行。\n\n及期，入太原候之，相見大喜，偕詣劉氏，詐謂文靜曰：「有善相者思見郎君，\n請迎之。」文靜素奇其人，一旦聞有客善相，遽致酒延焉。既而太宗至，不衫不\n屨，裼裘而來，神氣揚揚，貌與常異。虬髯默居坐末，見之心死。飲數巡，起招\n靖曰：「真天子也。」靖以告劉，劉益喜，自負。既出，而虬髯曰：「吾得十八\n九矣，然須道兄見之。李郎宜與一妹復入京，某日午時，訪我於馬行東酒樓下。\n下有此驢及一瘦騾，即我與道兄俱在其上矣，到即登焉。」又別而去，公與張氏\n復應之。及期訪焉，即見二乘。攬衣登樓，虯髯與一道士方對飲，見靖驚喜，召\n坐環飲。十數巡。曰：「樓下櫃中有錢十萬，擇一深隱處，駐一妹畢，某日復會\n我於汾陽橋。」\n\n如期至，道士與虬髯已先坐矣。俱謁文靜。時方弈棋，起揖而語。少焉，文靜飛\n書迎文皇看棋。道士對弈，虯髯與靖旁侍焉。俄而文皇來，精采驚人，長揖就坐\n，神清氣朗，滿坐風生，顧盼暐如也。道士一見慘然，斂棋子曰：「此局全輸矣\n！於此失卻局，奇哉！救無路矣！復奚言！」罷弈請去，既出，謂虬髯曰：「此\n世界非公世界也，他方可圖，勉之；勿以為念！」因共入京。虬髯曰：「計李郎\n之程，某日方到。到之明日，可與一妹同詣某坊曲小宅相訪。李郎相從，一妹懸\n然如磐，欲令新婦袛謁，兼議從容，無前卻也。」言畢，吁嗟而去。\n\n靖策馬遄征，即到京，遂與張氏同往，乃一小板門，叩之，有應者拜曰：「三郎\n令候李郎、一娘子久矣。」延入重門，門益壯麗，婢四十人羅列庭前，奴二十人\n引靖入東廳。廳之陳設，窮極珍異，箱中妝奩冠鏡首飾之盛，非人間之物。巾櫛\n妝飾畢，請更衣，衣又珍奇。既畢，傳云：「三郎來！」「乃虬髯紗帽裼裘而來\n，有龍虎之姿，相見歡然。催其妻出拜，蓋亦天人也。遂延中堂，陳設盤筵之盛\n，雖王公家不侔也。四人對饌訖，陳女樂二十人，列奏於前。飲食妓樂，若從天\n降，非人間之曲度，食畢，行酒。家人自東堂舁出二十床，各以錦繡帕覆之，既\n陳，盡去其帕，乃文簿鎖匙耳。虬髯謂曰：「此盡是寶貨泉貝之數，吾之所有，\n悉以充贈。何者？某本欲於此世界求事，或當龍戰三二十載，建少功業。今既有\n主，住亦何為？太原李氏，真英主也。三五年內，即當太平。李郎以英特之才，\n輔清平之主，竭心盡善，必極人臣。一妹以天人之姿，蘊不世之藝，從夫而貴，\n榮極軒裳。非一妹不能識李郎，非李郎不能榮一妹。聖賢起陸之漸，際會如期。\n虎嘯風生，龍吟雲萃，固非偶然也。將余之贈，以佐真主，贊功業。勉之哉！此\n後十餘年，當東南數千里外有異事，是吾得志之秋也。一妹與李郎可瀝酒東南相\n賀。」因命家童列拜曰：「李郎、一妹，是汝主也。」言訖，與其妻從一奴戎裝\n乘馬而去；數步，遂不復見。\n\n靖據其宅，遂為豪家，得以助文皇締構之資，遂匡天下。\n\n貞觀十年，靖位至左僕射平章事，適東南蠻入奏曰：「有海船千艘，甲兵十萬，\n入扶餘國，殺其主自立。國已定矣。」靖心知虬髯得事也，歸告張氏，具禮相賀\n，瀝酒東南祝拜之。乃知真人之興也，非英雄所冀，況非英雄者乎？人臣之謬思\n亂者，乃螳臂之拒走輪耳。我皇家垂福萬葉，豈虛然哉！或曰：「衛公之兵法，\n半是虬髯所傳也。」\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "3b31b938bd0b247319ef859caf8ec6c0638568d10f06ecc63ef88912eb5b32d8",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Literary tale: Li Jing, Hongfu and the bearded stranger; dialogue, recognition of Li Shimin and later overseas resolution.",
+        "boundary": "Begins 隋煬帝之幸江都也; ends 衛公之兵法，半是虬髯所傳也. Single continuous tale, no volume split observed.",
+        "reasons": [
+          "post_start_producer_credit_in_body"
+        ]
+      },
+      "completeness_review": "Opening, entire tale and resolution read; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 1,
+      "historical_first_contribution": 1,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 1,
+      "stored_bibliographic_links": 0,
+      "stored_question_mark_phrase_links": 0,
+      "question_mark_contexts": [],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_producer_credit_in_body"
+      ]
+    },
+    {
+      "record_id": "gutenberg:24051",
+      "title": "李娃傳",
+      "metadata": {
+        "record_id": "gutenberg:24051",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/24051",
+        "title": "李娃傳",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/24051.txt",
+        "format": "gutenberg_text",
+        "sha256": "035575e41c5f0bdeaecb9e2e46a07402d45b72ea49eefe696a19e8284be9e9e8",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:24051",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:24051",
+        "catalog_release_date": "2007-12-27",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Bai, Xingjian, 776-826"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "24051",
+        "source_url": "https://www.gutenberg.org/ebooks/24051",
+        "story_family_id": null,
+        "subjects": "Li, Shishi -- Fiction; Chinese fiction -- Tang dynasty, 618-907; Women -- China -- Literary collections",
+        "title": "李娃傳",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/24051",
+      "asset_sha256": "035575e41c5f0bdeaecb9e2e46a07402d45b72ea49eefe696a19e8284be9e9e8",
+      "raw_bytes": 33344,
+      "header": "The Project Gutenberg eBook of 李娃傳\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 李娃傳\n\nAuthor: Xingjian Bai\n\n\n        \nRelease date: December 27, 2007 [eBook #24051]\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/24051\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 李娃傳 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 707,
+      "lf_body_end": 5319,
+      "lf_body_sha256": "2c6c071197184324483a9b8d1a3e8b1dd47f3d3ab7ee640e3e9fd8db60344da8",
+      "full_body": "\n\n\n\n\n\n\n\n\n\n\n汧國夫人李娃﹐長安之倡女也。節行瑰奇﹐有足稱者。故監察御史向行簡為傳述。天寶\n中﹐有常州刺史滎陽公者﹐略其名氏﹐不書﹐時望甚崇﹐家徒甚慇。知命之年﹐有一子\n﹐始弱冠矣﹐雋朗有詞藻﹐迥然不群﹐深為時輩推伏。其父愛而器之﹐曰﹕“此吾家千\n里駒也。”應鄉賦秀才舉﹐將行﹐乃盛其服玩車馬之飾﹐計其京師薪儲之費。謂之曰﹕\n“吾觀爾之才﹐當一戰而霸。今備二載之用﹐且豐爾之給﹐將為其志也。”生亦自負視\n上第如指掌。自毗陵發﹐月余抵長安﹐居于布政裡。嘗游東市還﹐自平康東門入﹐將訪\n友于西南。至鳴珂曲﹐見一宅﹐門庭不甚廣﹐而室宇嚴邃﹐闔一扉。有娃方憑一雙鬟青\n衣立﹐妖姿要妙﹐絕代未有。生忽見之﹐不覺停驂久之﹐徘徊不能去。乃詐墜鞭于地﹐\n候其從者﹐敕取之﹐累眄于娃﹐娃回眸凝睇﹐情甚相慕﹐竟不敢措辭而去。生自爾意若\n有失﹐乃密征其友游長安之熟者以訊之。友曰﹕“此狹邪女李氏宅也。”曰﹕“娃可求\n乎﹖”對曰﹕“李氏頗贍﹐前與通之者﹐多貴戚豪族﹐所得甚廣﹐非累百萬﹐不能動其\n志也。”生曰﹕“苟患其不諧﹐雖百萬﹐何惜﹗”他日﹐乃潔其衣服﹐盛賓從而往。扣\n其門﹐俄有侍兒啟扃。生曰﹕“此誰之第耶﹖”侍兒不答﹐馳走大呼曰﹕“前時遺策郎\n也。”娃大悅曰﹕“爾姑止之﹐吾當整妝易服而出。”生聞之﹐私喜。乃引至蕭牆間﹐\n見一姥垂白上僂﹐即娃母也。生跪拜前致詞曰﹕“聞茲地有隙院﹐願稅以居﹐信乎﹖”\n姥曰﹕“懼其淺陋湫隘﹐不足以辱長者所處﹐安敢言直耶﹖”延生于遲賓之館﹐館宇甚\n麗。與生偶坐﹐因曰﹕“某有女嬌小﹐技藝薄劣﹐欣見賓客﹐願將見之。”乃命娃出﹐\n明眸皓腕﹐舉步艷冶。生遂驚起﹐莫敢仰視。與之拜畢﹐敘寒燠﹐觸類妍媚﹐目所未睹\n。復坐﹐烹茶斟酒﹐器用甚潔。久之日暮﹐鼓聲四動。姥訪其居遠近。生之曰﹕“在\n延平門外數裡。”冀其遠而見留也。姥曰﹕“鼓已發矣﹐當速歸﹐無犯禁。”生曰﹕“\n幸接歡笑﹐不知日之雲夕。道裡遼闊﹐城內又無親戚﹐將若之何﹖”娃曰﹕“不見責僻\n陋﹐方將居之﹐宿何害焉。”生數目姥﹐姥曰﹕“唯唯。”生乃召其家僮﹐持雙縑﹐請\n以備一宵之饌。娃笑而止之曰﹕“賓主之儀﹐且不然也。今夕之費﹐願以貧窶之家﹐隨\n其粗以進之。其餘以俟他辰。”固辭﹐終不許。俄徙坐西堂﹐帷幕帘榻﹐煥然奪目﹔妝\n奩衾枕。亦皆侈麗。乃張燭進饌﹐品味甚盛。徹饌﹐姥起。生娃談話方切﹐詼諧調笑﹐\n無所不至。生曰﹕“前偶過卿門﹐遇卿適在屏間。厥後心常勤念﹐雖寢與食﹐未嘗或舍\n。”娃答曰﹕“我心亦如之。”生曰﹕“今之來﹐非直求居而已﹐願償平生之志。但未\n知命也若何。”言未終﹐姥至﹐詢其故﹐具以告。姥笑曰﹕“男女之際﹐大欲存焉。情\n苟相得﹐雖父母之命﹐不能制也。女子固陋﹐曷足以荐君子之枕蓆﹗”生遂下階﹐拜而\n謝之曰﹕“願以己為養。”姥遂目之為郎﹐飲酣而散。及旦﹐盡徙其囊橐﹐因家于李之\n第。自是生屏跡戢身﹐不復與親知相聞﹐日會倡優儕類﹐狎戲游宴。囊中盡空﹐乃鬻駿\n乘及其家僮。歲余﹐資財仆馬蕩然。邇來姥意漸怠﹐娃情彌篤。他日﹐娃謂生曰﹕“與\n郎相知一年﹐尚無孕嗣。常聞竹林神者﹐報應如響﹐將致荐酹求之﹐可乎﹖”生不知其\n計﹐大喜。乃質衣于肆﹐以備牢醴﹐與娃同謁祠宇而禱祝焉﹐信宿而返。策驢而後﹐至\n裡北門﹐娃謂生曰﹕“此東轉小曲中﹐某之姨宅也﹐將憩而覲之﹐可乎﹖”生如其言﹐\n前行不逾百步﹐果見一車門。窺其際﹐甚弘敞。其青衣自車後止之曰﹕“至矣。”生下\n﹐適有一人出訪曰﹕“誰﹖”曰﹕“李娃也。”乃入告。俄有一嫗至﹐年可四十餘﹐與\n生相迎曰﹕“吾甥來否﹖”娃下車﹐嫗逆訪之曰﹕“何久髮絕﹖”相視而笑。娃引生拜\n之﹐既見﹐遂偕入西戟門偏院。中有山亭﹐竹樹蔥茜﹐池榭幽絕。生謂娃曰﹕“此姨之\n私第耶﹖”笑而不答﹐以他語對。俄獻茶果﹐甚珍奇。食頃﹐有一人控大宛﹐汗流馳至\n曰﹕“姥遇暴疾頗甚﹐殆不識人﹐宜速歸。”娃謂姨曰﹕“方寸亂矣﹐某騎而前去﹐當\n令返乘﹐便與郎偕來。”生擬隨之﹐其姨與侍兒偶語﹐以手揮之﹐令生止于戶外﹐曰﹕\n“姥且歿矣﹐當與某議喪事﹐以濟其急﹐奈何遽相隨而去﹖”乃止﹐共計其凶儀齋祭之\n用。日晚﹐乘不至。姨言曰﹕“無復命何也﹖郎驟往覘之﹐某當繼至。”生遂往﹐至舊\n宅﹐門扁鑰甚密﹐以泥緘之。生大駭﹐詰其鄰人。鄰人曰﹕“李本稅此而居﹐約已周矣\n。第主自收﹐姥徙居而且再宿矣。”征徙何處﹐曰﹕“不詳其所。”生將馳赴宣陽﹐以\n詰其姨﹐日已晚矣﹐計程不能達。乃弛其裝服﹐質饌而食﹐賃榻而寢﹐生恚怒方甚﹐自\n昏達旦﹐目不交睫。質明﹐乃策蹇而去。既至﹐連扣其扉﹐食頃無人應。生大呼數四﹐\n有宦者徐出。生遽訪之﹕“姨氏在乎﹖”曰﹕“無之。”生曰﹕“昨暮在此﹐何故匿之\n﹖”訪其誰氏之第﹐曰﹕“此崔高書宅。昨者有一人稅此院﹐雲遲中表之遠至者﹐未暮\n去矣。”生惶惑發狂﹐罔知所措﹐因返訪布政舊邸。邸主哀而進膳。生怨懣﹐絕食三日\n﹐遘疾甚篤﹐旬余愈甚。邸主懼其不起﹐徙之于凶肆之中。綿綴移時﹐合肆之人﹐共傷\n嘆而互飼之。後稍愈﹐杖而能起。由是凶肆日假之﹐令執繐帷﹐獲其直以自給。累月﹐\n漸復壯﹐每聽其哀歌﹐自嘆不及逝者﹐輒嗚咽流涕﹐不能自止。歸則效之。生聰敏者也\n﹐無何﹐曲盡其妙﹐雖長安無有倫比。初﹐二肆之佣凶器者﹐互爭勝負。其東肆車輿皆\n奇麗﹐殆不敵。唯哀挽劣焉。其東肆長知生妙絕﹐乃醵錢二萬索顧焉。其黨耆舊﹐共較\n其所能者﹐陰教生新聲﹐而相贊和。累旬﹐人莫知之。其二肆長相謂曰﹕“我欲各閱所\n佣之器于天門街﹐以較優劣。不勝者﹐罰直五萬﹐以備酒饌之用﹐可乎﹖”二肆許諾﹐\n乃邀立符契﹐署以保證﹐然後閱之。士女大和會﹐聚至數萬。於是裡胥告于賊曹﹐賊曹\n聞于京尹。四方之士﹐盡赴趨焉﹐巷無居人。自旦閱之﹐及亭午﹐歷舉輦輿威儀之具﹐\n西肆皆不勝﹐師有慚色。乃置層榻于南隅﹐有長髯者﹐擁鐸而進﹐翊衛數人﹐於是奮髯\n揚眉﹐扼腕頓顙而登﹐乃歌《白馬》之詞。恃其夙勝﹐顧眄左右﹐旁若無人。齊聲讚揚\n之﹐自以為獨步一時﹐不可得而屈也。有頃﹐東肆長于北隅上設連榻﹐有烏巾少年﹐左\n右五六人﹐秉翣而至﹐即生也。整衣服﹐俯仰甚徐﹐申喉發調﹐容若不勝。乃歌《薤露\n》之章﹐舉聲清越﹐響振林木。曲度未終﹐聞者歔欷掩泣。西肆長為眾所誚﹐益慚恥﹐\n密置所輸之直于前﹐乃潛遁焉。四座愕眙﹐莫之測也。先是天子方下詔﹐俾外方之牧﹐\n歲一至闕下﹐謂之入計。時也﹐適遇生之父在京師﹐與同列者易服章﹐竊往觀焉。有老\n豎﹐即生乳母婿也﹐見生之舉措辭氣﹐將認之而未敢﹐乃泫然流涕。生父驚而詰之﹐因\n告曰﹕“歌者之貌﹐酷似郎之亡子。”父曰﹕“吾子以多財為盜所害﹐奚至是耶﹖”言\n訖﹐亦泣。及歸﹐豎間馳往﹐訪于同黨曰﹕“向歌者誰﹐若斯之妙歟﹖”皆曰﹕“某氏\n之子。”征其名﹐且易之矣﹐豎凜然大驚。徐往﹐迫而察之。生見豎﹐色動回翔﹐將匿\n于眾中。豎遂持其袂曰﹕“豈非某乎﹖”相持而泣﹐遂載以歸。至其室﹐父責曰﹕“志\n行若此﹐污辱吾門﹐何施面目﹐復相見也﹖”乃徒行出﹐至曲江西杏園東﹐去其衣服。\n以馬鞭鞭之數百。生不勝其苦而斃﹐父棄之而去。其師命相狎昵者﹐陰隨之﹐歸告同黨\n﹐共加傷嘆。令二人葦席瘞焉。至則心下微溫﹐舉之良久﹐氣稍通。因共荷而歸﹐以葦\n筒灌勺飲﹐經宿乃活。月余﹐手足不能自舉﹐其楚撻之處皆潰爛﹐穢甚。同輩患之﹐一\n夕棄于道周。行路咸傷之﹐往往投其餘食﹐得以充腸。十旬﹐方杖策而起。被布裘﹐裘\n有百結﹐襤褸如懸鶉。持一破甌巡于閭裡﹐以乞食為事。自秋徂冬﹐夜入于糞壤窟室﹐\n晝則週游廛肆。一旦大雪﹐生為凍餒所驅。冒雪而出﹐乞食之聲甚苦﹐聞見者莫不淒惻\n。時雪方甚﹐人家外戶多不發。至安邑東門﹐循裡垣﹐北轉第七八﹐有一門獨啟左扉﹐\n即娃之第也。生不知之﹐遂連聲疾呼﹕“飢凍之甚。”音響淒切﹐所不忍聽。娃自閣中\n聞之﹐謂侍兒曰﹕“此必生也﹐我辨其音矣。”連步而出。見生枯瘠疥癘﹐殆非人狀。\n娃意感焉﹐乃謂曰﹕“豈非某郎也﹖”生憤懣絕倒﹐口不能言﹐頷頤而已。娃前抱其頸\n﹐以繡襦擁而歸于西廂。失聲長慟曰﹕“令子一朝及此﹐我之罪也。”絕而復甦。姥大\n駭奔至﹐曰﹕“何也﹖”娃曰﹕“某郎。”姥遽曰﹕“當逐之﹐奈何令至此。”娃斂容\n卻睇曰﹕“不然﹐此良家子也﹐當昔驅高車﹐持金裝﹐至某之室﹐不踰期而蕩盡。且互\n設詭計﹐舍而逐之﹐殆非人行。令其失志﹐不得齒于人倫。父子之道﹐天性也。使其情\n絕﹐殺而棄之﹐又困躓若此。天下之人﹐盡知為某也。生親戚滿朝﹐一旦當權者熟察其\n本末﹐禍將及矣。況欺天負人﹐鬼神不祐﹐無自貽其殃也。某為姥子﹐迨今有二十歲矣\n。計其貲﹐不啻直千金。今姥年六十餘﹐願計二十年衣食之用以贖身﹐當與此子別卜所\n詣。所詣非遙﹐晨昏得以溫清﹐某願足矣。”姥度其志不可奪﹐因許之。給姥之余﹐有\n百金。北隅四五家﹐稅一隙院。乃與生沐浴﹐易其衣服﹐為湯粥通其腸﹐次以酥乳潤其\n臟。旬余﹐方荐水陸之饌。頭巾履襪﹐皆取珍異者衣之。未數月﹐肌膚稍腴。卒歲﹐平\n愈如初。異時﹐娃謂生曰﹕“體已康矣﹐志已壯矣。淵思寂慮﹐默想曩昔之藝業﹐可溫\n習乎﹖”生思之曰﹕“十得二三耳。”娃命車出游﹐生騎而從。至旗亭南偏門鬻墳典之\n肆﹐令生揀而市之﹐計費百金﹐盡載以歸。因令生斥棄百慮以志學﹐俾夜作晝﹐孜孜矻\n矻。娃常偶坐﹐宵分乃寐。伺其疲倦﹐即諭之綴詩賦。二歲而業大就﹐海內文籍﹐莫不\n該覽。生謂娃曰﹕“可策名試藝矣。”娃曰﹕“未也﹐且令精熟﹐以俟百戰。”更一年\n﹐曰﹕“可行矣。”於是遂一上登甲科﹐聲振禮闈。雖前輩見其文﹐罔不斂衽敬羨﹐願\n友之而不可得。娃曰﹕“未也。今秀士苟獲擢一科第﹐則自謂可以取中朝之顯職﹐擅天\n下之美名。子行穢跡鄙﹐不侔于他士。當礱淬利器﹐以求再捷﹐方可以連衡多士﹐爭霸\n群英。“生由是益自勤苦﹐聲價彌甚。其年遇大比﹐詔征四方之雋。生應直言極諫策科\n﹐名第一﹐授成都府參軍。三事以降﹐皆其友也。將之官﹐娃謂生曰﹕“今之復子本軀\n﹐某不相負也。願以殘年﹐歸養老姥。君當結媛鼎族﹐以奉蒸嘗。中外婚媾﹐無自黷也\n。勉思自愛﹐某從此去矣。”生泣曰﹕“子若棄我﹐當自剄以就死。”娃固辭不從﹐生\n勤請彌懇。娃曰﹕“送子涉江﹐至於劍門﹐當令我回。”生許諾。月余﹐至劍門。未及\n發而除書至﹐生父由常州詔入﹐拜成都尹﹐兼劍南採訪使。浹辰﹐父到。生因投刺﹐謁\n于郵亭。父不敢認﹐見其祖父官諱﹐方大驚﹐命登階﹐撫背慟哭移時。曰﹕“吾與爾父\n子如初。”因詰其由﹐具陳其本末。大奇之﹐詰娃安在。曰﹕“送某至此﹐當令復還。\n”父曰﹕“不可。”翌日﹐命駕與生先之成都﹐留娃于劍門﹐筑別館以處之。明日﹐命\n媒氏通二姓之好﹐備六禮以迎之﹐遂如秦晉之偶。娃既備禮﹐歲時伏臘﹐婦道甚修﹐治\n家嚴整﹐極為親所眷尚。後數歲﹐生父母偕歿﹐持孝甚至。有靈芝產于倚廬﹐一穗三秀\n﹐本道上聞。又有白燕數十﹐巢其層甍。天子異之﹐寵錫加等。終制﹐累遷清顯之任。\n十年間﹐至數郡。娃封汧國夫人﹐有四子﹐皆為大官﹐其卑者猶為太原尹。弟兄姻媾皆\n甲門﹐內外隆盛﹐莫之與京。嗟乎﹐倡蕩之姬﹐節行如是﹐雖古先烈女﹐不能逾也。焉\n得不為之嘆息哉﹗予伯祖嘗牧晉州﹐轉戶部﹐為水陸運使﹐三任皆與生為代﹐故諳詳其\n事。貞元中﹐予與隴西公佐﹐話婦人操烈之品格﹐因遂述汧國之事。公佐拊掌竦聽﹐命\n予為傳。乃握管濡翰﹐疏而存之。時乙亥歲秋八月﹐太原白行簡雲。\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "253f208d92c2c5bbc7453af343a7c943e88ac16820d65064a7035bc59c379f16",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Literary tale: young scholar meets Li Wa, loses wealth, is beaten by his father, recovers through study and marries Li Wa.",
+        "boundary": "Begins 汧國夫人李娃; ends authorial framing 時乙亥歲秋八月，太原白行簡雲 (source punctuation preserved). Literary narrator framing retained, not removed as modern metadata.",
+        "reasons": [
+          "unresolved_private_use_character_in_source"
+        ]
+      },
+      "completeness_review": "Opening, entire tale and resolution read; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 2,
+      "historical_first_contribution": 2,
+      "private_use_characters": [
+        {
+          "lf_body_offset": 745,
+          "codepoint": "U+E15E",
+          "context": "妍媚﹐目所未睹\n。復坐﹐烹茶斟酒﹐器用甚潔。久之日暮﹐鼓聲四動。姥訪其居遠近。生之曰﹕“在\n延平門外數裡。”冀其遠而見留也。姥曰﹕“鼓已發矣﹐當速歸﹐無犯禁。”"
+        }
+      ],
+      "stored_private_use_links": 1,
+      "stored_credit_links": 0,
+      "stored_bibliographic_links": 0,
+      "stored_question_mark_phrase_links": 0,
+      "question_mark_contexts": [],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "unresolved_private_use_character_in_source"
+      ]
+    },
+    {
+      "record_id": "gutenberg:52267",
+      "title": "鶯鶯傳",
+      "metadata": {
+        "record_id": "gutenberg:52267",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/52267",
+        "title": "鶯鶯傳",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/52267.txt",
+        "format": "gutenberg_text",
+        "sha256": "338d343d7678faed9959fb5d3fdefa8dcdb703e1b5311ebebcca79a237186234",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:52267",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:52267",
+        "catalog_release_date": "2016-06-08",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Yuan, Zhen, 779-831"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "52267",
+        "source_url": "https://www.gutenberg.org/ebooks/52267",
+        "story_family_id": null,
+        "subjects": "Chinese fiction -- Tang dynasty, 618-907",
+        "title": "鶯鶯傳",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/52267",
+      "asset_sha256": "338d343d7678faed9959fb5d3fdefa8dcdb703e1b5311ebebcca79a237186234",
+      "raw_bytes": 30507,
+      "header": "The Project Gutenberg eBook of 鶯鶯傳\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 鶯鶯傳\n\nAuthor: Zhen Yuan\n\n\n        \nRelease date: June 8, 2016 [eBook #52267]\n                Most recently updated: October 23, 2024\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/52267\n\nCredits: Produced by Wang Yu-Chun\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 鶯鶯傳 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 790,
+      "lf_body_end": 4425,
+      "lf_body_sha256": "af16ea1ec14e9764ca27106c17599e7c16a3f478fbe3a85618c3876fec4ac533",
+      "full_body": "\n\nTitle: 鶯鶯傳 _Yingying's Biography)\n\nAuthor: 元稹 (Yuan Zhen)\n\n\n唐貞元中，有張生者，性溫茂，美風容，內秉堅孤，非禮不可入。或朋從遊宴，擾雜其間，他人皆洶洶拳拳，若將不及；張生容順而已，終不能亂。以是年二十三，未嘗近女色。知者詰之，謝而言曰：“登徒子非好色者，是有兇行。余真好色者，而適不我值。何以言之？大凡物之尤者，未嘗不留連於心，是知其非忘情者也。”詰者識之。\n\n無幾何，張生遊於蒲，蒲之東十餘里，有僧舍曰普救寺，張生寓焉。適有崔氏孀婦，將歸長安，路出於蒲，亦止茲寺。崔氏婦，鄭女也；張出於鄭，緒其親，乃異派之從母。是歲，渾瑊薨於蒲，有中人丁文雅，不善於軍，軍人因喪而擾，大掠蒲人。崔氏之家，財產甚厚，多奴僕，旅寓惶駭，不知所托。先是張與蒲將之黨有善，請吏護之，遂不及於難。十餘日，廉使杜確將天子命以總戎節，令於軍，軍由是戢。鄭厚張之德甚，因飾饌以命張，中堂宴之。復謂張曰：“姨之孤嫠未亡，提攜幼稚，不幸屬師徒大潰，實不保其身，弱子幼女，猶君之生，豈可比常恩哉？今俾以仁兄禮奉見，冀所以報恩也。”命其子，曰歡郎，可十餘歲，容甚溫美。次命女：“出拜爾兄，爾兄活爾。”久之，辭疾，鄭怒曰：“張兄保爾之命，不然，爾且擄矣，能復遠嫌乎？”久之乃至，常服睟容，不加新飾。垂鬟接黛，雙臉銷紅而已，顏色豔異，光輝動人。張驚，為之禮，因坐鄭旁。以鄭之抑而見也，凝睇怨絕，若不勝其體者。問其年紀，鄭曰：“今天子甲子歲之七月，終於貞元庚辰，生年十七矣。”張生稍以詞導之，不對，終席而罷。張自是惑之，願致其情，無由得也。崔之婢曰紅娘，生私為之禮者數四，乘間遂道其衷。婢果驚沮，腆然而奔，張生悔之。翼日，婢復至，張生乃羞而謝之，不復云所求矣。婢因謂張曰：“郎之言，所不敢言，亦不敢泄。然而崔之姻族，君所詳也，何不因其德而求娶焉？”張曰：“余始自孩提，性不苟合。或時?綺間居，曾莫流盼。不為當年，終有所蔽。昨日一席間，幾不自持。數日來，行忘止，食忘飽，恐不能逾旦暮。若因媒氏而娶，納采問名，則三數月間，索我於枯魚之肆矣。爾其謂我何？”婢曰：“崔之貞慎自保，雖所尊不可以非語犯之，下人之謀，固難入矣。然而善屬文，往往沉吟章句，怨慕者久之。君試為喻情詩以亂之，不然則無由也。”張大喜，立綴春詞二首以授之。是夕，紅娘復至，持彩箋以授張曰：“崔所命也。”題其篇曰《明月三五夜》，其詞曰：“待月西廂下，近風戶半開。拂牆花影動，疑是玉人來。”張亦微喻其旨，是夕，歲二月旬有四日矣。崔之東有杏花一株，攀援可踰。既望之夕，張因梯其樹而踰焉，達於西廂，則戶半開矣。紅娘寢於床，生因驚之。紅娘駭曰：“郎何以至？”張因紿之曰：“崔氏之箋召我也，爾為我告之。”無幾，紅娘復來，連曰：“至矣！至矣！”張生且喜且駭，必謂獲濟。及崔至，則端服嚴容，大數張曰：“兄之恩，活我之家，厚矣。是以慈母以弱子幼女見托。奈何因不令之婢，致淫逸之詞，始以護人之亂為義，而終掠亂以求之，是以亂易亂，其去幾何？試欲寢其詞，則保人之姦，不義；明之於母，則背人之惠，不祥；將寄與婢僕，又懼不得發其真誠。是用託短章，願自陳啟，猶懼兄之見難，是用鄙靡之詞，以求其必至。非禮之動，能不愧心，特願以禮自持，無及於亂。”言畢，翻然而逝。張自失者久之，復踰而出，於是絕望。數夕，張生臨軒獨寢，忽有人覺之。驚駭而起，則紅娘斂衾攜枕而至。撫張曰：“至矣！至矣！睡何為哉？”並枕重衾而去。張生拭目危坐久之，猶疑夢寐，然而修謹以俟。俄而紅娘捧崔氏而至，至則嬌羞融冶，力不能運支體，曩時端莊，不復同矣。是夕旬有八日也，斜月晶瑩，幽輝半床。張生飄飄然，且疑神仙之徒，不謂從人間至矣。有頃，寺鐘鳴，天將曉，紅娘促去。崔氏嬌啼宛轉，紅娘又捧之而去，終夕無一言。張生辨色而興，自疑曰：“豈其夢邪？”及明，睹妝在臂，香在衣，淚光熒熒然，猶瑩於茵席而已。是後又十餘日，杳不復知。張生賦《會真詩》三十韻，未畢，而紅娘適至。因授之，以貽崔氏。自是復容之，朝隱而出，暮隱而入，同安於曩所謂西廂者，幾一月矣。張生常詰鄭氏之情，則曰：“我不可奈何矣。”因欲就成之。\n\n無何，張生將之長安，先以情喻之。崔氏宛無難詞，然而愁怨之容動人矣。將行之再夕，不可復見，而張生遂西下。數月，復遊於蒲，會於崔氏者又累月。崔氏甚工刀劄，善屬文，求索再三，終不可見。往往張生自以文挑，亦不甚睹覽。大略崔之出人者，藝必窮極，而貌若不知；言則敏辯，而寡於酬對。待張之意甚厚，然未嘗以詞繼之。時愁豔幽邃，恒若不識；喜慍之容，亦罕形見。異時獨夜操琴，愁弄悽惻，張竊聽之，求之，則終不復鼓矣。以是愈惑之。張生俄以文調及期，又當西去。當去之夕，不復自言其情，愁歎於崔氏之側。崔已陰知將訣矣，恭貌怡聲，徐謂張曰：“始亂之，終棄之，固其宜矣，愚不敢恨。必也君亂之，君終之，君之惠也；則歿身之誓，其有終矣，又何必深感於此行？然而君既不懌，無以奉寧。君常謂我善鼓琴，向時羞顏，所不能及。今且往矣，既君此誠。”因命拂琴，鼓《霓裳羽衣序》，不數聲，哀音怨亂，不復知其是曲也。左右皆噓唏，崔亦遽止之。投琴，泣下流連，趨歸鄭所，遂不復至。明旦而張行。\n\n明年，文戰不勝，張遂止於京，因貽書於崔，以廣其意。崔氏緘報之詞，粗載於此。曰：“ 捧覽來問，撫愛過深，兒女之情，悲喜交集。兼惠花勝一合，口脂五寸，致耀首膏唇之飾。雖荷殊恩，誰復為容？睹物增懷，但積悲歎耳。伏承使於京中就業，進修之道，固在便安。但恨僻陋之人，永以遐棄，命也如此，知復何言？自去秋已來，常忽忽如有所失，於喧嘩之下，或勉為語笑，閑宵自處，無不淚零。乃至夢寢之間，亦多感咽。離憂之思，綢繆繾綣，暫若尋常；幽會未終，驚魂已斷。雖半衾如暖，而思之甚遙。一昨拜辭，倏逾舊歲。長安行樂之地，觸緒牽情，何幸不忘幽微，眷念無斁。鄙薄之志，無以奉酬。至於終始之盟，則固不忒。鄙昔中表相因，或同宴處，婢僕見誘，遂致私誠，兒女之心，不能自固。君子有援琴之挑，鄙人無投梭之拒。及薦寢席，義盛意深，愚陋之情，永謂終託。豈期既見君子，而不能定情，致有自獻之羞，不復明侍巾幘。沒身永恨，含歎何言？倘仁人用心，俯遂幽眇；雖死之日，猶生之年。如或達士略情，舍小從大，以先配為醜行，以要盟為可欺。則當骨化形銷，丹誠不泯；因風委露，猶託清塵。存沒之誠，言盡於此；臨紙嗚咽，情不能申。千萬珍重！珍重千萬！玉環一枚，是兒嬰年所弄，寄充君子下體所佩。玉取其堅潤不渝，環取其終始不絕。兼亂絲一絇，文竹茶碾子一枚。此數物不足見珍，意者欲君子如玉之真，弊志如環不解，淚痕在竹，愁緒縈絲，因物達情，永以為好耳。心邇身遐，拜會無期，幽憤所鍾，千里神合。千萬珍重！春風多厲，強飯為嘉。慎言自保，無以鄙為深念。”張生發其書於所知，由是時人多聞之。所善楊巨源好屬詞，因為賦《崔娘詩》一絕云：“清潤潘郎玉不如，中庭蕙草雪銷初。風流才子多春思，腸斷蕭娘一紙書。”河南元稹，亦續生《會真詩》三十韻。詩曰：微月透簾櫳，螢光度碧空。遙天初縹緲，低樹漸蔥朧。龍吹過庭竹，鸞歌拂井桐。羅綃垂薄霧，環珮響輕風。絳節隨金母，雲心捧玉童。更深人悄悄，晨會雨濛濛。珠瑩光文履，花明隱繡龍。瑤釵行彩鳳，羅帔掩丹虹。言自瑤華浦，將朝碧玉宮。因遊洛城北，偶向宋家東。戲調初微拒，柔情已暗通。低鬟蟬影動，回步玉塵蒙。轉面流花雪，登床抱綺叢。鴛鴦交頸舞，翡翠合歡籠。眉黛羞偏聚，唇朱暖更融。氣清蘭蕊馥，膚潤玉肌豐。無力傭移腕，多嬌愛斂躬。汗流珠點點，髮亂綠蔥蔥。方喜千年會，俄聞五夜窮。留連時有恨，繾綣意難終。慢臉含愁態，芳詞誓素衷。贈環明運合，留結表心同。啼粉流宵鏡，殘燈遠暗蟲。華光猶苒苒，旭日漸曈曈。乘鶩還歸洛，吹簫亦上嵩。衣香猶染麝，枕膩尚殘紅。冪冪臨塘草，飄飄思渚蓬。素琴鳴怨鶴，清漢望歸鴻。海闊誠難渡，天高不易沖。行雲無處所，蕭史在樓中。張之友聞之者，莫不聳異之，然而張志亦絕矣。稹特與張厚，因徵其詞。張曰：“大凡天之所命尤物也，不妖其身，必妖於人。使崔氏子遇合富貴，乘寵嬌，不為雲，不為雨，為蛟為螭，吾不知其所變化矣。昔殷之辛，周之幽，據百萬之國，其勢甚厚。然而一女子敗之，潰其眾，屠其身，至今為天下僇笑。予之德不足以勝妖孽，是用忍情。”於時坐者皆為深歎。\n\n後歲餘，崔已委身於人，張亦有所娶。適經所居，乃因其夫言於崔，求以外兄見。夫語之，而崔終不為出。張怨念之誠，動於顏色，崔知之，潛賦一章，詞曰：“自從消瘦減容光，萬轉千迴懶下床。不為旁人羞不起，為郎憔悴卻羞郎。”竟不之見。後數日，張生將行，又賦一章以謝絕云：“棄置今何道，當時且自親。還將舊時意，憐取眼前人。”自是絕不復知矣。時人多許張為善補過者。予常於朋會之中，往往及此意者，夫使知者不為，為之者不惑。貞元歲九月，執事李公垂，宿於予靖安里第，語及於是。公垂卓然稱異，遂為《鶯鶯歌》以傳之。崔氏小名鶯鶯，公垂以命篇。\n\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "ad74f01d50700adfcdfeba0283e6beff1ff3fe4362ea47eb2655d077027fdfc3",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Literary tale: Zhang and Yingying, Hongniang intermediary, letters and embedded poems, separation and final refusal.",
+        "boundary": "Begins 唐貞元中 after English title/author fields; ends 公垂以命篇. Embedded poems and letter retained within tale, not separate works.",
+        "reasons": [
+          "post_start_english_title_author_metadata_in_body",
+          "question_mark_inside_phrase_requires_scan_collation"
+        ]
+      },
+      "completeness_review": "Opening, entire tale and resolution read; no scan-backed print collation, not certified complete edition.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 2,
+      "historical_first_contribution": 2,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 0,
+      "stored_bibliographic_links": 1,
+      "stored_question_mark_phrase_links": 1,
+      "question_mark_contexts": [
+        "然而崔之姻族，君所詳也，何不因其德而求娶焉？”張曰：“余始自孩提，性不苟合。或時?綺間居，曾莫流盼。不為當年，終有所蔽。昨日一席間，幾不自持。數日來，行忘止，食忘"
+      ],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_english_title_author_metadata_in_body",
+        "question_mark_inside_phrase_requires_scan_collation"
+      ]
+    }
+  ],
+  "isolated_replay": [
+    {
+      "record_id": "gutenberg:23915",
+      "state": "complete",
+      "valid_segments": 1,
+      "new_segments": 1,
+      "release_ready": 0
+    },
+    {
+      "record_id": "gutenberg:24051",
+      "state": "complete",
+      "valid_segments": 2,
+      "new_segments": 2,
+      "release_ready": 0
+    },
+    {
+      "record_id": "gutenberg:52267",
+      "state": "complete",
+      "valid_segments": 2,
+      "new_segments": 2,
+      "release_ready": 0
+    }
+  ],
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "production_queue_modified": false,
+  "production_code_modified": false,
+  "worker_restart_required": false,
+  "catalog_refresh": [
+    {
+      "checked_at": "2026-11-21T16:59:09.589860+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    },
+    {
+      "checked_at": "2026-11-21T16:59:32.564126+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "Remote end closed connection without response"
+    }
+  ],
+  "official_web_checks": {
+    "checked_at": "2026-11-21T17:01:06.764539+00:00",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+      "https://www.gutenberg.org/help/mirroring.html"
+    ],
+    "result": "Both web open HTTP503; catalog delta unknown, no alternate mirror used."
+  },
+  "per_language_verified": true,
+  "language_count": 42,
+  "language_note": "Versions and associations, not independent works; multilingual associations cannot be added as globally unique segments.",
+  "benchmark_ready_segments": 0,
+  "verification": {
+    "source_hashes": true,
+    "source_span_exact_nonoverlap_complete_blocks": true,
+    "isolated_idempotent": true,
+    "isolated_integrity_check": "ok",
+    "length_500_2400": true
+  },
+  "refusal_scope": "Replay reproduces existing defects only; no production deletion, resegmentation or re-enqueue.",
+  "next_action": "Next route zh. Obtain scan-backed rights and edition evidence; versioned extraction fixes require real regressions and safe worker restart. Initial Wikisource three remain unsupported and unadmitted.",
+  "tests": {
+    "full-tests.log": {
+      "passed": 89,
+      "sha256": "cc4fd051476eb99603a0588c230af084278c96a52f74e71bf5fa007a4a43b133"
+    },
+    "catalog-tests.log": {
+      "passed": 9,
+      "sha256": "6996f09c0ce0c4f2cecff04ccc47f803d0d06e8040d083cd29a3798516b7d271"
+    },
+    "relevant-tests.log": {
+      "passed": 14,
+      "sha256": "9435327f8ea568fd6f1e5a1f2ddcd73eb7aff25c72605183ef5b4361e95ab89b"
+    },
+    "distinct_tests": 98,
+    "note": "89 source tests + 9 catalog tests. Relevant 14 are a subset. IncompleteRead is mocked acquisition output."
+  },
+  "audit_script_sha256": "512d1d3d981ff9d3a4fc4bfad7e1cf173c58c02387fb052705ac443269d2f599",
+  "finalized_at": "2026-11-21T17:01:50.916883+00:00",
+  "affected_existing_segment_links": 3,
+  "affected_links_note": "One link per version; Yingying title/author and suspicious question mark affect the same link, counted once. Not a globally distinct segment count.",
+  "routing_completion": {
+    "run_id": "cml-zh-tang-tales-inventory-20261122-three-versions",
+    "preferred_language": "zh",
+    "actual_language": "zh",
+    "evidence": "dataset_sources/reports/chinese-inventory-audit-2026-11-22-cml.json",
+    "fallback_reason": null,
+    "completed_at": "2026-11-21T17:01:50.956376+00:00"
+  },
+  "next_route": {
+    "completed_runs": 7,
+    "cycle_position": 1,
+    "preferred_language": "zh"
+  },
+  "worker_process_verified": {
+    "checked_at": "2026-11-21T17:02:30.322464+00:00",
+    "pid": 31515,
+    "command": "python -u -m dataset_sources.worker --config worker.config.json run --until-target",
+    "restart_required": false
+  }
+}

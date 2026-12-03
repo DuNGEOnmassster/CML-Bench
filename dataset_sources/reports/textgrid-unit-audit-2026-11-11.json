@@ -1,0 +1,303 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 492245217280,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-11; saved HTML explicitly reused from 2026-11-07",
+    "observations": [
+      "Version II fixed download confirmed",
+      "CC BY3.0 DE TextGrid/Editura attribution confirmed",
+      "Known conversion and boundary issues require individual audit"
+    ]
+  },
+  "run_started_at": "2026-11-11T03:37:57.869927+00:00",
+  "time": "2026-11-11T03:38:10.838108+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261111-i0b1m29l",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg568",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg568",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/c21f89fddd2a0314f8a2374ab11232c9498c4148cf36cb4a1b5337a271fbe9e0.xml",
+      "sha256": "3d750080259cc1864917906bb8b324e1324a9bd5a79707f0594c42980fd864d8",
+      "bytes": 95371,
+      "xml_id": "tg568",
+      "title": "Auf den Nußbäumen",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "b3920bd8520bb79305a60b7de4a141f3058f6e9d9282f80bb45dbf505d251b4e",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Auf den Nußbäumen",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg575",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg575",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/2d6997feaa85b8d6d66a3c1f0d7f3b0ffe0e1f96e2cccae71929a759389a6a3c.xml",
+      "sha256": "6c28d1865947bbf2967423e19df71c352c890f3df6cf9b47d7817e179614f298",
+      "bytes": 76943,
+      "xml_id": "tg575",
+      "title": "Die beiden Nachtwächter",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "4fb40b8b1657b1498a0bda63e02b9d0f1dfa727b47720250a34d9f2aeb025809",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die beiden Nachtwächter",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg568",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Auf den Nußbäumen",
+      "front_title_genre": "Auf den Nußbäumen Humoreske von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. 1. »Franz!« Keine Antwort ließ sich auf den lauten Ruf vernehmen. »Franz Schmerl!« wiederholte mit zorniger Baßstimme der ehrsame Schützenhauptmann und Bäckermeister Passelmüller. »Franziscus Bonifacius Schmerl – Teufelsjunge – hörst Du's denn oder hörst Du's nicht?« Der Gerufene war ganz gewiß nicht hier im Hofe, sonst hätte",
+          "middle": ", soll ich denn schon jetzt in's alte Register gerechnet werden?« »Eben Deiner Jugend und Unerfahrenheit wegen siehst Du jetzt noch nicht ein, wie gut ich es mit Dir meine; aber die Einsicht kommt schon noch, und dann wirst Du mir's großen Dank wissen, daß ich so gut für Dich gesorgt habe. Herr Pappermann ist nicht nur ein erfah",
+          "closing": "ne jener Feigen zu versetzen, welche hinter dem Ohre am besten kleben bleiben, als er den festen Grund und Boden verlor und auf allen Vieren verkehrt die Stufen hinunter rumorte. »Jemine, Herr Reichmann, Sie fahren heut ja fünfter Classe!« rief ihm Schmerl noch nach, und dann war er in der oben liegenden Mehlkammer verschwunden."
+        },
+        {
+          "part": "2.",
+          "opening": "2. 2. Es war am Abende desselben Tages. Der Herr Particulier Reichmann saß auf seinem Sopha und hielt mit beiden Händen den dicken Backen, welcher ihm von einem Hummelstiche angeschwollen war, und sein Spezial, der Lehrjunge Schmerl, saß unten im Hofe auf dem Hackeklotz und hielt mit beiden Händen die Magengegend, sintemalen es ",
+          "middle": "von den gefürchteten Thieren bemerkte, athmete er erleichtert auf und schlich, um die Tochter wo möglich zu belauschen, über den Hof hinweg sich leise in den Garten. So geräuschlos wie möglich längs des Weißdornzaunes hinschreitend, näherte er sich der Laube mehr und mehr und stand fast nur noch einige Schritte von ihr entfernt,",
+          "closing": "n selbst! Bei Dir und Deinem großen Liegel ist Alles möglich!« Der Kopf brummte ihm vor Verwunderung, aber er konnte den Zusammenhang unmöglich begreifen. »Das geht nicht mit re–re–rechten Dingen zu,« meinte er endlich vollständig rathlos; »ich will in die Ka–Ka–Kammer gehen und meine Ri–Ri–Rippen mit Opode–de–deldoc einreiben!«"
+        },
+        {
+          "part": "3.",
+          "opening": "3. 3. »Die Grünewalder kommen! Die Grünewalder kommen!« rief es auf der Straße. Schmerl war grad dabei, dem Herrn Schützenhauptmann den mit einem riesigen Federstutze geschmückten Bounapartenhut zum letzten Male abzubürsten; bei diesem Rufe aber warf er die ehrwürdige Kopfbedeckung auf den Tisch und war mit einem »Meister, ich m",
+          "middle": "s Brummen war die einzige Folge des weichen Falles, dann drehte sich der Schläfer einige Male von einer Seite auf die andere und schnarchte ruhig weiter. Nach einer Weile wurde es in der hintersten Ecke auf dem Backofen lebendig; es stieg Jemand langsam und gähnend herab, um Licht anzumachen. Schmerl war es. Er hatte wachen soll",
+          "closing": " und in die Beute machte ihnen den Vorgang klar, und sofort warfen sie sich auf den unglücklichen Bonifazius, welcher unter lauten Demonstrationen seine Prügel so lange in Empfang nahm, bis ihn Julius befreite. Unter den Klängen der schmetternden Musik und der wirbelnden Trommeln verschwand er, sich den Buckel reibend, im Hause."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. 1. »Franz!« Keine Antwort ließ sich auf den lauten Ruf vernehmen. »Franz Schmerl!« wiederholte mit zorniger Baßstimme der ehrsame Schützenhauptmann und Bäckermeister Passelmüller. »Franziscus Bonifacius Schmerl – Teufelsjunge – hörst Du's denn oder hörst Du's nicht?« Der Gerufene war ganz gewiß nicht hier im Hofe, sonst hätte er geantwortet, denn wenn der Meister sich dieses vollständigen Namen",
+      "closing": "h auf Hoch, aber der arme Schmerl kam dabei am schlechtesten weg. Die Gesellen waren erwacht und kamen halb angekleidet herbeigelaufen. Einen Blick auf die Teigabenteurer und in die Beute machte ihnen den Vorgang klar, und sofort warfen sie sich auf den unglücklichen Bonifazius, welcher unter lauten Demonstrationen seine Prügel so lange in Empfang nahm, bis ihn Julius befreite. Unter den Klängen der schmetternden Musik und der wirbelnden Trommeln verschwand er, sich den Buckel reibend, im Hause.",
+      "edition_metadata": "Auf den Nußbäumen May, Karl: Element 00317 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoreske von Karl May. In: Deutsches Familienblatt. Wochenschrift für Geist und Gemüth zur Unterhaltung für Jedermann. 1. Jg. Nr. 51–52. S. 815–816 u. 821–829. – Dresden: H.G. Münchmeyer (1876). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie III: Beiträge in der Zeitschrift »Deutsches Familienblatt« (1875/76). Hamburg: Karl-May-Gesellschaft 1975. Auf den Nußbäumen. Humoreske von Karl May. In: Deutsches Familienblatt. Wochenschrift für Geist und Gemüth zur Unterhaltung für Jedermann. 1. Jg. Nr. 51–52. S. 815–816 u. 821–829. – Dresden: H.G. Münchmeyer (1876). May, Karl 815- Dresden other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl May; original 1876 / calendar 1878 (publication 1877) and 1975/1994 reprint metadata preserved literally; editorial and jurisdiction review pending",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg575",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die beiden Nachtwächter",
+      "front_title_genre": "Die beiden Nachtwächter Original-Humoreske von Karl May",
+      "parts": [
+        "1.",
+        "2.",
+        "3."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. 1. Wer da etwa glaubt, daß blos der Adelige seine Ahnen zählt und mit Stolz von den Verdiensten seiner Vorfahren spricht, der befindet sich in einem gar gewaltigen Irrthume, denn die Pietät, welche so gern nach rückwärts blickt auf die Reihe der Urältern, um ihrem Beispiele nachzuahmen, ist einem jeden Menschen eigen, nur bei",
+          "middle": "inem Rücken schmiedet!« »So! Was wären denn das wohl für Pläne?« »Höre, bringe mich nicht in die Wolle zum zweiten Feiertage! So eine Frau thut, als könne sie kein Wässerchen trüben, und dabei hat sie es hinter den Ohren und hilft dem Jungen noch in seinen Dummheiten.« »Aha, jetzt komme ich auch an die Reihe!« klang es vom Fenst",
+          "closing": " Jeder ehrlich. Na, ich kann gegen den Jungen gar nichts haben und menge mich auch gar nicht in die Geschichte. Habe mehr zu thun, als mich um Eure Liebelei zu bekümmern. Aber viel wird nicht draus werden, denn der Hillmann kann nun einmal die Bachmänner nicht leiden, und was der will, das will er. Der hat seinen Kopf für sich!«"
+        },
+        {
+          "part": "2.",
+          "opening": "2. 2. Es war am Abende desselben Tages. Die Uhr an der Wand zeigte einige Minuten vor zehn Uhr; draußen wehte kein Lüftchen durch die Nacht, aber der Schnee fiel so dicht, daß es nicht möglich war, auch nur auf einige Schritte Entfernung hin den Flockenschleier zu durchdringen. Bachmann hüllte sich in seinen Pelz, setzte die Pfe",
+          "middle": "cht der herrlichen Schlittenbahn dem Stellwagen die Räder abgenommen und ein Paar Schlittenkufen untergeschraubt hatte, so geschah Alles mit einer solchen Ruhe und Geräuschlosigkeit, daß der Schlafende nicht das Geringste merkte. Wegen des hohen Schnees ging die Fahrt nicht sehr schnell von Statten, dennoch aber nahm sich der Ku",
+          "closing": "schadenfroh ins Wort, »Dreizehn Bachmänner! O, wenn die wüßten, wie der vierzehnte heut ins Kraut gelaufen ist! Aber so gehts, wenn man sich zu viel einbildet und ein Fortschrittler ist; da kommt man von Wummershausen nach Ammerstadt, man weiß nicht wie. Na, lauft 'was rascher; habe keine Zeit, lange mit Euch herumzuschleichen!«"
+        },
+        {
+          "part": "3.",
+          "opening": "3. 3. Hillmann hatte seinen Gefangenen in das städtische Polizeiverließ gebracht. Er freute sich königlich über den Streich, den das Schicksal seinem Spezialfeinde gespielt hatte, und beschloß, diese Freude durch den Genuß eines »Bittern« zu erhöhen. »Auf so einen Schreck kann man schon Einen trinken; da wäre es ja riesendumm, w",
+          "middle": "Wummershausen angesehen hat. Freilich, mir hätte das allerdings nicht passiren können, dazu haben die Hillmanns viel zu helle Köpfe, und wir Nationalliberalen, bei uns bleibt Ammerstadt Ammerstadt und Wummershausen Wummershausen.« Dabei machte er eine energische Schwenkung und wadete die Straße hinab. An der nächsten Ecke blieb ",
+          "closing": "ich mich nicht. Da muß man ja den Kopf zwischen die Beine stecken, in dem alten Pfefferkasten und kann nachher vor Kreuzschmerzen nicht laufen!« »Ist Dirs denn schon einmal so ergangen?« »Nein, das nicht – bin seit Menschengedenken noch nie in so einem Dinge gefahren, aber – vorstellen, recht lebhaft vorstellen kann ich mirs! –«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. 1. Wer da etwa glaubt, daß blos der Adelige seine Ahnen zählt und mit Stolz von den Verdiensten seiner Vorfahren spricht, der befindet sich in einem gar gewaltigen Irrthume, denn die Pietät, welche so gern nach rückwärts blickt auf die Reihe der Urältern, um ihrem Beispiele nachzuahmen, ist einem jeden Menschen eigen, nur bei dem Einen mehr oder weniger ausgeprägt als bei dem Andern und vom Kai",
+      "closing": "ieg Fritz eben auf den Bock seiner »albernen Erfindung« und Eduard öffnete das Rauchcoupee, um dort Platz zu nehmen. »Halt!« wehrte ihm da der Vater ab. »Da hinein setze ich mich nicht. Da muß man ja den Kopf zwischen die Beine stecken, in dem alten Pfefferkasten und kann nachher vor Kreuzschmerzen nicht laufen!« »Ist Dirs denn schon einmal so ergangen?« »Nein, das nicht – bin seit Menschengedenken noch nie in so einem Dinge gefahren, aber – vorstellen, recht lebhaft vorstellen kann ich mirs! –«",
+      "edition_metadata": "Die beiden Nachtwächter May, Karl: Element 00321 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Original-Humoreske von Karl May. In: Neuer deutscher Reichsbote. Deutscher Haus- u. Geschichts-Kalender. 1878. S. [45–52]. – Stolpen: Julius Hanzsch (1877). Reprint in: Karl May: Ein wohlgemeintes Wort. Frühe Texte aus dem »Neuen deutschen Reichsboten« 1872–1886. Hrsg. von Peter Richter und Jürgen Wehnert. Lütjenburg: Gauke 1994. = Veröffentlichungen aus dem Karl-May-Archiv. Hrsg. von Michael Petzel und Jürgen Wehnert. Band 2. Die beiden Nachtwächter. Original-Humoreske von Karl May. In: Neuer deutscher Reichsbote. Deutscher Haus- u. Geschichts-Kalender. 1878. S. [45–52]. – Stolpen: Julius Hanzsch (1877). May, Karl 45- Stolpen other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl May; original 1876 / calendar 1878 (publication 1877) and 1975/1994 reprint metadata preserved literally; editorial and jurisdiction review pending",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg686",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Pandur und Grenadier",
+      "reason": "edition_explicitly_missing_issues_17_and_18_and_chapter_3_and_footnote_container_leak",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 71,
+      "front_opening": "Pandur und Grenadier Eine heitere Episode aus ernster Zeit von Karl May",
+      "edition_metadata": "Pandur und Grenadier May, Karl: Element 00351 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Eine heitere Episode aus ernster Zeit von Karl May. In: Deutsche Gewerbeschau. Central-Organ für die gewerblichen Vereine Deutschlands. 5. Jg. Neue Folge. 1883. Nr. 13–20. S. 201–203, 217–219, 233–235, 249–251, (Nr. 17 u. 18 fehlen!), 297–299 u. 313–317. – Dresden: Wilhelm Hoffmann (1883). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl- May-Gesellschaft (1986). Pandur und Grenadier. Eine heitere Episode aus ernster Zeit von Karl May. In: Deutsche Gewerbeschau. Central-Organ für die gewerblichen Vereine Deutschlands. 5. Jg. Neue Folge. 1883. Nr. 13–20. S. 201–203, 217–219, 233–235, 249–251, (Nr. 17 u. 18 fehlen!), 297–299 u. 313–317. – Dresden: Wilhelm Hoffmann (1883). May, Karl 201- Dresden other",
+      "body_closing": "kam, welche so besoldet war, daß seine »Alte« nicht mehr mit Butter, Käse und Seife zu handeln brauchte. Slugaksch soll erschossen worden sein, doch ist dies nicht genau zu behaupten. In den Steinbach'schen Familienpapieren existirt noch heute ein in wunderlicher Orthographie geschriebener Brief des alten Wächters Matthias Schulazek, in welchem er sagt, daß seine Emilka noch immer nicht erfahren habe, durch wen damals das ganze Aftermehl aus dem Kasten geworfen worden sei. – – – [Fußnoten] 1 [Heft Nr. 17 und 18 fehlen, A.d.H.] 2 Am 11. Juni 1742, durch den Schlesien mit Ausnahme von Teschen, Troppau und Jägerndorf an Preußen abgetreten wurde.",
+      "body_parts": [
+        "1. Der Erlenmüller",
+        "2. Der Pandur",
+        "4. Im Mehlkasten"
+      ],
+      "footnotes_containers": 1,
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-11",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-11. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg568",
+      "title": "Auf den Nußbäumen",
+      "source_internal_new_segments": 30,
+      "quality_rejections": {},
+      "source_block_count": 282
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg575",
+      "title": "Die beiden Nachtwächter",
+      "source_internal_new_segments": 23,
+      "quality_rejections": {},
+      "source_block_count": 252
+    }
+  ],
+  "temporary_validated_research_segments": 53,
+  "existing_global_exact_overlap_at_audit": 40,
+  "potential_new_global_segments_at_audit": 13,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121889,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-11T03:38:33.331471+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "e557da19e73925cd39302d733f589120bda170b89b1a6ece6f2e45c57cc0e668",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373339,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "f46d1e3ed1a4e77d748a5bd8248caa003e2862ae6dbe930c21493789a1709997",
+      "full-tests.log": "f5ada15af69064a72a8d01994d3eaeb4c3eb67389e23a4bde1b268763fa473c2"
+    }
+  },
+  "free_bytes_at_publication": 492272832512,
+  "source_manifest_receipt_count_after": 20,
+  "live_import_verified_at": "2026-11-11T03:39:57.158857+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg568",
+      "state": "complete",
+      "valid_segments": 30,
+      "new_segments": 9,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg575",
+      "state": "complete",
+      "valid_segments": 23,
+      "new_segments": 4,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121902,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 13,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "25087c68d9fed3e885f17ba41948369d62d2db8bd438d2d9981fee396e719afd",
+    "publish_batch.py": "f5dce169cb4659543a9be340d34382226b35a02610237f8309dc48f450c35d73",
+    "finalize_batch.py": "9cd8770c5bfa4c2cb2cfa6db8d2ac130fd58a25b2b7845f47cb0a9d4d463269e"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-11T03:39:57.159605+00:00",
+  "free_bytes_after_run": 492268994560
+}

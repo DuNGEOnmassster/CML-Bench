@@ -1,0 +1,729 @@
+{
+  "run_id": "cml-zh-mingtian-20261129",
+  "completed_at": "2026-11-29T07:08:03.060118+00:00",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "fallback_reason": null,
+  "status": "partial_official_capture_entire_work_refused",
+  "before": {
+    "at": "2026-11-29T07:05:11.717740+00:00",
+    "counters": {
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "free_bytes": 465631498240,
+    "queue_sha256": "df5acb9ea7b9a663437e75049222ff7ae33d680ecdcb21947c4722d40bcb1c07",
+    "files": {
+      "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+      "dataset_sources/acquire.py": "0468e95e9c17b98bd564f26c3e6f5195a6f7499adedaa519142f311792438962",
+      "dataset_sources/chinese_audit.py": "d4f452d4dd39eca83a202673f54464761f206ff1ea2ed652db4dac3ad73c8071",
+      "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+      "dataset_sources/discover.py": "daf29a51cb9cb97451e968ec063849600e4008d640a1ba7af99467ce3560aa1f",
+      "dataset_sources/wikisource.py": "337386aca8dca76cb21561cfcf46150fb0c36f5934550ada7b5756bcfcf9bd68",
+      "dataset_sources/__init__.py": "436a5edcc468b02572e4f7cc70a858593b8633d574092e8d08fed5b496fd5cc4",
+      "dataset_sources/standardebooks.py": "27daa0a8745b9f3bfebe5a034e128c54f8ec607a542aaa91383196888014a007",
+      "dataset_sources/worker_service.py": "821748e755b59b80b464f823b94b658cd7da2e9d2c2d66e4787e2fbdcfcbab5e",
+      "dataset_sources/common.py": "fc760c12f3eefc7ea50a93f3cd520dd3ab0f1bc7d9606aed43f2f0c4b6fd73a8",
+      "dataset_sources/routing.py": "e10ae9c57bcf241ee4eb15e28daf57899ae0700c4dcd141b1df3d9535a237807",
+      "dataset_sources/rights.py": "120fae923357a0a38ea685d9f2facb135eeeaeaead8151cbc43980aa829f9f65",
+      "dataset_sources/splits.py": "617e1d882225356f835ea2a349d26aab525e43bf373d691539bf0a754b59ddbe",
+      "dataset_sources/parse.py": "54234c3f85cfdb9ec37eb29ebfac1cc9461932d9abcffd0f61d7a25dd9cf6889",
+      "dataset_sources/prepare.py": "b9d98a926418dd39f549e3a615b67a501a5b849724312e47d70c30bed79e75e7",
+      "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+    },
+    "receipts": {
+      "dataset_sources/work/corpus/manifests/textgrid-work-units.jsonl": "d2c47560373994edb3aba6f5ea81a3456b94991def145cc1ea0f65811cb801d3"
+    }
+  },
+  "after": {
+    "counters": {
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-29T07:07:39.081200+00:00",
+      "pid": 6006,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122296,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64016,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "database_inode": 52246959,
+    "free_bytes": 465619001344
+  },
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "remaining_to_target": 3877704,
+  "work": {
+    "title": "明天",
+    "author": "魯迅",
+    "kind": "prose_fiction",
+    "language": "zh",
+    "genre_review": "Native Chinese fictional narrative; four captured pages narrate 單四嫂子 and 寶兒, full-work completeness remains uncertified.",
+    "work_revision": 2524371,
+    "work_url": "https://zh.wikisource.org/w/index.php?title=%E6%98%8E%E5%A4%A9&oldid=2524371",
+    "index_revision": 7912162,
+    "index_url": "https://zh.wikisource.org/w/index.php?title=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf&oldid=7912162",
+    "scan_url": "https://commons.wikimedia.org/wiki/File:魯迅全集01_(1948).pdf",
+    "scan_evidence_note": "Fixed Index declares 1948 volume1, publisher and editor. Underlying PDF bytes/scanned final boundaries not downloaded or independently collated this run.",
+    "coverage": {
+      "expected": [
+        "Page:魯迅全集01 (1948).pdf/332",
+        "Page:魯迅全集01 (1948).pdf/333",
+        "Page:魯迅全集01 (1948).pdf/334",
+        "Page:魯迅全集01 (1948).pdf/335",
+        "Page:魯迅全集01 (1948).pdf/336",
+        "Page:魯迅全集01 (1948).pdf/337",
+        "Page:魯迅全集01 (1948).pdf/338",
+        "Page:魯迅全集01 (1948).pdf/339",
+        "Page:魯迅全集01 (1948).pdf/340",
+        "Page:魯迅全集01 (1948).pdf/341"
+      ],
+      "available": [
+        "Page:魯迅全集01 (1948).pdf/332",
+        "Page:魯迅全集01 (1948).pdf/333",
+        "Page:魯迅全集01 (1948).pdf/334",
+        "Page:魯迅全集01 (1948).pdf/335"
+      ],
+      "missing": [
+        "Page:魯迅全集01 (1948).pdf/336",
+        "Page:魯迅全集01 (1948).pdf/337",
+        "Page:魯迅全集01 (1948).pdf/338",
+        "Page:魯迅全集01 (1948).pdf/339",
+        "Page:魯迅全集01 (1948).pdf/340",
+        "Page:魯迅全集01 (1948).pdf/341"
+      ],
+      "complete": false,
+      "network_stop": "Official HTTP429; no further network requests after rate limit."
+    },
+    "pages": [
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/332",
+        "revision": 2524194,
+        "timestamp": "2025-02-01T10:35:08Z",
+        "last_editor": "David, but not Hilbert",
+        "comment": "/* 已校对 */",
+        "content_sha256": "8dc7cc5ef03fd44ad062738ceed1af80366cee8b85071129d7077170a0268f58",
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F332&oldid=2524194",
+        "source_response": "pages-332-discovery.json",
+        "source_response_sha256": "ebdeef0d96cbec7cff470222331d820331592c4ac11140830bc46755664f43f8",
+        "fixed_requery_succeeded": false,
+        "quality": 3,
+        "raw_start": 133,
+        "raw_end": 430,
+        "body_sha256": "abebd443d05e06aa041564d989a9632d767461bf33bc8e31af8657b3368cd398",
+        "opening": "\n\n{{gap}}『沒有聲音，——小東西怎了？』\n\n{{gap}}{{专名号|紅鼻子老拱}}手裏擎了一碗黃酒，說着，向間壁努一努嘴。{{专名号|藍皮阿五}}便放下酒碗，在他脊梁上用死勁的打了一掌，含含糊糊嚷道：\n\n{{gap}}『你……你你又在想心思。……』\n\n{{gap}}原來{{专名号|魯鎭}}是僻靜地方，還有些古風：不上一更，大家便都關門睡覺。深更半夜沒有睡的只有兩家：一家是{{专名号|咸亨}}酒店，幾個酒肉朋友圍着櫃臺，喫喝得正高興；一家便是間壁的{{专名号|單四嫂子}}，他自從前年守了寡，便須專靠着自己的一雙手紡出棉紗來，養活他自己和他三歲的兒子，所以睡的也遲。\n{{nop}}",
+        "closing": "\n\n{{gap}}『沒有聲音，——小東西怎了？』\n\n{{gap}}{{专名号|紅鼻子老拱}}手裏擎了一碗黃酒，說着，向間壁努一努嘴。{{专名号|藍皮阿五}}便放下酒碗，在他脊梁上用死勁的打了一掌，含含糊糊嚷道：\n\n{{gap}}『你……你你又在想心思。……』\n\n{{gap}}原來{{专名号|魯鎭}}是僻靜地方，還有些古風：不上一更，大家便都關門睡覺。深更半夜沒有睡的只有兩家：一家是{{专名号|咸亨}}酒店，幾個酒肉朋友圍着櫃臺，喫喝得正高興；一家便是間壁的{{专名号|單四嫂子}}，他自從前年守了寡，便須專靠着自己的一雙手紡出棉紗來，養活他自己和他三歲的兒子，所以睡的也遲。\n{{nop}}",
+        "templates": [
+          "gap",
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/333",
+        "revision": 2524195,
+        "timestamp": "2025-02-01T10:58:37Z",
+        "last_editor": "David, but not Hilbert",
+        "comment": "/* 已校对 */",
+        "content_sha256": "2316fb27bd56f2a17e3776f6dc2b962b4dd99a4c57d31fde12a2415a7d72c215",
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F333&oldid=2524195",
+        "source_response": "pages-332-discovery.json",
+        "source_response_sha256": "ebdeef0d96cbec7cff470222331d820331592c4ac11140830bc46755664f43f8",
+        "fixed_requery_succeeded": false,
+        "quality": 3,
+        "raw_start": 78,
+        "raw_end": 658,
+        "body_sha256": "7ace610faf2c538889e4a648f03a9cc9ef644b73f915ebd53e3ac3e37f34aff4",
+        "opening": "{{gap}}這幾天，確鑿沒有紡紗的聲音了。但夜深沒有睡的既然只有兩家，這{{专名号|單四嫂子}}家有聲音，便自然只有{{专名号|老拱}}們聽到，沒有聲音，也只有{{专名号|老拱}}們聽到。\n\n{{gap}}{{专名号|老拱}}挨了打，彷彿很舒服似的喝了一大口酒，嗚嗚的唱起小曲來。\n\n{{gap}}這時候，{{专名号|單四嫂子}}正抱着他的{{专名号|寶兒}}，坐在牀沿上，紗車靜靜的立在地上。黑沈沈的燈光，照着{{专名号|寶兒}}的臉，緋紅裏帶一點靑。{{专名号|單四嫂子}}心裏計算：神籤也求過了，願心也許過了，單方也喫過了，要是還不見效，怎麼好？——那只有去診{{专名号|何小仙}}了。但{{",
+        "closing": "只有去診{{专名号|何小仙}}了。但{{专名号|寶兒}}也許是日輕夜重，到了明天，太陽一出，熱也會退，氣喘也會平的：這實在是病人常有的事。\n\n{{gap}}{{专名号|單四嫂子}}是一個粗笨女人，不明白這『但』字的可怕：許多壞事固然幸虧有了他纔變好，許多好事卻也因爲有了他都弄糟。夏天夜短，{{专名号|老拱}}們嗚嗚的唱完了不多時，東方已經發白；不一會，窗縫裏透進了銀白色的曙光。\n\n\n{{gap}}{{专名号|單四嫂子}}等候天明，卻不像別人這樣容易，覺得非常之慢，{{专名号|寶兒}}的一呼吸，幾乎長過一年。現在居然明亮了；天的明亮，壓倒了燈光，——看見{{专名号|寶兒}}的鼻翼，已經一放一收的",
+        "templates": [
+          "gap",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/334",
+        "revision": 2524196,
+        "timestamp": "2025-02-01T11:18:14Z",
+        "last_editor": "David, but not Hilbert",
+        "comment": "/* 已校对 */",
+        "content_sha256": "5db1fa2cf71269708a4fd81008e086972d299f29ca1cd76cee857337b8454eb4",
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F334&oldid=2524196",
+        "source_response": "pages-334-discovery.json",
+        "source_response_sha256": "25dd45e2ed102f0d3e643c0d7c9a0f151d1470d5a435e62c831b86c096e49297",
+        "fixed_requery_succeeded": true,
+        "quality": 3,
+        "raw_start": 78,
+        "raw_end": 529,
+        "body_sha256": "7af78533d0c14c70030d884df3f63dcb3823e4255af87b00dde1811dd44fb3d2",
+        "opening": "扇動。\n\n{{gap}}{{专名号|單四嫂子}}知道不妙，暗暗叫一聲『阿呀！』心裏計算：怎麼好？只有去診{{专名号|何小仙}}這一條路了。他雖然是粗笨女人，心裏卻有決斷，便站起身，從木櫃子裏掏出每天節省下來的十三個小銀元和一百八十銅錢，都裝在衣袋裏，鎖上門，抱着{{专名号|寶兒}}直向{{专名号|何}}家奔過去。\n\n{{gap}}天氣還早，{{专名号|何}}家已經坐着四個病人了。他摸出四角銀元，買了號籤，第五個便輪到{{专名号|寶兒}}。{{专名号|何小仙}}伸開兩個指頭按脈，指甲足有四寸多長，{{专名号|單四嫂子}}暗地納罕，心裏計算：{{专名号|寶兒}}該有活命了。但總免不了着急，忍不住要",
+        "closing": "}家奔過去。\n\n{{gap}}天氣還早，{{专名号|何}}家已經坐着四個病人了。他摸出四角銀元，買了號籤，第五個便輪到{{专名号|寶兒}}。{{专名号|何小仙}}伸開兩個指頭按脈，指甲足有四寸多長，{{专名号|單四嫂子}}暗地納罕，心裏計算：{{专名号|寶兒}}該有活命了。但總免不了着急，忍不住要問，便局局促促的說：——\n\n{{gap}}『先生，——我家的{{专名号|寶兒}}什麼病呀？』\n\n{{gap}}『他中焦塞着。』\n\n{{gap}}『不妨事麽？他……』\n\n{{gap}}『先去喫兩帖。』\n\n{{gap}}『他喘不過氣來，鼻翅子都扇着呢。』\n\n{{gap}}『這是火尅金……』\n{{nop}}",
+        "templates": [
+          "gap",
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      },
+      {
+        "title": "Page:魯迅全集01 (1948).pdf/335",
+        "revision": 2524197,
+        "timestamp": "2025-02-01T11:31:43Z",
+        "last_editor": "David, but not Hilbert",
+        "comment": "/* 已校对 */",
+        "content_sha256": "a548cdb9eadf97ff99931130a438464d12ea7dd9abdcd84f0be51be21a2329ab",
+        "revision_url": "https://zh.wikisource.org/w/index.php?title=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf%2F335&oldid=2524197",
+        "source_response": "pages-334-discovery.json",
+        "source_response_sha256": "25dd45e2ed102f0d3e643c0d7c9a0f151d1470d5a435e62c831b86c096e49297",
+        "fixed_requery_succeeded": true,
+        "quality": 3,
+        "raw_start": 78,
+        "raw_end": 692,
+        "body_sha256": "6c4e9d5fd242096e6658fa1e9d992f24be06abdaa6754ee2d639492735fe3219",
+        "opening": "{{gap}}{{专名号|何小仙}}說了半句話，便閉上眼睛；{{专名号|單四嫂子}}也不好意思再問。在{{专名号|何小仙}}對面坐着的一個三十多歲的人，此時已經開好一張藥方，指着紙角上的幾個字說道：——\n\n{{gap}}『這第一味保嬰活命丸，須是{{专名号|賈}}家{{专名号|濟世老店}}纔有！』\n\n{{gap}}{{专名号|單四嫂子}}接過藥方，一面走，一面想。他雖是粗笨女人，卻知道{{专名号|何}}家與{{专名号|濟世老店}}與自己的家，正是一個三角點；自然是買了藥回去便宜了。于是又徑向{{专名号|濟世老店}}奔過去。店夥也翹了長指甲慢慢的看方，慢慢的包藥。{{专名号|單四嫂子}}抱了{{",
+        "closing": "名号|寶兒}}忽然擎起小手來，用力拔他散亂着的一綹頭髮，這是從來沒有的舉動，{{专名号|單四嫂子}}怕得發怔。\n\n{{gap}}太陽早出了。{{专名号|單四嫂子}}抱了孩子，帶着藥包，越走覺得越重；孩子又不住的掙扎，路也覺得越長。沒奈何坐在路旁一家公館的門檻上，休息了一會，衣服漸漸的冰着肌膚，纔知道自己出了一身汗；{{专名号|寶兒}}卻彷彿睡着了。他再起來慢慢地走，仍然支撐不得，耳朶邊忽然聽得人說：——\n\n{{gap}}『{{专名号|單四嫂子}}我替你抱勃囉！』似乎是{{专名号|藍皮阿五}}的聲音。\n\n{{gap}}他擡頭看時，正是{{专名号|藍皮阿五}}，睡眼朦朧的跟着他走。\n{{nop}}",
+        "templates": [
+          "gap",
+          "nop",
+          "专名号"
+        ],
+        "structural_tags": [],
+        "parser": "refused",
+        "reason": "unsupported_wikitext_or_corruption"
+      }
+    ],
+    "complete_work_certified": false
+  },
+  "rights": {
+    "original": "pending item/jurisdiction verification",
+    "edition": "1948 printed collection / 1938 compilation contribution rights pending",
+    "digital_contributions": "Fixed prior copyright policy evidence reused; full contribution history and attribution not certified",
+    "policy_evidence": {
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-dependency-audit-20261129/policy-pinned.json",
+      "sha256": "06742db1d04456003c9f16232d0a151e4dcc7ce19dbfd05fd93d642e5ace6028",
+      "reused_not_new_capture": true
+    },
+    "conflicts": {
+      "source": "https://zh.wikisource.org/w/index.php?title=%E6%98%8E%E5%A4%A9&oldid=2524371",
+      "source_content_sha256": "097818357a9960507bf1f8863780a59f648b87018af9c16ac8ddfcbe6656367f",
+      "exact_source_spans": [
+        {
+          "raw_start": 82,
+          "raw_end": 93,
+          "text": "|y=1920|m=6",
+          "revision": 2524371
+        },
+        {
+          "raw_start": 266,
+          "raw_end": 271,
+          "text": "鲁迅《药》",
+          "revision": 2524371
+        },
+        {
+          "raw_start": 274,
+          "raw_end": 282,
+          "text": "1920年10月",
+          "revision": 2524371
+        },
+        {
+          "raw_start": 318,
+          "raw_end": 323,
+          "text": "1938年",
+          "revision": 2524371
+        }
+      ],
+      "decision": "Pending: title mismatch and conflicting date fields; do not silently repair or use as clearance."
+    },
+    "last_editors_only_not_complete_attribution": true
+  },
+  "semantic_findings": [
+    "New explicit candidate 明天; work2524371 and Index7912162 fixed by official API. Work directly declares ten scan pages332–341. This is one candidate version, not a completed or admitted independent work.",
+    "Original official discovery HTTP stores Page332–335 revisions2524194–2524197. Only334–335 also succeeded via revid requery. All four have quality3, exact contiguous raw body ranges, and unsupported gap/nop/专名号. No templates expanded or characters rewritten.",
+    "Pages336–341 are absent. Three RemoteDisconnected responses and then HTTP429 retained. Network stopped on429. Initial assertion correctly failed incomplete coverage; offline analysis records partial capture rather than retrying or omitting missing pages.",
+    "Fixed main-page PD-China-Organization argument names 鲁迅《药》 despite title 明天; header1920-06 and note1920-10 conflict. Exact raw spans retained; no date corrected or legal clearance inferred.",
+    "Rights and full-work scan collation remain pending. Entire work refused. No TEI, accepted plan, receipt or production enqueue.",
+    "Previously refused 狂人日记/孔乙己/故乡/藥 remain unadmitted. No repeated inventory acquisition or traditional/simplified derivatives created."
+  ],
+  "network": [
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=%E6%98%8E%E5%A4%A9%7C%E5%90%B6%E5%96%8A%2F%E6%98%8E%E5%A4%A9",
+      "file": "work-discovery.json",
+      "attempted_at": "2026-11-29T07:05:11.786129+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "6601acd0c69a11bdea4f6a46e8329f2d42791226af1726d4235878f888b4377b"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2524371",
+      "file": "work-pinned.json",
+      "attempted_at": "2026-11-29T07:05:13.830598+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "b00051bdd6cdeec36cf030501583f4eda61745789c52e65540e757105f6b10a9"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=%E6%98%8E%E5%A4%A9%7C%E5%90%B6%E5%96%8A%2F%E6%98%8E%E5%A4%A9",
+      "file": "work-discovery.json",
+      "attempted_at": "2026-11-29T07:05:42.854278+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "6601acd0c69a11bdea4f6a46e8329f2d42791226af1726d4235878f888b4377b"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2524371",
+      "file": "work-pinned.json",
+      "attempted_at": "2026-11-29T07:05:42.854850+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "b00051bdd6cdeec36cf030501583f4eda61745789c52e65540e757105f6b10a9"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+      "file": "index-discovery.json",
+      "attempted_at": "2026-11-29T07:05:42.855399+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=7912162",
+      "file": "index-pinned.json",
+      "attempted_at": "2026-11-29T07:05:44.262570+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F332%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F333",
+      "file": "pages-332-discovery.json",
+      "attempted_at": "2026-11-29T07:05:45.673136+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "ebdeef0d96cbec7cff470222331d820331592c4ac11140830bc46755664f43f8"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2524194%7C2524195",
+      "file": "pages-332-pinned.json",
+      "attempted_at": "2026-11-29T07:05:47.670437+00:00",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F334%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F335",
+      "file": "pages-334-discovery.json",
+      "attempted_at": "2026-11-29T07:05:49.338222+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "25dd45e2ed102f0d3e643c0d7c9a0f151d1470d5a435e62c831b86c096e49297"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2524196%7C2524197",
+      "file": "pages-334-pinned.json",
+      "attempted_at": "2026-11-29T07:05:51.063756+00:00",
+      "provenance": "original_official_api_http_response",
+      "sha256": "c56b745fae4b5b78f62bad6c1a4beff0148839434095ed2ff9ac85925df3c7d1"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F336%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F337",
+      "file": "pages-336-discovery.json",
+      "attempted_at": "2026-11-29T07:05:52.523919+00:00",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F338%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F339",
+      "file": "pages-338-discovery.json",
+      "attempted_at": "2026-11-29T07:05:54.293881+00:00",
+      "error": "RemoteDisconnected: Remote end closed connection without response"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Page%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F340%7CPage%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601_%281948%29.pdf%2F341",
+      "file": "pages-340-discovery.json",
+      "attempted_at": "2026-11-29T07:05:56.919151+00:00",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=%E6%98%8E%E5%A4%A9%7C%E5%90%B6%E5%96%8A%2F%E6%98%8E%E5%A4%A9",
+      "file": "work-discovery.json",
+      "attempted_at": "2026-11-29T07:06:33.633380+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "6601acd0c69a11bdea4f6a46e8329f2d42791226af1726d4235878f888b4377b"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=2524371",
+      "file": "work-pinned.json",
+      "attempted_at": "2026-11-29T07:06:33.634068+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "b00051bdd6cdeec36cf030501583f4eda61745789c52e65540e757105f6b10a9"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=Index%3A%E9%AD%AF%E8%BF%85%E5%85%A8%E9%9B%8601+%281948%29.pdf",
+      "file": "index-discovery.json",
+      "attempted_at": "2026-11-29T07:06:33.634692+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=7912162",
+      "file": "index-pinned.json",
+      "attempted_at": "2026-11-29T07:06:33.635208+00:00",
+      "provenance": "reused_saved_response_from_this_run",
+      "sha256": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5"
+    }
+  ],
+  "decision": "refuse_entire_work_missing_pages_unsupported_markup_and_pending_rights",
+  "queued": false,
+  "derived_tei": null,
+  "route": "review",
+  "release_ready": false,
+  "benchmark_ready_segments": 0,
+  "inventory": {
+    "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261129-mingtian/inventory.json",
+    "version_count_not_work_count": 180,
+    "primary_zh_versions": 179,
+    "integrity_failures": 0,
+    "new_catalog_delta": null,
+    "network_evidence": [
+      {
+        "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+        "result": "web.open503"
+      },
+      {
+        "url": "https://www.gutenberg.org/help/mirroring.html",
+        "result": "web.open503"
+      }
+    ],
+    "note": "Existing asset SHA/packaging and metadata/volume-group evidence rechecked. Not complete-work certification; catalog delta unknown."
+  },
+  "per_language": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28910,
+      "processed_records": 21243,
+      "valid_segment_links": 664587,
+      "unique_segments_first_seen": 487016
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "language_note": "Version records and multilingual links are not independent works; links cannot be added as global distinct spans.",
+  "tests": {
+    "full": {
+      "count": 91,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261129-mingtian/full-tests.log",
+      "sha256": "6c62f2337793dc004935da58268294caff231770e50d6492bb5d263f993873e6"
+    },
+    "catalog": {
+      "count": 11,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261129-mingtian/catalog-tests.log",
+      "sha256": "26f565daac4c3d1c298dd4da6ebb8b5b3c4e812e1bbccccc868930bf93e69036"
+    },
+    "real": {
+      "count": 4,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261129-mingtian/real-tests.log",
+      "sha256": "66e46d03ca0b0cdbd59d99d174a377bb64eae841aba3c5b8d52ef6cc37d9cd94"
+    }
+  },
+  "distinct_tests": 106,
+  "e2e_note": "Full91 includes temporary catalog/bootstrap/worker/SQLite E2E, dedup/idempotence/offsets/integrity/benchmark0. Catalog11 and real partial capture4 passed (106 distinct). Real refused work never passed to production worker. Synthetic test-only audit plan verifies missing pages fail derive; not a production approval. Full-suite IncompleteRead7bytes is mock, separate from real RemoteDisconnected/429.",
+  "production_queue_modified": false,
+  "production_database_replaced": false,
+  "production_implementation_modified": false,
+  "worker_restarted": false,
+  "next_action": "Next scheduled route other: select a small unadmitted complete literary unit; retain Chinese partial evidence and respect rate limit. Chinese acceptance requires all ten fixed pages, scan boundary review, fixed markup parser support and item rights/attribution evidence, isolated E2E/full tests and safe reload if implementation changes.",
+  "evidence_files": {
+    "offline-audit.log": "8a136621d665f55bc987c9aa070cd9ef1931a54de978d63f92edd771ac7080f5",
+    "policy-evidence.json": "8f7f7e0def546c17c8c2e32e3c738c9f9f7b24b0fc19d1fbef272736595962cb",
+    "index-discovery.json": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5",
+    "audit.py": "f106ca5f1f71a28c6311d82ae46179ac4828970d72f8de2120f7e26db651b5a9",
+    "discovery.log": "7e4735f321d7ce990865e44044b26b270ea95def78c6346d2816ea67b682fb41",
+    "literal-markup.json": "dd896185b5cfc72af0f62e67a425ea5b0eb0f4894d592e375ceebf421943149b",
+    "index-pinned.json": "3ba2d517d8ec2b0222ecf182de173c4d15b2523fb34a200df287781cf7080ab5",
+    "pages-334-discovery.json": "25dd45e2ed102f0d3e643c0d7c9a0f151d1470d5a435e62c831b86c096e49297",
+    "work-discovery.json": "6601acd0c69a11bdea4f6a46e8329f2d42791226af1726d4235878f888b4377b",
+    "work-review.json": "4a7539a14dd7d2923a529902bbb0db6b54374d5be83585e3185f8eb33868c1aa",
+    "finalize.py": "4f67fe0b6675fc79d2dcdb1d464b9646bf6fe2ef40ab9e0cbea52b9e3337ae27",
+    "pages-332-discovery.json": "ebdeef0d96cbec7cff470222331d820331592c4ac11140830bc46755664f43f8",
+    "page-review.json": "4bc1e1a6ae321fb4d30049f93743c21a3c7d4f14325c8cdd74533f7dccd97b46",
+    "audit.log": "63beb7c859a6fcea748f242bfb8ccb946348e5adcc19215f3e6794566bfaadfb",
+    "baseline.json": "276fc06bda0291876db23a1567cf35045fbd493d85bde43971fdb5c1ecd6e834",
+    "full-tests.log": "6c62f2337793dc004935da58268294caff231770e50d6492bb5d263f993873e6",
+    "real-tests.log": "66e46d03ca0b0cdbd59d99d174a377bb64eae841aba3c5b8d52ef6cc37d9cd94",
+    "pages-334-pinned.json": "c56b745fae4b5b78f62bad6c1a4beff0148839434095ed2ff9ac85925df3c7d1",
+    "finalize.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "rights-conflicts.json": "6ab719e62444fe00e9d72ac46dae05351253db0009a0a6e07fbfb3420523546a",
+    "failed-network-attempt.log": "63beb7c859a6fcea748f242bfb8ccb946348e5adcc19215f3e6794566bfaadfb",
+    "network.json": "d1b1bfd523478623a377d9137bb3a655fea9beaef5177c73aedf24d619369b8d",
+    "coverage.json": "b27a574dac93d13f93f9fc07ac7d02f921d8cb4fda226cd112a52cfe7a235c47",
+    "inventory.json": "85fe5c48789f735083edf7e657f45a191ae31b6ac255f88be9bcca28d04c47f3",
+    "verify.py": "0075903f1bc88a2a3effa1a054f0c6f44913ac41b9be1baa93cc9f5e39ca2e97",
+    "catalog-tests.log": "26f565daac4c3d1c298dd4da6ebb8b5b3c4e812e1bbccccc868930bf93e69036",
+    "work-pinned.json": "b00051bdd6cdeec36cf030501583f4eda61745789c52e65540e757105f6b10a9",
+    "index-review.json": "a0802b432033ba9e2e2aae74db2b1942235e42767ae960697fc7c66f7172a1bc"
+  },
+  "routing_completion": {
+    "run_id": "cml-zh-mingtian-20261129",
+    "completed_runs_before": 19,
+    "after": {
+      "completed_runs": 20,
+      "cycle_position": 2,
+      "preferred_language": "other"
+    },
+    "idempotence_verified": true
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "time": "2026-11-07T10:00:06.554536+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261107-batch2-vgr0uvgo",
+  "receipt_count": 3,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1107",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1107",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/c8b95e39f1c69d45399d1fccf54da9c9901d229305827e4fc25c4909d429e0a6.xml",
+      "sha256": "e8382ed27c788935297f9f845c7e64e68034763008c0ff10e42a107a9daccdf9",
+      "bytes": 636576,
+      "xml_id": "tg1107",
+      "title": "Götz von Berlichingen mit der eisernen Hand",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "a106d5498a6ba694ea8ed9138e9877e457f757132af3c3d669913f12b67a3c3d",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1136",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1136",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/dae236edb128c4d4d4646964b92669bae61f1ed0c115ae815eb662aa564454d1.xml",
+      "sha256": "9b143aa516c59b66657334caf31e2bfb31ae8884c623f3f9fed70bb02ee3a753",
+      "bytes": 241014,
+      "xml_id": "tg1136",
+      "title": "Clavigo",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "35be616cf14395ff460ac94302661bfee311672e2bc303f044ef0958d1ecafc2",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1143",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1143",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/bd0242e85aaddbc09fcb685ad74b4e015089c81852df810390b3feb2a1823447.xml",
+      "sha256": "087ae81ac5a5a342902c6a892c21deb8d7b49ab28df0a1aab11bfb69545e3d43",
+      "bytes": 226125,
+      "xml_id": "tg1143",
+      "title": "Stella",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "4c6e3bf61e54b270413c37399f4a8ab687aef7628a3e2997d590ae22e57d1974",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1107",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand",
+      "front_title_genre": "Johann Wolfgang Goethe Götz von Berlichingen mit der eisernen Hand Ein Schauspiel",
+      "acts": [
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand/1. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand/2. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand/3. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand/4. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Götz von Berlichingen mit der eisernen Hand/5. Akt"
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "speech_elements": 1435,
+      "stage_elements": 277,
+      "opening": "Personen Personen. Kaiser Maximilian Götz von Berlichingen Elisabeth, seine Frau Maria, seine Schwester Karl, sein Söhnchen Georg, sein Bube Bischof von Bamberg Weislingen, Adelheid von Walldorf, Liebetraut, an des Bischofs Hofe Abt von Ful",
+      "closing": "rb, und der gute Kaiser, und mein Georg. – Gebt mir einen Trunk Wasser! – Himmlische Luft – Freiheit! Freiheit! Er stirbt. ELISABETH. Nur droben, droben bei dir. Die Welt ist ein Gefängnis. MARIA. Edler Mann! Edler Mann! Wehe dem Jahrhundert, das dich von sich stieß! LERSE. Wehe der Nachkommenschaft, die dich verkennt!",
+      "edition_metadata": "Erstdruck: o.O.1773 (anonym). Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 73- Hamburg drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3"
+    },
+    {
+      "xml_id": "tg1136",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo",
+      "front_title_genre": "Johann Wolfgang Goethe Clavigo Ein Trauerspiel",
+      "acts": [
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo/1. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo/2. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo/3. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo/4. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Clavigo/5. Akt"
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "speech_elements": 459,
+      "stage_elements": 106,
+      "opening": "Personen Personen. Clavigo, Archivarius des Königs Carlos, dessen Freund Beaumarchais Marie Beaumarchais Sophie Guilbert, geborne Beaumarchais Guilbert, ihr Mann Buenco Saint George 1. Akt Erster Akt Clavigos Wohnung. Clavigo. Carlos. CLAVI",
+      "closing": "echte. SOPHIE zu Beaumarchais. Fort, Unglücklicher! fort! CLAVIGO. Ich hab ihre Hand! Ihre kalte Totenhand! Du bist die Meinige – Und noch diesen Bräutigamskuß. Ah! SOPHIE. Er stirbt! Rette dich, Bruder! BEAUMARCHAIS fällt Sophien um den Hals. SOPHIE umarmt ihn, indem sie zugleich eine Bewegung macht, ihn zu entfernen.",
+      "edition_metadata": "Erstdruck: Leipzig (Weygand) 1774. Uraufführung am 23.8.1774 in Hamburg. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 260- Hamburg drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3"
+    },
+    {
+      "xml_id": "tg1143",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella",
+      "front_title_genre": "Johann Wolfgang Goethe Stella Ein Schauspiel für Liebende",
+      "acts": [
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella/1. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella/2. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella/3. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella/4. Akt",
+        "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Stella/5. Akt"
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "speech_elements": 450,
+      "stage_elements": 96,
+      "opening": "Personen Personen. Stella Cäcilie, anfangs unter dem Namen Madame Sommer Fernando Lucie Verwalter Postmeisterin Annchen Karl Bediente Ein Postillion 1. Akt Erster Akt Im Posthause. Man hört einen Postillion blasen. Postmeisterin. POSTMEISTE",
+      "closing": "faß es nicht! CÄCILIE. Du fühlst's. STELLA an seinem Hals. Ich darf? – – CÄCILIE. Dankst du mir's, daß ich dich Flüchtling zurückhielt? STELLA an ihrem Hals. O du! – – FERNANDO beide umarmend. Mein! Mein! STELLA seine Hand fassend, an ihm hangend. Ich bin dein! CÄCILIE seine Hand fassend, an seinem Hals. Wir sind dein!",
+      "edition_metadata": "Erstdruck: Berlin (Mylius) 1776. Uraufführung am 8.2. 1776 in Hamburg. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit Anmerkungen versehen von Erich Trunz, Hamburg: Christian Wegener, 1948 ff. [Seitenkonkordanz zu einer Mischauflage aus den Jahren 1959 und 1960.] Goethe, Johann Wolfgang 307- Hamburg drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1114",
+      "reason": "explicit_fragment_not_admitted",
+      "evidence": "Johann Wolfgang Goethe Prometheus Dramatisches Fragment"
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1378",
+      "reason": "explicit_fragment_not_admitted",
+      "evidence": "Fragment. Erstdruck: Pandora. Ein Taschenbuch für das Jahr 1810, Wien und Triest (Geistinger) 1810. Goethes Werke. Hamburger Ausgabe in 14 Bänden. Textkritisch durchgesehen und mit"
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "checked_on": "2026-11-07",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 3,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 3
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1107",
+      "title": "Götz von Berlichingen mit der eisernen Hand",
+      "source_internal_new_segments": 87,
+      "quality_rejections": {},
+      "source_block_count": 3200
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1136",
+      "title": "Clavigo",
+      "source_internal_new_segments": 43,
+      "quality_rejections": {},
+      "source_block_count": 1020
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1143",
+      "title": "Stella",
+      "source_internal_new_segments": 36,
+      "quality_rejections": {},
+      "source_block_count": 1001
+    }
+  ],
+  "temporary_validated_research_segments": 166,
+  "existing_global_exact_overlap_at_audit": 85,
+  "potential_new_global_segments_at_audit": 81,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6120722,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-07T10:00:54.484202+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "4e89885c602ff6f1327a82297feabb1c0d7524bab9049f9ed20e8e1dc8b12509",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71376027,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "a588a39dddf17571f43518d3634d944437080bdc834051b983d887de7be23a5c",
+      "full-tests.log": "71923bfa3513dcf3718f58ccdeb74b09258996149e2e0e54ec834dc0da3ff0bb"
+    }
+  },
+  "free_bytes_at_publication": 504186855424,
+  "source_manifest_receipt_count_after": 6,
+  "live_import_verified_at": "2026-11-07T10:01:58.662638+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1107",
+      "state": "complete",
+      "valid_segments": 87,
+      "new_segments": 64,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1136",
+      "state": "complete",
+      "valid_segments": 43,
+      "new_segments": 8,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1143",
+      "state": "complete",
+      "valid_segments": 36,
+      "new_segments": 9,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6120803,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 81,
+  "production_database_replaced": false,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "remaining_inventory_review": {
+    "textgrid_materialized_provider_units": 6,
+    "textgrid_still_oversize_classified_provider_units": 202,
+    "remaining_counts_are_not_work_counts": true,
+    "explicit_fragments_refused_this_batch": 2,
+    "common_pile_bronze_not_admitted": true,
+    "tcp_mixed_genre_not_admitted": true
+  },
+  "completed_at": "2026-11-07T10:02:39.808267+00:00",
+  "free_bytes_after_run": 504215568384
+}

@@ -1,0 +1,347 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 499172995072,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-10",
+    "observations": [
+      "Version II download and author/work distinctions confirmed",
+      "CC BY 3.0 DE annotation/database attribution TextGrid/Editura confirmed",
+      "Known upstream conversion errors require individual boundary checks"
+    ]
+  },
+  "run_started_at": "2026-11-10T03:41:33.576487+00:00",
+  "time": "2026-11-10T03:41:47.375074+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261110-nsf1suej",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg640",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg640",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/69f9979360a4a3581460c8d344a5e9323f8f3949781be33e289231c4fd628f5a.xml",
+      "sha256": "0b8b28e9f67baea873f359980b5a2be47c987ad68d38e3b234e1c4a54495eb46",
+      "bytes": 279729,
+      "xml_id": "tg640",
+      "title": "Unter den Werbern",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "fbaec5eb25747ef856507907d256a5c96e68873b4f0cfd4eeb9102c1ff87922b",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Unter den Werbern",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg672",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg672",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/1eb3dd260a1b4138b4ba0f182f53232ed1b0968dc648ad7f847b1293524030da.xml",
+      "sha256": "6a0b97400ed6dde30fcafc7dc043fa5c8bf88b6a538129d84cf4de3d23e8ccf7",
+      "bytes": 368562,
+      "xml_id": "tg672",
+      "title": "Der Scheerenschleifer",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "e292019a51752e518701673876d0893c2e640dab4fc5296bdc8d060fdc5fc39c",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Scheerenschleifer",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg640",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Unter den Werbern",
+      "front_title_genre": "Unter den Werbern Humoristische Episode aus dem Leben des alten Dessauer von Karl May",
+      "parts": [
+        "1. Bei »Mutter Röse«",
+        "2. Beim »Alten«",
+        "3. Die Reitprobe",
+        "4. Der Kleidertausch",
+        "5. Die Seelenverkäufer",
+        "6. Im Keller",
+        "7. Schluß"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Bei »Mutter Röse«",
+          "opening": "1. Bei »Mutter Röse« 1. Bei »Mutter Röse« Obgleich es noch früh am Tage war, ging es auf den Gassen, Straßen und Plätzen der guten Haupt- und Residenzstadt Dessau doch schon lebhaft zu. Es war heut ja Wochenmarkt, an welchem die Bewohner der Umgegend herbeiströmten, entweder um die Producte ihres Gewerbfleißes in Angebot zu brin",
+          "middle": "ihre Arbeit beendigten, war außer einem bescheidenen Brodreste nichts Genießbares mehr auf dem Tische zu bemerken. Die leeren Krüge wurden wieder gefüllt, und sich mit einem behaglichen Laute die Magengegend streichend, begann der zuerst Angekommene: »So, das wäre abgemacht, und nun kann man auch wieder sprechen. Er schlägt kein",
+          "closing": "ine Zeche mit abgemacht! Er hat mit mir gegessen und getrunken und war also mein Gast. Leb' er wohl und verbummle Er die richtige Zeit nicht!« »Habt keine Sorge. Danke für das Zahlen!« Die Wirthin begleitete den Fortgehenden bis an die Thür, während der Zurückbleibende ihm mit einem listigen und befriedigten Lächeln nachblickte."
+        },
+        {
+          "part": "2. Beim »Alten«",
+          "opening": "2. Beim »Alten« 2. Beim »Alten« »Der alte Knasterbart«, wie der Feldmarschall des heiligen römischen Reiches deutscher Nation und Preußens, Leopold von Anhalt-Dessau, gern von seinen Soldaten genannt wurde, saß in seinem Arbeitszimmer. Die kleinen Fältchen an den äußeren Augenwinkeln waren zusammengezogen und die tiefen Furchen ",
+          "middle": "genug, und wenn Er nicht sofort macht, daß Er zur Thür hinaus kommt, so werde ich Ihm sammt Seinem unverschämten Obersten zeigen, wie man sich gegen seinen Vorgesetzten zu verhalten hat. Hier ist der Wisch, und dort ist das Loch; vorwärts marsch!« »Durchlaucht, Excellenz – –« »Marsch, sage ich!« »Bitte tausend Mal – –« »Himmel-K",
+          "closing": "n findet. Mir soll's recht sein – da bin ich mit dabei. Nach Beyersdorf geht sie? Gut, ich komme auch nach Beyersdorf – – aber natürlich ganz incognito. Da giebts dann vielleicht Eduard und Kunigunde, und nachher zur Abwechslung Kunigunde und Eduard!« Unter diesen Gedanken stieg auch er jetzt mit nachdenklicher Miene nach unten."
+        },
+        {
+          "part": "3. Die Reitprobe",
+          "opening": "3. Die Reitprobe 3. Die Reitprobe Während dessen war der junge Mann, welchen wir zuerst bei Mutter Röse trafen, in das Vorzimmer des Fürsten getreten, wie wir gesehen haben. Dort wandte er sich an den dienstthuenden Lakaien mit der Frage: »Hat Er nicht vielleicht heut einen Zwiebelhändler hier herumlaufen sehen?« Der Gefragte la",
+          "middle": "ertieft zu sein schien und die andern Gäste zu entfernt saßen, um Zeugen des Gespräches sein zu können, so antwortete er, wenn auch in etwas gedämpfterem Tone: »Der fragt bei Allem, was ihm vorkommt, nur, ob es ihm 'was einbringt, und je mehr es trägt, desto weniger bekümmert er sich darum, wie man es nennt. Er hat in einem Umkr",
+          "closing": "t?« »Es war der Fürst selber.« »Ja, der macht sich gern den Spaß, einmal in einem alten Rocke nachzuschauen, wie es unter den Bürgern zugeht. Morgen fährt er wieder nach Halle. Da müßt Ihr wohl auch mit?« Der Gefragte nickte bejahend und erhob sich dann, um nach seinen Reisehabseligkeiten zu sehen, die noch oben im Zimmer lagen."
+        },
+        {
+          "part": "4. Der Kleidertausch",
+          "opening": "4. Der Kleidertausch 4. Der Kleidertausch In einer der Morgenstunden des nächsten Tages hielt ein leichter Jagdwagen, an den zwei feurige Braune gespannt waren, welche ungeduldig mit den Hufen scharrten und an den Zügeln zerrten, vor dem Schlosse zu Dessau. Auf dem Bocke saß der neue Leibknecht, welcher heut' seinen Herrn zum er",
+          "middle": "en; Seine Mähren kann Er aber behalten. Und mit dem Habite machen wir es ebenso. Da in den Sträuchern können wir umwechseln, ohne daß wir einander anzugaffen brauchen!« Habermann stand vor Erstaunen da wie vom Blitze getroffen und zog dabei ein so verdutztes Gesicht, daß der Fürst laut auflachen mußte, während er sich an den Kut",
+          "closing": " Wunder vor Augen gehabt. Wenn ich's nur auch begreifen könnte, was der Fürst eigentlich vorhat. Es ginge wohl, denn ich bin all' mein' Lebtage nicht dumm gewesen, aber es geht nicht, weil mir das Nachdenken noch niemals nicht Etwas geholfen hat! Ahü, Schimmel, ahü, Fuchs, sonst sollt ihr sehen, daß ich Stallhusar geworden bin!«"
+        },
+        {
+          "part": "5. Die Seelenverkäufer",
+          "opening": "5. Die Seelenverkäufer 5. Die Seelenverkäufer Es klingelte am Thore. Die Glocke wurde von einem schlank gewachsenen jungen Mann gezogen, welcher die Kleidung gewöhnlicher Landleute trug, zu der aber ein gewisses Etwas in seiner Haltung nicht recht passen wollte. Niemand schien auf den Ton zu hören, trotzdem derselbe weit über de",
+          "middle": "erlitt, als draußen Pferdegetrappel und das Rollen eines Wagens hörbar wurde. Der Wirth zündete eine Laterne an, um nachzusehen, was es gäbe. Die Zurückbleibenden horchten gespannt auf. »Hierher leuchten,« tönte eine barsche Stimme, »damit man weiß, wohin man tritt! Giebt's bei Ihm zum Beispiel 'was zu essen und zu trinken?« »Ja",
+          "closing": "h Einer sitzt!« »So wirf ihn zum Beispiel hinunter auf die Straße!« »Oder er mich! Fangt nur Ihr erst mit Euren Beiden an! Ich als Leibstalljäger muß warten, bis der Herr Divisionscorporal – –« Die Fahrt ging jetzt über steinigtes Terrain, und die ferneren Worte des Sprechers wurden von dem lauten Rollen des Wagens verschlungen."
+        },
+        {
+          "part": "6. Im Keller",
+          "opening": "6. Im Keller 6. Im Keller Mamsell Rosine saß in der Laube. Das war nun jedenfalls kein großes weltgeschichtliches Ereigniß, doch wer Mamsell Rosine gekannt und gewußt hätte, was für eine außerordentliche Wirthschaftslast auf ihren spitzen Schultern ruhte, und daß sie selbst in den schönsten Tagen den Garten fast nie betrat, dem ",
+          "middle": "hr, Sie alte Regimentskneipzange, Sie!« lachte höflich der Bierkrugschütze und schob, während sie immer wieder von Neuem zum Niesen ausholte, die alles Widerstreben Vergessende über die Stube hinüber und in die Küche hinaus. Sophie hatte Alles vernommen und konnte sich beim Anblicke der Mamsell des Lachens nicht enthalten. »Komm",
+          "closing": "barmen, und – Schwerebrett, einen sächsischen Dreispitz hat er auf dem Kopfe. Ich glaube gar, den haben sie um den Verstand gebracht und angeworben! Na, komme ich nur hinüber, mein guter Polenz, ich werde Ihn in die Wäsche nehmen, daß Ihm die Lust zum Heirathen vergehen soll. Hm, so ein Hallunke und die Marie – die Naubitz! – –«"
+        },
+        {
+          "part": "7. Schluß",
+          "opening": "7. Schluß 7. Schluß Nach Beendigung des Abendbrodes begab sich der Kutscher wieder hinaus in den Garten. Er glaubte den Fürsten auf Recognition; vor Eintreffen der Dragoner war jedenfalls Nichts zu thun, und so hatte er mit der Geliebten Verabredung getroffen, sich noch auf ein Viertelstündchen in der Laube zu sprechen. Er hatte",
+          "middle": " bleibt uns also nichts übrig, als uns in Geduld zu fügen.« Die beiden Männer entfernten sich langsamen Schrittes, und auch Marie erhob sich wieder, um das Gehörte zu melden. Als sie, längs des Gebäudes hingehend, an die Kellerthür kam, glaubte sie ein polterndes Geräusch zu vernehmen, welches die Stufen heraufdrang. Sie öffnete",
+          "closing": "egen zu! Aber zur Beichte sollt Ihr mir noch sitzen, und zwar ganz gehörig, denn ich muß Alles wissen, was ich jetzt noch nicht erfahren habe, und wenn ich dann zufrieden bin mit dem Herrn Rittmeister, so wird er sich auch nicht zu beklagen haben über – hahahaha – über den Zwie–wie– hahahaha – wie–wie–wiebelhändler von gestern!«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Bei »Mutter Röse« 1. Bei »Mutter Röse« Obgleich es noch früh am Tage war, ging es auf den Gassen, Straßen und Plätzen der guten Haupt- und Residenzstadt Dessau doch schon lebhaft zu. Es war heut ja Wochenmarkt, an welchem die Bewohner der Umgegend herbeiströmten, entweder um die Producte ihres Gewerbfleißes in Angebot zu bringen oder Dasjenige einzukaufen, was zur Befriedigung ihrer wirthschaft",
+      "closing": "en ihm herstelle und dreimal ›und – und – und‹ schreie? Na« – wandte er sich wieder an die beiden jungen Leute, welche erwartungsvoll vor ihm standen – »da greift meinetwegen zu! Aber zur Beichte sollt Ihr mir noch sitzen, und zwar ganz gehörig, denn ich muß Alles wissen, was ich jetzt noch nicht erfahren habe, und wenn ich dann zufrieden bin mit dem Herrn Rittmeister, so wird er sich auch nicht zu beklagen haben über – hahahaha – über den Zwie–wie– hahahaha – wie–wie–wiebelhändler von gestern!«",
+      "edition_metadata": "Unter den Werbern May, Karl: Element 00340 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Humoristische Episode aus dem Leben des alten Dessauer von Karl May. In: Deutsches Familienblatt. Sammlung ausgewählter Original-Romane, Novellen, Erzählungen, Biographieen, Scizzen der Vor- und Neu-Zeit. 2. Bd. Heft 1–6. S. 12–16, 28–32, 44–48, 55–60, 71–75 u. 87–92. – Dresden: H.G. Münchmeyer (1876). Reprint in: Karl May: Unter den Werbern. Seltene Originaltexte. Band 2. Hrsg. von Herbert Meier. Hamburg: Karl-May-Gesellschaft (1986). Unter den Werbern. Humoristische Episode aus dem Leben des alten Dessauer von Karl May. In: Deutsches Familienblatt. Sammlung ausgewählter Original-Romane, Novellen, Erzählungen, Biographieen, Scizzen der Vor- und Neu-Zeit. 2. Bd. Heft 1–6. S. 12–16, 28–32, 44–48, 55–60, 71–75 u. 87–92. – Dresden: H.G. Münchmeyer (1876). May, Karl 12- Heft other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl May; modern reprint metadata retained in audit header only",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg672",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Scheerenschleifer",
+      "front_title_genre": "Der Scheerenschleifer Originalhumoreske von Karl Hohenthal",
+      "parts": [
+        "1. Der Krautpopel",
+        "2. In der Patsche",
+        "3. Herausgebissen"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Der Krautpopel",
+          "opening": "1. Der Krautpopel I. Der Krautpopel Wenn man zu Anfange des vorigen Jahrhunderts auf der Straße von Oschersleben nach Halberstadt ging, hatte man einen ausgedehnten Wald zu durchwandern, in welchem man wohl allen möglichen Arten von Wild, selten aber einem Menschen begegnete. Diese Forstung war sogar ein wenig verrufen, wohl mei",
+          "middle": "ich beinahe übermenschlich an, sich von dem Lachen des Fürsten nicht anstecken zu lassen, aber auch sie wurden von dem Verhängnisse ergriffen; denn als der Kronprinz selbst, von der Situation hingerissen, sich mit schallender Stimme hören ließ: »Himmel-Donnerwetter, Durchlaucht, nur um Gotteswillen nicht zerplatzen, hihihihiiiii",
+          "closing": "abt den Vorschlag gemacht!« »Nicht raisonniren, Hoheit, sonst soll das Donnerwetter dreinschlagen! Mit Maulaffen Feilhalten kriegen wir die Höllenhunde nicht wieder. Still über unsern albernen Streich, und rasch in die Stadt. Alle Pferde, die es dort gibt, müssen her. Tausend Thaler dem, der mir diesen schwedischen Satan fängt!«"
+        },
+        {
+          "part": "2. In der Patsche",
+          "opening": "2. In der Patsche II. In der Patsche In Dankerode war Jahrmarkt. Dies konnte nun allerdings kein großartiges Ereigniß genannt werden, aber daß zum Dankeroder Jahrmarkt einmal ein so ausgezeichnetes Wetter war, das hatte man seit vielen Lustren nicht erlebt. Daher wanderte auch Alles, was nicht mit Gewalt zu Hause festgehalten wu",
+          "middle": "de, die keine Zähne mehr haben?« »Das ist richtig! aber muß man denn nun deshalb den Seeström zum Teufel wünschen? Er ist ein prächtiger Kerl. Daß er uns so gelöffelt hat, ist allerdings eine ganz vermaledeiete Geschichte; aber man muß Achtung vor ihm haben. So etwas bringt ein Anderer nicht gleich fertig. Aber diesen Feldwebel ",
+          "closing": "ngener. Ein Schleifer macht sich nichts daraus, wenn er einmal in die Patsche geräth; er weiß sich wieder herauszudrehen; Er aber, Er schwedischer Lausewenzel Er, soll sicher nicht gleich wieder herausgerathen, wenn Er einmal bis über die Ohren in der Tinte sitzt; darauf kann Er sich verlassen, jetzt und in alle Ewigkeit!« – – –"
+        },
+        {
+          "part": "3. Herausgebissen",
+          "opening": "3. Herausgebissen III. Herausgebissen Am nächsten Tage, als am Sonntage Nachmittags, ritten zwei Männer auf dem Vizinalwege dahin, welcher nach Allstädt führte. Der Eine war in einen militärisch geschnittenen Rock gekleidet, mochte ungefähr fünfundzwanzig Jahre zählen und hatte ein vollständig bartloses Gesicht, aus welchem jedo",
+          "middle": "as Gewölbe und erkannte den Dessauer. Er hatte aber keine Zeit, seiner Ueberraschung Ausdruck zu geben; er mußte wieder nach oben. Als er das blaue Zimmer wieder betrat, winkte ihm der König näher zu treten. »Lieutenant von Seeström, Eure Umsicht, Tapferkeit und Treue hat mir schon öfters lobenswerthe Dienste erwiesen. Ich bin E",
+          "closing": " Sie nur finden kann. Aber bringe Sie um Gotteswillen keine Messer von denen, die ich gestern geschliffen habe! Eigentlich sollte ich Ihr Verschiedenes um die Ohren pfeifen, aber da Alles ein so gutes Ende nimmt, so will ich mich einmal nicht weiter um Ihre Flöhe bekümmern, Sie alte Jungfer Stieglitz, geborene Hollunder, Sie!« –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Der Krautpopel I. Der Krautpopel Wenn man zu Anfange des vorigen Jahrhunderts auf der Straße von Oschersleben nach Halberstadt ging, hatte man einen ausgedehnten Wald zu durchwandern, in welchem man wohl allen möglichen Arten von Wild, selten aber einem Menschen begegnete. Diese Forstung war sogar ein wenig verrufen, wohl meist der zahlreichen Wilddiebe wegen, und es wurde in der Umgegend als e",
+      "closing": "Trauerweide, heute Abend ist Verlobung. Weiß Sie, was das ist?« »Ja.« »Da wird gegessen und getrunken. Verstanden?« »Ja.« »Na, da spute Sie sich, und schaffe Sie her, was Sie nur finden kann. Aber bringe Sie um Gotteswillen keine Messer von denen, die ich gestern geschliffen habe! Eigentlich sollte ich Ihr Verschiedenes um die Ohren pfeifen, aber da Alles ein so gutes Ende nimmt, so will ich mich einmal nicht weiter um Ihre Flöhe bekümmern, Sie alte Jungfer Stieglitz, geborene Hollunder, Sie!« –",
+      "edition_metadata": "Der Scheerenschleifer May, Karl: Element 00347 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Originalhumoreske von Karl Hohenthal. In: Für alle Welt! Illustrirtes Hausblatt. 5. Jg. 1881. Heft 1–5. Nr. 1–10. Ss. 7–10, 23, 25–28, 40, 42–43, 56, 58–59, 72–75, 88–91, 104–107, 120–123, 136, 138–140 u. 150–154. – Stuttgart: Göltz und Rühling (1880). Reprint in: Für alle Welt! Einführung von Erich Heinemann. Hamburg: Karl- May-Gesellschaft 1977. Der Scheerenschleifer. Originalhumoreske von Karl Hohenthal. In: Für alle Welt! Illustrirtes Hausblatt. 5. Jg. 1881. Heft 1–5. Nr. 1–10. Ss. 7–10, 23, 25–28, 40, 42–43, 56, 58–59, 72–75, 88–91, 104–107, 120–123, 136, 138–140 u. 150–154. – Stuttgart: Göltz & Rühling (1880). May, Karl 7- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl Hohenthal preserved without silent name reconciliation; edition chronology copied literally, identity review pending",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg656",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Aqua benedetta",
+      "reason": "footnotes_container_heading_leaks_into_body",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 59,
+      "front_opening": "Aqua benedetta Ein geschichtliches Räthsel von Emma Pollmer",
+      "body_parts": [
+        "1. In Versailles",
+        "2. Im Haag",
+        "3. In Eckernförde"
+      ],
+      "footnotes_containers": 1,
+      "admitted": false
+    },
+    {
+      "xml_id": "tg664",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Pflaumendieb",
+      "reason": "footnotes_container_heading_leaks_into_body",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 91,
+      "front_opening": "Der Pflaumendieb Humoristische Episode aus dem Leben des alten Dessauers von Karl Hohenthal",
+      "body_parts": [
+        "1. Der Werber",
+        "2. Beim Dessauer",
+        "3. Auf der Kirchweihe"
+      ],
+      "footnotes_containers": 1,
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-10",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-10. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg640",
+      "title": "Unter den Werbern",
+      "source_internal_new_segments": 85,
+      "quality_rejections": {},
+      "source_block_count": 1040
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg672",
+      "title": "Der Scheerenschleifer",
+      "source_internal_new_segments": 94,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 1895
+    }
+  ],
+  "temporary_validated_research_segments": 179,
+  "existing_global_exact_overlap_at_audit": 0,
+  "potential_new_global_segments_at_audit": 179,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121669,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-10T03:42:20.236866+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "79561eaba9962835500ecc904c4c4ca4b9655da23932547a033fa5cf2548b832",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373326,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "c67fafcee5a1abddda62c654a1d65645db2b4dcb557f2bdadac605c4422a7a8a",
+      "full-tests.log": "9c0eac5d12078d79609c94be4ac9d93884fe57be69c4767547c154c4cfcfb100"
+    }
+  },
+  "free_bytes_at_publication": 499176873984,
+  "source_manifest_receipt_count_after": 16,
+  "live_import_verified_at": "2026-11-10T03:43:34.746245+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg640",
+      "state": "complete",
+      "valid_segments": 85,
+      "new_segments": 85,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg672",
+      "state": "complete",
+      "valid_segments": 94,
+      "new_segments": 94,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121848,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 179,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "67d31e3064e44842c12c43afd500bfbf5ab40129b20c5262eec597ea3f84024c",
+    "publish_batch.py": "f7fa935306c69bff0e3d70d9f6fc9f7b9b7194dc92f21316c4785d87adfc5c78",
+    "finalize_batch.py": "30ef6284c8fd908d0afe659ced27626f4f7a7c23d662287ee0e78888d54af513"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-10T03:43:34.746750+00:00",
+  "free_bytes_after_run": 499175141376
+}

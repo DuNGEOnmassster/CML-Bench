@@ -1,0 +1,2142 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-12-01T17:22:10.561369+00:00",
+  "metric": "Globally exact-deduplicated normalized research source spans passing existing 500–2400 character production checks",
+  "baseline": {
+    "validated_research_segments": 6122323,
+    "benchmark_ready_segments": 0,
+    "primary_zh_editions": 179,
+    "primary_zh_first_seen_segments": 15211,
+    "primary_zh_within_edition_links": 15809
+  },
+  "after": {
+    "validated_research_segments": 6146539,
+    "benchmark_ready_segments": 0,
+    "target": 10000000,
+    "remaining": 3853461,
+    "source_catalog_records": 219744,
+    "primary_zh_versions": 444,
+    "all_zh_including_bilingual_versions": 445,
+    "primary_zh_first_seen_segments": 39427,
+    "primary_zh_within_edition_links": 40159,
+    "worker_records_by_state": {
+      "complete": 64281,
+      "rejected": 7794
+    },
+    "primary_zh_processed_versions": 442,
+    "minimum_additional_nonoverlapping_characters_at_500_per_segment": 1926730500
+  },
+  "new_editions": 263,
+  "net_new_global_segments": 24216,
+  "batches": {
+    "kanripo-fiction": {
+      "manifest": "dataset_sources/work/corpus/manifests/kanripo-fiction.jsonl",
+      "manifest_sha256": "d7ffd5b1987418e4314e7772ee4a1c2018a4b58dfc9949ac06ccb837a492ff83",
+      "editions": 17,
+      "bytes": 8077109,
+      "within_edition_segment_links": 1033,
+      "net_new_global_segments": 1033,
+      "records": [
+        {
+          "id": "kanripo:KR3l0095@e233f5cabe59",
+          "title": "漢武故事",
+          "sha256": "f7202e59476802806ac839f8ab5ca0dc806dd33c6a8fab392dd3b55245d534e9",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 2
+        },
+        {
+          "id": "kanripo:KR3l0097@def3ebd9b8a7",
+          "title": "洞冥記",
+          "sha256": "1ee3fd83058fdba01b105abda0c5b39c752a233dae87cf3516e05e9d3220e2ef",
+          "unique_within_edition": 3,
+          "net_new_global_segments": 3
+        },
+        {
+          "id": "kanripo:KR3l0098@e9f4fd6b96ff",
+          "title": "拾遺記",
+          "sha256": "700137a5b29a955b412cad517533daee8fa2a4d0d4259b7c60235ab45d295e55",
+          "unique_within_edition": 15,
+          "net_new_global_segments": 15
+        },
+        {
+          "id": "kanripo:KR3l0099@18ae4dc1b566",
+          "title": "搜神記",
+          "sha256": "e77a13c794a6f7ff188454e8f0b4ce92817a305ec0d17c7bc81c0778c555156c",
+          "unique_within_edition": 29,
+          "net_new_global_segments": 29
+        },
+        {
+          "id": "kanripo:KR3l0100@4bb92a0b7ad2",
+          "title": "搜神後記",
+          "sha256": "49319548f685ad3e43212b94cab7a142a336f0f03c9d969679e839e103eac872",
+          "unique_within_edition": 8,
+          "net_new_global_segments": 8
+        },
+        {
+          "id": "kanripo:KR3l0101@42aeebea64c1",
+          "title": "異苑",
+          "sha256": "f6c44c33dbcc63e9c938856d0202aaec0153f1ec3afd98bb2f2e3f195883615e",
+          "unique_within_edition": 14,
+          "net_new_global_segments": 14
+        },
+        {
+          "id": "kanripo:KR3l0102@e727c30cc6c4",
+          "title": "續齊諧記",
+          "sha256": "de66019cd1552a7c845197438e0edba933333937f7fbed22187b455b56e53e07",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 2
+        },
+        {
+          "id": "kanripo:KR3l0103@4a9805bbca31",
+          "title": "還冤志",
+          "sha256": "ac234d39fc51416f3dd206a5b483beba8c212c6eb927500602dbe25beb0f62f4",
+          "unique_within_edition": 4,
+          "net_new_global_segments": 4
+        },
+        {
+          "id": "kanripo:KR3l0104@9a248d4fedaa",
+          "title": "集異記",
+          "sha256": "b84fbc506707f2653917a5e7eef0f81d86b27313a873c35871f1d95830decc4e",
+          "unique_within_edition": 3,
+          "net_new_global_segments": 3
+        },
+        {
+          "id": "kanripo:KR3l0107@55d13ebb1c84",
+          "title": "前定錄",
+          "sha256": "94b7bf41f16f7517ae0189cc7911ec4ea01ad5828a3c5f9e3c259c80eafc54bc",
+          "unique_within_edition": 6,
+          "net_new_global_segments": 6
+        },
+        {
+          "id": "kanripo:KR3l0110@81ccda45fea0",
+          "title": "宣室志",
+          "sha256": "70fe5d7a8a69e95535ee4d5c55ade84c6f874004e86e4baa62ade8af75be0285",
+          "unique_within_edition": 26,
+          "net_new_global_segments": 26
+        },
+        {
+          "id": "kanripo:KR3l0112@c43b66368b1c",
+          "title": "甘澤謠",
+          "sha256": "7af31dbd9dbcef096d89835154521cbfa19108c5bd8003fb107904bea8a2bcf8",
+          "unique_within_edition": 4,
+          "net_new_global_segments": 4
+        },
+        {
+          "id": "kanripo:KR3l0114@f528335d8c1d",
+          "title": "稽神錄",
+          "sha256": "1657124e053afe85bd0981f4498e0d018d9913f9909cecdaa9ee9cbfae6a5de4",
+          "unique_within_edition": 13,
+          "net_new_global_segments": 13
+        },
+        {
+          "id": "kanripo:KR3l0115@b3cab5338d2a",
+          "title": "江淮異人錄",
+          "sha256": "d294b8d4621207cd3298ed35688ab9bfe47f16c30895167ff2d31f785434f3ce",
+          "unique_within_edition": 3,
+          "net_new_global_segments": 3
+        },
+        {
+          "id": "kanripo:KR3l0118@daffb3e5eb61",
+          "title": "太平廣記",
+          "sha256": "36682e723277783ca532b07975a7b0635182d14563c7445329732d0c332ecace",
+          "unique_within_edition": 802,
+          "net_new_global_segments": 802
+        },
+        {
+          "id": "kanripo:KR3l0121@e8f797b53c4c",
+          "title": "睽車志",
+          "sha256": "679234dffd3712cb9de055858f0755c0c846070786363ee08ce51bc5d609579a",
+          "unique_within_edition": 13,
+          "net_new_global_segments": 13
+        },
+        {
+          "id": "kanripo:KR3l0122@50e38629a1a4",
+          "title": "夷堅志",
+          "sha256": "242767f354f9eb6420703023d4d948e4edc88472a25d0682f0ee614705ede50a",
+          "unique_within_edition": 86,
+          "net_new_global_segments": 86
+        }
+      ]
+    },
+    "gutenberg-zh-supplement": {
+      "manifest": "dataset_sources/work/corpus/manifests/gutenberg-zh-supplement.jsonl",
+      "manifest_sha256": "8c286202963f74b9dff4315be4eeb718aa5cfccbac82c4eb449333a68bed812a",
+      "editions": 26,
+      "bytes": 6960839,
+      "within_edition_segment_links": 967,
+      "net_new_global_segments": 967,
+      "records": [
+        {
+          "id": "gutenberg:23827",
+          "title": "胡涂世界",
+          "sha256": "9f0ca67409ab430ccde3faa9d7fd4952306729684eb8c2e0c2c7c241040741af",
+          "unique_within_edition": 47,
+          "net_new_global_segments": 47
+        },
+        {
+          "id": "gutenberg:23914",
+          "title": "山水小牘",
+          "sha256": "64b9017f1f3bef98723c8cf27f651ad02b079c9e57ddaaee74eb9a099e74ab80",
+          "unique_within_edition": 9,
+          "net_new_global_segments": 9
+        },
+        {
+          "id": "gutenberg:24047",
+          "title": "世說新語",
+          "sha256": "0d0dfc8b51395d6c0a575ad85ae0a67d0489685d2cb9e1509d85167dff1fe458",
+          "unique_within_edition": 43,
+          "net_new_global_segments": 43
+        },
+        {
+          "id": "gutenberg:24068",
+          "title": "燕丹子",
+          "sha256": "ef87af9ec70dbe53da5ea719b41ca921301d32d0c12f25c10150d1bc2c86db4c",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 2
+        },
+        {
+          "id": "gutenberg:24170",
+          "title": "常言道",
+          "sha256": "121708b7de0eaff3201ca51bc16e671c22291f6392d1bc24dd4107bc86e27c88",
+          "unique_within_edition": 25,
+          "net_new_global_segments": 25
+        },
+        {
+          "id": "gutenberg:24225",
+          "title": "戲中戲",
+          "sha256": "9fe9dc5989096b7632e23d72b61037477ff76863de8ec0b2c4effef1f9c08756",
+          "unique_within_edition": 9,
+          "net_new_global_segments": 9
+        },
+        {
+          "id": "gutenberg:25147",
+          "title": "黃繡球",
+          "sha256": "73e1906ecb4907a4b2aa4b2326ee62bb4c4b76868503bdb49fe046a4d53023c3",
+          "unique_within_edition": 63,
+          "net_new_global_segments": 63
+        },
+        {
+          "id": "gutenberg:25214",
+          "title": "劍俠傳",
+          "sha256": "fb545dcf0f96a9ba389150123b48dcf7a1f61637ba62906d0b18c08c37fccc51",
+          "unique_within_edition": 10,
+          "net_new_global_segments": 10
+        },
+        {
+          "id": "gutenberg:25323",
+          "title": "狐狸緣全傳",
+          "sha256": "a0e9907fbcfd83a446d9e603901142a01681833ced0f2524bd27226d72e1f4cf",
+          "unique_within_edition": 41,
+          "net_new_global_segments": 41
+        },
+        {
+          "id": "gutenberg:25362",
+          "title": "搜神記",
+          "sha256": "b7e32b59e4811f1861b24df545efcd1b946dc8a108cc142a74dd97997fa7f133",
+          "unique_within_edition": 32,
+          "net_new_global_segments": 32
+        },
+        {
+          "id": "gutenberg:25422",
+          "title": "玉樓春",
+          "sha256": "8ca892e8d32070613a646ad25f903128c96d1fd5267a3fd4d207776e89e0c24b",
+          "unique_within_edition": 38,
+          "net_new_global_segments": 38
+        },
+        {
+          "id": "gutenberg:26738",
+          "title": "畫圖緣",
+          "sha256": "a2d23d82d19d468e6f8ef857896b366049cdca818debddd832de6ce43604d023",
+          "unique_within_edition": 48,
+          "net_new_global_segments": 48
+        },
+        {
+          "id": "gutenberg:27059",
+          "title": "Hu Die Mei\nYuan Yang Meng",
+          "sha256": "ffc814f5505c4d01234be90b1a144b2c6a3ecb5fe9c51b35dd0306063f4eeb0e",
+          "unique_within_edition": 41,
+          "net_new_global_segments": 41
+        },
+        {
+          "id": "gutenberg:27060",
+          "title": "Qing Lou Meng\nQi Hong Xiao Shi",
+          "sha256": "07356fb84f7e1747fc8f8d63ce5a71a599242c253ff5063633fc2b1218cd380c",
+          "unique_within_edition": 93,
+          "net_new_global_segments": 93
+        },
+        {
+          "id": "gutenberg:27092",
+          "title": "括異志",
+          "sha256": "ea95dc8e57964b019f978ba0866da8822f5dc934d7b09d6332df70b6f9cd879e",
+          "unique_within_edition": 20,
+          "net_new_global_segments": 20
+        },
+        {
+          "id": "gutenberg:27105",
+          "title": "玉支机",
+          "sha256": "fc80e3f2a349031d9c809ef9cbca929fc7cdbcc9fcf2e4e3c90b29b67ffd68d1",
+          "unique_within_edition": 37,
+          "net_new_global_segments": 37
+        },
+        {
+          "id": "gutenberg:27107",
+          "title": "金雲翹傳",
+          "sha256": "3e80fad5950a097cb5ad74ab6006a3b715ddf0ebe66aba735e6012abbd601762",
+          "unique_within_edition": 58,
+          "net_new_global_segments": 58
+        },
+        {
+          "id": "gutenberg:27108",
+          "title": "醒夢駢言",
+          "sha256": "9c2c8c690f1a51869807cdf0491d6f498ff70a71ffcbf2b0934e7566e9961413",
+          "unique_within_edition": 57,
+          "net_new_global_segments": 57
+        },
+        {
+          "id": "gutenberg:27184",
+          "title": "癡人福",
+          "sha256": "6c3c9aa59a95ca71e50795e5c292347bae4f3ad68e0cc3d8835740120e422963",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "gutenberg:27185",
+          "title": "宛如約",
+          "sha256": "198b1f3b27da7ef565686f07a91a64b4b05540af52b30a656d1eca4bb3275549",
+          "unique_within_edition": 36,
+          "net_new_global_segments": 36
+        },
+        {
+          "id": "gutenberg:27328",
+          "title": "駐春園小史",
+          "sha256": "15fe140495690862c48edf304f3cf895ca116d91416a8bc389bf6f3d59915160",
+          "unique_within_edition": 25,
+          "net_new_global_segments": 25
+        },
+        {
+          "id": "gutenberg:27329",
+          "title": "唐鍾馗平鬼傳",
+          "sha256": "0d511ba8e7993e9680d87c69b102b07355d915333321a11d403aeea67eb3cd08",
+          "unique_within_edition": 20,
+          "net_new_global_segments": 20
+        },
+        {
+          "id": "gutenberg:27330",
+          "title": "綠牡丹",
+          "sha256": "9638e6d35c24cad03bd242225702ad9a9a45721c767a460f5e8ea0690a3b7afe",
+          "unique_within_edition": 85,
+          "net_new_global_segments": 85
+        },
+        {
+          "id": "gutenberg:27332",
+          "title": "後西游記",
+          "sha256": "1f0fde869fd5b19376eb302e5e6d1d268c737064f0130d8e59b18a067a814b65",
+          "unique_within_edition": 65,
+          "net_new_global_segments": 65
+        },
+        {
+          "id": "gutenberg:52278",
+          "title": "幽明錄",
+          "sha256": "3e268e468a3743f789dd6d71c25672054b4d3ed881ffd3e8800b15f10c897028",
+          "unique_within_edition": 16,
+          "net_new_global_segments": 16
+        },
+        {
+          "id": "gutenberg:56202",
+          "title": "拾遺記",
+          "sha256": "d4ef232b44bd09ae6c88d8f06ea5074f568af7cc107188e87aaa45c7fc5f087b",
+          "unique_within_edition": 19,
+          "net_new_global_segments": 19
+        }
+      ]
+    },
+    "shiqu-fiction": {
+      "manifest": "dataset_sources/work/corpus/manifests/shiqu-fiction.jsonl",
+      "manifest_sha256": "220de06ff2b40c906f6dcbd73c4e9a199aefd0f22fc3f8167d1165a4ec39bb0d",
+      "editions": 16,
+      "bytes": 26162627,
+      "within_edition_segment_links": 4137,
+      "net_new_global_segments": 4136,
+      "records": [
+        {
+          "id": "shiqu:liaozhai@e9da0790bf4b",
+          "title": "聊斋志异",
+          "sha256": "3c7d7f735beaf68eb42e6909e985ce206b6ef4bd8142b4bc53558f6698ca9ef3",
+          "unique_within_edition": 224,
+          "net_new_global_segments": 224
+        },
+        {
+          "id": "shiqu:xiyou@41e079580c98",
+          "title": "西游记",
+          "sha256": "ad0816e6d2d795ca832e0a2485f958f61513738c675dd8b8da508a27fe50f995",
+          "unique_within_edition": 359,
+          "net_new_global_segments": 359
+        },
+        {
+          "id": "shiqu:sanguo@bee89acff506",
+          "title": "三国演义",
+          "sha256": "a9b0ce4133c40b8c678ff9ff186b5ab1fd9263005153a41ea14358f3acaff580",
+          "unique_within_edition": 295,
+          "net_new_global_segments": 295
+        },
+        {
+          "id": "shiqu:honglou@4dbe192e89b8",
+          "title": "红楼梦",
+          "sha256": "047ce3768e7c8102735a250d705046fc0278def04329268429474c345d479d45",
+          "unique_within_edition": 418,
+          "net_new_global_segments": 418
+        },
+        {
+          "id": "shiqu:shuihu@dc21d88c8ac5",
+          "title": "水浒传",
+          "sha256": "bccf5cca1ef6a0a4bd5f08e9f9b3c00f8ec1380e398f84e2997ffb32de461a36",
+          "unique_within_edition": 425,
+          "net_new_global_segments": 425
+        },
+        {
+          "id": "shiqu:rulin@623592ea5ce1",
+          "title": "儒林外史",
+          "sha256": "a7e92d39ff8e5d0975e269e855f5a29dd48beceb5ef306f96ce258f466dae044",
+          "unique_within_edition": 151,
+          "net_new_global_segments": 151
+        },
+        {
+          "id": "shiqu:sanxia@9311978cad38",
+          "title": "三侠五义",
+          "sha256": "515a52a4676b654aa6c55e1693a2608e3edea9a37fff3082a9de608c7053557a",
+          "unique_within_edition": 245,
+          "net_new_global_segments": 245
+        },
+        {
+          "id": "shiqu:suitang@0ea6b027e1b7",
+          "title": "隋唐演义",
+          "sha256": "47d6b20a1641d29a6ae2b5f1dba3d03e9be808c64a7aa61a112ff1a7b1cfbd38",
+          "unique_within_edition": 305,
+          "net_new_global_segments": 305
+        },
+        {
+          "id": "shiqu:fengshen@88f477d8808a",
+          "title": "封神演義",
+          "sha256": "2aba61a7b80088f63e9936b621409f40cfb7cd8a6e4ff8080eb18265f581ecf2",
+          "unique_within_edition": 278,
+          "net_new_global_segments": 278
+        },
+        {
+          "id": "shiqu:yushi@c6aa36dc88c7",
+          "title": "喻世明言",
+          "sha256": "c2a5c032baf69d8275607a4acd0f42f004df56eb76c637278a8623cc29f479fd",
+          "unique_within_edition": 176,
+          "net_new_global_segments": 176
+        },
+        {
+          "id": "shiqu:jingshi@48f98aca3f0d",
+          "title": "警世通言",
+          "sha256": "709c1715d0dffa71a4e3b19e01cbcade0e2043f1c6aa5c5651c849c2491d5776",
+          "unique_within_edition": 193,
+          "net_new_global_segments": 192
+        },
+        {
+          "id": "shiqu:xingshi@1eb53fc15bff",
+          "title": "醒世恒言",
+          "sha256": "b3838a8aa84d2d16ab3a1cfb600308b72526249273a0721ffcf949f9f17986cb",
+          "unique_within_edition": 262,
+          "net_new_global_segments": 262
+        },
+        {
+          "id": "shiqu:chuke@9404d67bbef2",
+          "title": "初刻拍案惊奇",
+          "sha256": "ef69a14df07ef1a997713c67a26390dfead6ef4f0a2c6be82e2e2c4559a2342a",
+          "unique_within_edition": 194,
+          "net_new_global_segments": 194
+        },
+        {
+          "id": "shiqu:erke@00da4891952d",
+          "title": "二刻拍案惊奇",
+          "sha256": "495d3378ea1526b4a05237e91a2eb03a411826eea032ef14e6c53dbe03484195",
+          "unique_within_edition": 210,
+          "net_new_global_segments": 210
+        },
+        {
+          "id": "shiqu:shuoyue@329c1ecfa424",
+          "title": "说岳全传",
+          "sha256": "016bdcc36194077ebd535701f760295aefc733a10a6e5a474f5664952db1ab9c",
+          "unique_within_edition": 204,
+          "net_new_global_segments": 204
+        },
+        {
+          "id": "shiqu:jinghua@7f1970a9d0c5",
+          "title": "镜花缘",
+          "sha256": "f738c729aef6368c1a176b8834e3b63b8b9eaf7a8f15afda4d0d5cbc4a93e7f7",
+          "unique_within_edition": 198,
+          "net_new_global_segments": 198
+        }
+      ]
+    },
+    "openguji-fiction": {
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-fiction.jsonl",
+      "manifest_sha256": "dd2c9557416f82a50496deef8a518497f42831681d2b3ee02261455075f5291f",
+      "editions": 151,
+      "bytes": 93441139,
+      "within_edition_segment_links": 14650,
+      "net_new_global_segments": 14518,
+      "records": [
+        {
+          "id": "openguji:96kzkdm8e8-default@e52da1cdf40d",
+          "title": "紅樓夢（程甲本）",
+          "sha256": "9e66b59211ba2cc1b7dc1afeb77dbca02f21a45757a809f5b1f391d15f1123ae",
+          "unique_within_edition": 412,
+          "net_new_global_segments": 412
+        },
+        {
+          "id": "openguji:d59f2mpff01v-default@03f66a7084ae",
+          "title": "情夢柝",
+          "sha256": "f33bb796fca4455295fff2bf4db180cfaaab2121a608a3180440a779957dea88",
+          "unique_within_edition": 39,
+          "net_new_global_segments": 39
+        },
+        {
+          "id": "openguji:d59f2mpra0ow-default@a1210387bb79",
+          "title": "二十年目睹之怪現狀",
+          "sha256": "8e2f4fe3ba1fabb793d9a02eef9ae1c18d2702c478bb9135e0724d80e2bfc1ab",
+          "unique_within_edition": 253,
+          "net_new_global_segments": 252
+        },
+        {
+          "id": "openguji:d59f2nlfk16p-default@5145e2ffab02",
+          "title": "牡丹亭",
+          "sha256": "7476a1d4f441da2fc08cbd7e8b77993bfb82f576e3e55efc825489c8272b2e11",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 45
+        },
+        {
+          "id": "openguji:d59f2mpkq1a9-default@347c72ea13bc",
+          "title": "東遊記",
+          "sha256": "7195d86ba9655e54f58f131a96bda82ece605663226f95bc360f9f1cf883e013",
+          "unique_within_edition": 22,
+          "net_new_global_segments": 22
+        },
+        {
+          "id": "openguji:d59f2mpe61vl-default@ce582ad5736c",
+          "title": "海上塵天影",
+          "sha256": "0b19d2b496cf655dda26f4d85c40167d913127556624d8b25b9e56c67c42b2f0",
+          "unique_within_edition": 292,
+          "net_new_global_segments": 292
+        },
+        {
+          "id": "openguji:d59f2mpe61vm-default@6cd3bb058b68",
+          "title": "海上花列傳",
+          "sha256": "579aa0f848fb9c40d9236bbc4c240ab65ba9e064fe4bf0fb6f8fc70d70031901",
+          "unique_within_edition": 148,
+          "net_new_global_segments": 148
+        },
+        {
+          "id": "openguji:d59f2mpe61vn-default@07468a70a5db",
+          "title": "九尾龜",
+          "sha256": "9cc788c94523f0b9642d202e7c2661334687d86126e3d8bad09006575126c137",
+          "unique_within_edition": 368,
+          "net_new_global_segments": 368
+        },
+        {
+          "id": "openguji:d59f27x842de-default@88fe7718a8de",
+          "title": "搜神後記",
+          "sha256": "5bbb4b2902dd742c1ad5ef2e0485931e81921dd00b2a1b488db29646c9d6a7cb",
+          "unique_within_edition": 12,
+          "net_new_global_segments": 12
+        },
+        {
+          "id": "openguji:d59f2mp7m2gy-default@a7dc18222a50",
+          "title": "鄰女語",
+          "sha256": "706ae69537ad34392bebf06fcd24d473e641548aecc7c8fd34f43c074ea710c4",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2mpq12ip-default@e9ed213f284d",
+          "title": "九命奇冤",
+          "sha256": "0a7e779993a04153a19ecf4f4720cdb6bcfe29ae33b01676321cd1441116b186",
+          "unique_within_edition": 58,
+          "net_new_global_segments": 46
+        },
+        {
+          "id": "openguji:d59f2mpq12iq-default@5af343164e86",
+          "title": "清風閘",
+          "sha256": "bca1b75763c397fc54d162ffdfc19410f547b9f65fc4aab81c071d8c9600a711",
+          "unique_within_edition": 38,
+          "net_new_global_segments": 38
+        },
+        {
+          "id": "openguji:d59f2mpq12ir-default@e1f8ee4947a2",
+          "title": "李公案",
+          "sha256": "85494127b0dc427c159aebdeb5127d54b1739fc45836ac38cbc2249beebce330",
+          "unique_within_edition": 37,
+          "net_new_global_segments": 37
+        },
+        {
+          "id": "openguji:d59f2mpjh341-default@9ca39bd3409b",
+          "title": "續兒女英雄傳",
+          "sha256": "171bfd6479c369b192794a2b184c9a8bd03c37f76922d7a09e064ebb893d66ea",
+          "unique_within_edition": 86,
+          "net_new_global_segments": 86
+        },
+        {
+          "id": "openguji:d59f2mpjh342-default@fc4a5b5fe717",
+          "title": "蘭花夢",
+          "sha256": "b58fcfab6dca778e8ed7b2934479bd4c535911b0a36c39d60cfe00d57c8e6697",
+          "unique_within_edition": 137,
+          "net_new_global_segments": 137
+        },
+        {
+          "id": "openguji:d59f2mp6d4ap-default@bc4b41b72859",
+          "title": "大明正德皇游江南傳",
+          "sha256": "63fefe9140ec9b024e54f5f738f1c376904b1ffd91b44592e6ce3c6d37c0f75d",
+          "unique_within_edition": 41,
+          "net_new_global_segments": 41
+        },
+        {
+          "id": "openguji:d59f2ng8w4ci-default@872e8bf794f8",
+          "title": "三遂平妖傳",
+          "sha256": "d7fdda519171305d0a657010fc88fae64fe6c1260bacf78d54a8c1fb1b0b7a82",
+          "unique_within_edition": 36,
+          "net_new_global_segments": 36
+        },
+        {
+          "id": "openguji:d59f2mpos4cj-default@09674097a5c6",
+          "title": "小五義",
+          "sha256": "02bf8a62e31a4cf97fcac7a5277b522a006a15bab20269783ea80e35b05ea935",
+          "unique_within_edition": 195,
+          "net_new_global_segments": 195
+        },
+        {
+          "id": "openguji:d59f2nepn4ea-default@ddbc0dfe2a5b",
+          "title": "西遊補",
+          "sha256": "97f553a96437b5f35649b391321cb7eb1b7549830f072feb7f06c3b44004965d",
+          "unique_within_edition": 23,
+          "net_new_global_segments": 23
+        },
+        {
+          "id": "openguji:d59f2mpi84xt-default@666053a83976",
+          "title": "癡人福",
+          "sha256": "c55792f30ce033022cb2abcde38bad8025d820c636bcf104e33bd43f06e00d47",
+          "unique_within_edition": 32,
+          "net_new_global_segments": 32
+        },
+        {
+          "id": "openguji:d59f2mwc74zm-default@dbc575a6c932",
+          "title": "桃花扇",
+          "sha256": "0909f4fcd02b09ab87b061c49dde6eae60a9e6253b96dbd035a0a8a8d8194914",
+          "unique_within_edition": 49,
+          "net_new_global_segments": 49
+        },
+        {
+          "id": "openguji:d59f2mpbo5j4-default@692be92c8809",
+          "title": "隔簾花影",
+          "sha256": "5d576da56af4d8b127303aabe99b17c36303eb9081ce8a7b24496ccd25fb7e6e",
+          "unique_within_edition": 111,
+          "net_new_global_segments": 111
+        },
+        {
+          "id": "openguji:d59f2mpbo5j5-default@b0766e4e83ac",
+          "title": "續紅樓夢",
+          "sha256": "45b9d66c1c3e7c7dc0934c19adccc450c9885ba95bcdf8e404740ce206648123",
+          "unique_within_edition": 149,
+          "net_new_global_segments": 149
+        },
+        {
+          "id": "openguji:d59f2mp5464h-default@627a293bb820",
+          "title": "粉妝樓",
+          "sha256": "a4c018b0f95542be3d67ce8d0f25278bdb3c7d6d8174a4054e604dbb1e1a3190",
+          "unique_within_edition": 100,
+          "net_new_global_segments": 100
+        },
+        {
+          "id": "openguji:d59f2mp5464j-default@7bba1e552fa7",
+          "title": "飛龍全傳",
+          "sha256": "837adf377a235c3c81bff21016d13044b497ac5cfd0e62423b602ae722c720b2",
+          "unique_within_edition": 159,
+          "net_new_global_segments": 159
+        },
+        {
+          "id": "openguji:d59f2mpnj668-default@8b2e36cc2940",
+          "title": "飛跎全傳",
+          "sha256": "efe2c1a05c8b7304495afa8ac5f7798b15953d8d11e377f5ee41f86ced84eebf",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2mpnj66b-default@b00be1a0e2ee",
+          "title": "草木春秋演義",
+          "sha256": "a88d3fed07f45b8589ef59053b5859ae19a1d3d1e72e0555a935865ad5abe571",
+          "unique_within_edition": 49,
+          "net_new_global_segments": 49
+        },
+        {
+          "id": "openguji:d59f2mpgz6rk-default@c0853bf2b245",
+          "title": "蝴蝶媒",
+          "sha256": "7e541cefacd4d2fae053115dc7d738a3a176d32cb79b0ab4d2546dd66c761f97",
+          "unique_within_edition": 42,
+          "net_new_global_segments": 42
+        },
+        {
+          "id": "openguji:d59f2mpgz6rl-default@342cb64eb3bf",
+          "title": "終須夢",
+          "sha256": "cb4d133a32941882182bf1dae791210eb10f9adbef62556c3703941263d5f4c8",
+          "unique_within_edition": 1,
+          "net_new_global_segments": 1
+        },
+        {
+          "id": "openguji:d59f2mpgz6rm-default@60e699efd64c",
+          "title": "五鳳吟",
+          "sha256": "49908782d1d0a76650220aa1030a30b7c8cf3491a3341e9833e9bc63751962bf",
+          "unique_within_edition": 39,
+          "net_new_global_segments": 39
+        },
+        {
+          "id": "openguji:d59f2mpgz6rn-default@b04cf7f64035",
+          "title": "幻中遊",
+          "sha256": "c15a987c387b09d1c5104e266257fe65ea78af6d97ebf315daebdbc3fd33e043",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2mpaf7cx-default@f7c8c9b7199d",
+          "title": "豆棚閒話",
+          "sha256": "e00b9842d11bb50fdd4d821a1ebb04b052ae036f504461abb28d5e79be0cbe03",
+          "unique_within_edition": 42,
+          "net_new_global_segments": 42
+        },
+        {
+          "id": "openguji:d59f2mpaf7cy-default@ab7d8864dedb",
+          "title": "娛目醒心編",
+          "sha256": "fce8aced83c3db24020204b140c3b949c10a09033a989afdf85157b524006e8b",
+          "unique_within_edition": 64,
+          "net_new_global_segments": 64
+        },
+        {
+          "id": "openguji:d59f2mpsu7ep-default@e5aaef5e3c6d",
+          "title": "世無匹",
+          "sha256": "25efc45cbd106643dd3810e0a00b08a89a940b4a0f5f54bd9adc45a3cc8393d7",
+          "unique_within_edition": 48,
+          "net_new_global_segments": 48
+        },
+        {
+          "id": "openguji:d59f2mpsu7eq-default@932fe41f6fb5",
+          "title": "常言道",
+          "sha256": "27836bf0405a83c6051e0965d7dae072f010838aa63f4415734584e3a2e8743b",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2mpsu7er-default@9daf9a6afad0",
+          "title": "玉蟾記",
+          "sha256": "f7b5d398a296d0e87c140ccd0f732786ed0e0ccc35e361f93967268929d2727e",
+          "unique_within_edition": 46,
+          "net_new_global_segments": 46
+        },
+        {
+          "id": "openguji:d59f2ngcy7er-default@0203a5ee69f3",
+          "title": "水滸後傳",
+          "sha256": "70c75e20c02549ff71244da96a24a10ae133c9d8e0e6ff0dd05fe85c52a4ce95",
+          "unique_within_edition": 119,
+          "net_new_global_segments": 119
+        },
+        {
+          "id": "openguji:d59f2mp3v7y8-default@4a391c1a10f0",
+          "title": "東漢演義",
+          "sha256": "a4aab9d14e347c976cc07544e4ec3ca972461252dff52db5f041ce72ec89fde4",
+          "unique_within_edition": 73,
+          "net_new_global_segments": 73
+        },
+        {
+          "id": "openguji:d59f2mp3v7ya-default@832b5e6b330e",
+          "title": "後三國石珠演義",
+          "sha256": "1df552cb3143168047bfab6a1349bededae7a8971efe86eb72e648af64ed8f8a",
+          "unique_within_edition": 61,
+          "net_new_global_segments": 61
+        },
+        {
+          "id": "openguji:d59f2mpma802-default@f4d65204acb5",
+          "title": "後西遊記",
+          "sha256": "50ca705cbf286be77ddc12399c4450186c2f404446ed004cbeadf08397c96d74",
+          "unique_within_edition": 130,
+          "net_new_global_segments": 130
+        },
+        {
+          "id": "openguji:d59f2mpfq8lf-default@0bff19bdee57",
+          "title": "夢中緣",
+          "sha256": "cf076f7c2223fb302782a80e2e68ab330a964a30dc7d5c70e664c7ce82b3eb9c",
+          "unique_within_edition": 43,
+          "net_new_global_segments": 27
+        },
+        {
+          "id": "openguji:d59fy7rkl8n5-default@5ab7225a7987",
+          "title": "紅樓夢補",
+          "sha256": "8e1b04f7180df668791fcd630459f8891e417785da6abd0263f5a46d3bcf99ec",
+          "unique_within_edition": 161,
+          "net_new_global_segments": 161
+        },
+        {
+          "id": "openguji:d59f2mp9696o-default@e6df99625e08",
+          "title": "連城璧",
+          "sha256": "a87b83096ef9692db31185d3bc149cb373eafffd700ad54d6180ede8f28dc33c",
+          "unique_within_edition": 86,
+          "net_new_global_segments": 86
+        },
+        {
+          "id": "openguji:d59f2mp9696p-default@3318c57fea62",
+          "title": "覺世名言十二樓",
+          "sha256": "eb99416ae86ba25bea428539b472dae52b57cf3470a8f934a07b1b55a3619e26",
+          "unique_within_edition": 71,
+          "net_new_global_segments": 71
+        },
+        {
+          "id": "openguji:d59f2mp9696q-default@228d25e19e89",
+          "title": "珍珠舶",
+          "sha256": "5102e68c0d294f4ba67037b42676793f4237a2d56bd6e073045dfdb89c227868",
+          "unique_within_edition": 39,
+          "net_new_global_segments": 39
+        },
+        {
+          "id": "openguji:d59f2mprl98g-default@6e430eb88dff",
+          "title": "發財秘訣",
+          "sha256": "de7583078533b8de31808451d2583f010cad785fb04bf4b92f5450e9517f881f",
+          "unique_within_edition": 19,
+          "net_new_global_segments": 19
+        },
+        {
+          "id": "openguji:d59f2mprl98i-default@b8f84ff7fffc",
+          "title": "瞎騙奇聞",
+          "sha256": "24568e5cfe645f9057e7ac3ef24cd74bf968a5d32ab62c5421af781b0074f312",
+          "unique_within_edition": 18,
+          "net_new_global_segments": 18
+        },
+        {
+          "id": "openguji:d59f2ngu49aa-default@bcf294e3e659",
+          "title": "玉簪記",
+          "sha256": "dbb468474aab83c619b8d68641565de156e78c61c162a98989fe84e9dd0511fa",
+          "unique_within_edition": 18,
+          "net_new_global_segments": 18
+        },
+        {
+          "id": "openguji:d59f2mpehaf5-default@aa3d878e0b28",
+          "title": "平山冷燕",
+          "sha256": "0044098434f451f6763c30a4c7d8dcb1fff29afbd21ce84a2bbdf2c852e8ec4b",
+          "unique_within_edition": 66,
+          "net_new_global_segments": 66
+        },
+        {
+          "id": "openguji:d59f2mpehaf6-default@2a8a78892411",
+          "title": "玉嬌梨",
+          "sha256": "3c7167812d1cd311b45078619dcd9d87497f4c60b617b8e6df077de824f5a9db",
+          "unique_within_edition": 8,
+          "net_new_global_segments": 8
+        },
+        {
+          "id": "openguji:d59f2mpehaf7-default@2c7db2fd7bb2",
+          "title": "飛花詠",
+          "sha256": "fec814b7ef11a1dc0064461c28cd18824358188d1f0ef926610e0e1faa08c282",
+          "unique_within_edition": 44,
+          "net_new_global_segments": 44
+        },
+        {
+          "id": "openguji:d59f2mpqcb29-default@85f71e07e87f",
+          "title": "斬鬼傳",
+          "sha256": "fbc499447ee7e1c56b46110e828091e1f2a0838bad99a619ff5a775eb81a5e95",
+          "unique_within_edition": 32,
+          "net_new_global_segments": 32
+        },
+        {
+          "id": "openguji:d59f2njcybk1-default@67677c4f2f4f",
+          "title": "南柯記",
+          "sha256": "aea1c627aa744f0277feebde0631dbdecc940319f52b8fa6cefa9091eff0da74",
+          "unique_within_edition": 29,
+          "net_new_global_segments": 29
+        },
+        {
+          "id": "openguji:d59f2mpjsbnm-default@628d6ea870da",
+          "title": "天豹圖",
+          "sha256": "e7ec73fb02700884445fd334a6da7b44eb107b16830d68526b07bd9cf4741617",
+          "unique_within_edition": 88,
+          "net_new_global_segments": 88
+        },
+        {
+          "id": "openguji:d59f2mpd8c8w-default@0a9d7d7c56ce",
+          "title": "蜃樓志",
+          "sha256": "0f448d83fb6be4c8c928e6985395a8f6369562f3ae4740b838c00e05e31c51d0",
+          "unique_within_edition": 80,
+          "net_new_global_segments": 80
+        },
+        {
+          "id": "openguji:d59f2mpd8c8x-default@4599b53e40bf",
+          "title": "風月鑑",
+          "sha256": "ecf1701711826740dd41a074e148e9d9c15d2b5ff2ec4e2439f3cf09a92b8553",
+          "unique_within_edition": 24,
+          "net_new_global_segments": 24
+        },
+        {
+          "id": "openguji:d59f2mpd8c8y-default@f93df046fc97",
+          "title": "林蘭香",
+          "sha256": "7f77efc4276ed11e33514d13229a71d109145eb45e4347f3e5784b72f0b091f3",
+          "unique_within_edition": 89,
+          "net_new_global_segments": 89
+        },
+        {
+          "id": "openguji:d59f27x76cqs-default@d80c137cd382",
+          "title": "搜神記",
+          "sha256": "00907da60125ca647a0664041fa8e9d0213f5e7ec1d9cb00aeab09cd17bfb296",
+          "unique_within_edition": 35,
+          "net_new_global_segments": 35
+        },
+        {
+          "id": "openguji:d59f2mpp3cw0-default@4894f9207d3d",
+          "title": "續小五義",
+          "sha256": "7d188f32325abbb8fc15a47af07a10bfb819d26570553640e4b7d51967514f6b",
+          "unique_within_edition": 179,
+          "net_new_global_segments": 179
+        },
+        {
+          "id": "openguji:d59f2mpijdhc-default@6062b14afc2e",
+          "title": "聽月樓",
+          "sha256": "1ffa8b98a0f79bc22083be4d6f795170a102c620f5021f43b20773aefe89f923",
+          "unique_within_edition": 31,
+          "net_new_global_segments": 31
+        },
+        {
+          "id": "openguji:d59f2mpijdhe-default@98f5ad0da969",
+          "title": "梅蘭佳話",
+          "sha256": "e6f18ddde0c19803ac17b95f9c009c4b79e04d2eeb990b54c81e7050b44d0ba5",
+          "unique_within_edition": 44,
+          "net_new_global_segments": 44
+        },
+        {
+          "id": "openguji:d59f2j4v7dvl-default@04108002ca43",
+          "title": "西廂記",
+          "sha256": "dc67455dd5063ee260d097189cdf7f516477bf56c04ea0e2346ec38c74d6b004",
+          "unique_within_edition": 20,
+          "net_new_global_segments": 20
+        },
+        {
+          "id": "openguji:d59f2mpbze2p-default@bac292ad5ae3",
+          "title": "紅樓圓夢",
+          "sha256": "ac7f6d7e89e3e54112bfec45d1e8ab3205069286f72d3d0c43d3d8b16151e6e7",
+          "unique_within_edition": 52,
+          "net_new_global_segments": 52
+        },
+        {
+          "id": "openguji:d59f2nig6ebn-default@840b7a58e58d",
+          "title": "包公案",
+          "sha256": "5fd4db3756edd58dd8bf7fea5f9be65adc5667c130ac381d3c4feb8c07b6f534",
+          "unique_within_edition": 85,
+          "net_new_global_segments": 85
+        },
+        {
+          "id": "openguji:d59f2mpnueps-default@58c1eb5ee19f",
+          "title": "海遊記",
+          "sha256": "a0d9258a7aae3823d1fbfac5a085bd6677df09ed40a1baae74eb2aa372d61eec",
+          "unique_within_edition": 16,
+          "net_new_global_segments": 16
+        },
+        {
+          "id": "openguji:d59f2pzt6epu-default@62705355ebe9",
+          "title": "續西遊記",
+          "sha256": "dde16f2a6dbda5e5b7c8dee2c8aeac3e78afed865d7fd3ec534da13d4c53a3a2",
+          "unique_within_edition": 214,
+          "net_new_global_segments": 214
+        },
+        {
+          "id": "openguji:d59f2mphafb5-default@6c584ef843c4",
+          "title": "錦香亭",
+          "sha256": "4eae6a3ccf2bcf2770044b154355fa6cafe15eb75d8476795584d05f2a8542b4",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 40
+        },
+        {
+          "id": "openguji:d59f2mphafb6-default@a122b55313b1",
+          "title": "巧聯珠",
+          "sha256": "32aaade39376fa03ae341118ba1864cb900cf49d26c2fd82ff7c8323d3ef5352",
+          "unique_within_edition": 35,
+          "net_new_global_segments": 35
+        },
+        {
+          "id": "openguji:d59f2mphafb7-default@ec344c879aaa",
+          "title": "女開科傳",
+          "sha256": "36033f6f787cc24022bfd785c58dd41e6649bf17c4babfb85b1adac01f269206",
+          "unique_within_edition": 33,
+          "net_new_global_segments": 33
+        },
+        {
+          "id": "openguji:d59f2mpt5fy9-default@2a54820e4839",
+          "title": "雅觀樓",
+          "sha256": "8d5b0966f40768c02c2d5eaab003bcc7b17ae1f3487588a074e8a503abb3b061",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2mpmlgjk-default@99bc6f4038df",
+          "title": "濟公全傳",
+          "sha256": "70bcd7a3decf0dfd19e199abaecf7ebe82fb93b7321cf0165dda742c85e85c5e",
+          "unique_within_edition": 329,
+          "net_new_global_segments": 329
+        },
+        {
+          "id": "openguji:d59f2mpg1h4w-default@ffc5d41c4646",
+          "title": "合浦珠",
+          "sha256": "8e366ae0c904211b2565963348601b847e655cd1a3f9d9456257cdaf374ccaaf",
+          "unique_within_edition": 41,
+          "net_new_global_segments": 41
+        },
+        {
+          "id": "openguji:d59f2mpg1h4x-default@d5c758c08934",
+          "title": "賽花鈴",
+          "sha256": "982a7eada7cf1719a52ff0242589bc557f195ad2d7736e5e9dff09ade8817c72",
+          "unique_within_edition": 27,
+          "net_new_global_segments": 27
+        },
+        {
+          "id": "openguji:d59f2mp9hhqa-default@bd55f3d5d350",
+          "title": "二刻醒世恆言",
+          "sha256": "17f64672f2f469ee103ee67d1f62a141454e5ac8f217f2a142ea957457b49740",
+          "unique_within_edition": 64,
+          "net_new_global_segments": 64
+        },
+        {
+          "id": "openguji:d59f2mp9hhqb-default@f4fec8151636",
+          "title": "都是幻",
+          "sha256": "bed9a9890f58fb9647fa3bec957a5749a9e60cca0b5065b0a225fa4402b22684",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2mprwhs1-default@71c01620a8d4",
+          "title": "孽海花",
+          "sha256": "b2435ed065d720848b762fdf72c6f35fcdd02262cb678ae027cb26aa1bd86214",
+          "unique_within_edition": 115,
+          "net_new_global_segments": 115
+        },
+        {
+          "id": "openguji:d59f2mprwhs3-default@021e42e4a3df",
+          "title": "冷眼觀",
+          "sha256": "a3bcf4fc3e0f7bd8865136f6467ded14b18dcafff751ec60c331968d55c8e4d5",
+          "unique_within_edition": 105,
+          "net_new_global_segments": 105
+        },
+        {
+          "id": "openguji:d59f2mpesiyp-default@bc2e863b3e31",
+          "title": "金雲翹傳",
+          "sha256": "4a00e58b036a8035e024f179eb8062cadc12f6ae2ee3f801fc0bc40d2729f7d2",
+          "unique_within_edition": 51,
+          "net_new_global_segments": 51
+        },
+        {
+          "id": "openguji:d59f2mpqnjlt-default@4ef6739f70a5",
+          "title": "何典",
+          "sha256": "f2c3baa464ce98be113199b825f9a68cb2e1e5bbd1832bd510e5ba631f044761",
+          "unique_within_edition": 25,
+          "net_new_global_segments": 25
+        },
+        {
+          "id": "openguji:d59f2mpdjksg-default@4a5e050a3ec3",
+          "title": "恨海",
+          "sha256": "307af0062175567815c199a09973a43c1b9b0bb030e0b6cb236dd37901f3d05e",
+          "unique_within_edition": 23,
+          "net_new_global_segments": 23
+        },
+        {
+          "id": "openguji:d59f2mp6zlds-default@a8d0dbafbd22",
+          "title": "鐵冠圖全傳",
+          "sha256": "80d19dfd316905323f089f0e68242ae75ed6b6afcf04ad34592f56847b73939b",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 45
+        },
+        {
+          "id": "openguji:d59f2mppelfk-default@f012ccb73739",
+          "title": "永慶昇平前傳",
+          "sha256": "8e27cfce76f8f385d464e2ee93a031456352f9659cfbf1b78a4e4198ea3fa32e",
+          "unique_within_edition": 154,
+          "net_new_global_segments": 154
+        },
+        {
+          "id": "openguji:d59f2mppelfl-default@ff3bdb7eee8f",
+          "title": "永慶昇平後傳",
+          "sha256": "b9d8f15ee8dce0780ccee716234c77a93b431868534a2005d6d298194c204a68",
+          "unique_within_edition": 157,
+          "net_new_global_segments": 157
+        },
+        {
+          "id": "openguji:d59f2mppelfm-default@6f3f57cc7032",
+          "title": "彭公案",
+          "sha256": "05287572acb576e8735e794225a85fb2dd106d11d175d9a937ee4933c6f9ed7b",
+          "unique_within_edition": 420,
+          "net_new_global_segments": 420
+        },
+        {
+          "id": "openguji:d59f2mpium0x-default@ea1980f13c6a",
+          "title": "玉燕姻緣全傳",
+          "sha256": "1c8d8cb01379d00f8b18a5bb2fd4c525e1cb67fff290cf30edb49f95e90fd9b3",
+          "unique_within_edition": 74,
+          "net_new_global_segments": 74
+        },
+        {
+          "id": "openguji:d59f2mpcamm8-default@c227708b9e5b",
+          "title": "補紅樓夢",
+          "sha256": "4627760d86bfa2b394e92cb534d5b877ef1b153554e021de1ab73f2abbdee6ed",
+          "unique_within_edition": 148,
+          "net_new_global_segments": 148
+        },
+        {
+          "id": "openguji:d59f2mpcammb-default@0d2337230534",
+          "title": "紅樓夢影",
+          "sha256": "31af84c7d6087c1873399cc60d35733daf435caa9829714760ebf5ddf7ee3ef4",
+          "unique_within_edition": 52,
+          "net_new_global_segments": 52
+        },
+        {
+          "id": "openguji:d59f2nevkmpv-default@bb014260f0c7",
+          "title": "鴛鴦針",
+          "sha256": "115cda60ba97345a02f94e1661cf60099c29e33bda5690b412ac16fdc0fb3cd4",
+          "unique_within_edition": 15,
+          "net_new_global_segments": 15
+        },
+        {
+          "id": "openguji:d59f2mp5qn7l-default@66d1cc72907a",
+          "title": "說呼全傳",
+          "sha256": "4a02139b9dc56a2d5d17754be18b911cb8dc3cda3e560c97e2c2f1b9da0f2da2",
+          "unique_within_edition": 56,
+          "net_new_global_segments": 56
+        },
+        {
+          "id": "openguji:d59f2mpo5n9d-default@659f3cdcb919",
+          "title": "金蓮仙史",
+          "sha256": "ff8240cd99d4f2e777364763977ff28a12d814ebddf3c299db78adbaa7bfec86",
+          "unique_within_edition": 48,
+          "net_new_global_segments": 48
+        },
+        {
+          "id": "openguji:d59f2mpo5n9e-default@4bd35883ff89",
+          "title": "新石頭記",
+          "sha256": "280a2958bbe0ada354d78facf12dc45eeaa411029d225f078f71015b5b50c701",
+          "unique_within_edition": 72,
+          "net_new_global_segments": 72
+        },
+        {
+          "id": "openguji:d59f2mphlnuo-default@03b890bb9b82",
+          "title": "金石緣",
+          "sha256": "7be84280047b8cf5049171f9be8e067271ee55d0db154011fdb1d47ec2e34306",
+          "unique_within_edition": 54,
+          "net_new_global_segments": 54
+        },
+        {
+          "id": "openguji:d59f2mphlnuq-default@f9d6c5922500",
+          "title": "雪月梅",
+          "sha256": "8bfdf25dc5ff470ff84873d2d50992ca296190a3225b422cb3557e844876c948",
+          "unique_within_edition": 118,
+          "net_new_global_segments": 118
+        },
+        {
+          "id": "openguji:d59f2mphlnur-default@34899b298d9c",
+          "title": "駐春園",
+          "sha256": "7bd75d2b6fc3769ed40fe61c94942e86afad7bf95884b907edcab11b8b409c72",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2nk51o1v-default@2ffb30bd53ac",
+          "title": "繡襦記",
+          "sha256": "3f7cbfdbfe09b4bda521245c78eccf39932ff845428e76c591991c57c4ffacce",
+          "unique_within_edition": 23,
+          "net_new_global_segments": 23
+        },
+        {
+          "id": "openguji:d59fxrvvroch-default@db4d9116fee5",
+          "title": "紅樓復夢",
+          "sha256": "6e62ade733081d75d36e093ee7f2acb4cf1649cf4611560ed6b2d0bdc8c96460",
+          "unique_within_edition": 387,
+          "net_new_global_segments": 387
+        },
+        {
+          "id": "openguji:d59f2mpb1og0-default@8a55f6a264c6",
+          "title": "醒夢駢言",
+          "sha256": "20d9cc75c20446e054780e1567003719f018f276ded1d90803e8a8d2aaa162a0",
+          "unique_within_edition": 69,
+          "net_new_global_segments": 69
+        },
+        {
+          "id": "openguji:d59f2mpb1og3-default@336eebd4ed3e",
+          "title": "弁而釵",
+          "sha256": "56300a63441b21424967c52f6f11d9d70a8333bb8c72dbd598b404275f7ba555",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 45
+        },
+        {
+          "id": "openguji:d59f2q4r3ojl-default@eaa48f0f3548",
+          "title": "英雲夢傳",
+          "sha256": "f6b80a7d7c188f7cfce715599e0a4fa5f09305ddbf6fa0cfab5811178011b220",
+          "unique_within_edition": 83,
+          "net_new_global_segments": 83
+        },
+        {
+          "id": "openguji:d59f2mpmwp35-default@ccc205be4c7a",
+          "title": "綠野仙蹤",
+          "sha256": "faf5b0c4d61ba1e7f83bda3f6956fea24d8212e4bdcc2b41ab766ec2deedb421",
+          "unique_within_edition": 109,
+          "net_new_global_segments": 109
+        },
+        {
+          "id": "openguji:d59f2mpmwp36-default@d131b98a6def",
+          "title": "蟫史",
+          "sha256": "a4fcbb7ca64d70664b54001edcf08eb186ac603d277797d24094535b45f4584e",
+          "unique_within_edition": 100,
+          "net_new_global_segments": 100
+        },
+        {
+          "id": "openguji:d59f2mpmwp37-default@7cbef86933bc",
+          "title": "瑤華傳",
+          "sha256": "1f99585306da721afa50b2df2f47bd91cb5cc1f4886d52887dd13c082e343021",
+          "unique_within_edition": 126,
+          "net_new_global_segments": 126
+        },
+        {
+          "id": "openguji:d59f2mpgcpog-default@639d701a8326",
+          "title": "飛花艷想",
+          "sha256": "e74eb5f46568d4efa1ffc5557fecff65591fc3b0770825aa31c76ce6f3a0fe07",
+          "unique_within_edition": 32,
+          "net_new_global_segments": 32
+        },
+        {
+          "id": "openguji:d59f2mpgcpoh-default@d4755834b952",
+          "title": "好逑傳",
+          "sha256": "4b81edae71fdeb094c9e71e10decffff40c6da4d16ea4ea3a2210757234e7b92",
+          "unique_within_edition": 59,
+          "net_new_global_segments": 59
+        },
+        {
+          "id": "openguji:d59f2mpgcpoi-default@ec0d94bce278",
+          "title": "快心編傳奇",
+          "sha256": "07b19d5729dfd86a582d85bcae2ca83bf98547f73aeb68e2280be8fb102f33a2",
+          "unique_within_edition": 207,
+          "net_new_global_segments": 207
+        },
+        {
+          "id": "openguji:d59f2nj2yq69-default@190351466a5b",
+          "title": "金瓶梅",
+          "sha256": "dff067fd8b4877a9c3030fd772774cf66b30c77abbbacad1aee344ae995c4f2b",
+          "unique_within_edition": 349,
+          "net_new_global_segments": 312
+        },
+        {
+          "id": "openguji:d59f2mp9sq9s-default@951da44e7acb",
+          "title": "錦繡衣",
+          "sha256": "68b7b57d56778a68c5027fdf4256d68c703f91284930d3e656ae5d57c4443c32",
+          "unique_within_edition": 24,
+          "net_new_global_segments": 24
+        },
+        {
+          "id": "openguji:d59f2mp9sq9t-default@7b2398db34d1",
+          "title": "五色石",
+          "sha256": "883a9cf70a941f7bece1bfd1ad2a5e22e19355330edbb6903f3bffec7cd36673",
+          "unique_within_edition": 57,
+          "net_new_global_segments": 57
+        },
+        {
+          "id": "openguji:d59f2mp38qv7-default@428ca62368fa",
+          "title": "鬼谷四友志",
+          "sha256": "810364bb9f1f5ca002e1216b3cbc7efab5d6daaeffe1bf6d79f9852df1bb55ab",
+          "unique_within_edition": 20,
+          "net_new_global_segments": 20
+        },
+        {
+          "id": "openguji:d59f2nh01rer-default@89b85d9b4f81",
+          "title": "東西晉演義",
+          "sha256": "4832a05848f92e1fe2403308c6f82515039ef0703a92aa5fd0cfd187f03a6ede",
+          "unique_within_edition": 202,
+          "net_new_global_segments": 202
+        },
+        {
+          "id": "openguji:d59f2mpf3ri8-default@8208316e5e77",
+          "title": "畫圖緣",
+          "sha256": "c62e5275005ef209ad89f5a3f7d01849555afd9dacf431f20daa82cddf02b0e2",
+          "unique_within_edition": 50,
+          "net_new_global_segments": 50
+        },
+        {
+          "id": "openguji:d59f2mpf3ri9-default@f5e60cfb4100",
+          "title": "定情人",
+          "sha256": "f68d95b77a0f9fec68a1a3785f682c775e1767c10aba76833cce3608b8749a61",
+          "unique_within_edition": 44,
+          "net_new_global_segments": 44
+        },
+        {
+          "id": "openguji:d59f2nhigrnk-default@50ff14865f47",
+          "title": "石點頭",
+          "sha256": "6b3b3017e6ec2fdc41db79baec717ae7f1028f687bb1cc795f0e34c8e2fa2ddc",
+          "unique_within_edition": 98,
+          "net_new_global_segments": 98
+        },
+        {
+          "id": "openguji:d59f2mpqys5c-default@04a337f9edeb",
+          "title": "文明小史",
+          "sha256": "718b33a5ab26170abfed432d96f06d3751214fb49dbe8a06e48bffc0f3a9a24c",
+          "unique_within_edition": 136,
+          "net_new_global_segments": 136
+        },
+        {
+          "id": "openguji:d59f2mpqys5d-default@c37ed4ee0db0",
+          "title": "官場現形記",
+          "sha256": "0ced52cf49f93a4a25ec8c119155395dac12b0cfabfaf71ceb8a9444c50e4c93",
+          "unique_within_edition": 304,
+          "net_new_global_segments": 243
+        },
+        {
+          "id": "openguji:d59f2nicqsjm-default@c2748645ebba",
+          "title": "歡喜冤家",
+          "sha256": "43df19d59dbcfb27dc017de5c670d7e5da8cd08ce126e02eb109156d1f1d5075",
+          "unique_within_edition": 116,
+          "net_new_global_segments": 116
+        },
+        {
+          "id": "openguji:d59f2mpkesqo-default@cebf277ac1b0",
+          "title": "肉蒲團",
+          "sha256": "54ffcc721228a9ed828d9850df5e272d9f00d343d3ebf040e4d2a7424f5057c5",
+          "unique_within_edition": 41,
+          "net_new_global_segments": 41
+        },
+        {
+          "id": "openguji:d59f2mpkesqp-default@0bbcd26087ac",
+          "title": "燈月緣",
+          "sha256": "530fd4aa74cd49c30e9915d73f7de11ab1e11d7647efa10b369e5e89a4a4c52a",
+          "unique_within_edition": 30,
+          "net_new_global_segments": 30
+        },
+        {
+          "id": "openguji:d59f2mpdutc0-default@7997f2ca6043",
+          "title": "品花寶鑒",
+          "sha256": "090427d0ae6913e1ba03ea2e243463abe7deb31aad2beb5033bad3eebd85b754",
+          "unique_within_edition": 247,
+          "net_new_global_segments": 247
+        },
+        {
+          "id": "openguji:d59f2mpdutc2-default@af35d37b0651",
+          "title": "青樓夢",
+          "sha256": "301d7650215c0d9b7e68c08ddd42f1cedf76a0d0bf7563537dcaa070aac3e13a",
+          "unique_within_edition": 106,
+          "net_new_global_segments": 106
+        },
+        {
+          "id": "openguji:d59f2nk1atq9-wikisource-2@63de3d457a17",
+          "title": "嘉靖本三國志通俗演義",
+          "sha256": "17e4ec30e7eb90250f42d34ee6728c9ea8f7604d0773dccfb62ed73807d93c1b",
+          "unique_within_edition": 337,
+          "net_new_global_segments": 337
+        },
+        {
+          "id": "openguji:d59f2mppptz4-default@bb41e8bd97b0",
+          "title": "七劍十三俠",
+          "sha256": "4b063a6c1c00279d7a0d08a3d36695a6f81800151a7c2f6337ea979064e6fd48",
+          "unique_within_edition": 242,
+          "net_new_global_segments": 242
+        },
+        {
+          "id": "openguji:d59f2mppptz5-default@2fc8b2625a4e",
+          "title": "仙俠五花劍",
+          "sha256": "f7e1298fc2705f95be56a4958eb662eff75ad19eae0031eb91f79bb494ea12eb",
+          "unique_within_edition": 66,
+          "net_new_global_segments": 66
+        },
+        {
+          "id": "openguji:d59f2mpj5ukg-default@cd38b5452831",
+          "title": "野叟曝言",
+          "sha256": "d047ff190d9f29070f619544887ec2f9763bc9d7e1f60ee4c972fac89659df6f",
+          "unique_within_edition": 539,
+          "net_new_global_segments": 539
+        },
+        {
+          "id": "openguji:d59f2mpj5ukh-default@b3c4b71dc46c",
+          "title": "嶺南逸史",
+          "sha256": "59bb0ca1a523bc82eb1160ebdd08460f8cb472a2f445017a9891eec7cd707a5a",
+          "unique_within_edition": 81,
+          "net_new_global_segments": 81
+        },
+        {
+          "id": "openguji:d59f2mpj5ukj-default@2256f8a7a599",
+          "title": "兒女英雄傳",
+          "sha256": "103bb4cb06f3a1eff18fcb1ad6fe9fb004507a3a37dd4a2f21166db306b14b5f",
+          "unique_within_edition": 268,
+          "net_new_global_segments": 268
+        },
+        {
+          "id": "openguji:d59f2mwd4um9-default@87f827c5af5b",
+          "title": "長生殿",
+          "sha256": "ce688fa2de41fc656c0ff16cfc40ca6e68b62d98752abdea98e5119c353a73db",
+          "unique_within_edition": 48,
+          "net_new_global_segments": 48
+        },
+        {
+          "id": "openguji:d59f2niz7v9c-default@5cbd9e88d362",
+          "title": "韓湘子全傳",
+          "sha256": "e293c0d5ab958978e28530806793d6a8c43fe333c42b0a9944c11d0905441a2c",
+          "unique_within_edition": 83,
+          "net_new_global_segments": 83
+        },
+        {
+          "id": "openguji:d59f2j57ovlu-default@deec754b2b6a",
+          "title": "琵琶記",
+          "sha256": "af49eda7c488e31bf48ab8e63a14cf7e290c7b07c7da3cb14f11a9aa106bc28c",
+          "unique_within_edition": 35,
+          "net_new_global_segments": 35
+        },
+        {
+          "id": "openguji:d59f2mp61vr7-default@c3072d35fac1",
+          "title": "女仙外史",
+          "sha256": "847d4ed64afb69cfe7c01650b9c49cd12187b06a946d35fdf5c062a8ba52e1bb",
+          "unique_within_edition": 262,
+          "net_new_global_segments": 262
+        },
+        {
+          "id": "openguji:d59f2mpogvsw-default@2525a16b724c",
+          "title": "蕩寇志",
+          "sha256": "ab02e3fed71be9978a1f4c7cf0eeb0d9b380c3a96e9ea9a598842a2e41b3268b",
+          "unique_within_edition": 156,
+          "net_new_global_segments": 156
+        },
+        {
+          "id": "openguji:d59f2mpogvsx-default@b95c630b6536",
+          "title": "善惡圖全傳",
+          "sha256": "ba144456516fdc2a07670e6d15ad23fcfe2317a9025daf059273bc4f5fe41b1c",
+          "unique_within_edition": 78,
+          "net_new_global_segments": 78
+        },
+        {
+          "id": "openguji:d59f2mpogvsy-default@9c67e4aa255c",
+          "title": "大漢三合明珠寶劍全傳",
+          "sha256": "ffde5d7d5ee458b3a0bd6f8c496921a2cedc122368c94167055136fa66984fe3",
+          "unique_within_edition": 51,
+          "net_new_global_segments": 51
+        },
+        {
+          "id": "openguji:d59f2ng20w75-default@5aff0c5b0605",
+          "title": "大宋中興通俗演義",
+          "sha256": "a7cb8646c37e46422c4af5f0f0528ac66d81cc0540a665e58ce91922db110872",
+          "unique_within_edition": 102,
+          "net_new_global_segments": 102
+        },
+        {
+          "id": "openguji:d59f2mphwwe9-default@737e328fffc4",
+          "title": "醒名花",
+          "sha256": "fd7cd79f26cc5ae2e5139a35fcbcd3f5c9298ad6e312110efe351df7e732935b",
+          "unique_within_edition": 34,
+          "net_new_global_segments": 34
+        },
+        {
+          "id": "openguji:d59f2mphwwea-default@f7460020e97e",
+          "title": "生花夢",
+          "sha256": "4f5c0dba9b20e7d9561746560c0f70742b5f6e63bc59b7da131e0514e21f642d",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 45
+        },
+        {
+          "id": "openguji:d59f2mphwweb-default@b2bc605bd7f3",
+          "title": "炎涼岸",
+          "sha256": "ad007b01f76eb809644521cc6a1903f6ce068f254ac0a3dea4c616c86f82305f",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2mpbcwzk-default@9bc15365fd3f",
+          "title": "宜春香質",
+          "sha256": "568c5f3ececc1d49ed66d6a8d125fede915aff86c2f6ad92d88b4e3b5bfcce6a",
+          "unique_within_edition": 27,
+          "net_new_global_segments": 27
+        },
+        {
+          "id": "openguji:d59f2mpn7xmo-default@b0abe193f2b1",
+          "title": "雷峰塔奇傳",
+          "sha256": "75c176055e43274c475862213f09a69a9bac3589f626cfb217161e8042625870",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2q1u7xmo-default@956f64e1b521",
+          "title": "鐵花仙史",
+          "sha256": "00359871a7eecb694e3b08037cb9eb37806ca45e761a78a3099150b763a514ff",
+          "unique_within_edition": 65,
+          "net_new_global_segments": 65
+        },
+        {
+          "id": "openguji:d59f2mpn7xmp-default@fd1b8fced8dd",
+          "title": "海國春秋",
+          "sha256": "490928add53fb9373439b896828ff29f86c0bccb156802fe1b3f4e0263ac2d43",
+          "unique_within_edition": 223,
+          "net_new_global_segments": 223
+        },
+        {
+          "id": "openguji:d59f2mpn7xmq-default@1caca0962760",
+          "title": "歸蓮夢",
+          "sha256": "fe27fd35dc079af3e63a73f54237862c1f2050d0fd92b7985580d40949312308",
+          "unique_within_edition": 50,
+          "net_new_global_segments": 50
+        },
+        {
+          "id": "openguji:d59f2q1nny0x-default@4f2d10caf2f6",
+          "title": "後紅樓夢",
+          "sha256": "e780517b3b59d70d862da2e0256b88b69bc62ad9d949b72495f665ff5bc4391d",
+          "unique_within_edition": 79,
+          "net_new_global_segments": 79
+        },
+        {
+          "id": "openguji:d59f2mpgny82-default@37c8d7341fc8",
+          "title": "醒風流",
+          "sha256": "ec524148b73f2ed97d86cd57e17aaed7e859f3f941765dfc11145435e3eba8f0",
+          "unique_within_edition": 49,
+          "net_new_global_segments": 49
+        },
+        {
+          "id": "openguji:d59f2mpgny83-default@576af7afb6ee",
+          "title": "快士傳",
+          "sha256": "f963654a50e5d240dd57206f00c31ee97abb80adfd958f5a63f5b86029a1b7f3",
+          "unique_within_edition": 56,
+          "net_new_global_segments": 56
+        },
+        {
+          "id": "openguji:d59f2mpa3ytd-default@5cbb64ce4431",
+          "title": "人中畫",
+          "sha256": "02841ab3d2ec792fa9f8cb16b853138f7c0e3dcdfe871dc520b1c874709dc711",
+          "unique_within_edition": 29,
+          "net_new_global_segments": 29
+        },
+        {
+          "id": "openguji:d59f2mpa3yte-default@4a50e86df79d",
+          "title": "雨花香",
+          "sha256": "f5be24d7ca92ab80b8a6adce0e5cc8d5875eab9ab88ff5164c624f9d6deb5d88",
+          "unique_within_edition": 39,
+          "net_new_global_segments": 39
+        },
+        {
+          "id": "openguji:d59f2mpsiyv5-default@67718157c3a1",
+          "title": "醒世姻緣傳",
+          "sha256": "70b365dec7cfea9aea276a9c00e848527bf96645356287f75b1b4c1e5e4cba36",
+          "unique_within_edition": 374,
+          "net_new_global_segments": 374
+        },
+        {
+          "id": "openguji:d59f2mpsiyv6-default@6036969a4648",
+          "title": "歧路燈",
+          "sha256": "3fb0ec42f85cefe9b53ef3bf260407dd05a7b841ce94af4bb226ec4b3116304c",
+          "unique_within_edition": 283,
+          "net_new_global_segments": 283
+        },
+        {
+          "id": "openguji:d59f2mp3jzeo-default@959a67ad0af5",
+          "title": "鋒劍春秋",
+          "sha256": "755b6afa26194bca518f3fd0a91a6de8fbbfc6b7eb42b8b4031531bc75216fa2",
+          "unique_within_edition": 166,
+          "net_new_global_segments": 166
+        },
+        {
+          "id": "openguji:d59f2mp3jzeq-default@c6043ee1bab9",
+          "title": "走馬春秋",
+          "sha256": "25618c4bcded50583cf34214cf2e8d19d0e2ff37fc36b30c98e8870e4809e9f5",
+          "unique_within_edition": 42,
+          "net_new_global_segments": 42
+        }
+      ]
+    },
+    "openguji-bibliography-admitted-fiction": {
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-bibliography-admitted-fiction.jsonl",
+      "manifest_sha256": "e4c44c3d5433ba78eca69b62569aec2b6ade9210b1fae6ba33de9ab6500ec366",
+      "editions": 42,
+      "bytes": 21385998,
+      "within_edition_segment_links": 3335,
+      "net_new_global_segments": 3335,
+      "records": [
+        {
+          "id": "openguji:d59f2nf400zk-default@96e3f858a1cb",
+          "title": "鼓掌絕塵",
+          "sha256": "3b0088ea3d21fe0fd302fb9d6cdf29698beea83c08fc5b38da695ca38702c1ee",
+          "unique_within_edition": 111,
+          "net_new_global_segments": 111
+        },
+        {
+          "id": "openguji:d59f2mpq12io-default@4e80c2bc1a4a",
+          "title": "警富新書",
+          "sha256": "04ec703bfd02d21a5bb2779272b3fda9198c5d18a08b7e7ea1fbbc997875fa14",
+          "unique_within_edition": 37,
+          "net_new_global_segments": 37
+        },
+        {
+          "id": "openguji:d59f2q3s53b5-default@3821251e6315",
+          "title": "巫山艷史",
+          "sha256": "941679a63d645bc952028c8eb942a27457d4418ed75ac18815d4c1775b85289d",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2nfqh4ht-default@3db6b5288b43",
+          "title": "禪真逸史",
+          "sha256": "1e2672385f2a7fe7bcb12df2b8baab6b6f1247c59308644b224282aa73cf86c1",
+          "unique_within_edition": 186,
+          "net_new_global_segments": 186
+        },
+        {
+          "id": "openguji:d59f2pv1t4ht-default@3fc93a5ce843",
+          "title": "癡婆子傳",
+          "sha256": "e768f9c7c0f3959a86a01c9ccee1ecc92f2a9158275f16c12737fe4c8126f0f0",
+          "unique_within_edition": 7,
+          "net_new_global_segments": 7
+        },
+        {
+          "id": "openguji:d59f2nh3651e-default@e802b1e8b83f",
+          "title": "隋唐兩朝志傳",
+          "sha256": "7ab3dd304300bdda0efe17b63ad0d32c00c9583bbc1d1956bed4da81da4151f5",
+          "unique_within_edition": 140,
+          "net_new_global_segments": 140
+        },
+        {
+          "id": "openguji:d59f28kwl5vk-default@44d45cd04cba",
+          "title": "人虎傳",
+          "sha256": "af892bd1900f8e0b74453fdc1fd96624c70891ca31b4aba1f8d0768615ac2570",
+          "unique_within_edition": 1,
+          "net_new_global_segments": 1
+        },
+        {
+          "id": "openguji:d59f2q6yp728-default@3f43eb4c8816",
+          "title": "唐鍾馗平鬼傳",
+          "sha256": "8239a4727b1335a6dc7f63d11edb8a1e6fd26a0e7e15ff377728c07d57bf3cd5",
+          "unique_within_edition": 19,
+          "net_new_global_segments": 19
+        },
+        {
+          "id": "openguji:d59f2mpaf7cz-default@843a0212c7db",
+          "title": "俗話傾談",
+          "sha256": "ebd394dc3dce5d404a9b3a306c8788f83f08a77ec1dc236c12e30092fe087339",
+          "unique_within_edition": 43,
+          "net_new_global_segments": 43
+        },
+        {
+          "id": "openguji:d59f2py749he-default@ff0ffce8246e",
+          "title": "比目魚",
+          "sha256": "a618c03260dc90c214d9315c8ab9267441688f2a636f5ac7aaae41d3fb334009",
+          "unique_within_edition": 10,
+          "net_new_global_segments": 10
+        },
+        {
+          "id": "openguji:d59f2nfmq9kw-default@f6cce27f523c",
+          "title": "續英烈傳",
+          "sha256": "520b75faecbb005759c3c996c136e71c49b7d43bee36e3de8dd135c6f74baf83",
+          "unique_within_edition": 44,
+          "net_new_global_segments": 44
+        },
+        {
+          "id": "openguji:d59f2q2h09og-default@ab6aeb92bd24",
+          "title": "戲中戲",
+          "sha256": "5907471df1f8c77a0c80bb887f7632bdf12da56e529cce707498b085924e78c7",
+          "unique_within_edition": 10,
+          "net_new_global_segments": 10
+        },
+        {
+          "id": "openguji:d59f2mp7xb0h-default@b71842ce3572",
+          "title": "洪秀全演義",
+          "sha256": "bea45b0981d63c581f9b4acfa50e7322ad2145dcc9124f34db97d9a364513e05",
+          "unique_within_edition": 160,
+          "net_new_global_segments": 160
+        },
+        {
+          "id": "openguji:d59f2mp7xb0i-default@77a214f295c4",
+          "title": "新中國未來記",
+          "sha256": "71297d0691e3af6b1658bf7ca16368c16a3137640392d4e5fc254a0cd8a2e3b5",
+          "unique_within_edition": 26,
+          "net_new_global_segments": 26
+        },
+        {
+          "id": "openguji:d59f2nkw7bi9-default@4e9e00952a98",
+          "title": "今古奇觀",
+          "sha256": "010d2a8850e76702d8d4c4014270342f2fc4a8b3aaa17c8ce0e0ed2df994dea9",
+          "unique_within_edition": 217,
+          "net_new_global_segments": 217
+        },
+        {
+          "id": "openguji:d59f2nk78c8w-default@e1926fc5e6d3",
+          "title": "醉醒石",
+          "sha256": "d9194f1d1c60f8991c02614c2fd38551b8ad4ae4a7415e835683d7529e6d641c",
+          "unique_within_edition": 53,
+          "net_new_global_segments": 53
+        },
+        {
+          "id": "openguji:d59fxrwysc8x-default@51dd3b17aebc",
+          "title": "西湖佳話",
+          "sha256": "67a3e85cb531dc98ffd3a0079e0d4ae03122e404b6873c1ab68517c39bca4024",
+          "unique_within_edition": 68,
+          "net_new_global_segments": 68
+        },
+        {
+          "id": "openguji:d59df01avcw0-default@1a63da67f5a9",
+          "title": "紅樓夢",
+          "sha256": "e69b0c6a58a80d7ff3d6efa7cce7849185b3d9baadf92be54e3715d56881c2a7",
+          "unique_within_edition": 401,
+          "net_new_global_segments": 401
+        },
+        {
+          "id": "openguji:d59f2nf8dczk-default@b9268720bd4d",
+          "title": "于少保萃忠傳",
+          "sha256": "08efa1e35e93c9c074d881c90ea836933200239b28859be6415cfaeba3227504",
+          "unique_within_edition": 55,
+          "net_new_global_segments": 55
+        },
+        {
+          "id": "openguji:d59f2nhfce0w-default@5849c7ded413",
+          "title": "醋葫蘆",
+          "sha256": "364b318e5b88b484ccb59a63283bdbec34ab075c284252f41b03d3450d054712",
+          "unique_within_edition": 70,
+          "net_new_global_segments": 70
+        },
+        {
+          "id": "openguji:d59f2pzt6eip-default@859d7e667884",
+          "title": "呂祖全傳",
+          "sha256": "6415f014c421c1c64fff897a89ac9d892aa1d1a75bd7ff1abe6ff6b319df87f5",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2q3jeghs-default@837ff9a62424",
+          "title": "燈草和尚",
+          "sha256": "07c98bf5a6fa358fe6023743a3c27776f24a490d11bc0331c1cee4051a3a0c05",
+          "unique_within_edition": 15,
+          "net_new_global_segments": 15
+        },
+        {
+          "id": "openguji:d59f2nengglf-default@907ca09d6d3a",
+          "title": "唐書志傳",
+          "sha256": "d78d1767f59494beda52c32f766113d8998bbe4692193a673a4487e73f7818bf",
+          "unique_within_edition": 116,
+          "net_new_global_segments": 116
+        },
+        {
+          "id": "openguji:d59f2o2m8hkw-default@0cdbfa864faa",
+          "title": "金鐘傳",
+          "sha256": "1ba1f75cc4c1870f63b8f3553ac1b302dd05c6acfa6584d89b79fa7393faa3ca",
+          "unique_within_edition": 102,
+          "net_new_global_segments": 102
+        },
+        {
+          "id": "openguji:d59f2nik8hky-default@f9e1dbff1d83",
+          "title": "詳刑公案",
+          "sha256": "e87a39df1242e9c4258070c489190d69e9e817844ea3208594c332a1e7755c71",
+          "unique_within_edition": 39,
+          "net_new_global_segments": 39
+        },
+        {
+          "id": "openguji:d59f2q8svi80-default@a05c34d126e4",
+          "title": "黃金世界",
+          "sha256": "46b5c6b3b4ec3dce57e3d1ed2afcb534a7b6eb5eaf31959db250084b2dfd9aa5",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 2
+        },
+        {
+          "id": "openguji:d59f2nhopibl-default@759bb9bb7fca",
+          "title": "禪真後史",
+          "sha256": "bb559d6cf9ba2c15ec73d893ebb8c5869bd7b600d2be66a9a35775c409516cbb",
+          "unique_within_edition": 20,
+          "net_new_global_segments": 20
+        },
+        {
+          "id": "openguji:d59f2ndldibm-default@b7f4c3561619",
+          "title": "廉明奇判公案",
+          "sha256": "cf4d45b7c49a98a69e45f3e702eeb0ac8506e02c065f15ea86b282aaab9b58f3",
+          "unique_within_edition": 44,
+          "net_new_global_segments": 44
+        },
+        {
+          "id": "openguji:d59f2nekyk8x-default@e541e822e2ab",
+          "title": "二十四尊得道羅漢傳",
+          "sha256": "6cd90de2f753ffffab9c3e489d5fda3698f02c24be6ad543ac8d4a9073695162",
+          "unique_within_edition": 28,
+          "net_new_global_segments": 28
+        },
+        {
+          "id": "openguji:d59f2nfxnksg-default@0084c9d3bf75",
+          "title": "檮杌閒評",
+          "sha256": "154ba92642e67aa1a01116128780e060098dbda0c0993caa68d2894dcdae9760",
+          "unique_within_edition": 165,
+          "net_new_global_segments": 165
+        },
+        {
+          "id": "openguji:d59f2mp6zldt-default@28a166f0011a",
+          "title": "臺灣外紀",
+          "sha256": "8c02f12828aa03c9a4d7bbd6d29c4c99f7ca4b99c00cd1c548b4e28b665fb854",
+          "unique_within_edition": 120,
+          "net_new_global_segments": 120
+        },
+        {
+          "id": "openguji:d59f2ngetmgx-default@431fc757cac5",
+          "title": "咒棗記",
+          "sha256": "de8b05ff9610831c9edd0436ef6beda9a4c3fc1f763beedd13bb52679142695c",
+          "unique_within_edition": 22,
+          "net_new_global_segments": 22
+        },
+        {
+          "id": "openguji:d59f2nkacpaa-default@7e55045e1452",
+          "title": "三寶太監西洋記",
+          "sha256": "143ba4137fbc842c27e40a8eed9b96757e8a36863cd6c12efdc8bf32e522e9cc",
+          "unique_within_edition": 344,
+          "net_new_global_segments": 344
+        },
+        {
+          "id": "openguji:d59f2qan1ssg-default@6e25234f5076",
+          "title": "婆羅岸全傳",
+          "sha256": "ed76bd590004d24067581ac0bc773a0bd550896ae050743893aa23c953d05818",
+          "unique_within_edition": 43,
+          "net_new_global_segments": 43
+        },
+        {
+          "id": "openguji:d59fxrvykt8h-default@70b424b85b2b",
+          "title": "花月痕",
+          "sha256": "e406b4fca2df735d88c2ff268a1f45af1d5a8ac1d8c9d45a48c825c9fdc45876",
+          "unique_within_edition": 122,
+          "net_new_global_segments": 122
+        },
+        {
+          "id": "openguji:d59f2ngystfm-default@fcce79e96f10",
+          "title": "飛劍記",
+          "sha256": "ab0cade6f6f7cae7faa35d2a021e4e7b01dbf8d1f40edc8d16a322ab4335c4f1",
+          "unique_within_edition": 21,
+          "net_new_global_segments": 21
+        },
+        {
+          "id": "openguji:d59f2nfretxc-default@0eff7f4f97d6",
+          "title": "警世陰陽夢",
+          "sha256": "c2d5eced28c3c5cd4626a883ba262487fb1c2f67f8a5cfdec26b917ec937573d",
+          "unique_within_edition": 47,
+          "net_new_global_segments": 47
+        },
+        {
+          "id": "openguji:d59f2q2kfvgh-default@9f57dc49aa1f",
+          "title": "風流悟",
+          "sha256": "b231ca44c9763eb1f71450e606d1cdd1ca3ad1fbe4d949658a7d806281b42453",
+          "unique_within_edition": 47,
+          "net_new_global_segments": 47
+        },
+        {
+          "id": "openguji:d59f2nuuuvi8-default@e8952a1ca201",
+          "title": "無聲戲",
+          "sha256": "a576fee34362f925532ab474304f4a47135b8b1cda569dc1a765a0499a6926cc",
+          "unique_within_edition": 64,
+          "net_new_global_segments": 64
+        },
+        {
+          "id": "openguji:d59f2ni8zxmq-default@8ae1db4cd049",
+          "title": "皇明諸司公案",
+          "sha256": "92cf02e56765f8a843379e5b2d61748e1b1be315b7e3eee6d1ebd626bd055345",
+          "unique_within_edition": 45,
+          "net_new_global_segments": 45
+        },
+        {
+          "id": "openguji:d59fxrwp3zep-default@d7c87d5c2a47",
+          "title": "掃迷帚",
+          "sha256": "b4cc832b353ccb3895b5b4b7717fce779bdb3390c7c3085a6f2cfe71c1358cae",
+          "unique_within_edition": 17,
+          "net_new_global_segments": 17
+        },
+        {
+          "id": "openguji:d59f2njxjzes-default@0b14757d6a40",
+          "title": "東度記",
+          "sha256": "b42a7be64b03b8fed633828354d9d5da035514c601ecf2bd723cba7b384a0598",
+          "unique_within_edition": 212,
+          "net_new_global_segments": 212
+        }
+      ]
+    },
+    "openguji-edition-reviewed-fiction": {
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-edition-reviewed-fiction.jsonl",
+      "manifest_sha256": "3a83384a7dd2c3c4485fe3994585ce97919841cfdfee2fba6f27a7e0c84e05fb",
+      "editions": 11,
+      "bytes": 1439649,
+      "within_edition_segment_links": 228,
+      "net_new_global_segments": 227,
+      "records": [
+        {
+          "id": "openguji:d59f2q3qw4xs-default@ca5112056ee9",
+          "title": "吳江雪",
+          "sha256": "2f5fe0a9f0fa69972ec993808285ac37bbdd1d48d118e6e618ef84b3b1d46880",
+          "unique_within_edition": 1,
+          "net_new_global_segments": 1
+        },
+        {
+          "id": "openguji:d59f2pwp47wh-default@32346656fa66",
+          "title": "鶯鶯傳",
+          "sha256": "7d528beb1b710cc68b9627894dbd46444ce765c1831ff08e860f177a031d08fd",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 1
+        },
+        {
+          "id": "openguji:d59f2pvolfy8-default@dc22a357d5b3",
+          "title": "蕉葉帕",
+          "sha256": "783b383b74ee9b2b841a45105decda313e10404da959deb72b3a394cc6042b80",
+          "unique_within_edition": 2,
+          "net_new_global_segments": 2
+        },
+        {
+          "id": "openguji:d59f2ptohm9u-default@c8a77862a439",
+          "title": "新編五代史平話",
+          "sha256": "2630db3439f6369ec5b50d28ce5cc4f207c6331c10e4a207253eb118ac93ceaf",
+          "unique_within_edition": 37,
+          "net_new_global_segments": 37
+        },
+        {
+          "id": "openguji:d59f2moz6nsx-default@f49066fe3fd5",
+          "title": "逸史",
+          "sha256": "e9fd148ced73d83a395441632bb6df6b21455c8a2cedd06ba6d69e4ef79b5331",
+          "unique_within_edition": 4,
+          "net_new_global_segments": 4
+        },
+        {
+          "id": "openguji:d59f2q8ufoqp-default@b1b4797a11ab",
+          "title": "五美緣",
+          "sha256": "0d9cf472368bf4df0cc2d78e2b3886daa7843838d2b40d895c7af37c60bf96aa",
+          "unique_within_edition": 90,
+          "net_new_global_segments": 90
+        },
+        {
+          "id": "openguji:d59f2pvicow0-default@5db1c398e760",
+          "title": "月明和尚度柳翠",
+          "sha256": "b1f44da230f4bb804d27977a1aa40f5c5ad9c7c6661a40daf6a0ddde15836c7d",
+          "unique_within_edition": 7,
+          "net_new_global_segments": 7
+        },
+        {
+          "id": "openguji:d59f2puhiozl-default@c38f8b4a9d4a",
+          "title": "大宋宣和遺事",
+          "sha256": "a2f7a89e998868b8213760e5cf2046c531f220d2ded7db69d6e125eda6e56b72",
+          "unique_within_edition": 33,
+          "net_new_global_segments": 33
+        },
+        {
+          "id": "openguji:d59f2q8hbpj4-default@d713620efae2",
+          "title": "碧玉樓",
+          "sha256": "c0e386e4f5ed654e42af2b03b8421931776b84c7fafd8d8fee4d5f2dc6980156",
+          "unique_within_edition": 11,
+          "net_new_global_segments": 11
+        },
+        {
+          "id": "openguji:d59f2q55rtvk-default@11d510d93846",
+          "title": "金蘭筏",
+          "sha256": "eaf823b647492042c7f6f41266e465836e92af324f61e73733f3c08436849a9f",
+          "unique_within_edition": 3,
+          "net_new_global_segments": 3
+        },
+        {
+          "id": "openguji:d59f2pxtdtz5-default@bc32ce8ec3f4",
+          "title": "杏花天",
+          "sha256": "1839b6bee1ddb58dc5a2429ffb19be7fd9a421ab131ad13e046ef0bd2838012b",
+          "unique_within_edition": 38,
+          "net_new_global_segments": 38
+        }
+      ]
+    }
+  },
+  "worker": {
+    "service": "org.cmlbench.corpus-worker",
+    "observed_pid": 2784,
+    "phase": "waiting_for_candidates",
+    "queue": "dataset_sources/work/pipeline/imports/literary-zh-reviewed.jsonl",
+    "queue_sha256": "5df7b22b6f4ba9c210a6951684df6185c0a4e1db39e662bc0ce355486cd20438",
+    "database": "dataset_sources/work/pipeline/segments.sqlite3",
+    "database_counter_check": "source manifest asset hash, production edition asset hash, distinct segment links per edition, global SQLite counters and publicable worker snapshot compared"
+  },
+  "gutenberg_original_packages": {
+    "rights_report": "dataset_sources/reports/gutenberg-zh-dashboard-rights-2026-12-02.json",
+    "rights_report_sha256": "8e56b8aedbcb737329bea8ac051e50c2bf069212ef53faebdd1011b105ee72dd",
+    "legacy_packages_with_separately_verified_complete_distribution_bytes": [
+      "gutenberg:23914",
+      "gutenberg:24068",
+      "gutenberg:24170",
+      "gutenberg:25214",
+      "gutenberg:27092",
+      "gutenberg:27184",
+      "gutenberg:27330",
+      "gutenberg:27332",
+      "gutenberg:52278",
+      "gutenberg:56202"
+    ],
+    "notes": "Ten originally selected historical mirror files lack a complete license footer. Production research text matches a verified complete provider package after optional removal of one provider closing line. Original ingestion hashes are preserved. Public display remains subject to the separate edition review."
+  },
+  "availability": "Only the admitted source batches and the cached catalog are exhausted. The remaining gap requires new authenticated in-scope literature. Cross-edition variants can share works; dataset research totals do not certify unique works or benchmark release.",
+  "gutenberg_additional_catalog_comparison": {
+    "url": "https://gutenberg.pglaf.org/cache/epub/feeds/pg_catalog.csv.gz",
+    "last_modified": "Sun, 08 Nov 2026 22:43:51 GMT",
+    "etag": "\"6af0fb27-557c9a\"",
+    "rows": 79769,
+    "chinese_any_language": 444,
+    "added_chinese_ids": [],
+    "removed_chinese_ids": [],
+    "transport_sha256": "66847ed72335833379699bd2c3d0ae1c1180521c43d405a7ab9b28e28e1afd8e",
+    "sha256": "8c06ec1c46751dc184b640b8a8ed5842c873ae3b621d575f8e76837f12f33eb6"
+  },
+  "openguji_inventory": {
+    "phase": "inventory_complete",
+    "updated": "2026-12-01T16:40:17.413799+00:00",
+    "commit": "5ae404c08d7bee37ee6f3629633b99419dd99106",
+    "repository": "https://github.com/open-guji/book-text.git",
+    "manifest_count": 8698,
+    "versions": 11301,
+    "license_counts": {
+      "CC BY-SA 4.0": 11031,
+      "来自网络，版权未知": 47,
+      "CC BY-NC-SA 4.0": 223
+    },
+    "structurally_complete_transcriptions_with_declared_CC": 11003,
+    "inventory": "dataset_sources/work/open-source-candidate-review/openguji-editions.jsonl",
+    "inventory_sha256": "5cb74dd225bfd1997da5abd0f94f682a62d093df0de60fdd6964e775edc0c944",
+    "net_new_segments_from_inventory": 0,
+    "note": "One row per provider version. A catalog entry or declared license does not establish narrative genre, usable content, original/digital rights or novelty."
+  },
+  "openguji_literary_selection": {
+    "commit": "5ae404c08d7bee37ee6f3629633b99419dd99106",
+    "selected": 155,
+    "accepted": 151,
+    "rejections": [
+      {
+        "title": "花神三妙傳",
+        "reason": "short_or_stub_chapter"
+      },
+      {
+        "title": "繪芳錄",
+        "reason": "weak_narrative"
+      },
+      {
+        "title": "綺樓重夢",
+        "reason": "weak_narrative"
+      },
+      {
+        "title": "風月夢",
+        "reason": "weak_narrative"
+      }
+    ]
+  },
+  "openguji_work_coverage": {
+    "unit": "received edition or subset of an edition; the index chapter count only establishes full capture of that listed source version",
+    "example": {
+      "title": "終須夢",
+      "included_source_pages": 1,
+      "included_scope": "第一回",
+      "included_characters": 2824,
+      "bibliographic_measure": "四卷十八回",
+      "edition_scope": "partial work",
+      "critical_note": "Do not count captured source versions as complete works."
+    }
+  },
+  "source_span_locator_repair": {
+    "checked": "2026-12-01T16:58:02.142114+00:00",
+    "versions_verified": 167,
+    "touched": [
+      {
+        "id": "shiqu:honglou@4dbe192e89b8",
+        "links_repaired": 418,
+        "all_links": 418
+      },
+      {
+        "id": "openguji:d59f2mp9sq9s-default@951da44e7acb",
+        "links_repaired": 24,
+        "all_links": 24
+      },
+      {
+        "id": "openguji:d59f2mpf3ri8-default@8208316e5e77",
+        "links_repaired": 50,
+        "all_links": 50
+      }
+    ],
+    "counters_preserved": {
+      "validated_research_segments": 6142977,
+      "benchmark_ready_segments": 0
+    }
+  },
+  "openguji_future_bibliographic_candidates": {
+    "catalog": "孫楷第《中國通俗小說書目》 in OpenGuji book-index",
+    "metadata_commit": "d4119e760dfbf9fecbefeb67f59536209b9bda9a",
+    "work_metadata_records_verified": 8684,
+    "candidate_artifact": "dataset_sources/work/open-source-candidate-review/openguji-novel-bibliography-candidates.jsonl",
+    "candidate_artifact_sha256": "7cf562b4e2ef32c7b70bf3e92e73b61f0c6b38ab4f4a6c8b90758be8aa83b3a2",
+    "versions_by_status": {
+      "openguji_recorded": 141,
+      "pending_edition_and_rights_review": 64,
+      "previously_selected_or_other_source_review": 13
+    },
+    "requirements": "Per-edition original and digital rights, real transcribed text, actual bibliographic/section coverage, no duplication of the already-published source, and successful globally deduplicated production processing.",
+    "status_note": "The initial 64-item backlog is resolved by the following edition-level review. Discovery counts do not contribute to the segment metric."
+  },
+  "recovered_transient_rejections": {
+    "records": 25,
+    "error": "asset_sha256_mismatch",
+    "recovery": "Original immutable raw TEI and original receipt restored and verified before retry. All original 137 hashes matched both SQLite and the original queue; no segment links existed on any retried record, and completed rows were not reprocessed."
+  },
+  "validated_source_span_alignment": {
+    "by_manifest": {
+      "openguji-fiction": {
+        "segment_occurrences": 14651,
+        "block_character_ranges": 151331,
+        "verified_editions": 151
+      },
+      "kanripo-fiction": {
+        "segment_occurrences": 1033,
+        "block_character_ranges": 13713,
+        "verified_editions": 17
+      },
+      "shiqu-fiction": {
+        "segment_occurrences": 4137,
+        "block_character_ranges": 53494,
+        "verified_editions": 16
+      },
+      "gutenberg-zh-supplement": {
+        "segment_occurrences": 967,
+        "block_character_ranges": 7654,
+        "verified_editions": 26
+      },
+      "openguji-bibliography-admitted-fiction": {
+        "segment_occurrences": 3335,
+        "block_character_ranges": 33899,
+        "verified_editions": 42
+      },
+      "openguji-edition-reviewed-fiction": {
+        "segment_occurrences": 228,
+        "block_character_ranges": 2481,
+        "verified_editions": 11
+      }
+    },
+    "checked_at": "2026-12-01T17:18:02.289276+00:00",
+    "scope": "Every accepted segment occurrence of the current source manifests; full text, normalized global SHA, ordinal, every original block/half-open character range checked."
+  },
+  "genre_scope_corrections": [
+    {
+      "id": "openguji:d59f2mpi84xu-default@07a30b7963ca",
+      "category": "travel_prose",
+      "reason": "現有修訂是記西湖時、地、墅、物的遊覽隨筆，與四卷十六回同名小說不同。",
+      "backup_sha256": "801ff57031f280557c993dfafaae768d69fa8d35b1336751c812e3c296633ad5",
+      "original_first_seen_segments": 1,
+      "other_edition_links": 0,
+      "research_segments_now": 0,
+      "catalog_only": true
+    },
+    {
+      "id": "openguji:d59f2njzqmtd-wikisource-2@0878e8ecbf97",
+      "category": "literary_commentary",
+      "reason": "現有修訂收悟一子百回評點，未收《西遊記》敘事正文。",
+      "backup_sha256": "4127d11b0705214107d199d080ba2aca3e3e44b5cf3cb0c1a64c4492f34c0de6",
+      "original_first_seen_segments": 90,
+      "other_edition_links": 0,
+      "research_segments_now": 0,
+      "catalog_only": true
+    }
+  ],
+  "catalog_versions_added_including_metadata_only": 265,
+  "production_distinct_reconciliation": {
+    "rows_in_segments": 6146539,
+    "sum_of_per_record_first_seen": 6146539,
+    "openguji_source_unique_rows": 18213,
+    "openguji_source_unique_counter": 18213
+  },
+  "openguji_64_candidate_outcomes": {
+    "receipt": "dataset_sources/work/open-source-candidate-review/openguji-64-genre-and-extent-review.json",
+    "sha256": "c43f10d867e65d47847afc512c9954520df8b0badeb5cd3f76f96bcfb081a55d",
+    "in_scope": 53,
+    "title_collisions_quarantined": 2,
+    "other_refusals_or_source_overlap": 9,
+    "pending_in_this_batch": 0
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 480402210816,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-12; saved HTML explicitly reused from 2026-11-07",
+    "observations": [
+      "Version II fixed download confirmed",
+      "CC BY3.0 DE TextGrid/Editura attribution confirmed",
+      "Known conversion and boundary issues require individual audit"
+    ]
+  },
+  "run_started_at": "2026-11-12T03:44:22.113762+00:00",
+  "time": "2026-11-12T03:44:31.631731+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261112-t20tsa7e",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg742",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg742",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/b6063f94e40ee01fc70cd756efc32e710fd98154b4640bb02402e9eb1535af65.xml",
+      "sha256": "ed61aa3e0858157fc93a60822b90c57aaaa505c2bf979095d803e9ed1c4f70ab",
+      "bytes": 65271,
+      "xml_id": "tg742",
+      "title": "Die Both Shatters",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "3b153745b734cd26636fdf77763cb1b6f103d737ddc0722f2dbef099a4e4a68b",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die Both Shatters",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg747",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg747",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/71c2829d19151e0bdc6da4816254bbad210a33bf9b38696cc1fd2471a2b05044.xml",
+      "sha256": "53453951111551e9a297f75692f1a36f75e8736471db4c8564cd42811b72661e",
+      "bytes": 20911,
+      "xml_id": "tg747",
+      "title": "Das Hamaïl",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "793ba2a00be8cf3b7a0e0be81c8f5cd7b0d62daa99736bc4b6bf9603129737f4",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Das Hamaïl",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg742",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die Both Shatters",
+      "front_title_genre": "Die Both Shatters Ein Abenteuer aus dem »wilden Westen« von Karl Hohenthal",
+      "parts": [
+        "1.",
+        "2."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. I. Die Prairie schob sich busenähnlich in den zurücktretenden Urwald hinein, und am äußersten Rande dieser »Bucht,« wie die Jäger dergleichen Orte nennen, hatte die Gesellschaft, zu welcher ich gehörte, ihr Lager aufgeschlagen, um für einige Tage von den gehabten Anstrengungen auszuruhen und bei dieser Gelegenheit einiges »Fl",
+          "middle": "n Busen, Niemand kannte ihren eigentlichen Namen, Niemand wußte woher sie stammten, aber Jeder wußte irgend ein außerordentliches Abenteuer von ihnen zu erzählen. Sie waren die furchtbarsten Feinde der Indianer, und obgleich kein Fremder ihren Lagerplatz betreten hatte, sagte man sich doch, daß dort mehr Nuggets (größere Waschgo",
+          "closing": "denn unser Vorsprung war zu groß. Folgt schnell, Ihr habt Euch getäuscht!« Ich ritt hinter ihnen her, machte mich aber schußfertig und blickte fleißig zurück. Da sich jedoch nicht das geringste Verdächtige bemerken ließ, so beruhigte ich mich in dem Gedanken, daß mir nur meine aufgeregte Phantasie jenes Gesicht vorgemalt habe. –"
+        },
+        {
+          "part": "2.",
+          "opening": "2. II. Das Bett des Baches war hart und felsig, so daß nicht der mindeste Eindruck eines Pferdehufes zurückblieb. Der Wald wurde dichter und immer dichter, trat vollständig bis an das Wasser heran und war so mit Unterholz bestanden, daß sich kein offenes Plätzchen finden ließ, an welchem wir hätten landen können. So ritten wir w",
+          "middle": "ll der Schrei des Prairiehuhnes und gleich darauf ein Schuß. Er sprang auf, trat zur Thür und öffnete sie durch eine mir unsichtbare Vorrichtung. Mehrere Schüsse krachten. Auch ich eilte an den Eingang und kam gerade zur rechten Zeit, um die Wilden in hellen Haufen vom Bache aus auf die Lichtung dringen zu sehen. Das Gesicht, we",
+          "closing": "dets nicht bereuen; denn auf dem Wege da hinunter gibts noch verteufelt viel Rothhäute, und ich schätze, daß sogar die ›Both Shatters‹ da die Büchsen der ›two Sams‹ gebrauchen können!« »Gebrauchen können!« nickte Sam Thin bedächtig, indem er eine höchst zufriedene Miene machte, auch ferner bei seinem Kolonel bleiben zu können. –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. I. Die Prairie schob sich busenähnlich in den zurücktretenden Urwald hinein, und am äußersten Rande dieser »Bucht,« wie die Jäger dergleichen Orte nennen, hatte die Gesellschaft, zu welcher ich gehörte, ihr Lager aufgeschlagen, um für einige Tage von den gehabten Anstrengungen auszuruhen und bei dieser Gelegenheit einiges »Fleisch zu machen.« Es war uns auch gelungen, an eine Büffelheerde heran",
+      "closing": "willst, so gehst Du mit!« »Thank you, Sir! Und Sam Thin, das alte Coon?« »Soll auch mit, denn Ihr Beide gehört ja zusammen.« »Heigh-day, so ists richtig, Kolonel; Ihr werdets nicht bereuen; denn auf dem Wege da hinunter gibts noch verteufelt viel Rothhäute, und ich schätze, daß sogar die ›Both Shatters‹ da die Büchsen der ›two Sams‹ gebrauchen können!« »Gebrauchen können!« nickte Sam Thin bedächtig, indem er eine höchst zufriedene Miene machte, auch ferner bei seinem Kolonel bleiben zu können. –",
+      "edition_metadata": "Die Both Shatters May, Karl: Element 00370 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Ein Abenteuer aus dem »wilden Westen« von Karl Hohenthal. In: Für alle Welt! Illustrirtes Hausblatt. 5. Jg. Heft 27. Nr. 53–54. S. 837–839 u. 850–853. – Stuttgart: Göltz und Rühling (1882). Reprint in: Für alle Welt! Einführung von Erich Heinemann. Hamburg: Karl-May-Gesellschaft 1977. Die Both Shatters. Ein Abenteuer aus dem »wilden Westen« von Karl Hohenthal. In: Für alle Welt! Illustrirtes Hausblatt. 5. Jg. Heft 27. Nr. 53–54. S. 837–839 u. 850–853. – Stuttgart: Göltz & Rühling (1882). May, Karl 837- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Karl Hohenthal retained literally; original periodical 1882 and 1977 reprint; editorial and jurisdiction review pending",
+      "figures_excluded_from_blocks": [],
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg747",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Das Hamaïl",
+      "front_title_genre": "",
+      "parts": [
+        "text"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "text",
+          "opening": "Das Hamaïl Zwischen Bir el asuad und Ain tajib schwebte einer jener Sakrfalken, welche von den Beduinen vorzugsweise gern zur Jagd abgerichtet werden, hoch oben in der Luft. Seinen scharfen Augen wurde es nicht schwer, zwei Reiterzüge zu erkennen, welche in wohl stundenweiter Entfernung voneinander dem gleichen Ziele zuzustreben",
+          "middle": "andere Kostbarkeiten nach Bornu bringen wollen. Sie sind begleitet von sieben Beni Riah, welche wir nicht zu töten brauchen, weil sie sich nicht verteidigen werden. Von Temissa habe ich sie über Wau gerade in die Wüste geführt und dir nach dem Duar (Lager) Nachricht geben lassen. Jetzt schlafen sie am Bir Fetna (Brunnen der Akaz",
+          "closing": "akilah ya Scheik – ich bin der Beschützte, o Herr!« »Dakilah ya Scheik!« – riefen auch alle seine Gefährten. »Ja, ihr seid die Beschützten!« antwortete der Räuber. »Ihr seid unsere Brüder. Das Hamaïl hat euch vom Tode errettet, und nun sagen wir euch den Gruß: Alah wa sahla wa marhaba – ihr sollt uns alle willkommen sein! – – –«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Das Hamaïl Zwischen Bir el asuad und Ain tajib schwebte einer jener Sakrfalken, welche von den Beduinen vorzugsweise gern zur Jagd abgerichtet werden, hoch oben in der Luft. Seinen scharfen Augen wurde es nicht schwer, zwei Reiterzüge zu erkennen, welche in wohl stundenweiter Entfernung voneinander dem gleichen Ziele zuzustreben schienen. Der im Osten sich südwärts bewegende Zug schien eine Kafila",
+      "closing": " die erschrockenen Glieder der Handelskarawane innerhalb der Umwallung. Der Kaufmann erkannte die Gefahr, aus welcher ihn nur dieses Wort erretten konnte. Er sagte es: »Dakilah ya Scheik – ich bin der Beschützte, o Herr!« »Dakilah ya Scheik!« – riefen auch alle seine Gefährten. »Ja, ihr seid die Beschützten!« antwortete der Räuber. »Ihr seid unsere Brüder. Das Hamaïl hat euch vom Tode errettet, und nun sagen wir euch den Gruß: Alah wa sahla wa marhaba – ihr sollt uns alle willkommen sein! – – –«",
+      "edition_metadata": "Das Hamaïl May, Karl: Element 00373 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. 1. Jg. Nr. 19. S. 278–279. – Berlin, Stuttgart: W. Spemann (1887). Reprint in: Der Schwarze Mustang. Anhang: Die kleineren »Kamerad«-Erzählungen von Karl May. Einführung von Erich Heinemann. Hamburg: Karl-May-Gesellschaft 1991. Das Hamaïl. In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. 1. Jg. Nr. 19. S. 278–279. – Berlin, Stuttgart: W. Spemann (1887). May, Karl 278- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; original periodical 1887 and 1991 reprint; editorial and jurisdiction review pending; figure caption excluded by existing explicit figure rule",
+      "figures_excluded_from_blocks": [
+        "»Das ist das Hamaïl meines Vaters.«"
+      ],
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg788",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Erzgebirgische Dorfgeschichten",
+      "reason": "bibliographic_metadata_in_body_and_mismatched_header_edition; refuse_whole_unit",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 30,
+      "front_opening": "Erzgebirgische Dorfgeschichten",
+      "edition_metadata": "Erzgebirgische Dorfgeschichten May, Karl: Element 00394 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek • Erzgebirgische Dorfgeschichten Die »Umm ed Dschamahl«. Reiseerzählung von Dr. Karl May. In: Regensburger Marien-Kalender für das Jahr des Heiles 1899. 34. Jg. Sp. 171–200. – Regensburg, New York, Cincinnati: Friedrich Pustet (1898). May, Karl 3- Cincinnati other",
+      "body_closing": "rschweigen, ganz selbstverständlich aus Rücksicht auf – – – die Exzellenz. Als dann der Herr Lehrer noch eine kurze Zeit mit der Mutter und dem Herzle allein am Tische saß, fiel der ersteren das Paketchen ein, welches der Musterwirt für ihn geschickt hatte. Sie holte und gab es ihm. Er öffnete es. Es enthielt die Postquittungen. Aber es lag ein Zettel dabei, auf welchem folgendes geschrieben stand: »Diese Quittungen hat die Rosalia dem Herzle heimlich aus dem offenen Kasten genommen. Nun wissen Sie, Herr Lehrer, wessen Geschöpf Sie sind, das Geschöpf der Liebe, der Sie mit Stolz und gutem Gewissen danken können. Gott segne diese Liebe!« – – –",
+      "body_parts": [
+        "Vorwort",
+        "Sonnenscheinchen",
+        "Das Geldmännle"
+      ],
+      "body_part_openings": [
+        "Vorwort […] Radebeul, im Mai 1903. Karl May. In: Erzgebirgische Dorfgeschichten. Karl Mays Erstlingswerke. Autorisierte Ausgabe. Band I. – Dresden-Niedersedlitz: Belletristischer Verlag (1903). S. [III–IV]. Reprint in: Erzgebirgische Dorfgeschichten von Karl May. Reprint der ersten Buchausgabe mit einem Nachwort zur Werkgeschichte von Christoph F. Lorenz. Hrsg. von Lothar u. Bernhard Schmid. Bamberg: Karl-May-Verlag 1996. Vorwort Komm, lieber Leser, komm! Ich führe Dich hinauf in das Gebirge. Du kannst getrost im Geiste mit mir gehen. Der Weg ist mir seit langer Zeit bekannt. Ich baute ihn vor nun fast dreissig Jahren, und Viele, Viele kamen,",
+        "Sonnenscheinchen In: Erzgebirgische Dorfgeschichten. Karl Mays Erstlingswerke. Autorisierte Ausgabe. Band I. – Dresden-Niedersedlitz: Belletristischer Verlag (1903). S. 1–47. Reprint in: Erzgebirgische Dorfgeschichten von Karl May. Reprint der ersten Buchausgabe mit einem Nachwort zur Werkgeschichte von Christoph F. Lorenz. Hrsg. von Lothar u. Bernhard Schmid. Bamberg: Karl-May-Verlag 1996. Sonnenscheinchen Der Herr Major fuhr durch das Dorf. Die Frau Major saß neben ihm. Und auch das ›Majörle‹ war dabei, das kleine. Man kannte den Herrn Major im ganzen Orte, und einen Einzigen ausgenommen, hatte ihn jedermann lieb. Er gehörte zu jenen im Die",
+        "Das Geldmännle 1. In: Erzgebirgische Dorfgeschichten. Karl Mays Erstlingswerke. Autorisierte Ausgabe. Band I. – Dresden-Niedersedlitz: Belletristischer Verlag (1903). S. 439–648. Reprint in: Erzgebirgische Dorfgeschichten von Karl May. Reprint der ersten Buchausgabe mit einem Nachwort zur Werkgeschichte von Christoph F. Lorenz. Hrsg. von Lothar u. Bernhard Schmid. Bamberg: Karl-May-Verlag 1996. I. Es war ein ganz, ganz, ganz kleines Bergle. An dem lag ein ganz, ganz, ganz kleines Gärtle. Und obendrauf stand ein ganz, ganz, ganz kleines Häusle. Aber das Kleinsein schadet nichts, denn vor dem Herrgott sind die Allerkleinsten oft die Allergrößte"
+      ],
+      "footnotes_containers": 0,
+      "note_count": 0,
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-12",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-12. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg742",
+      "title": "Die Both Shatters",
+      "source_internal_new_segments": 20,
+      "quality_rejections": {
+        "short_segment": 1
+      },
+      "source_block_count": 178
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg747",
+      "title": "Das Hamaïl",
+      "source_internal_new_segments": 5,
+      "quality_rejections": {},
+      "source_block_count": 55
+    }
+  ],
+  "temporary_validated_research_segments": 25,
+  "existing_global_exact_overlap_at_audit": 21,
+  "potential_new_global_segments_at_audit": 4,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121921,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-12T03:44:58.802819+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "310f39c566109668935cb704e96e2c2b67be5a574caadcbf9b0ee4bd582204f2",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373294,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "e6bcfd1d6b03fb66723b0f32ed8daef1b93f868f1c6af2b9db1baa050f17ace5",
+      "full-tests.log": "fa526c71bc91b2724bf4c9f2389b6d39c8358f12d2d6af3c15ca13d68313a85f"
+    }
+  },
+  "free_bytes_at_publication": 479270752256,
+  "source_manifest_receipt_count_after": 24,
+  "live_import_verified_at": "2026-11-12T03:46:07.570787+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg742",
+      "state": "complete",
+      "valid_segments": 20,
+      "new_segments": 3,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg747",
+      "state": "complete",
+      "valid_segments": 5,
+      "new_segments": 1,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121925,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 4,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "bbab5d145965f8c423932debf6568c96dd95264dfabbb709db072cca9625f108",
+    "publish_batch.py": "4d3750ea7851139adfb9ea836d168474c00daaf9481f0ef94ccd1c6f896188c7",
+    "finalize_batch.py": "51176d613c657c947a3f3b931fa91ca40f532081188b768b896617c496a7a3b5"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-12T03:46:07.571330+00:00",
+  "free_bytes_after_run": 479339638784,
+  "completion_poll_note": "Initial read-only completion check occurred while the worker had not completed both queue records; subsequent check passed. No production mutation or retry was performed."
+}

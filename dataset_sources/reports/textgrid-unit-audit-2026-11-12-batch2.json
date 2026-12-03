@@ -1,0 +1,312 @@
+{
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 502971363328,
+  "official_page_recheck": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "method": "web.open successful primary-source README on 2026-11-12; saved HTML explicitly reused from 2026-11-07",
+    "observations": [
+      "Version II fixed download confirmed",
+      "CC BY3.0 DE TextGrid/Editura attribution confirmed",
+      "Known conversion and boundary issues require individual audit"
+    ]
+  },
+  "run_started_at": "2026-11-12T15:50:29.254733+00:00",
+  "time": "2026-11-12T15:51:13.196947+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261112-batch2-ek0zboqb",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg748",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg748",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/f95e3ff30fb82c989b849c633dbd2a7323579f1d6dce210c27d5b4d0f3be00f4.xml",
+      "sha256": "4e731fefba3ece25965a942f8a839cf78099274fe2b02967895b0453abe66cac",
+      "bytes": 30349,
+      "xml_id": "tg748",
+      "title": "Ein Phi-Phob",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "6a43bf280856211a094a42d5a2d973ad20a4913272dbf31c07483b70b4dba1b6",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Phi-Phob",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg757",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg757",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/53fffc8cb31d9ede2bf2a3a7e1049a979f66eb7b88ee684b9825cb7f52b7d060.xml",
+      "sha256": "7a3f39df658ca0319556ed5516accc180fbcf5abd338fb36ed8b9b0c5998fea8",
+      "bytes": 31993,
+      "xml_id": "tg757",
+      "title": "Die beiden Kulledschi",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "c83c76288be11661de53f4cc0b36a39a433d80f98a218078a48a4e846dce08ac",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die beiden Kulledschi",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg748",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Phi-Phob",
+      "front_title_genre": "",
+      "parts": [
+        "text"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "text",
+          "opening": "Ein Phi-Phob Am östlichen Ufer des Pjamelan, eines Armes des Irawaddi, steht ein berühmter Banyanenbaum. Er hat weit über hundert größere und gegen ein halbes tausend kleinere Stämme. Glänzende Lorbeer- und vielästige Myrtengewächse stehen neben breitblätterigen Pisangs und feinrispigen Bambusrohren in seinem Schatten. Behende A",
+          "middle": "d antwortete zustimmend: »Das ist gut! Ich werde noch mehr als du dafür sorgen, daß du sie nicht umsonst bei dir trägst. Also vorwärts jetzt!« Der nun verstärkte Zug setzte sich wieder in Bewegung, die drei Begleiter des Hoeï voran. Dieser aber schritt als letzter hinter dem Chinesen. Als die Dhunatilgruppe passiert worden war, ",
+          "closing": "nen, über den Gurdschunbaum zurück und war im nächsten Augenblick zwischen den Stämmen der Dhunatilgruppe verschwunden. »Tien-pen-tse – o himmlischer Zopf!« sagte der weißbauchige Lao. »Da läuft er hin und hat den Phi-Phob im Leibe! Möge es allen Dieben so ergehen wie ihm!« »Yes, yes!« lachte Mr. Shower, seine Uhr einsteckend. –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Ein Phi-Phob Am östlichen Ufer des Pjamelan, eines Armes des Irawaddi, steht ein berühmter Banyanenbaum. Er hat weit über hundert größere und gegen ein halbes tausend kleinere Stämme. Glänzende Lorbeer- und vielästige Myrtengewächse stehen neben breitblätterigen Pisangs und feinrispigen Bambusrohren in seinem Schatten. Behende Affen und bunte Eichhörnchen jagen sich an den Adventivwurzeln oder an ",
+      "closing": "tiefste Verneigung und rief: »Tsching-leao – lebt wohl! I-lu-fu-sing – möge euch der Stern des Glücks auf eurer Reise begleiten!« Dann eilte er zu gleichen Beinen von dannen, über den Gurdschunbaum zurück und war im nächsten Augenblick zwischen den Stämmen der Dhunatilgruppe verschwunden. »Tien-pen-tse – o himmlischer Zopf!« sagte der weißbauchige Lao. »Da läuft er hin und hat den Phi-Phob im Leibe! Möge es allen Dieben so ergehen wie ihm!« »Yes, yes!« lachte Mr. Shower, seine Uhr einsteckend. –",
+      "edition_metadata": "Ein Phi-Phob May, Karl: Element 00374 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. 1. Jg. Nr. 21. S. 310–313. – Berlin, Stuttgart: W. Spemann (1887). Reprint in: Der Schwarze Mustang. Anhang: Die kleineren »Kamerad«-Erzählungen von Karl May. Einführung von Erich Heinemann. Hamburg: Karl-May-Gesellschaft 1991. Ein Phi-Phob. In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. 1. Jg. Nr. 21. S. 310–313. – Berlin, Stuttgart: W. Spemann (1887). May, Karl 310- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; original periodical 1887 and 1991 reprint; editorial and jurisdiction review pending; explicit figure caption excluded by existing figure rule",
+      "narrative_paragraphs_reviewed": 64,
+      "narrative_review": "Read all 64 narrative paragraphs: encounter, missing watch, false accusation, discovery and resolved ending; humorous third-person fictional narrative",
+      "figures_excluded_from_blocks": [
+        "»Die beiden Engländer und die Laos folgten langsamer und vorsichtiger, - -«"
+      ],
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    },
+    {
+      "xml_id": "tg757",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Die beiden Kulledschi",
+      "front_title_genre": "",
+      "parts": [
+        "text"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "text",
+          "opening": "Die beiden Kulledschi Bekanntlich gibt es in Aegypten kein andres Trinkwasser als dasjenige, welches man aus dem Nile schöpft. Es ist so lau, daß man es vor dem Genusse abkühlen muß. Dies geschieht dadurch, daß man es in poröse Thongefäße füllt, durch deren Wände es langsam sickert. Die dadurch hervorgerufene Verdunstung bewirkt",
+          "middle": "tere kaufte über fünfhundert echte Ballasi und dazu die billigen Palmfasernetze, welche zur Herstellung des Floßes nötig waren. Diese Ausgabe verschlang die ganze Barschaft, welche er besaß. Er wollte das Floß, welches auf die einfachste Weise hergerichtet wurde, wie gewöhnlich ganz allein nach Kairo steuern, doch kaufte der Eff",
+          "closing": "von gesprochen. Er hat nichts zu fordern, und der Khedive hat die Waren erhalten. Was in deinen Krügen steckt, ist dein Eigentum. Sadok Omar wollte dich verderben; dieses Geld aber wird das Gegenteil bewirken. Wende es gut an und bleib ehrlich wie bisher; dann wird Allah dich stets so behüten, wie er dich in Ballas behütet hat.«"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Die beiden Kulledschi Bekanntlich gibt es in Aegypten kein andres Trinkwasser als dasjenige, welches man aus dem Nile schöpft. Es ist so lau, daß man es vor dem Genusse abkühlen muß. Dies geschieht dadurch, daß man es in poröse Thongefäße füllt, durch deren Wände es langsam sickert. Die dadurch hervorgerufene Verdunstung bewirkt, daß es bedeutend frischer und also auch wohlschmeckender wird. Topff",
+      "closing": "nis mache. Ich habe in einem meiner Krüge Geld, viel Geld gefunden und weiß nicht – –« »Still!« fiel ihm der Effendi lächelnd in die Rede. »Sadok Omar hat beim Verhöre davon gesprochen. Er hat nichts zu fordern, und der Khedive hat die Waren erhalten. Was in deinen Krügen steckt, ist dein Eigentum. Sadok Omar wollte dich verderben; dieses Geld aber wird das Gegenteil bewirken. Wende es gut an und bleib ehrlich wie bisher; dann wird Allah dich stets so behüten, wie er dich in Ballas behütet hat.«",
+      "edition_metadata": "Die beiden Kulledschi May, Karl: Element 00383 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. [Jahrgangstitel: Der Gute Kamerad. Spemanns Illustriertes Knaben-Jahrbuch]. 5. Jg. Nr. 50. S. 694–699. – Berlin, Stuttgart: W. Spemann (1891). Reprint in: Der Schwarze Mustang. Anhang: Die kleineren »Kamerad«-Erzählungen von Karl May. Einführung von Erich Heinemann. Hamburg: Karl-May-Gesellschaft 1991. Die beiden Kulledschi. In: Der Gute Kamerad. Spemanns Illustrierte Knaben-Zeitung. [Jahrgangstitel: Der Gute Kamerad. Spemanns Illustriertes Knaben-Jahrbuch]. 5. Jg. Nr. 50. S. 694–699. – Berlin, Stuttgart: W. Spemann (1891). May, Karl 694- Stuttgart other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front is absent or contains only title/genre/attribution; explicit figure caption excluded by existing extractor; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; original periodical 1891 and 1991 reprint; editorial and jurisdiction review pending; explicit figure caption excluded, integrated narrator illustration discussion retained in its original narrative position",
+      "narrative_paragraphs_reviewed": 55,
+      "narrative_review": "Read all 55 narrative paragraphs: two rival merchants, smuggling plot, exposure and epilogue; narrator explicitly calls this an Erzaehlung; integrated illustration descriptions are original prose and retained",
+      "figures_excluded_from_blocks": [
+        "Topffloß auf dem Nil."
+      ],
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review"
+    }
+  ],
+  "refused_candidates": [
+    {
+      "xml_id": "tg758",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Oelbrand",
+      "reason": "footnotes_container_heading_leaks_into_body_blocks; refuse_whole_unit",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "front_chars": 57,
+      "front_opening": "Ein Oelbrand Erzählung aus dem fernen Westen von Karl May",
+      "edition_metadata": "Ein Oelbrand May, Karl: Element 00384 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erzählung aus dem fernen Westen von Karl May. In: Das Neue Universum. Die interessantesten Erfindungen und Entdeckungen auf allen Gebieten. Ein Jahrbuch für Haus und Familie, besonders für die reifere Jugend. 4. Bd. Heft 1 u. 6. S. 1–17 u. 161–180. – Stuttgart: W. Spemann (1882–1883). Reprint in: Jahrbuch der Karl-May-Gesellschaft 1970. Hrsg. von Claus Roxin. Hamburg: Hansa-Verlag 1970. Ein Oelbrand. Erzählung aus dem fernen Westen von Karl May. In: Das Neue Universum. Die interessantesten Erfindungen und Entdeckungen auf allen Gebieten. Ein Jahrbuch für Haus und Familie, besonders für die reifere Jugend. 4. Bd. Heft 1 u. 6. S. 1–17 u. 161–180. – Stuttgart: W. Spemann (1882–1883). May, Karl 1- Stuttgart other",
+      "body_closing": "em Kolben in das Wasser gestoßen hatte, war außerhalb des Abflusses gefunden worden, ertrunken in den Wellen, von denen er, der Betäubte, fortgerissen worden war. Daß die Sioux vom Stamme der Tetongs erschienen waren, und zwar grad noch zur rechten Zeit für uns, läßt sich sehr leicht erklären. Sie waren ja der Bande des roten Olbers gefolgt, um die Beleidigung, welche ihrem Häuptling widerfahren war, zu rächen. Ich fand an ihnen ernste, wahre Freunde, bei denen ich mich in Gesellschaft Winnetous erholte von den Folgen des Oelbrandes, welche doch schlimmer waren, als ich zuerst geglaubt hatte. – – – [Fußnoten] 1 Trapperausdruck für angebunden.",
+      "body_parts": [
+        "1. Teil. Tötendes Feuer",
+        "2. Teil. Der rote Olbers"
+      ],
+      "body_part_openings": [
+        "1. Teil. Tötendes Feuer 1. Teil Tötendes Feuer Einer nicht ganz leichten Verwundung wegen hatte ich in Fort Caß am Zusammenfluß des Bighorn mit dem Yellowstrome einige Wochen lang das Lager gehütet, und das war eine recht trübselige Zeit gewesen. Nicht daß es mir an Mitteln gefehlt hätte, die Zeit meines gezwungenen Verweilens mir so angenehm wie möglich zu machen; ich hatte vier volle Maultierladungen Felle mitgebracht und ein schönes Sümmchen dafür gelöst; aber die hier gebotenen Genüsse gipfelten in Tabakrauchen und Brandytrinken. Der Tabak bestand zur Hälfte aus Surrogat, und der Brandy schien verdünnte Schwefelsäure zu sein. Außerdem gab",
+        "2. Teil. Der rote Olbers 2. Teil Der rote Olbers Und wieder saß ich eines Abends beim Lagerfeuer, doch nicht allein, denn mein Pferd weidete ganz in meiner Nähe. Es ist immer eine Beruhigung, ein gutes Tier bei sich zu haben, da dasselbe oft schärfere Sinne hat als selbst der geübteste Jäger. Ein Mustang wittert die Annäherung eines jeden feindseligen Wesens und thut dies dem Besitzer durch ängstliches Schnauben kund. Ich hatte die Gegend von Fort Cast verlassen und befand mich jetzt am östlichen Arme des Bighorn, um von da über die Dark-hills hinüber zu gehen nach den Wassern des Tonque, an denen mich Winnetou, der Häuptling der Apachen, erw"
+      ],
+      "footnotes_containers": 1,
+      "note_count": 1,
+      "note_texts": [
+        "1 Trapperausdruck für angebunden."
+      ],
+      "worker_block_tail": [
+        {
+          "locator": "body/div[1]/div[1]/div[2]/p[258]",
+          "text": "Es stand noch ein zweites Zelt da, welches die Frauen und Kinder enthielt, die zwar ebenso versengt waren wie ich, aber doch noch lebten. Die Stelle, auf welcher das Wohnhaus gestanden hatte, war jetzt ein rußiger Steinhaufen, unter welchem die Sioux den Besitzer mit einigen seiner Leute, die sich mit ihm in den Keller gerettet hatten, besinnungslos hervorgezogen und dann nach langer Mühe zum Bewußtsein gebracht hatten. Von der Truppe des roten Olbers war kein einziger entkommen, wie es schien; sogar der Posten, den ich mit dem Kolben in das Wasser gestoßen hatte, war außerhalb des Abflusses gefunden worden, ertrunken in den Wellen, von denen er, der Betäubte, fortgerissen worden war.",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[1]/div[1]/div[2]/p[259]",
+          "text": "Daß die Sioux vom Stamme der Tetongs erschienen waren, und zwar grad noch zur rechten Zeit für uns, läßt sich sehr leicht erklären. Sie waren ja der Bande des roten Olbers gefolgt, um die Beleidigung, welche ihrem Häuptling widerfahren war, zu rächen. Ich fand an ihnen ernste, wahre Freunde, bei denen ich mich in Gesellschaft Winnetous erholte von den Folgen des Oelbrandes, welche doch schlimmer waren, als ich zuerst geglaubt hatte. – – –",
+          "type": "source_text",
+          "speaker": null
+        },
+        {
+          "locator": "body/div[1]/div[1]/div[3]/head[0]",
+          "text": "[Fußnoten]",
+          "type": "source_text",
+          "speaker": null
+        }
+      ],
+      "admitted": false
+    }
+  ],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-12",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-12. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg748",
+      "title": "Ein Phi-Phob",
+      "source_internal_new_segments": 8,
+      "quality_rejections": {},
+      "source_block_count": 65
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg757",
+      "title": "Die beiden Kulledschi",
+      "source_internal_new_segments": 10,
+      "quality_rejections": {},
+      "source_block_count": 56
+    }
+  ],
+  "temporary_validated_research_segments": 18,
+  "existing_global_exact_overlap_at_audit": 16,
+  "potential_new_global_segments_at_audit": 2,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6121925,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "published_at": "2026-11-12T15:51:56.876841+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "bfe81dfd461a92c41bb3535c353e814e4fbb14ae8662d11ac230400f49f5ffd9",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373309,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "b53262c3d6507b4104f64c44afbe0cddf0f15cfcca0555b3c0e7e25365686e78",
+      "full-tests.log": "ff8d2e7f8c81b185043b9fd0ccf00c1bc6b4280ae7287aa81ef1e221342c5c33"
+    }
+  },
+  "free_bytes_at_publication": 502966235136,
+  "source_manifest_receipt_count_after": 26,
+  "live_import_verified_at": "2026-11-12T15:53:06.668178+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg748",
+      "state": "complete",
+      "valid_segments": 8,
+      "new_segments": 1,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg757",
+      "state": "complete",
+      "valid_segments": 10,
+      "new_segments": 1,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6121927,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 2,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "6f7ff5a44d48a8d66b7456c0d923eb484c1f60b21728134ab7270c8731b4cf6c",
+    "publish_batch.py": "879d0e0bd69baa9164a122ce76e86f0e9c8c094080b3b192809d83430f792c7e",
+    "finalize_batch.py": "030bbf68dbeac1ea6ef101337a6e1dd2952e7f3047d2ded64abf3c5ba5127bd4"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-12T15:53:06.668912+00:00",
+  "free_bytes_after_run": 502946963456
+}

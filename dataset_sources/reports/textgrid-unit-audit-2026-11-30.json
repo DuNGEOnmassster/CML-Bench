@@ -1,0 +1,606 @@
+{
+  "started_at": "2026-11-29T19:04:07.014895+00:00",
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-29T19:03:44.996316+00:00",
+    "pid": 6006,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122296,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64016,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "production_database_inode_before_publication": 52246959,
+  "implementation_sha256_before_publication": {
+    "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+    "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/wikisource.py": "337386aca8dca76cb21561cfcf46150fb0c36f5934550ada7b5756bcfcf9bd68",
+    "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+    "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+    "dataset_sources/parse.py": "54234c3f85cfdb9ec37eb29ebfac1cc9461932d9abcffd0f61d7a25dd9cf6889",
+    "dataset_sources/explorer_data/build_catalog.py": "713faa64fcf02e97edb217f7292bddcd14c8397d72383665e4debb0f8b39d3eb"
+  },
+  "queue_sha256_at_start": "df5acb9ea7b9a663437e75049222ff7ae33d680ecdcb21947c4722d40bcb1c07",
+  "receipts_sha256_at_start": "d2c47560373994edb3aba6f5ea81a3456b94991def145cc1ea0f65811cb801d3",
+  "time": "2026-11-29T19:04:27.409003+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261130",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg718",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg718",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/7f7f6127512537778d1ff0bd6868d612bc39488ac902a1fbc9222e1a6a2bd245.xml",
+      "sha256": "bf1ad8b5ad4911f69fcd01142b79761e80805e2797d1bd2c8223de47d94222bb",
+      "bytes": 61257,
+      "xml_id": "tg718",
+      "title": "Ein Self-man",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "b1d7751b2f3526de1a2246612d8cb3a151da03a4f07358b1489469261496aa90",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Self-man",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-May,-Karl.xml:tg721",
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg721",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/26c74ee74d5c6f87f9662f77db4404594f95bf5f464395d3348b9f900d6c34e0.xml",
+      "sha256": "4c4c2fe73da94dc3ca80b686859a9f62fbe9cfa008e5873532a6183a77dbdb81",
+      "bytes": 41783,
+      "xml_id": "tg721",
+      "title": "Der Africander",
+      "author": "May, Karl",
+      "language": "de",
+      "kind": "prose_fiction",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-May,-Karl.xml",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "normalized_body_sha256": "5657b1416a26ecb11c37937991106cf733c890618b87eda5d0a3db1ee76d32fa",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Africander",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg718",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Ein Self-man",
+      "front_title_genre": "Ein Self-man Authentischen Schilderungen nacherzählt von Emma Pollmer",
+      "parts": [
+        "1.",
+        "2."
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1.",
+          "opening": "1. 1. Das war damals ein munteres Leben da hinten im Westen, besser, viel besser als jetzt, das sage ich Euch, und darum könnt Ihr's glauben! Die Rothhäute kamen um ein Beträchtliches weiter in das Land herein als heut zu Tage, und man mußte die Augen offen halten, wenn man sich nicht eines schönen Abends hinlegen und dann des M",
+          "middle": "t auch nicht aus schlechtem Holz gehackt, darauf könnt Ihr Euch verlassen! Was habt Ihr denn zu predigen, Sir?« »Nichts von Bedeutung! Es kommen Einem in der Einsamkeit so allerlei Gedanken, die Andern Nutzen bringen könnten. Da stelle ich mir denn vor, ich hätte diese Andern hier, und sage ihnen, was ich denke. Vielleicht kommt",
+          "closing": " nach Snaks, Alligatoren und Indianern auszuschauen, in jenen Gegenden die drei größten Feinde des Schiffers. Ich ahnte damals nicht, daß er bald die erste Stelle auf dem Flosse der »Vereinigten Staaten« einnehmen werde, um dasselbe sicher durch die ärgste der Stromschnellen zu führen, durch welche es jemals geschwommen ist. – –"
+        },
+        {
+          "part": "2.",
+          "opening": "2. 2. Wenn zwischen zwei Geschichten so einige Jahre in das Land gehen, so kann man auch beim Erzählen eine Pause machen. Es geht ja auch im Leben nicht Alles so glatt und hurtig ab, und zumal Unsereiner wird von den Winden hin und hergeworfen, die bald von hier und bald von da herüberwehen und zumal dem Westmanne gar arg mitzus",
+          "middle": " zu haben schien. »Bounce,« sagte Linkoln; »er hat sich vorgesehen und wird uns leicht entgehen. Laß sehen, was zu machen ist!« Er ging zum Capitain und sprach Einiges mit ihm. In kurzer Zeit wurde ein Boot ausgesetzt; wir stiegen hinein, und von sechs Rudern getrieben, flog es in den Nebel hinein, in welchem der Kahn verschwund",
+          "closing": "o klingts mir immer in den Ohren: »Du, Du, heißt es, Tim, grad so, wie damals!« Ja, er war ein ganzer Mann, ein self-man, wie es keinen zweiten giebt, und darum hatte er das Herz auf dem rechten Flecke, war zäh grad wie Hickoryholz und weich dabei wie – wie – ja, wie es sonst eigentlich nur die Deutschen sind. Gott lohne es ihm!"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. 1. Das war damals ein munteres Leben da hinten im Westen, besser, viel besser als jetzt, das sage ich Euch, und darum könnt Ihr's glauben! Die Rothhäute kamen um ein Beträchtliches weiter in das Land herein als heut zu Tage, und man mußte die Augen offen halten, wenn man sich nicht eines schönen Abends hinlegen und dann des Morgens im Himmel ohne Scalp erwachen wollte. Doch, das war nicht sehr ",
+      "closing": "och fort in den Staaten, denn was er that, ist für Jahrhunderte gethan, und solch einen Abraham bekommt das Land nicht wieder. Und wenn ich so dasitze und an ihn denke, so klingts mir immer in den Ohren: »Du, Du, heißt es, Tim, grad so, wie damals!« Ja, er war ein ganzer Mann, ein self-man, wie es keinen zweiten giebt, und darum hatte er das Herz auf dem rechten Flecke, war zäh grad wie Hickoryholz und weich dabei wie – wie – ja, wie es sonst eigentlich nur die Deutschen sind. Gott lohne es ihm!",
+      "edition_metadata": "Ein Self-man May, Karl: Element 00362 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Authentischen Schilderungen nacherzählt von Emma Pollmer. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 25–28. S. 398–399, 414–415, 430–431 u. 446–447. – Dresden, Leipzig: Bruno Radelli (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VI: Beiträge in der Zeitschrifft »Frohe Stunden« (1877/78). Hamburg: Karl-May-Gesellschaft 1971. Ein Self-man. Authentischen Schilderungen nacherzählt von Emma Pollmer. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 25–28. S. 398–399, 414–415, 430–431 u. 446–447. – Dresden, Leipzig: Bruno Radelli (1878). May, Karl 398- Leipzig other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Emma Pollmer retained without rewriting. KMG chronology independently lists both works as May; 1878 original and 1971 reprint preserved. Editorial and jurisdiction review pending KMG editorial introduction explicitly identifies Emma Pollmer as Karl May and classifies the text as an Erzählung; online KMG corrected text was not substituted for TextGrid text.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "normalized_body_sha256": "b1d7751b2f3526de1a2246612d8cb3a151da03a4f07358b1489469261496aa90",
+      "page_sequence": [
+        "398",
+        "399",
+        "414",
+        "414",
+        "415",
+        "430",
+        "430",
+        "431",
+        "446",
+        "446",
+        "447"
+      ],
+      "full_body_audit_file": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261130/tg718-full-body.txt"
+    },
+    {
+      "xml_id": "tg721",
+      "collection_path": "/Literatur/M/May, Karl/Einzelne Erzählungen/Der Africander",
+      "front_title_genre": "Der Africander Ein Abenteuer aus Südafrika von Emma Pollmer",
+      "parts": [
+        "1. Der Raub",
+        "2. Die Vergeltung"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "1. Der Raub",
+          "opening": "1. Der Raub 1. Der Raub Wie eine große, riesige Sphinx, deren Räthsel seit Jahrtausenden ihrer Lösung harren, liegt an der südlichen Spitze der »alten Welt« und bespült von zwei Oceanen die an Gegensätzen ebenso wie an Geheimnissen reiche Ländermasse Afrika's. Eine riesenhafte Natur schafft hier mit riesigen Kräften die gigantis",
+          "middle": "de vergangen, so traten die niedrigen Gebäude einer einzelnen holländischen Ansiedelung aus der Ebene hervor. Es war Klaarfontain. Ein paar mächtige Fanghunde begrüßten die Ankömmlinge mit wüthendem Gebell. Eine außerordentlich sauber gekleidete Frau trat aus der Thür und beschwichtigte die Thiere, wobei ihr Auge mit mißtrauisch",
+          "closing": "nden im Hause. Kaum waren einige Augenblicke vergangen, so ertönte ein Schrei – noch einer – – Hoblyn erschien wieder, trat in den Stall und zog eines der Pferde heraus. Auch Raffley kam. Er trug eine in eine Decke geschnürte Gestalt in den Armen. Sie wurde auf das Thier befestigt; dann trabten die Räuber eiligst von dannen. – –"
+        },
+        {
+          "part": "2. Die Vergeltung",
+          "opening": "2. Die Vergeltung 2. Die Vergeltung Das Quellwasser von Klaarfontain berieselte eine weite, von Oxalis- und Pelargoniumarten reich bestandene Senkung und vereinigte sich dann mit einem Bache, welcher weither von oben kam, wo einer der im Caplande so seltenen Wälder seine riesigen Stinck- und Gelbholzstämme zum Himmel streckte. A",
+          "middle": "irrt. Die Hunde warfen sich mit schnaubendem Laute nach vorn; ein durchdringender Schrei ertönte – noch einer – ein dritter und vierter – es waren vier Feinde gepackt und zerrissen; dann erklang ein zweifaches, heulendes Winseln – die muthigen Thiere unterlagen der Uebermacht. Jetzt fuhr der Lauf einer Büchse um die Felsenkante ",
+          "closing": "ollständig gehoben wurde. Und dieser erfreulichen Sendung war einer der werthvollen Capdiamanten beigefügt, welche von den Juwelieren jetzt so sehr gesucht sind. Wer einmal nach Gröningen und in jenes Landhaus kommt, der kann ihn sehen und noch manches Interessante erfahren, über Piet van Holmen, den verwegenen Africander. – – –"
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "1. Der Raub 1. Der Raub Wie eine große, riesige Sphinx, deren Räthsel seit Jahrtausenden ihrer Lösung harren, liegt an der südlichen Spitze der »alten Welt« und bespült von zwei Oceanen die an Gegensätzen ebenso wie an Geheimnissen reiche Ländermasse Afrika's. Eine riesenhafte Natur schafft hier mit riesigen Kräften die gigantischsten pflanzlichen und thierischen Erscheinungen des Erdballes; Hunde",
+      "closing": "e. Auf die sofort ertheilte Antwort erfolgte eine weitere Sendung, die einen hellen, goldenen Klang hatte, durch welchen die Noth und Sorge des lieben »Neef« van Holmen vollständig gehoben wurde. Und dieser erfreulichen Sendung war einer der werthvollen Capdiamanten beigefügt, welche von den Juwelieren jetzt so sehr gesucht sind. Wer einmal nach Gröningen und in jenes Landhaus kommt, der kann ihn sehen und noch manches Interessante erfahren, über Piet van Holmen, den verwegenen Africander. – – –",
+      "edition_metadata": "Der Africander May, Karl: Element 00363 [2012/04/19 at 05:25:35] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Ein Abenteuer aus Südafrika von Emma Pollmer. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 35–37. S. 558–559, 574–575 u. 590–591. – Dresden, Leipzig: Bruno Radelli (1878). Reprint in: Erstdrucke Karl Mays in Faksimile-Ausgaben. Serie VI: Beiträge in der Zeitschrifft »Frohe Stunden« (1877/78). Hamburg: Karl-May-Gesellschaft 1971. Der Africander. Ein Abenteuer aus Südafrika von Emma Pollmer. In: Frohe Stunden. Unterhaltungsblätter für Jedermann. Sammlung der neuesten und besten Romane und Novellen unserer beliebtesten Schriftsteller der Gegenwart. 2. Jg. Nr. 35–37. S. 558–559, 574–575 u. 590–591. – Dresden, Leipzig: Bruno Radelli (1878). May, Karl 558- Leipzig other",
+      "source_member_sha256": "4365bcd0b4e6ad0a814dee6d4d52ebe5a3ad5ce3e8a9fd935ee8764bdb88a8df",
+      "review_scope": "Provider-demarcated narrative edition, all ordered chapters retained, front contains only title/genre/attribution; no critical-edition completeness certification",
+      "language": "de",
+      "kind": "prose_fiction",
+      "identity_note": "Provider author May, Karl; front attribution Emma Pollmer retained without rewriting. KMG chronology independently lists both works as May; 1878 original and 1971 reprint preserved. Editorial and jurisdiction review pending KMG editorial introduction explicitly identifies Emma Pollmer as Karl May and classifies the text as an Erzählung; online KMG corrected text was not substituted for TextGrid text.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "normalized_body_sha256": "5657b1416a26ecb11c37937991106cf733c890618b87eda5d0a3db1ee76d32fa",
+      "page_sequence": [
+        "558",
+        "559",
+        "574",
+        "574",
+        "575",
+        "590",
+        "590",
+        "591"
+      ],
+      "full_body_audit_file": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261130/tg721-full-body.txt"
+    }
+  ],
+  "refused_candidates": [],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-30",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official primary-source README rechecked successfully via web on 2026-11-30. Saved HTML bytes are explicitly the hash-pinned 2026-11-07 snapshot, not a new HTML fetch.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Karl May. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending."
+  },
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg718",
+      "title": "Ein Self-man",
+      "source_internal_new_segments": 19,
+      "quality_rejections": {},
+      "source_block_count": 172
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg721",
+      "title": "Der Africander",
+      "source_internal_new_segments": 12,
+      "quality_rejections": {},
+      "source_block_count": 123
+    }
+  ],
+  "temporary_validated_research_segments": 31,
+  "existing_global_exact_overlap_at_audit": 4,
+  "potential_new_global_segments_at_audit": 27,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122296,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "external_identity_evidence": [
+    {
+      "url": "https://www.karl-may-gesellschaft.de/kmg/primlit/erzaehl/reise/self-man/ein-self-man-einleitung.php",
+      "file": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261130/self-man-editorial.html",
+      "sha256": "ca395e2a10f2360a4328e1fc6eafb2702a13902bd99695a4fc7a088d1f6fa1ae",
+      "fetched_at": "2026-11-29T19:05:05.507732+00:00",
+      "role": "identity_and_edition_context_only_not_text_license",
+      "literal_text": "Ein Self-man – Editorische Hinweise MobileMenu K arl- M ay- G esellschaft → Primärliteratur Alphabetisch Chronologisch Nach Werkgruppen Handschriften Digitalisate »Karl Mays Werke« KMG-Reprints Englische May-Texte Editorische Hinweise: Ein Self-man Textvorlage Ein Self-man. Authentischen Schilderungen nach&shy;er&shy;zählt von Em&shy;ma Poll&shy;mer [d. i. Karl May]. (= Aus al&shy;len Zei&shy;ten und Zo&shy;nen. XIV.) In: Fro&shy;he Stun&shy;den. Un&shy;ter&shy;hal&shy;tungs&shy;blät&shy;ter für Je&shy;der&shy;mann. Samm&shy;lung der neu&shy;esten und be&shy;sten Ro&shy;ma&shy;ne und No&shy;vel&shy;len un&shy;se&shy;rer be&shy;lieb&shy;te&shy;sten Schrift&shy;stel&shy;ler der Ge&shy;gen&shy;wart. Zwei&shy;ter Jahr&shy;gang [1877/&#x200b;78]. №. 25–28. Dres&shy;den–&#x200b;Leip&shy;zig: Ver&shy;lag von Bru&shy;no Ra&shy;del&shy;li, [1877/78]; S.&nbsp;398–399, 414–415, 430–431 und 446–447. Fo&shy;to&shy;me&shy;cha&shy;ni&shy;sche Nach&shy;dru&shy;cke in: — Beiträge in der Zeitschrift \"Frohe Stunden\" (1877/&#x200b;78). Ham&shy;burg: Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft, 1971; S.&nbsp;43–50. (=&nbsp;Erst&shy;dru&shy;cke Karl Mays in Fak&shy;si&shy;mi&shy;le-&#x200b;Aus&shy;ga&shy;ben · Se&shy;rie VI) — Karl May · Frohe Stunden · Un&shy;ter&shy;hal&shy;tungs&shy;blät&shy;ter für Je&shy;der&shy;mann. Ham&shy;burg: Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft, (2000); S.&nbsp;129–&#x200b;130, 136–137, 143–144 und 153–154. (=&nbsp;Re&shy;print der Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft) Zur Textgeschichte Ein Self-man gehört zu einer Rei&shy;he von klei&shy;ne&shy;ren exo&shy;ti&shy;schen Er&shy;zäh&shy;lun&shy;gen, die Karl May als Re&shy;dak&shy;teur der Zeit&shy;schrift Fro&shy;he Stun&shy;den zum Blatt bei&shy;steu&shy;er&shy;te. Schon zwei Jah&shy;re spä&shy;ter ar&shy;bei&shy;te&shy;te er den Stoff zu ei&shy;ner Rei&shy;se&shy;er&shy;zäh&shy;lung mit dem Ti&shy;tel Three car&shy;de mon&shy;te aus. In die ab 1894 he&shy;raus&shy;ge&shy;kom&shy;me&shy;nen Ka&shy;ra&shy;wa&shy;nen&shy;wür&shy;ger -&#x200b;Samm&shy;lun&shy;gen, die wohl oh&shy;ne Mays Be&shy;tei&shy;li&shy;gung ediert wur&shy;den, nahm man die Früh&shy;fas&shy;sung be&shy;ar&shy;bei&shy;tet un&shy;ter dem Ti&shy;tel Im wil&shy;den We&shy;sten auf. 1967 fand die Urfassung mit dem leicht ver&shy;än&shy;der&shy;ten Ti&shy;tel Ein Self&shy;ma&shy;de&shy;man ih&shy;ren Platz in den Ge&shy;sam&shy;mel&shy;ten Wer&shy;ken , als Bei&shy;trag zum 71. Band Old Fi&shy;re&shy;hand . 2016 schließ&shy;lich kam die Er&shy;zäh&shy;lung in&shy;ner&shy;halb der his&shy;to&shy;risch-&#x200b;kri&shy;ti&shy;schen May-&#x200b;Aus&shy;ga&shy;be he&shy;raus, in Band I.8 Aus der Map&shy;pe ei&shy;nes Viel&shy;ge&shy;reis&shy;ten . Zur Textgestalt Der Text folgt in Rechtschreibung und Pa&shy;gi&shy;nie&shy;rung der oben ge&shy;nann&shy;ten Vor&shy;la&shy;ge. Kor&shy;ri&shy;giert wur&shy;den in Über&shy;ein&shy;stim&shy;mung mit der his&shy;to&shy;risch-&#x200b;kri&shy;ti&shy;schen Aus&shy;ga&shy;be nur of&shy;fen&shy;sicht&shy;li&shy;che Druck&shy;feh&shy;ler. Dies&shy;be&shy;züg&shy;li&shy;che Stel&shy;len sind durch Grau&shy;fär&shy;bung kennt&shy;lich ge&shy;macht. Verfügbare Online-Fassung — Website — Digitalisat aus dem KMG-Reprint »Fro&shy;he Stun&shy;den« Erfassung: http://www.zeno.org , Berlin, undatiert Digitalisat (KMG-Reprint): Ralf Schönbach , Hennef, 17. Juni 2018 Revision: Wolfgang Hermesmeier , Berlin, 8. Juli 2018 &nbsp; &nbsp; Zuletzt geändert: 10.7.2018 → Impressum ← → Datenschutz ← →&ensp; Titelseite Karl-May-Gesellschaft &ensp;← © 2018 by Karl-May-Gesellschaft e.&#x202f;V."
+    },
+    {
+      "url": "https://www.karl-may-gesellschaft.de/kmg/primlit/erzaehl/reise/africander/der-africander-einleitung.php",
+      "file": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261130/africander-editorial.html",
+      "sha256": "6e321d616c45c22ed699127e5546422ace4927754d8d7f1d3c57cea7d7bf097a",
+      "fetched_at": "2026-11-29T19:05:06.533104+00:00",
+      "role": "identity_and_edition_context_only_not_text_license",
+      "literal_text": "Der Africander – Editorische Hinweise MobileMenu K arl- M ay- G esellschaft → Primärliteratur Alphabetisch Chronologisch Nach Werkgruppen Handschriften Digitalisate »Karl Mays Werke« KMG-Reprints Englische May-Texte Editorische Hinweise: Der Africander Textvorlage Der Africander. Ein Abenteuer aus Südafrika von Em&shy;ma Poll&shy;mer [d. i. Karl May]. (= Aus al&shy;len Zei&shy;ten und Zo&shy;nen. XXI.) In: Fro&shy;he Stun&shy;den. Un&shy;ter&shy;hal&shy;tungs&shy;blät&shy;ter für Je&shy;der&shy;mann. Samm&shy;lung der neu&shy;esten und be&shy;sten Ro&shy;ma&shy;ne und No&shy;vel&shy;len un&shy;se&shy;rer be&shy;lieb&shy;te&shy;sten Schrift&shy;stel&shy;ler der Ge&shy;gen&shy;wart. Zwei&shy;ter Jahr&shy;gang [1877/&#x200b;78]. №. 35–37. Dres&shy;den–&#x200b;Leip&shy;zig: Ver&shy;lag von Bru&shy;no Ra&shy;del&shy;li, [1878]; S.&nbsp;558–559, 574–575 und 590–591. Fo&shy;to&shy;me&shy;cha&shy;ni&shy;sche Nach&shy;dru&shy;cke in: — Beiträge in der Zeitschrift \"Frohe Stunden\" (1877/&#x200b;78). Ham&shy;burg: Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft, 1971; S.&nbsp;80–85. (=&nbsp;Erst&shy;dru&shy;cke Karl Mays in Fak&shy;si&shy;mi&shy;le-&#x200b;Aus&shy;ga&shy;ben · Se&shy;rie VI) — Karl May · Frohe Stunden · Un&shy;ter&shy;hal&shy;tungs&shy;blät&shy;ter für Je&shy;der&shy;mann. Ham&shy;burg: Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft, (2000); S.&nbsp;208–209, 219–220 und 235–236. (=&nbsp;Re&shy;print der Karl-&#x200b;May-&#x200b;Ge&shy;sell&shy;schaft) Zur Textgeschichte Der Africander gehört zu einer Rei&shy;he von klei&shy;ne&shy;ren exo&shy;ti&shy;schen Er&shy;zäh&shy;lun&shy;gen, die Karl May als Re&shy;dak&shy;teur der Zeit&shy;schrift Fro&shy;he Stun&shy;den zum Blatt bei&shy;steu&shy;er&shy;te. Schon ein Jahr spä&shy;ter ar&shy;bei&shy;te&shy;te er den Stoff zu ei&shy;ner Rei&shy;se&shy;er&shy;zäh&shy;lung mit dem Ti&shy;tel Der Boer van het Roer aus. In die ab 1894 he&shy;raus&shy;ge&shy;kom&shy;me&shy;nen Ka&shy;ra&shy;wa&shy;nen&shy;wür&shy;ger -&#x200b;Samm&shy;lun&shy;gen, die wohl oh&shy;ne Mays Be&shy;tei&shy;li&shy;gung ediert wur&shy;den, nahm man die Früh&shy;fas&shy;sung, ge&shy;ring&shy;fü&shy;gig be&shy;ar&shy;bei&shy;tet, un&shy;ter dem Ti&shy;tel Ein Aben&shy;teu&shy;er in Süd&shy;afri&shy;ka auf. 1967 fand die Urfassung mit dem leicht ver&shy;än&shy;der&shy;ten Ti&shy;tel Der Afrikaander ih&shy;ren Platz in den Ge&shy;sam&shy;mel&shy;ten Wer&shy;ken , als Bei&shy;trag zum 71. Band Old Fi&shy;re&shy;hand . 2016 schließ&shy;lich kam die Er&shy;zäh&shy;lung in&shy;ner&shy;halb der his&shy;to&shy;risch-&#x200b;kri&shy;ti&shy;schen May-&#x200b;Aus&shy;ga&shy;be he&shy;raus, in Band I.8 Aus der Map&shy;pe ei&shy;nes Viel&shy;ge&shy;reis&shy;ten . Zur Textgestalt Der Text folgt in Rechtschreibung und Pa&shy;gi&shy;nie&shy;rung der oben ge&shy;nann&shy;ten Vor&shy;la&shy;ge. Kor&shy;ri&shy;giert wur&shy;den in Über&shy;ein&shy;stim&shy;mung mit der his&shy;to&shy;risch-&#x200b;kri&shy;ti&shy;schen Aus&shy;ga&shy;be nur of&shy;fen&shy;sicht&shy;li&shy;che Druck&shy;feh&shy;ler. Dies&shy;be&shy;züg&shy;li&shy;che Stel&shy;len sind durch Grau&shy;fär&shy;bung kennt&shy;lich ge&shy;macht. Verfügbare Online-Fassung — Website — Digitalisat aus dem KMG-Reprint »Fro&shy;he Stun&shy;den« Erfassung: http://www.zeno.org , Berlin, undatiert Digitalisat (KMG-Reprint): Ralf Schönbach , Hennef, 17. Juni 2018 Revision: Wolfgang Hermesmeier , Berlin, 9. Juli 2018 &nbsp; &nbsp; Zuletzt geändert: 10.7.2018 → Impressum ← → Datenschutz ← →&ensp; Titelseite Karl-May-Gesellschaft &ensp;← © 2018 by Karl-May-Gesellschaft e.&#x202f;V."
+    }
+  ],
+  "network_failures": [
+    {
+      "url": "https://www.karl-may-gesellschaft.de/kmg/seklit/jbkmg/1981/136.htm",
+      "error": "IncompleteRead(65152 bytes read, 17732 more expected)",
+      "time": "2026-11-29T19:04:10.065405+00:00"
+    }
+  ],
+  "deferred_reconnaissance": [
+    {
+      "xml_id": "tg728",
+      "decision": "not_audited_not_queued",
+      "reason": "limited_to_two_selected_complete_units"
+    },
+    {
+      "xml_id": "tg729",
+      "decision": "not_audited_not_queued",
+      "reason": "limited_to_two_selected_complete_units"
+    }
+  ],
+  "actual_route": "other",
+  "release_ready": false,
+  "published_at": "2026-11-29T19:05:17.241811+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "df5acb9ea7b9a663437e75049222ff7ae33d680ecdcb21947c4722d40bcb1c07",
+  "queue_sha256_after": "dde46cd320fd830c1b0cd52f8b1c56a0a1fd67d883a029eca5a8720f5cb50a15",
+  "queue_bytes_before": 74534255,
+  "queue_bytes_after": 74539087,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 6006,
+  "tests": {
+    "relevant_tests": 29,
+    "full_tests": 91,
+    "catalog_tests_in_relevant": 11,
+    "distinct_tests_total": 102,
+    "log_sha256": {
+      "relevant-tests.log": "1c97f1c13a124f82229eb71ab89e199ecda513b8b57efc2266e38b8d1f8bfc1e",
+      "full-tests.log": "42c12bfb35dfe649d9c7b650cda1077102c6a18bf14b5708f535b12323ecfe00"
+    }
+  },
+  "free_bytes_at_publication": 461001031680,
+  "source_manifest_receipt_count_after": 51,
+  "completed_at": "2026-11-29T19:07:35.515780+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg718",
+      "state": "complete",
+      "valid_segments": 19,
+      "new_segments": 19,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-May,-Karl.xml:tg721",
+      "state": "complete",
+      "valid_segments": 12,
+      "new_segments": 8,
+      "error": null
+    }
+  ],
+  "actual_new_global_segments": 27,
+  "concurrent_new_global_segments": 0,
+  "live_counters_after_import": {
+    "validated_research_segments": 6122323,
+    "benchmark_ready_segments": 0
+  },
+  "remaining_to_target": 3877677,
+  "per_language_readonly_verified": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28912,
+      "processed_records": 21245,
+      "valid_segment_links": 664618,
+      "unique_segments_first_seen": 487043
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "worker_pid": 6006,
+  "worker_phase": "waiting_for_candidates",
+  "worker_implementation_config_unchanged": true,
+  "worker_restart_required": false,
+  "free_bytes": 460996259840,
+  "tests_note": "91 full suite plus 11 catalog tests = 102 distinct tests; 18 relevant tests overlap full suite; mocked IncompleteRead(7 bytes) is expected",
+  "scripts_sha256": {
+    "enrich.py": "a160282bde29a9b9744aa01963e59c7c2565e2c32fe9d3e8e1524c3612930145",
+    "publish_batch.py": "c353252b728925fcec822fab234c5863bd7d4d736033bf9043166560f4e8f323",
+    "validate_batch.py": "b26696d1c0218824bd5e5ea67f7c7bbe3795c52ce9977129dd5162ebc2f7f439",
+    "finalize_batch.py": "e6598b66431e8dab039cee1b586bc91a23b1a27c03b1013adcb9081c068c38e3"
+  },
+  "routing_completion": {
+    "run_id": "cml-other-textgrid-20261130-tg718-tg721",
+    "preferred_language": "other",
+    "actual_language": "other",
+    "evidence": "dataset_sources/reports/textgrid-unit-audit-2026-11-30.json",
+    "fallback_reason": null,
+    "completed_at": "2026-11-29T19:07:41.014469+00:00"
+  },
+  "verification_observation": "Two read-only finalize attempts observed normal segment-stats publication lag after records committed. Failed assertions retained in finalize-stats-publication-lag*.log; subsequent worker publication caught up and full read-only verification passed without rewriting statistics."
+}

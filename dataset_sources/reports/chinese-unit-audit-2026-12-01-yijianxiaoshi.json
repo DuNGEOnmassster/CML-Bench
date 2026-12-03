@@ -1,0 +1,482 @@
+{
+  "run_id": "cml-zh-yijianxiaoshi-20261201",
+  "completed_at": "2026-12-01T02:29:22.018229+00:00",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "fallback_reason": null,
+  "status": "whole_candidate_refused_missing_fixed_snapshots",
+  "before": {
+    "at": "2026-12-01T02:27:13.387761+00:00",
+    "counters": {
+      "validated_research_segments": 6122323,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "free_bytes": 450583760896,
+    "queue_sha256": "de61dca9bf4718c58f80934fb50ca06922c8eaab6761461ef2249226c028176e",
+    "files": {
+      "dataset_sources/worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+      "dataset_sources/acquire.py": "0468e95e9c17b98bd564f26c3e6f5195a6f7499adedaa519142f311792438962",
+      "dataset_sources/chinese_audit.py": "d4f452d4dd39eca83a202673f54464761f206ff1ea2ed652db4dac3ad73c8071",
+      "dataset_sources/worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61",
+      "dataset_sources/discover.py": "daf29a51cb9cb97451e968ec063849600e4008d640a1ba7af99467ce3560aa1f",
+      "dataset_sources/wikisource.py": "337386aca8dca76cb21561cfcf46150fb0c36f5934550ada7b5756bcfcf9bd68",
+      "dataset_sources/__init__.py": "436a5edcc468b02572e4f7cc70a858593b8633d574092e8d08fed5b496fd5cc4",
+      "dataset_sources/standardebooks.py": "27daa0a8745b9f3bfebe5a034e128c54f8ec607a542aaa91383196888014a007",
+      "dataset_sources/worker_service.py": "821748e755b59b80b464f823b94b658cd7da2e9d2c2d66e4787e2fbdcfcbab5e",
+      "dataset_sources/common.py": "fc760c12f3eefc7ea50a93f3cd520dd3ab0f1bc7d9606aed43f2f0c4b6fd73a8",
+      "dataset_sources/routing.py": "e10ae9c57bcf241ee4eb15e28daf57899ae0700c4dcd141b1df3d9535a237807",
+      "dataset_sources/rights.py": "120fae923357a0a38ea685d9f2facb135eeeaeaead8151cbc43980aa829f9f65",
+      "dataset_sources/splits.py": "617e1d882225356f835ea2a349d26aab525e43bf373d691539bf0a754b59ddbe",
+      "dataset_sources/parse.py": "54234c3f85cfdb9ec37eb29ebfac1cc9461932d9abcffd0f61d7a25dd9cf6889",
+      "dataset_sources/prepare.py": "b9d98a926418dd39f549e3a615b67a501a5b849724312e47d70c30bed79e75e7",
+      "dataset_sources/worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "dataset_sources/registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112"
+    },
+    "receipts": {
+      "dataset_sources/work/corpus/manifests/textgrid-work-units.jsonl": "b2ac86f3935411163c1053b2f4a6ce7fd3df3d4dadd692e3c9eccd8dde754cd8"
+    }
+  },
+  "after": {
+    "counters": {
+      "validated_research_segments": 6122323,
+      "benchmark_ready_segments": 0
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-12-01T02:29:02.539373+00:00",
+      "pid": 6006,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122323,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64018,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "database_inode": 52246959,
+    "free_bytes": 452714172416
+  },
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "remaining_to_target": 3877677,
+  "work": {
+    "observed_at": "2026-12-01T02:29:10.326179+00:00",
+    "provenance": "analyst_metadata_from_web_tool_rendering_not_raw_API_capture",
+    "work": {
+      "title": "一件小事",
+      "author": "魯迅",
+      "kind": "prose_fiction",
+      "language": "zh",
+      "observed_revision": 10675925,
+      "url": "https://zh.wikisource.org/wiki/一件小事",
+      "source_url": "https://zh.wikisource.org/w/index.php?action=edit&title=一件小事",
+      "genre_basis": "Official rendered header and categories label 白話短篇小說",
+      "collection": "吶喊",
+      "publication": "1919-12-01",
+      "composition": "1919-11",
+      "original_rights": "Rendered Pd/1923 claim observed, not independent jurisdiction clearance"
+    },
+    "index": {
+      "title": "Index:魯迅全集01 (1948).pdf",
+      "observed_revision": 7912162,
+      "url": "https://zh.wikisource.org/wiki/Index:魯迅全集01_(1948).pdf",
+      "year": 1948,
+      "editor": "魯迅先生紀念委員會",
+      "publisher": "魯迅全集出版社",
+      "scan_url": "https://commons.wikimedia.org/wiki/File:魯迅全集01_(1948).pdf",
+      "raw_capture_this_run": false
+    },
+    "observed_direct_range": {
+      "index": "魯迅全集01 (1948).pdf",
+      "start": 342,
+      "end": 345
+    },
+    "cautions": [
+      "Web rendering is discovery/review evidence, not a fixed raw revision snapshot, page-quality verification, complete contribution attribution or production receipt.",
+      "Edit view declares editing IP-range block, while explicitly allowing source reading/copying; no edit/login/proxy/bypass attempted.",
+      "Do not infer per-page quality from index-wide OCR status.",
+      "Templates listed in rendered dependencies do not establish page-specific raw markup; parser failure not asserted without raw pages."
+    ]
+  },
+  "coverage": {
+    "expected": [
+      "Page:魯迅全集01 (1948).pdf/342",
+      "Page:魯迅全集01 (1948).pdf/343",
+      "Page:魯迅全集01 (1948).pdf/344",
+      "Page:魯迅全集01 (1948).pdf/345"
+    ],
+    "expected_basis": "web source rendering only, fixed API still required",
+    "available": [],
+    "missing": [
+      "Page:魯迅全集01 (1948).pdf/342",
+      "Page:魯迅全集01 (1948).pdf/343",
+      "Page:魯迅全集01 (1948).pdf/344",
+      "Page:魯迅全集01 (1948).pdf/345"
+    ],
+    "complete": false
+  },
+  "network": [
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=%E4%B8%80%E4%BB%B6%E5%B0%8F%E4%BA%8B",
+      "file": "work-discovery.json",
+      "attempted_at": "2026-12-01T02:27:13.436585+00:00",
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    },
+    {
+      "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&titles=%E4%B8%80%E4%BB%B6%E5%B0%8F%E4%BA%8B",
+      "file": "work-discovery.json",
+      "attempted_at": "2026-12-01T02:27:38.679998+00:00",
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+    }
+  ],
+  "curl": {
+    "url": "https://zh.wikisource.org/w/api.php?action=query&format=json&maxlag=5&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent%7Cuser%7Ccomment&rvslots=main&revids=10675925",
+    "attempted_at": "2026-12-01T02:28:02.094300+00:00",
+    "client": "curl",
+    "returncode": 35,
+    "stderr": "  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current\n                                 Dload  Upload   Total   Spent    Left  Speed\n\r  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0\r  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0\ncurl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to zh.wikisource.org:443 \n",
+    "response_bytes": 0,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "decision": "refuse_entire_candidate_missing_work_Index_Page_raw_revision_snapshots_quality_completeness_and_rights_review",
+  "queued": false,
+  "derived_tei": null,
+  "route": "review",
+  "release_ready": false,
+  "benchmark_ready_segments": 0,
+  "rights": {
+    "original": "Rendered claim only; item and jurisdiction verification pending",
+    "edition": "1938 compilation /1948 printing rights pending",
+    "contributions": "Complete contributor attribution and contribution layer evidence not captured; no reliance on last editor"
+  },
+  "inventory": {
+    "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261201-yijianxiaoshi/inventory.json",
+    "version_count_not_work_count": 180,
+    "primary_zh_versions": 179,
+    "integrity_failures": 0,
+    "new_catalog_delta": null,
+    "network": {
+      "at": "2026-12-01T02:29:10.327138+00:00",
+      "client": "web.open",
+      "results": [
+        {
+          "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+          "status": 503
+        },
+        {
+          "url": "https://www.gutenberg.org/help/mirroring.html",
+          "status": 503
+        }
+      ],
+      "new_catalog_delta": null,
+      "initial_combined_web_call": "tool stream decode EOF; no usable result",
+      "note": "No official new CSV acquired; delta unknown, not zero."
+    },
+    "note": "Existing asset SHA and Gutenberg wrappers rechecked. Category/volume grouping remain review leads, not independent works or complete-work approvals."
+  },
+  "per_language": {
+    "und": {
+      "records": 1514,
+      "processed_records": 1512,
+      "valid_segment_links": 62363,
+      "unique_segments_first_seen": 62363
+    },
+    "la": {
+      "records": 74,
+      "processed_records": 74,
+      "valid_segment_links": 3593,
+      "unique_segments_first_seen": 3593
+    },
+    "sv": {
+      "records": 272,
+      "processed_records": 269,
+      "valid_segment_links": 31207,
+      "unique_segments_first_seen": 30891
+    },
+    "de": {
+      "records": 28912,
+      "processed_records": 21245,
+      "valid_segment_links": 664618,
+      "unique_segments_first_seen": 487043
+    },
+    "en": {
+      "records": 27476,
+      "processed_records": 27434,
+      "valid_segment_links": 4327582,
+      "unique_segments_first_seen": 4262695
+    },
+    "fr": {
+      "records": 1850,
+      "processed_records": 1848,
+      "valid_segment_links": 333716,
+      "unique_segments_first_seen": 333307
+    },
+    "hu": {
+      "records": 530,
+      "processed_records": 530,
+      "valid_segment_links": 90112,
+      "unique_segments_first_seen": 89869
+    },
+    "it": {
+      "records": 573,
+      "processed_records": 573,
+      "valid_segment_links": 93493,
+      "unique_segments_first_seen": 93395
+    },
+    "nb": {
+      "records": 48,
+      "processed_records": 45,
+      "valid_segment_links": 6125,
+      "unique_segments_first_seen": 6125
+    },
+    "nn": {
+      "records": 5,
+      "processed_records": 5,
+      "valid_segment_links": 671,
+      "unique_segments_first_seen": 671
+    },
+    "pt": {
+      "records": 269,
+      "processed_records": 269,
+      "valid_segment_links": 40703,
+      "unique_segments_first_seen": 40225
+    },
+    "ro": {
+      "records": 96,
+      "processed_records": 96,
+      "valid_segment_links": 14849,
+      "unique_segments_first_seen": 14849
+    },
+    "sl": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 15630,
+      "unique_segments_first_seen": 15630
+    },
+    "es": {
+      "records": 555,
+      "processed_records": 555,
+      "valid_segment_links": 112435,
+      "unique_segments_first_seen": 110691
+    },
+    "sr": {
+      "records": 92,
+      "processed_records": 92,
+      "valid_segment_links": 10586,
+      "unique_segments_first_seen": 10586
+    },
+    "uk": {
+      "records": 50,
+      "processed_records": 50,
+      "valid_segment_links": 5326,
+      "unique_segments_first_seen": 5326
+    },
+    "nl": {
+      "records": 517,
+      "processed_records": 517,
+      "valid_segment_links": 90092,
+      "unique_segments_first_seen": 90092
+    },
+    "fi": {
+      "records": 2731,
+      "processed_records": 2731,
+      "valid_segment_links": 341940,
+      "unique_segments_first_seen": 341785
+    },
+    "da": {
+      "records": 56,
+      "processed_records": 56,
+      "valid_segment_links": 7679,
+      "unique_segments_first_seen": 7679
+    },
+    "bg": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 119,
+      "unique_segments_first_seen": 119
+    },
+    "eo": {
+      "records": 71,
+      "processed_records": 71,
+      "valid_segment_links": 5055,
+      "unique_segments_first_seen": 5055
+    },
+    "no": {
+      "records": 18,
+      "processed_records": 18,
+      "valid_segment_links": 1939,
+      "unique_segments_first_seen": 1939
+    },
+    "cs": {
+      "records": 7,
+      "processed_records": 7,
+      "valid_segment_links": 1004,
+      "unique_segments_first_seen": 1004
+    },
+    "tl": {
+      "records": 23,
+      "processed_records": 23,
+      "valid_segment_links": 1829,
+      "unique_segments_first_seen": 1829
+    },
+    "ca": {
+      "records": 73,
+      "processed_records": 73,
+      "valid_segment_links": 5772,
+      "unique_segments_first_seen": 5772
+    },
+    "myn": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 25,
+      "unique_segments_first_seen": 25
+    },
+    "is": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 96,
+      "unique_segments_first_seen": 96
+    },
+    "el": {
+      "records": 102,
+      "processed_records": 102,
+      "valid_segment_links": 9768,
+      "unique_segments_first_seen": 9766
+    },
+    "nap": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 98,
+      "unique_segments_first_seen": 98
+    },
+    "he": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 358,
+      "unique_segments_first_seen": 358
+    },
+    "ja": {
+      "records": 5543,
+      "processed_records": 5471,
+      "valid_segment_links": 71302,
+      "unique_segments_first_seen": 71300
+    },
+    "ceb": {
+      "records": 2,
+      "processed_records": 2,
+      "valid_segment_links": 75,
+      "unique_segments_first_seen": 75
+    },
+    "zh": {
+      "records": 179,
+      "processed_records": 179,
+      "valid_segment_links": 15809,
+      "unique_segments_first_seen": 15211
+    },
+    "pl": {
+      "records": 7,
+      "processed_records": 6,
+      "valid_segment_links": 638,
+      "unique_segments_first_seen": 638
+    },
+    "te": {
+      "records": 6,
+      "processed_records": 6,
+      "valid_segment_links": 112,
+      "unique_segments_first_seen": 112
+    },
+    "et": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 38,
+      "unique_segments_first_seen": 38
+    },
+    "fa": {
+      "records": 1,
+      "processed_records": 1,
+      "valid_segment_links": 48,
+      "unique_segments_first_seen": 48
+    },
+    "ga": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 362,
+      "unique_segments_first_seen": 362
+    },
+    "cy": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 178,
+      "unique_segments_first_seen": 178
+    },
+    "fy": {
+      "records": 8,
+      "processed_records": 8,
+      "valid_segment_links": 1160,
+      "unique_segments_first_seen": 1160
+    },
+    "af": {
+      "records": 3,
+      "processed_records": 3,
+      "valid_segment_links": 324,
+      "unique_segments_first_seen": 324
+    },
+    "grc": {
+      "records": 30,
+      "processed_records": 30,
+      "valid_segment_links": 850,
+      "unique_segments_first_seen": 1
+    }
+  },
+  "language_note": "Version counts and multilingual segment links cannot be added as globally distinct works or segments.",
+  "tests": {
+    "full": {
+      "count": 91,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261201-yijianxiaoshi/full-tests.log",
+      "sha256": "4f52d390920f9322fb322a0c7544234e34da046335b078679632fd3717c93964"
+    },
+    "catalog": {
+      "count": 11,
+      "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-unit-audit-20261201-yijianxiaoshi/catalog-tests.log",
+      "sha256": "82ba7ca2ce8e6949d296ee0c9609f506e50ab6bd8bc6843d21413796fc340725"
+    }
+  },
+  "distinct_tests": 102,
+  "e2e_note": "Full91 includes isolated temporary catalog/bootstrap/worker/SQLite E2E, exact source offsets, global dedup/idempotence and benchmark0. Catalog11 separately passes. Full-suite IncompleteRead7bytes is a mock; this run real failures are TLS EOF/SSL_ERROR_SYSCALL.",
+  "production_queue_modified": false,
+  "production_database_replaced": false,
+  "production_implementation_modified": false,
+  "worker_restarted": false,
+  "semantic_findings": [
+    "One new native Chinese short-fiction candidate audited; not an admitted work. Prior Mingtian pages not redownloaded.",
+    "Official web rendering identifies a four-page range342–345 and work revision10675925; this is metadata evidence only. No API raw revision response was obtained and no page quality/parser outcome is asserted.",
+    "Two bounded urllib requests failed TLS unexpected EOF; one fixed-revid curl request failed SSL_ERROR_SYSCALL with zero response bytes. No429, no infinite retries, no alternate host/proxy/access-control bypass.",
+    "Official index web metadata identifies1948 first volume; scan bytes/opening/closing not collated. All four pages remain missing from fixed snapshot and whole unit is refused.",
+    "Official Gutenberg CSV and mirror policy503; catalog delta remains unknown. Existing180 including multilingual versions retain intact bytes; primaryzh179 is not179 independent works."
+  ],
+  "next_action": "Next preferred route other. Audit few previously unadmitted eligible complete units; do not repeat exhausted fixed inventories. On future Chinese run acquire pinned10675925, Index7912162 and complete pages342–345, then quality/raw markup/scan boundaries/rights/attribution review. Do not treat rendered web evidence as fixed API capture. Keep Mingtian and other refused works unadmitted.",
+  "evidence_files": {
+    "audit.py": "06b1a62c979f7508856307dbadebaebecced77ca242b9078dff1322987ff396d",
+    "audit-retry.log": "6571d56b76053d2ffdab291e6ab9493bb9172ddfa07cb1330c5216d4878ac42d",
+    "web-review.json": "fbc736f97fc0ff8b2b9c7d3f1defb404547d5daf23548ac7d0a776e9e91fa0fd",
+    "catalog-network.json": "94151f5c0a9ca561deabb312d173c48bf15860a19835ecd7ec3545b93ce12902",
+    "work-review.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "finalize.py": "0bb537ee419f4b2705f9b1bbc6a6e88413de2e2f8171ce3a75d25ebb69dffad6",
+    "audit.log": "6571d56b76053d2ffdab291e6ab9493bb9172ddfa07cb1330c5216d4878ac42d",
+    "baseline.json": "59a20f8a8f40ad399b144e50210602035e6575d2335a0e78cb700ad23d8150bf",
+    "full-tests.log": "4f52d390920f9322fb322a0c7544234e34da046335b078679632fd3717c93964",
+    "curl-evidence.json": "f03eae7ef12a011599f5d1bb35fd3094d3d4b30501ea2a3f5d1cd87b332204d6",
+    "network.json": "d51f688359043997f661d915fac836e4103096537bb722bb740da69c2942748f",
+    "coverage.json": "9a1a0b926c721ba0cc6f9fe9a7913cb9e01570c91dae4900aecd3150d0de2782",
+    "inventory.json": "def195bcee2f0be45c4c1bd104153537266e66890670a73149c6577ece86e48f",
+    "catalog-tests.log": "82ba7ca2ce8e6949d296ee0c9609f506e50ab6bd8bc6843d21413796fc340725"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "checked_at": "2026-12-01T18:03:11.117104+00:00",
+  "target_metric": "Globally exact-deduplicated quality-passed 500–2400-character source spans by production normalization. Different editions can share narrative while producing distinct segment boundaries.",
+  "start_of_task": 6122323,
+  "before_followup": 6146539,
+  "production_total": 6146749,
+  "net_since_task_start": 24426,
+  "target": 10000000,
+  "remaining": 3853251,
+  "benchmark_ready_segments": 0,
+  "source_catalog_records": 219748,
+  "languages": {
+    "en": {
+      "historical_queue_records": 27476,
+      "complete": 27434,
+      "within_edition_links": 4327582,
+      "first_seen": 4262695
+    },
+    "zh": {
+      "historical_queue_records": 447,
+      "complete": 441,
+      "within_edition_links": 40369,
+      "first_seen": 39637,
+      "current_primary_catalog_versions": 448,
+      "current_catalog_versions_including_secondary_zh": 449
+    }
+  },
+  "language_metric": "Same normalized codes and language list as the production worker. Records, completed editions and links include all languages listed on an edition. First-seen credit is assigned to the primary normalized language only. Catalogue totals exclude historical withdrawn worker records and include catalog-only editions.",
+  "diagnostic_raw_unaliased_metadata_language_equals_en": {
+    "historical_queue_records": 26411,
+    "complete": 26369,
+    "within_edition_links": 4031301,
+    "first_seen": 3973596
+  },
+  "reconciliation": {
+    "count_of_actual_segments_rows": 6146749,
+    "sum_of_record_first_seen": 6146749,
+    "benchmark_ready_segments": 0,
+    "verified": true
+  },
+  "legacy_withdrawals": {
+    "editions": 3,
+    "unique_segments": 187,
+    "shared_with_other_records": 0,
+    "previously_public_fulltexts_affected": 0
+  },
+  "verified_independent_public_editions": [
+    {
+      "id": "openguji:d59f2nevvv9c-default-narratives@b06b50f774f6",
+      "title": "庚巳編",
+      "scope": "明人志怪筆記。從十卷中選錄有情節的異聞，原篇題保留；未收條目及理由見來源憑證。",
+      "asset": {
+        "path": "dataset_sources/work/corpus/curated/openguji/tei/d59f2nevvv9c-default-narratives@b06b50f774f6.xml",
+        "sha256": "10a5ff1787b4e7ba52fd52466e3891bff81cd7f796c000866bcb081a34200f4f"
+      },
+      "receipt": {
+        "path": "dataset_sources/work/corpus/curated/openguji/receipts/d59f2nevvv9c-default-narratives@b06b50f774f6.json",
+        "sha256": "b79ed1df67cededb94daed743f8250ebd0d485828e071d9893c1ec1ab55f2adf"
+      },
+      "primary_source": "https://zh.wikisource.org/w/index.php?title=%E5%BA%9A%E5%B7%B3%E7%B7%A8&oldid=2320685",
+      "discovery_url": "https://doi.org/10.7910/DVN/GDYFAG/DM7NIJ",
+      "within_edition": 23,
+      "global_first_seen": 23
+    },
+    {
+      "id": "openguji:d59f2mwamy9s-default-body@590e0065377f",
+      "title": "再生緣",
+      "scope": "清代彈詞小說，據來源索引收八十回並除去侯芝序；第二十三與二十四回來源稱合併，僅有說明的第二十四回頁不計正文。第六十九、七十一、七十七、八十回僅保留歷史原作。",
+      "asset": {
+        "path": "dataset_sources/work/corpus/curated/openguji/tei/d59f2mwamy9s-default-body@590e0065377f.xml",
+        "sha256": "e7b447c38467aefd0cb542ecda4d874f1278048d903b281d2d10e189010bde14"
+      },
+      "receipt": {
+        "path": "dataset_sources/work/corpus/curated/openguji/receipts/d59f2mwamy9s-default-body@590e0065377f.json",
+        "sha256": "02b88de1952dea2580ce6b493ac406d7121010f440889ebca5ef7f393ff3e82c"
+      },
+      "primary_source": "https://zh.wikisource.org/w/index.php?title=%E5%86%8D%E7%94%9F%E7%B7%A3&oldid=824020",
+      "discovery_url": "https://doi.org/10.7910/DVN/GDYFAG/DUXEAZ",
+      "within_edition": 374,
+      "global_first_seen": 374
+    }
+  ],
+  "new_version_manifest": {
+    "path": "dataset_sources/work/corpus/manifests/openguji-dataverse-final-fiction.jsonl",
+    "sha256": "e99f4098fa2d98d6a6b66a361919c9c6ba172c4b665aeaeeec2ac2699a47ea39"
+  },
+  "superseded_houzhi_preface_derivation": {
+    "record_id": "openguji:d59f2mwamy9s-default-historical-text@590e0065377f",
+    "counted_now": 0,
+    "removed_preface_chars": 434,
+    "backup": {
+      "path": "dataset_sources/work/pipeline/genre-corrections/01b21f7257ffa5b2714f6da3e1b9e7a2c9267ee90205c95031e1649703d2a809.json",
+      "sha256": "bcbab6b5593e8ee39cb1de4c1a6004dd2f64d0ea355fa78bba46b8afcd3a39f6"
+    }
+  },
+  "harvard": {
+    "version": "1.1",
+    "file_audit": {
+      "path": "dataset_sources/reports/harvard-zh-file-audit-2026-12-02.jsonl",
+      "sha256": "6a3886a847b6e11af46b8a916881ae457050cb9229b74d0ff26d337f8ac27e0c"
+    },
+    "official_dataset": "https://doi.org/10.7910/DVN/GDYFAG",
+    "official_dataset_license": "CC0-1.0",
+    "direct_editions_published": 0,
+    "direct_contribution_to_target": 0,
+    "body_acquisition": {
+      "source": "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.1?persistentId=doi:10.7910/DVN/GDYFAG",
+      "version": "1.1",
+      "published_files": 906,
+      "counts": {
+        "verified_source_files": 316,
+        "verified_literary_candidates": 273,
+        "literary_candidates": 498,
+        "literary_files_with_replacement_characters": 67,
+        "replacement_characters_in_literary_files": 666,
+        "literary_files_with_possible_modern_apparatus": 46,
+        "literary_files_with_possible_source_notices": 1,
+        "exact_duplicate_literary_files_after_removing_record_markers_and_whitespace": 0
+      },
+      "directly_cleared_harvard_editions": 0,
+      "directly_cleared_basis": "Harvard and Dataverse file-level evidence alone do not establish worldwide grants from the contributors of the upstream transcription.",
+      "chapter_measure": "The depositor's START fields can be physical chunks inside a historical chapter. Marker counts do not establish complete chapter or work counts.",
+      "rights_reference": "rights/rights-audit.json",
+      "manifest": "body-review.jsonl",
+      "last_bundle_attempt": {
+        "status": "HTTP Error 403: Forbidden",
+        "request": "Documented /api/access/datafiles with 20 or fewer datafile IDs",
+        "verified_literary_candidates": 273
+      }
+    },
+    "title_crosswalk": {
+      "all_files": 906,
+      "by_kind": {
+        "roman_named_text": 91,
+        "source_metadata": 2,
+        "han_named_text": 813
+      },
+      "atlas_versions_compared": 445,
+      "roman_named_with_resolved_title": 91,
+      "literary_label_candidates": 498,
+      "candidates_with_existing_title": 228,
+      "candidates_with_another_deposit_file_of_same_title": 72,
+      "distinct_matched_atlas_ids": 276
+    },
+    "content_screen": {
+      "compared_at": "2026-12-01T17:52:26.288179+00:00",
+      "active_atlas_edition_records": 440,
+      "reference_samples_including_deposit": 201278,
+      "candidates": 498,
+      "verified_candidate_bodies_compared": 273,
+      "files_with_at_least_50pct_input_windows_matching_one_atlas_version": 133,
+      "files_with_at_least_50pct_input_windows_matching_another_deposit_file": 47
+    },
+    "file_specific_worldwide_grants_verified_from_third_party_transcribers": 0,
+    "physical_storage_and_resume": {
+      "verified_texts_or_metadata": 316,
+      "remaining_literary_candidates_for_body_check": 225,
+      "status": "origin returned HTTP 403 on single-file and documented bulk acquisition; networking stopped. Local review cache is resumable by DOI, item ID and MD5.",
+      "resume": "python3 -m dataset_sources.vierthaler --fetch-candidates",
+      "offline_reaudit": "python3 -m dataset_sources.vierthaler"
+    }
+  },
+  "worker": {
+    "phase": "waiting_for_candidates",
+    "pid": 2784,
+    "target_reached": false,
+    "updated_at": "2026-12-01T18:02:52.646511+00:00"
+  },
+  "sources_and_receipts": [
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/body-review-summary.json",
+      "sha256": "d3ad701a38f14dfcbb240d7a876f17087c46c694af418fcbd859ce3e4a008a24"
+    },
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/body-review.jsonl",
+      "sha256": "ae6550c2290f65edaa268d1bb3f70550f26c8f4359ff322f3c54136918375b8f"
+    },
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/rights/rights-audit.json",
+      "sha256": "ad4f9fcc3ed85a36386e81161788a9b48e435c433cd367767e16483ac93a5bbc"
+    },
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/rights/file-provenance-review.jsonl",
+      "sha256": "7b959449c2339d8af7d5d531aa58d6a096e832c1b3503d13a6b897e408d63a7e"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/atlas-title-comparison.json",
+      "sha256": "2ca834e9737db199188e08d45f24817fba84c113b251bc47f485c305b81e6ff3"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/candidate-passage-comparison.json",
+      "sha256": "ca139702e178a16b46014307be908d9fc5641f54a121763ab0da1c722ed9281f"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/candidate-acquisition.json",
+      "sha256": "1994a556b090bcc39b880d44647dd57914396c5735073f9254cc4c55d166e6e6"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-audit/records.json",
+      "sha256": "b57cdb86a4721bce9154875ad869c9616fea6bbc83a5fd28463fd3f5de2265ae"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-audit/yizhenqi-han-vs-roman.json",
+      "sha256": "61c5b0cc88864d1b35d1eba3e0f8adcabcc853bef4e50fd2248c70e8207369bf"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/two-new-primary-witnesses.json",
+      "sha256": "4b65df237cf61a725083f12082813d669c8507f356fdb4ca266242058982cd88"
+    },
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/harvard-vierthaler/openguji-dataverse-confirmation.json",
+      "sha256": "82610c65fa818d49aa80f965936ad8d9442a24e37877e81e68dd2aa53c4f84bb"
+    },
+    {
+      "path": "dataset_sources/reports/legacy-chinese-gutenberg-qc-2026-12-02.json",
+      "sha256": "afa6434c2c71de125da32de61d85325ab2a62e7f32ec689a27e2886872b852ca"
+    },
+    {
+      "path": "dataset_sources/reports/chinese-corpus-expansion-2026-12-02.json",
+      "sha256": "25225efea43f52c4f352f681b01689d8477c9ced79c85da5948b816d8800383d"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/immutable-candidates/index.json",
+      "sha256": "33084d4edea45e9d4872ada0cbc253a34d616ca671b4dcd68a32e195c5ec1cc2"
+    },
+    {
+      "path": "dataset_sources/wikisource-reviewed-metadata.jsonl",
+      "sha256": "acbd5ba755e7500805cccb070fa6727c4da1e925e052eff36908dedde9b2d961"
+    },
+    {
+      "path": "dataset_sources/reports/harvard-roman-files-2026-12-02.json",
+      "sha256": "1031603942183c5003ed890ad5545e3e0da1025cabd6ca8e1ed2784862b7d183"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/creation-page-source-statements.json",
+      "sha256": "be3922390af53bd3673b70ee70a5ddeae4ca0d238d65d459c2c55c02eec79dcc"
+    },
+    {
+      "path": "dataset_sources/work/harvard-zh-fiction/roman-audit/wanli-ocr-witness-comparison.json",
+      "sha256": "c21f252cbee6f8e720dd60cf42e54cb380546374a204eec6ee0eec875ed2a42c"
+    },
+    {
+      "path": "dataset_sources/work/open-source-candidate-review/oxford-textcourt/candidate.json",
+      "sha256": "f4feca35f11d52301c1b3a7244cd47bf643334189171c0508862f87139f3dc4e"
+    }
+  ],
+  "held_independent_wikisource_witnesses": [
+    {
+      "harvard_discovery_file_id": 2796004,
+      "independent_source": "Wikisource",
+      "title": "樵史通俗演義",
+      "status": "catalog_only",
+      "catalog_id": "wikisource:5fdec8cde7f22e44633438197e2c8faca7237f2dc92de4c1e6db5568a9c68258",
+      "dry_run_distinct_spans": 87,
+      "production_spans": 0,
+      "self_hosted_fulltext": false,
+      "reason": "The first directory revision explicitly points to external open-lit.com. The subsequent bot-imported chapters do not establish the underlying witness or a third-party transcription license.",
+      "frozen_source": {
+        "path": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/immutable-candidates/2796004/manifest-5fdec8cde7f22e44.json",
+        "sha256": "5fdec8cde7f22e44633438197e2c8faca7237f2dc92de4c1e6db5568a9c68258"
+      },
+      "source_units": 46,
+      "original_source_pages": 40
+    },
+    {
+      "harvard_discovery_file_id": 2795914,
+      "independent_source": "Wikisource",
+      "title": "金瓶梅詞話（萬曆本）",
+      "status": "catalog_only",
+      "catalog_id": "wikisource:1e654218eec77586dd09425ac94df3fd3563d1a4e8945d83995c8178937b67af",
+      "dry_run_distinct_spans": 423,
+      "production_spans": 0,
+      "self_hosted_fulltext": false,
+      "reason": "The page identifies a Daian facsimile used to correct an earlier electronic text, but not the original transcriber or the boundaries of all unmarked restorations. A linked Palace Museum scan OCR did not supply independent alignment evidence.",
+      "frozen_source": {
+        "path": "dataset_sources/work/harvard-zh-fiction/roman-source-crosscheck/immutable-candidates/2795914/manifest-1e654218eec77586.json",
+        "sha256": "1e654218eec77586dd09425ac94df3fd3563d1a4e8945d83995c8178937b67af"
+      },
+      "source_units": 129,
+      "original_source_pages": 10
+    }
+  ],
+  "next_batch": {
+    "oxford_textcourt": {
+      "first_item_evidence": {
+        "path": "dataset_sources/work/open-source-candidate-review/oxford-textcourt/candidate.json",
+        "sha256": "f4feca35f11d52301c1b3a7244cd47bf643334189171c0508862f87139f3dc4e"
+      },
+      "discovery": "dataset_sources/work/textcourt-intake/discovery-index.json",
+      "checkpoint": "dataset_sources/work/textcourt-intake/checkpoint.json",
+      "acquisition_pid_observed": 9639,
+      "official_indexed_rows": 538,
+      "production_spans_at_freeze": 0,
+      "resume": "python3 dataset_sources/work/textcourt-intake/acquire.py --all"
+    },
+    "remaining_direct_harvard_edition_rights": "Individual modern transcription evidence from upstream contributors or independent demonstrably reusable historical or openly licensed originals. No daily re-audit of unchanged metadata."
+  }
+}

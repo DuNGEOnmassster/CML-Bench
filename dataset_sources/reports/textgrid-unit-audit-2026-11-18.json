@@ -1,0 +1,402 @@
+{
+  "run_started_at": "2026-11-18T05:25:49.770521+00:00",
+  "implementation_sha256_before_publication": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "production_database_inode_before_publication": 52246959,
+  "prepublication_free_bytes": 471148855296,
+  "status_at_start": {
+    "schema_version": "1.0",
+    "updated_at": "2026-11-18T05:25:23.814914+00:00",
+    "pid": 32599,
+    "phase": "waiting_for_candidates",
+    "segmentation_version": "source-span-v2-opf-spine",
+    "target_metric": "validated_research_segments",
+    "target_segments": 10000000,
+    "validated_research_segments": 6122187,
+    "benchmark_ready_segments": 0,
+    "records": {
+      "complete": 64007,
+      "rejected": 7792
+    },
+    "target_reached": false,
+    "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+    "detail": null
+  },
+  "time": "2026-11-18T05:26:36.557337+00:00",
+  "source_id": "textgrid",
+  "route": "review",
+  "audit_artifacts": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/textgrid-unit-audit-20261118-d9cs2o26",
+  "receipt_count": 2,
+  "receipts": [
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1127",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1127",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/16eb1b87357b56c94e19f2c9686e16e06e4cb2fbab4cd71d66f371b740ca3363.xml",
+      "sha256": "ddb4fb5ef0be3716346a9233dd9d870aadf8e23659aa08ada314530057652a2a",
+      "bytes": 131540,
+      "xml_id": "tg1127",
+      "title": "Erwin und Elmire",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "712fb72c0b3d5b081b1764e7e3c1d17bcd2b639f47b919f6104477b7813a8856",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Erwin und Elmire",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    },
+    {
+      "key": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1152",
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1152",
+      "local_path": "dataset_sources/work/corpus/curated/textgrid/work_units/eecf81a581714e7703d6f0a69c1c2b5f7069b49ab0b9e6dbfdf3df4fc65e18e0.xml",
+      "sha256": "2cff31dc1e310cb117233ce5f33767c7ef38a0f2bcfc3ef1d8562b3897ea037d",
+      "bytes": 280803,
+      "xml_id": "tg1152",
+      "title": "Der Triumph der Empfindsamkeit",
+      "author": "Goethe, Johann Wolfgang",
+      "language": "de",
+      "kind": "stage_play",
+      "source_url": "https://textgridlab.org/download/digitale-bibliothek/literatur-nur-texte-2.zip",
+      "source_archive_sha256": "b4a064158dbfc91fbe15b0661723f71cc6ff61d74d057d2fe89f5e1e87b96cfe",
+      "source_manifest_sha256": "1d27edd205a86936f7dbad1a6ee8e215db8b79c35fc22898cae864f8a9841414",
+      "source_member": "12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "normalized_body_sha256": "53376909f4542d82dfbc63ff5648f8b9f06b7471df9343556a2ac974674a9959",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Der Triumph der Empfindsamkeit",
+      "annotation_license": "CC-BY-3.0-DE (TextGrid/Editura attribution required)",
+      "rights_status": "open_corpus_underlying_review_pending",
+      "release_ready": false,
+      "evidence_url": "https://textgridrep.de/browse/47bv7.0",
+      "extraction_version": "textgrid-exact-tei-unit-v1"
+    }
+  ],
+  "selection_review": [
+    {
+      "xml_id": "tg1127",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Erwin und Elmire",
+      "front_title_genre": "Johann Wolfgang Goethe Erwin und Elmire Ein Schauspiel mit Gesang",
+      "parts": [
+        "[Widmung]",
+        "Personen",
+        "[Stücktext]"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "[Widmung]",
+          "opening": "[Widmung] Den kleinen Strauß, den ich dir binde, Pflückt ich aus diesem Herzen hier. Nimm ihn gefällig auf, Belinde! Der kleine Strauß, er ist von mir.",
+          "middle": "zen hier. Nimm ihn gefällig auf, Belinde! Der kleine Strauß, er ist von mir.",
+          "closing": "[Widmung] Den kleinen Strauß, den ich dir binde, Pflückt ich aus diesem Herzen hier. Nimm ihn gefällig auf, Belinde! Der kleine Strauß, er ist von mir."
+        },
+        {
+          "part": "Personen",
+          "opening": "Personen Personen. Olimpia Elmire, ihre Tochter Bernardo Erwin",
+          "middle": "re, ihre Tochter Bernardo Erwin",
+          "closing": "Personen Personen. Olimpia Elmire, ihre Tochter Bernardo Erwin"
+        },
+        {
+          "part": "[Stücktext]",
+          "opening": "[Stücktext] [Stücktext] Olimpia tritt herein und findet Elmiren traurig an einem Tische sitzen, auf den sie sich stemmt. Die Mutter bezeigt ein zärtliches Mißvergnügen und sucht sie zu ermuntern. OLIMPIA. Liebes Kind, was hast du wieder? Welch ein Kummer drückt dich nieder? Sieh! wie ist der Tag so schön; Komm, laß uns in Garten gehn. War das ein Sehnen, War das ein Erwarten: Blühten doch die Blumen! Grünte doch mein Garten! Sieh! die Blumen blüh",
+          "middle": "auf noch ab, weder hinter mich noch vor mich. ELMIRE. Armer Ritter! BERNARDO. An meiner Stelle hätten Sie gewiß auch nicht gelacht. Aber wie war's mir, als ich aus dem Gebüsche mit freundlicher, trauriger Stimme einen Gesang schallen hörte! Es war ein stilles, andächtiges Lied. Ich rufe! ich gehe darauf los, ich schleppe mein Pferd hinter mir drein. Siehe! da erscheint mir ein Mann, voll Würde, edlen Ansehens, mit langem weißem Bart; und Jahre un",
+          "closing": ". Vergib mir die Eile! Ich weile Nicht länger hier. Verzeihe! Ich weihe Noch diese Träne dir. Zu Elmiren. Engel des Himmels! Deinem sanften Blicke Dank ich all mein Glücke, Mein Leben dank ich dir! Gegen die Hütte. Verzeihe! Ich weihe Noch diese Träne dir. ELMIRE. Ach! ich atme freier, Du hast mir vergeben. All mein künftig Leben, Liebster! weih ich dir. BERNARDO. Zu dem heil'gen Orte Kehrt ihr einst zurücke, Fühlet alles Glücke Alles Lebens hier. ERWIN. Engel des Himmels! Deinem sanften Blicke Dank ich all mein Glücke, Mein Leben dank ich dir."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "[Widmung] Den kleinen Strauß, den ich dir binde, Pflückt ich aus diesem Herzen hier. Nimm ihn gefällig auf, Belinde! Der kleine Strauß, er ist von mir. Personen Personen. Olimpia Elmire, ihre Tochter Bernardo Erwin [Stücktext] [Stücktext] Olimpia tritt herein und findet Elmiren traurig an einem Tische sitzen, auf den sie sich stemmt. Die Mutter bezeigt ein zärtliches Mißvergnügen und sucht sie zu ermuntern. OLIMPIA. Liebes Kind, was hast du wieder? Welch ein Kummer drückt dich nieder? Sieh! wie ist der Tag so schön; Komm, laß uns in Garten gehn. War das ein Sehnen, War das ein Erwarten: Blühten doch die Blumen! Grünte doch mein Garten! Sieh! die Blumen blühen all, Hör! es schlägt die Nachtig",
+      "closing": "bei so idealischen Leutchen zu stoßen pflegt. ERWIN. Himmel und Erde, was soll ich sagen? BERNARDO. Nichts! das ist das sicherste Zeichen, daß dir's wohl ist, daß du dankbar bist! Nun kommt! unser Wagen hält eine Strecke das Tal droben. Ich bring euch an das Herz eurer Mutter, welcher Jubel für die rechtschaffne, liebevolle Alte! kommt! ERWIN. Kommt! Sie gehen, Erwin hält auf einmal und kehrt sich nach der Hütte. Ich gehe und schaue mich nicht nach dir um! danke dir nicht! ehre dich nicht! sage dir kein Lebewohl, du freundlichste Wirtin meines Elends – Entzückt zu Elmiren. O Mädchen, Mädchen, was macht ihr uns nicht vergessen! Gegen die Hütte. Vergib mir die Eile! Ich weile Nicht länger hier. Verzeihe! Ich weihe Noch diese Träne dir. Zu Elmiren. Engel des Himmels! Deinem sanften Blicke Dank ich all mein Glücke, Mein Leben dank ich dir! Gegen die Hütte. Verzeihe! Ich weihe Noch diese Träne dir. ELMIRE. Ach! ich atme freier, Du hast mir vergeben. All mein künftig Leben, Liebster! weih ich dir. BERNARDO. Zu dem heil'gen Orte Kehrt ihr einst zurücke, Fühlet alles Glücke Alles Lebens hier. ERWIN. Engel des Himmels! Deinem sanften Blicke Dank ich all mein Glücke, Mein Leben dank ich dir.",
+      "edition_metadata": "Erwin und Elmire Goethe, Johann Wolfgang: Element 01012 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Erste Fassung. Entstanden 1774/75. Erstdruck in: Iris (Frankfurt und Leipzig [recte: Düsseldorf]), März 1775. Uraufführung im Mai 1775 in Frankfurt/M. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 7- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Opening/middle/closing of each provider body division and samples every 3000 characters checked. All ordered dialogue, stage directions and embedded songs retained once. Provider edition completeness only, not a critical-edition certificate.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Erwin und Elmire, first version, Schauspiel mit Gesang; composed 1774/75, Iris March 1775 first print, Frankfurt/M. May1775 premiere. The four-line Belinde dedication is retained in the same source unit, not an independent poem or work.",
+      "speech_count": 177,
+      "verse_line_count": 333,
+      "stage_element_count": 34,
+      "narrative_review": "Elmire regrets rejecting Erwin; Bernardo finds him living in a hut and arranges a visit under a hermit disguise. Elmire confesses, Erwin reveals himself, they reconcile with Olimpia consenting and depart. Literary songs and dialogue stay together, castList excluded by the unchanged worker.",
+      "completeness_phrase_review": "No fragment/unfinished/missing-text warnings in selected headers/fronts; no gap/damage/unclear, note/noteAnchor, footnotes or figure. Fronts contain author/title/genre only. CastList omitted by existing policy; provider section labels/headings retained. No guessed structural or textual correction.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 658
+    },
+    {
+      "xml_id": "tg1152",
+      "collection_path": "/Literatur/M/Goethe, Johann Wolfgang/Dramen/Der Triumph der Empfindsamkeit",
+      "front_title_genre": "Johann Wolfgang Goethe Der Triumph der Empfindsamkeit Eine dramatische Grille",
+      "parts": [
+        "Personen",
+        "1. Akt",
+        "2. Akt",
+        "3. Akt",
+        "4. Akt",
+        "5. Akt",
+        "6. Akt"
+      ],
+      "part_boundary_samples": [
+        {
+          "part": "Personen",
+          "opening": "Personen Personen. Andrason, ein humoristischer König Mandandane, seine Gemahlin Dieselbe noch einmal Feria, seine Schwester, eine junge Witwe Mana, Sora, Lato, Mela, Hoffräulein der Feria Oronaro, Prinz Merkulo, sein Kavalier Der Oberste seiner Leibwache Leibwache Mohren Bediente Askalaphus, Mandandanens Kammerdiener",
+          "middle": ", Mela, Hoffräulein der Feria Oronaro, Prinz Merkulo, sein Kavalier Der Oberste seiner Leibwache Leibwache Mohren Bediente Askalaphus, Mandandanens Kammerdiener",
+          "closing": "Personen Personen. Andrason, ein humoristischer König Mandandane, seine Gemahlin Dieselbe noch einmal Feria, seine Schwester, eine junge Witwe Mana, Sora, Lato, Mela, Hoffräulein der Feria Oronaro, Prinz Merkulo, sein Kavalier Der Oberste seiner Leibwache Leibwache Mohren Bediente Askalaphus, Mandandanens Kammerdiener"
+        },
+        {
+          "part": "1. Akt",
+          "opening": "1. Akt Erster Akt Saal, im guten Geschmacke dekoriert. Mana und Sora begegnen einander. MANA. Wo willst du hin, Sora? SORA. In den Garten, Mana. MANA. Hast du soviel Zeit? Wir erwarten den König jeden Augenblick; verliere dich nicht vom Schlosse. SORA. Ich kann es unmöglich aushalten; ich bin den ganzen Tag noch nicht an die freie Luft gekommen. MANA. Wo ist die Prinzessin? SORA. In ihrem Zimmer. Sie probiert mit der kleinen Mela einen Tanz und l",
+          "middle": "e aus den Händen der Priester erhielt. LATO. Laßt es uns lesen, vielleicht wird es uns klärer. Andrason bringt eine Rolle aus dem Gürtel und wickelt sie auf. Die Frauenzimmer drängen sich wechselsweise zu, lesen, lachen und machen ihre Anmerkungen. Es kommt auf den guten Humor der Schauspielerinnen an, dieses munter und angenehm vorzustellen; deswegen ihnen überlassen bleibt; hier zu extemporieren. Die Hauptabsicht dieser Wiederholung ist, daß da",
+          "closing": " eine am Herzen, als wenn's euch in Stücken springen wollte; mitunter tief Atem geholt, und so weiter. Die Schnupftücher nicht vergessen! Die Musik geht fort, und die Fräulein befolgen seine Vorschrift. Er stellt den Prinzen vor; bald korrigiert er sie, bald nimmt er die Person des Prinzen wieder an; endlich hört man eine Trompete in der Ferne. ANDRASON. Aha! LATO. Es wird aufgetragen. ANDRASON. Es heißt zu Pferde und zu Tische! Beides eine schöne Einladung. Kommt! diese Empfindsamkeit zuletzt hat mich hungriger gemacht als meine Reisen bisher."
+        },
+        {
+          "part": "2. Akt",
+          "opening": "2. Akt Zweiter Akt Saal, in chinesischem Geschmacke, der Grund gelb mit bunten Figuren. Mana und Sora. MANA. Nun, das heiß ich ein Gepäcke! Der ganze Hof ist voll Kisten, Kasten, Mantelsäcke und ungeheurer Verschläge. SORA läuft ans Fenster. Wir werden ihm den ganzen Flügel des Palastes geben müssen, nur seine Sachen unterzubringen. MANA. Es ist abscheulich, wenn Mannspersonen reisen, als ob sie Wöchnerinnen wären. Über uns halten sie sich auf, d",
+          "middle": "lfen zu sehen. SORA. Um Vergebung, was ist in den Kasten da? Darf man's wissen? MERKULO. Geheimnisse, meine schönen Fräulein, Geheimnisse! Aber Sie haben das Geheimnis gefunden, die Geheimnisse meines Herzens aufzulösen, so daß Ihnen eben weiter nichts verborgen bleibt. Hier führen wir die vorzüglichsten Glückseligkeiten empfindsamer Seelen bei uns. In diesem Kasten sind sprudelnde Quellen. MANA. Oh! MERKULO. Hier in diesem ist der Gesang, der li",
+          "closing": "an deiner kühlen Schnuppe Trägst du der Sonne mildesten Glanz. SORA. O pfui! das ist gar nichts Empfindsames! MERKULO. Schönes Kind, um 's Himmels willen, es ist aus dem Griechischen! MANA. Es gefällt mir ganz und gar nicht. MERKULO. Daran ist wohl die Melodie schuld, ich hab es immer gedacht. Das Lied an sich selbst ist gewiß vortrefflich; hören Sie nur! Er singt's auf die Melodie: »Monseigneur, voyez nos larmes«, und die Fräulein fangen an mitzusingen. BEDIENTE. Der Prinz kommt! Man eilt ihm entgegen! Merkulo und die Fräulein gehn singend ab."
+        },
+        {
+          "part": "3. Akt",
+          "opening": "3. Akt Dritter Akt Wald, die Laube im Grunde wie zu Ende des vorigen Akts. Die vier Fräulein führen den Prinzen unter einer sanften Musik herein. Merkulo folgt ihnen. Die Frauenzimmer bemühen sich in einem gefälligen Tanze um den nachdenklichen und in sich selbst versunkenen Ankömmling; er antwortet ihren Freundlichkeiten nur gezwungen. Da die Musik einen Augenblick pausiert, spricht. MERKULO für sich. Das sind recht Homerische Sitten, wo die sch",
+          "middle": "anften Tränen lösest! Ach, welche Seligkeiten säuselst du mir Ins tiefe Heiligtum der Nacht Und deutest mir Auf der geheimnisvollen Liebe Ruhestätte! Ach, verzeih! Ach, mein Herz Fühlt nicht immer gleich! Verzeih dem trüben Blick auf deine Schönheit! Verzeih dem flüchtigen! Nach der Laube gekehrt. Hier, hier wohnt meine Gottheit, Die ganz mein Herz nach ihrem Herzen zieht! Dies Pochen und dies Zittern! Ha! es schlägt dem Augenblick entgegen, Wo d",
+          "closing": "wein bewillkommt. Man fürchtete, es möchte alles kalt werden, verderben, und wir wollten Ihr angenehmes Gesicht im Glanz der ersten Morgensonne genießen. PRINZ. Ja, mit Schellen und Klapperblechen genießt man den Morgen! – Fort! – Leb wohl! MERKULO. Gnädiger Herr! PRINZ. Du weißt, meine Entschließungen sind rasch und fest. MERKULO für sich. Leider! PRINZ. Ich gehe nach dem Orakel! Laß aufs schärfste dieses Heiligtum bewachen, daß unter keinem Vorwand eine lebendige Seele einen Fuß hereinsetze! MERKULO. Bleiben Sie beruhigt. PRINZ. Leb wohl. Ab."
+        },
+        {
+          "part": "4. Akt",
+          "opening": "4. Akt Vierter Akt Andrasons Schloß, eine rauhe und felsige Gegend, Höhle im Grunde. Mandandanens Kammerdiener als Askalaphus tritt auf mit einem Reverenz und spricht den Prologus. Herrn und Frauen allzugleich, Merkt wohl, das hier ist Plutons Reich, Und ich, wie ich mich vor euch stelle, Das ich zuerst bedeuten muß, Ich nenne mich Askalaphus Und bin Hofgärtner in der Hölle. Die Charge ist hier unten neu; Denn ehmals war Elysium dadrüben, Die rau",
+          "middle": " Heruntergerissen In diese endlosen Tiefen! Königin hier! Königin? Vor der nur Schatten sich neigen! Hoffnungslos ist ihr Schmerz! Hoffnungslos der Abgeschiedenen Glück, Und ich wend es nicht. Den ernsten Gerichten Hat das Schicksal sie übergeben; Und unter ihnen wandl' ich umher, Göttin! Königin! Selbst Sklavin des Schicksals! Ach, das fliehende Wasser Möcht ich dem Tantalus schöpfen, Mit lieblichen Früchten ihn sättigen! Armer Alter! Für gereiz",
+          "closing": "ckst du sie nach mir? Recke sie nach dem Avernus! Rufe die Qualen aus stygischen Nächten empor! Sie steigen deinem Wink entgegen, Nicht meine Liebe. Wie haß ich dich, Abscheu und Gemahl, O Pluto! Pluto! Gib mir das Schicksal deiner Verdammten! Nenn es nicht Liebe! – Wirf mich mit diesen Armen In die zerstörende Qual! PARZEN. Unser! unser! hohe Königin! Andrason erscheint mit den Worten: Abscheu und Gemahl usw. Mandandane richtet die Apostrophe an ihn und flieht vor ihm mit Entsetzen. Er erstaunt, sieht sich um und folgt ihr voller Verwunderung."
+        },
+        {
+          "part": "5. Akt",
+          "opening": "5. Akt Fünfter Akt Vorsaal. Mana. Sora. Lato. Mela. SORA. Liebe Schwestern, es koste, was es wolle, wir müssen in des Prinzen Zimmer. MANA. Aber die Wache? SORA. Die hindert uns nicht; es sind Männer. Wir wollen ihnen schöntun und Wein geben; damit führen wir sie, wie wir wollen. LATO. Laß sehn! SORA. Ich habe vom süßen Wein genommen und ihn mit Schlaftrunk gemischt. Denn, ihr Kinder, es liegt viel dran. MELA. Wieso? SORA. Wer nicht neugierig ist",
+          "middle": "n. SORA. Was habt Ihr für Erscheinungen? ANDRASON. Hört mich! Diese Bücher sollen nicht ins Feuer! MANA. Das ist mir sehr lieb. ANDRASON. Und ihr sollt sie auch nicht haben! SORA. Warum? ANDRASON. Hört, was das Orakel ferner gesagt hat: »Wird die geflickte Braut mit dem Verliebten vereinet: Dann kommt Ruhe und Glück, Fragender, über dein Haus.« Daß von dieser lieblichen Braut die Rede sei, das ist wohl keine Frage mehr. Wie wir sie aber mit dem l",
+          "closing": "chen Theater geht alles an. ANDRASON. Das Publikum dauert mich nur; es weiß noch kein Mensch, woran er ist. SORA. Das geschieht ihnen oft. ANDRASON. Sie könnten denken, wir wollten sie zum besten haben. SORA. Würden sie sich sehr irren? ANDRASON. Freilich! denn eigentlich spielen wir uns selber. SORA. Ich habe so etwas gemerkt. ANDRASON. Mut gefaßt! – O ihr Götter! Seht, wie ihr euerm Orakel Erfüllung, dem Zuschauer Geduld und diesem Stück eine Entwicklung gebt! denn ohne ein Wunder weiß ich nicht, wie wir auf gute Art auseinanderkommen sollen."
+        },
+        {
+          "part": "6. Akt",
+          "opening": "6. Akt Sechster Akt Wald und Laube. Prinz und Merkulo. Prinz auf dem Rasen liegend. MERKULO für sich. Der Besuch beim Orakel ist meinem Prinzen nicht wohl bekommen. War er vorher betrübt, so ist er jetzt außer sich. Könnt ich seinen Schmerz nur zu Worten bringen! Zum Prinzen. Teuerster Herr! Hat die kurze Abwesenheit Ihr Herz so gegen mich zugeschlossen, daß Sie mich nicht würdigen, der Vertraute Ihres Schmerzes zu sein, da ich so oft der Vertrau",
+          "middle": "ste Hälfte seines Eigentums geraubt; hier nehme er sie wieder! Und ihr, himmlische Geister, gebt euerm folgsamen Sohn aus den Weiten der Welt neues unbekanntes Glück! Er ruft. Merkulo! Merkulo kommt. PRINZ. Bringe sie zusammen, die Meinigen, das Haus: könnt ich die Welt zusammenrufen, sie sollte Zeuge der wundervollen Tat sein! Merkulo ab. Der Prinz verschließt die Laube. Unter einer feierlichen Musik kommen der Oberste, die Wache, das ganze Gefo",
+          "closing": "t's dieses, und alle meine Wünsche sind befriedigt, da ich dich so wieder in meinen Armen halte. Auf, Schwester, Kinder, Freunde! Laßt's nun an Lustbarkeiten nicht fehlen! Wir wollen unsers Glücks genießen, über die wunderbare Geschichte unsere stillen Betrachtungen anstellen – Mehr hervortretend, gegen die Zuschauer. – und von hundert Lehren, die wir daraus ziehen könnten, uns besonders diese merken: daß ein Tor erst dann recht angeführt ist, wenn er sich einbildet, er folge gutem Rat oder gehorche den Göttern. Ein großes Ballett zum Schlusse."
+        }
+      ],
+      "item_license_targets": [
+        "http://creativecommons.org/licenses/by/3.0/de/legalcode",
+        "http://creativecommons.org/licenses/by/3.0/de/"
+      ],
+      "body_has_note_apparatus_or_gap_markers": false,
+      "opening": "Personen Personen. Andrason, ein humoristischer König Mandandane, seine Gemahlin Dieselbe noch einmal Feria, seine Schwester, eine junge Witwe Mana, Sora, Lato, Mela, Hoffräulein der Feria Oronaro, Prinz Merkulo, sein Kavalier Der Oberste seiner Leibwache Leibwache Mohren Bediente Askalaphus, Mandandanens Kammerdiener 1. Akt Erster Akt Saal, im guten Geschmacke dekoriert. Mana und Sora begegnen einander. MANA. Wo willst du hin, Sora? SORA. In den Garten, Mana. MANA. Hast du soviel Zeit? Wir erwarten den König jeden Augenblick; verliere dich nicht vom Schlosse. SORA. Ich kann es unmöglich aushalten; ich bin den ganzen Tag noch nicht an die freie Luft gekommen. MANA. Wo ist die Prinzessin? SOR",
+      "closing": "nd! Verzeih, daß ich den Treuen, So töricht dich verkannt. PRINZ zur Puppe. Was, Menschen zu erfreuen, Die Götter je gesandt, Das Leben zu erneuen, Fühl ich an deiner Hand! MERKULO. Wie mir's ist, sag ich nicht! Als zögen uns die Wände ein Fratzengesicht! Himmel und Erde scheint uns Esel zu bohren, Wir sind unwiederbringlich verloren. MANDANDANE zu Andrason. Laß uns den Bund erneuen, Gib wieder deine Hand! Verzeih, daß ich den Treuen, So töricht dich verkannt. PRINZ zur Puppe. Was, Menschen zu erfreuen, Die Götter je gesandt, Das Leben zu erneuen, Fühl ich an deiner Hand! ANDRASON. Wenn je ein seltsam Orakel buchstäblich erfüllt worden, so ist's dieses, und alle meine Wünsche sind befriedigt, da ich dich so wieder in meinen Armen halte. Auf, Schwester, Kinder, Freunde! Laßt's nun an Lustbarkeiten nicht fehlen! Wir wollen unsers Glücks genießen, über die wunderbare Geschichte unsere stillen Betrachtungen anstellen – Mehr hervortretend, gegen die Zuschauer. – und von hundert Lehren, die wir daraus ziehen könnten, uns besonders diese merken: daß ein Tor erst dann recht angeführt ist, wenn er sich einbildet, er folge gutem Rat oder gehorche den Göttern. Ein großes Ballett zum Schlusse.",
+      "edition_metadata": "Der Triumph der Empfindsamkeit Goethe, Johann Wolfgang: Element 01018 [2012/04/19 at 05:22:32] Der annotierte Datenbestand der Digitalen Bibliothek inklusive Metadaten sowie davon einzeln zugängliche Teile sind eine Abwandlung des Datenbestandes von www.editura.de durch TextGrid und werden unter der Lizenz Creative Commons Namensnennung 3.0 Deutschland Lizenz (by-Nennung TextGrid, www.editura.de) veröffentlicht. Die Lizenz bezieht sich nicht auf die der Annotation zu Grunde liegenden allgemeinfreien Texte (Siehe auch Punkt 2 der Lizenzbestimmungen). Lizenzvertrag Eine vereinfachte Zusammenfassung des rechtsverbindlichen Lizenzvertrages in allgemeinverständlicher Sprache Hinweise zur Lizenz und zur Digitalen Bibliothek Entstanden 1778/79. Erstdruck in: Schriften, Leipzig (Göschen) 1787. Uraufführung am 30.1.1778 in Weimar. Johann Wolfgang von Goethe: Berliner Ausgabe. Herausgegeben von Siegfried Seidel: Poetische Werke [Band 1–16]; Kunsttheoretische Schriften und Übersetzungen [Band 17–22], Berlin: Aufbau, 1960 ff. Goethe, Johann Wolfgang 340- Berlin drama",
+      "source_member_sha256": "ed651b3274925bccb7b76e49025057b9d836f6cb8652a4f15c3b220836d319e3",
+      "review_scope": "Opening/middle/closing of each provider body division and samples every 3000 characters checked. All ordered dialogue, stage directions and embedded songs retained once. Provider edition completeness only, not a critical-edition certificate.",
+      "language": "de",
+      "kind": "stage_play",
+      "identity_note": "Der Triumph der Empfindsamkeit, six-act dramatische Grille; composed1778/79, first print Schriften Leipzig Göschen1787, premiere Weimar1778-01-30. Act4 contains a staged Proserpina monodrama and framing theatrical action, retained in this play, not a separate admitted work.",
+      "speech_count": 427,
+      "verse_line_count": 649,
+      "stage_element_count": 116,
+      "narrative_review": "Andrason returns with an oracle; the travelling sentimental prince carries artificial nature and a doll resembling Mandandane. The Proserpina play in act4 reflects her estrangement. In act5 the courtiers discover sentimental books filling the doll and mend it; in act6 the oracle is fulfilled when the prince keeps the doll and Mandandane reconciles with Andrason. Final audience address and ballet close the six-act theatrical satire. Explicit performance instructions are authored stage directions, not editorial notes.",
+      "completeness_phrase_review": "No fragment/unfinished/missing-text warnings in selected headers/fronts; no gap/damage/unclear, note/noteAnchor, footnotes or figure. Fronts contain author/title/genre only. CastList omitted by existing policy; provider section labels/headings retained. No guessed structural or textual correction.",
+      "underlying_edition_rights": "Provider describes underlying text as public domain; jurisdiction and editorial contribution review pending; route=review",
+      "ordered_dialogue_and_direction_blocks_verified": 1458
+    }
+  ],
+  "refused_candidates": [],
+  "rights_evidence": {
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "final_url": "https://textgridrep.de/browse/47bv7.0",
+    "saved_html_sha256": "7fe366be68c913fbb8de0c916b669ae9f75050635ba285fc837d28e0f5f41540",
+    "snapshot_fetched_on": "2026-11-07",
+    "reviewed_on": "2026-11-18",
+    "snapshot_file": "official-textgrid-evidence-20261107.html",
+    "recheck_note": "Official README successfully rechecked via web.open on 2026-11-18, confirming version II, CC BY 3.0 DE attribution and known conversion limitations. Saved HTML explicitly reuses the dated 2026-11-07 hash-pinned snapshot; no fresh HTML acquisition claimed.",
+    "attribution": "TextGrid Digitale Bibliothek; www.editura.de; Johann Wolfgang Goethe. CC BY 3.0 DE. Underlying text/edition jurisdiction review pending.",
+    "attribution_by_edition": [
+      {
+        "title": "Erwin und Elmire",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Erwin und Elmire von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      },
+      {
+        "title": "Der Triumph der Empfindsamkeit",
+        "author": "Goethe, Johann Wolfgang",
+        "text": "Das Werk Der Triumph der Empfindsamkeit von Goethe, Johann Wolfgang ist eine Abwandlung des Datenbestandes der Digitalen Bibliothek von TextGrid, www.editura.de und wird unter der Creative Commons Lizenz veröffentlicht.",
+        "license": "http://creativecommons.org/licenses/by/3.0/de/"
+      }
+    ]
+  },
+  "live_recheck": {
+    "checked_at_utc": "2026-11-18T05:25:50.124801+00:00",
+    "url": "https://textgridrep.de/browse/47bv7.0",
+    "tool": "web.open",
+    "result": "Initial web response decode failed; retry successfully retrieved official README. Version II download, known conversion issues and CC BY3.0 DE attribution confirmed in lines 55-61,80-99.",
+    "saved_html": "Explicit reuse of 2026-11-07 SHA-pinned HTML; no fresh HTML download claimed.",
+    "release_review": "Underlying edition/editorial/jurisdiction review pending; route=review, release_ready=false."
+  },
+  "prior_refusals_remain_in_force": true,
+  "bootstrap": {
+    "queued": 2,
+    "skipped": 0,
+    "by_source": {
+      "textgrid": 2
+    },
+    "reasons": {}
+  },
+  "temporary_state_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1127",
+      "title": "Erwin und Elmire",
+      "source_internal_new_segments": 19,
+      "quality_rejections": {},
+      "source_block_count": 662
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1152",
+      "title": "Der Triumph der Empfindsamkeit",
+      "source_internal_new_segments": 37,
+      "quality_rejections": {},
+      "source_block_count": 1471
+    }
+  ],
+  "temporary_validated_research_segments": 56,
+  "existing_global_exact_overlap_at_audit": 40,
+  "potential_new_global_segments_at_audit": 16,
+  "live_counters_before_publication": {
+    "validated_research_segments": 6122187,
+    "benchmark_ready_segments": 0
+  },
+  "quality_bounds": [
+    500,
+    2400
+  ],
+  "benchmark_ready_segments": 0,
+  "serialized_blocks_equal_original_unit_blocks": true,
+  "nonoverlapping_offsets_and_exact_text_verified": true,
+  "repeated_import_idempotent": true,
+  "no_independent_work_count_claim": true,
+  "live_database_opened_read_only": true,
+  "publication_status": "live_worker_complete",
+  "publication_refresh_guard": {
+    "updated_at": "2026-11-18T05:03:21.191935+00:00",
+    "status": "complete",
+    "report": {
+      "queued": 71759,
+      "skipped": 147720,
+      "by_source": {
+        "dracor": 1618,
+        "eltec": 1068,
+        "gutenberg": 34719,
+        "dta_dibilit": 1700,
+        "dta_nschatz": 70,
+        "perseus": 98,
+        "soranoha": 5526,
+        "standardebooks": 1065,
+        "textgrid": 25895
+      },
+      "reasons": {
+        "nonliterary_or_unclassified": 78559,
+        "explicit_item_license_required": 47,
+        "standardebooks_non_narrative_genre": 451,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:non-fiction": 16,
+        "standardebooks_ambiguous_bodymatter:bodymatter,division": 1,
+        "standardebooks_ambiguous_bodymatter:bodymatter": 5,
+        "standardebooks_ambiguous_bodymatter:bodymatter,z3998:drama,z3998:fiction": 3,
+        "source_not_allowlisted": 68430,
+        "missing_or_oversize_asset": 208
+      }
+    },
+    "next_attempt": 1794999801.19233
+  },
+  "published_at": "2026-11-18T05:27:11.817426+00:00",
+  "publication_method": "atomic_queue_append_consumed_by_active_worker; no database replacement",
+  "queue_sha256_before": "34ee67527433bd156b79f331e284031edcc182f5188f4c157136355d9abb398d",
+  "queue_sha256_after": "06b8e0949be20cf55ff470b9614c44e3c790b5620c9e03bf25974b348d55105c",
+  "queue_bytes_before": 71368542,
+  "queue_bytes_after": 71373556,
+  "prior_queue_lines_preserved": true,
+  "prior_derivation_receipts_preserved": true,
+  "active_worker_pid": 32599,
+  "tests": {
+    "relevant_tests": 27,
+    "full_tests": 80,
+    "catalog_tests_in_relevant": 9,
+    "distinct_tests_total": 89,
+    "log_sha256": {
+      "relevant-tests.log": "983793308e85b141b420c082e99aaee86738b32ea549a3ff853792798cd436ce",
+      "full-tests.log": "091b8a9db260b7255f861ef93bd17a67015c5c1410578ba6d2d8074812a2b3bc"
+    }
+  },
+  "free_bytes_at_publication": 471149969408,
+  "source_manifest_receipt_count_after": 42,
+  "concurrent_completed_records_not_attributed_to_this_batch": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1150",
+      "state": "complete",
+      "new_segments": 3,
+      "updated_at": "2026-11-18T05:27:59.382391+00:00"
+    }
+  ],
+  "global_counter_delta_during_verification": 19,
+  "live_import_verified_at": "2026-11-18T05:28:36.967564+00:00",
+  "live_import_results": [
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1127",
+      "state": "complete",
+      "valid_segments": 19,
+      "new_segments": 2,
+      "error": null
+    },
+    {
+      "record_id": "textgrid:12-publication/Literatur-Goethe,-Johann-Wolfgang-001.xml:tg1152",
+      "state": "complete",
+      "valid_segments": 37,
+      "new_segments": 14,
+      "error": null
+    }
+  ],
+  "live_counters_after_import": {
+    "validated_research_segments": 6122206,
+    "benchmark_ready_segments": 0
+  },
+  "actual_new_global_segments": 16,
+  "production_database_replaced": false,
+  "production_database_inode": 52246959,
+  "live_worker_pid_unchanged": true,
+  "implementation_sha256": {
+    "dataset_sources/textgrid_units.py": "c88f0daa9fbb5ea594e02cb14a907fe2391cc1ea14edaecb17d5fe58a2f88d73",
+    "dataset_sources/worker.py": "462bd864c69832578847dc75a149f6561da5f3773f2000aeccf989fd4bcdd5cc",
+    "dataset_sources/worker_bootstrap.py": "58f4fec4dbc25dd9412468e0976582d4e4e5103ecab2bdcf2bdae8aae5dfba85",
+    "dataset_sources/explorer_data/build_catalog.py": "fb240c0dde7be2299963a7cd169bedf2bd6b7acb722225c0658476aec78a3444",
+    "dataset_sources/worker.config.json": "9102c5346f8606ba3b8f78dfafaa5802f45c62ce04731840e5c935fdb21292b4",
+    "dataset_sources/registry.json": "45df62e742bef4481dcbf1532eca1b9996748d6615cd12b08ed13eb2f93f41cc"
+  },
+  "audit_scripts_sha256": {
+    "validate_batch.py": "35d5e3e4b51c3da3bd80d85aa3cece080368db03be7ba1c2f0d679f8b3a94ed4",
+    "publish_batch.py": "df62fee79eedab40f3719ffaa1640f18d7076f0718cd2ddddc9f211291a0502e",
+    "finalize_batch.py": "910ea485f36822d8670ce630874c51e35423348c2790db7f8643cfcad8c8a7a6"
+  },
+  "common_pile_bronze_not_admitted": true,
+  "tcp_mixed_genre_not_admitted": true,
+  "worker_config_and_quality_thresholds_unchanged": true,
+  "completed_at": "2026-11-18T05:28:36.968318+00:00",
+  "free_bytes_after_run": 471133585408,
+  "concurrent_audit_evidence": {
+    "report": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/reports/textgrid-unit-audit-2026-11-18-proserpina.json",
+    "sha256": "8c14a96edd5f60eb21dd74ad58ece865dd00417d01bc626f0886fdb5e3ecceb8",
+    "note": "Separate simultaneous run admitted Proserpina tg1150 (+3). This batch attributes only tg1127 (+2) and tg1152 (+14)."
+  },
+  "test_log_note": "Full-suite IncompleteRead line is expected mocked acquire output; all80 tests passed. Catalog9 tests separately included in relevant27;89 distinct tests total."
+}

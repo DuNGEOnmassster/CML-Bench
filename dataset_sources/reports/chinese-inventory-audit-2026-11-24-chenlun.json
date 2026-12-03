@@ -1,0 +1,963 @@
+{
+  "run_id": "cml-zh-chenlun-inventory-20261124",
+  "completed_at": "2026-11-23T17:07:46.457137+00:00",
+  "local_date": "2026-11-24 Asia/Shanghai",
+  "preferred_language": "zh",
+  "actual_language": "zh",
+  "status": "audit_complete_no_admission",
+  "before": {
+    "checked_at": "2026-11-23T17:06:56.000440+00:00",
+    "counters": {
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "be0034730153568e188a9c1ce823e3261c49800f81fa5b09a5501b3c906d51d8",
+    "free_bytes": 443825184768,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-23T17:06:43.634647+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64014,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28908,
+        "processed_records": 21241,
+        "valid_segment_links": 664552,
+        "unique_segments_first_seen": 487014
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "after": {
+    "checked_at": "2026-11-23T17:06:56.674679+00:00",
+    "counters": {
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0
+    },
+    "database_inode": 52246959,
+    "queue_sha256": "be0034730153568e188a9c1ce823e3261c49800f81fa5b09a5501b3c906d51d8",
+    "free_bytes": 443824926720,
+    "implementation_sha256": {
+      "worker.py": "01efed5d519353faecc9526bd1e7eb5948e01a932391ee068d5dd6d5d9ea546b",
+      "worker.config.json": "597fd2d8a183ff1f0c154cfea216adecf3a9f19ee6cc9fae07586dbe5d846b59",
+      "registry.json": "afe758c9967ddaae2bff8b326f1971eb39facbf48276f7d4c6fd7330ae029112",
+      "wikisource.py": "c6e8407b771d26fb3a85aa26a7d00a7ed7dfcdfc37b6d1a1a97d2dd2dfddfe33",
+      "worker_bootstrap.py": "daba8168a606c670d8ddd5f06ea79b7a79c6b21397bd438eebe494f87f048e61"
+    },
+    "status": {
+      "schema_version": "1.0",
+      "updated_at": "2026-11-23T17:06:43.634647+00:00",
+      "pid": 31515,
+      "phase": "waiting_for_candidates",
+      "segmentation_version": "source-span-v2-opf-spine",
+      "target_metric": "validated_research_segments",
+      "target_segments": 10000000,
+      "validated_research_segments": 6122294,
+      "benchmark_ready_segments": 0,
+      "records": {
+        "complete": 64014,
+        "rejected": 7792
+      },
+      "target_reached": false,
+      "metric_note": "Distinct quality-passed normalized source spans; not unique works, human emotion labels, or benchmark release approval.",
+      "detail": null
+    },
+    "per_language_sql": {
+      "und": {
+        "records": 1514,
+        "processed_records": 1512,
+        "valid_segment_links": 62363,
+        "unique_segments_first_seen": 62363
+      },
+      "la": {
+        "records": 74,
+        "processed_records": 74,
+        "valid_segment_links": 3593,
+        "unique_segments_first_seen": 3593
+      },
+      "sv": {
+        "records": 272,
+        "processed_records": 269,
+        "valid_segment_links": 31207,
+        "unique_segments_first_seen": 30891
+      },
+      "de": {
+        "records": 28908,
+        "processed_records": 21241,
+        "valid_segment_links": 664552,
+        "unique_segments_first_seen": 487014
+      },
+      "en": {
+        "records": 27476,
+        "processed_records": 27434,
+        "valid_segment_links": 4327582,
+        "unique_segments_first_seen": 4262695
+      },
+      "fr": {
+        "records": 1850,
+        "processed_records": 1848,
+        "valid_segment_links": 333716,
+        "unique_segments_first_seen": 333307
+      },
+      "hu": {
+        "records": 530,
+        "processed_records": 530,
+        "valid_segment_links": 90112,
+        "unique_segments_first_seen": 89869
+      },
+      "it": {
+        "records": 573,
+        "processed_records": 573,
+        "valid_segment_links": 93493,
+        "unique_segments_first_seen": 93395
+      },
+      "nb": {
+        "records": 48,
+        "processed_records": 45,
+        "valid_segment_links": 6125,
+        "unique_segments_first_seen": 6125
+      },
+      "nn": {
+        "records": 5,
+        "processed_records": 5,
+        "valid_segment_links": 671,
+        "unique_segments_first_seen": 671
+      },
+      "pt": {
+        "records": 269,
+        "processed_records": 269,
+        "valid_segment_links": 40703,
+        "unique_segments_first_seen": 40225
+      },
+      "ro": {
+        "records": 96,
+        "processed_records": 96,
+        "valid_segment_links": 14849,
+        "unique_segments_first_seen": 14849
+      },
+      "sl": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 15630,
+        "unique_segments_first_seen": 15630
+      },
+      "es": {
+        "records": 555,
+        "processed_records": 555,
+        "valid_segment_links": 112435,
+        "unique_segments_first_seen": 110691
+      },
+      "sr": {
+        "records": 92,
+        "processed_records": 92,
+        "valid_segment_links": 10586,
+        "unique_segments_first_seen": 10586
+      },
+      "uk": {
+        "records": 50,
+        "processed_records": 50,
+        "valid_segment_links": 5326,
+        "unique_segments_first_seen": 5326
+      },
+      "nl": {
+        "records": 517,
+        "processed_records": 517,
+        "valid_segment_links": 90092,
+        "unique_segments_first_seen": 90092
+      },
+      "fi": {
+        "records": 2731,
+        "processed_records": 2731,
+        "valid_segment_links": 341940,
+        "unique_segments_first_seen": 341785
+      },
+      "da": {
+        "records": 56,
+        "processed_records": 56,
+        "valid_segment_links": 7679,
+        "unique_segments_first_seen": 7679
+      },
+      "bg": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 119,
+        "unique_segments_first_seen": 119
+      },
+      "eo": {
+        "records": 71,
+        "processed_records": 71,
+        "valid_segment_links": 5055,
+        "unique_segments_first_seen": 5055
+      },
+      "no": {
+        "records": 18,
+        "processed_records": 18,
+        "valid_segment_links": 1939,
+        "unique_segments_first_seen": 1939
+      },
+      "cs": {
+        "records": 7,
+        "processed_records": 7,
+        "valid_segment_links": 1004,
+        "unique_segments_first_seen": 1004
+      },
+      "tl": {
+        "records": 23,
+        "processed_records": 23,
+        "valid_segment_links": 1829,
+        "unique_segments_first_seen": 1829
+      },
+      "ca": {
+        "records": 73,
+        "processed_records": 73,
+        "valid_segment_links": 5772,
+        "unique_segments_first_seen": 5772
+      },
+      "myn": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 25,
+        "unique_segments_first_seen": 25
+      },
+      "is": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 96,
+        "unique_segments_first_seen": 96
+      },
+      "el": {
+        "records": 102,
+        "processed_records": 102,
+        "valid_segment_links": 9768,
+        "unique_segments_first_seen": 9766
+      },
+      "nap": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 98,
+        "unique_segments_first_seen": 98
+      },
+      "he": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 358,
+        "unique_segments_first_seen": 358
+      },
+      "ja": {
+        "records": 5543,
+        "processed_records": 5471,
+        "valid_segment_links": 71302,
+        "unique_segments_first_seen": 71300
+      },
+      "ceb": {
+        "records": 2,
+        "processed_records": 2,
+        "valid_segment_links": 75,
+        "unique_segments_first_seen": 75
+      },
+      "zh": {
+        "records": 179,
+        "processed_records": 179,
+        "valid_segment_links": 15809,
+        "unique_segments_first_seen": 15211
+      },
+      "pl": {
+        "records": 7,
+        "processed_records": 6,
+        "valid_segment_links": 638,
+        "unique_segments_first_seen": 638
+      },
+      "te": {
+        "records": 6,
+        "processed_records": 6,
+        "valid_segment_links": 112,
+        "unique_segments_first_seen": 112
+      },
+      "et": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 38,
+        "unique_segments_first_seen": 38
+      },
+      "fa": {
+        "records": 1,
+        "processed_records": 1,
+        "valid_segment_links": 48,
+        "unique_segments_first_seen": 48
+      },
+      "ga": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 362,
+        "unique_segments_first_seen": 362
+      },
+      "cy": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 178,
+        "unique_segments_first_seen": 178
+      },
+      "fy": {
+        "records": 8,
+        "processed_records": 8,
+        "valid_segment_links": 1160,
+        "unique_segments_first_seen": 1160
+      },
+      "af": {
+        "records": 3,
+        "processed_records": 3,
+        "valid_segment_links": 324,
+        "unique_segments_first_seen": 324
+      },
+      "grc": {
+        "records": 30,
+        "processed_records": 30,
+        "valid_segment_links": 850,
+        "unique_segments_first_seen": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "record_id": "gutenberg:27636",
+      "title": "沉沦",
+      "metadata": {
+        "record_id": "gutenberg:27636",
+        "source_id": "gutenberg",
+        "source_url": "https://www.gutenberg.org/ebooks/27636",
+        "title": "沉沦",
+        "language": "zh",
+        "kind": "prose_fiction",
+        "text_path": "dataset_sources/work/corpus/curated/gutenberg/27636.txt",
+        "format": "gutenberg_text",
+        "sha256": "8bb65af17ddc7bb9d7b5da784e2277f78c855fafa00db9c17cf110017d71210e",
+        "rights_status": "unreviewed",
+        "release_ready": false,
+        "hash_assurance": "audited_manifest_file_sha256",
+        "evidence_urls": [
+          "https://www.gutenberg.org/policy/permission",
+          "https://www.gutenberg.org/help/mirroring.html"
+        ],
+        "catalog_id": "gutenberg:27636",
+        "catalog_rights": "Project Gutenberg US public domain; item/jurisdiction review required"
+      },
+      "original_discovery_metadata": {
+        "candidate_id": "gutenberg:27636",
+        "catalog_release_date": "2008-12-30",
+        "classification_method": "catalog_subject_heuristic",
+        "creators": [
+          "Yu, Dafu, 1896-1945"
+        ],
+        "kind": "prose_fiction",
+        "language": "zh",
+        "metadata_license": "CC0-1.0",
+        "original_publication_year": null,
+        "release_eligible": false,
+        "reported_rights": "Not determined by CSV; inspect the specific edition and license",
+        "rights_scope": "unreviewed",
+        "rights_status": "unreviewed",
+        "source_id": "gutenberg",
+        "source_record_id": "27636",
+        "source_url": "https://www.gutenberg.org/ebooks/27636",
+        "story_family_id": null,
+        "subjects": "Chinese prose literature; Chinese fiction",
+        "title": "沉沦",
+        "work_id": null
+      },
+      "source_url": "https://www.gutenberg.org/ebooks/27636",
+      "asset_sha256": "8bb65af17ddc7bb9d7b5da784e2277f78c855fafa00db9c17cf110017d71210e",
+      "raw_bytes": 81546,
+      "header": "The Project Gutenberg eBook of 沉沦\n    \nThis eBook is for the use of anyone anywhere in the United States and\nmost other parts of the world at no cost and with almost no restrictions\nwhatsoever. You may copy it, give it away or re-use it under the terms\nof the Project Gutenberg License included with this eBook or online\nat www.gutenberg.org. If you are not located in the United States,\nyou will have to check the laws of the country where you are located\nbefore using this eBook.\n\nTitle: 沉沦\n\nAuthor: Dafu Yu\n\n\n        \nRelease date: December 30, 2008 [eBook #27636]\n                Most recently updated: January 4, 2021\n\nLanguage: Chinese\n\nOther information and formats: www.gutenberg.org/ebooks/27636\n\nCredits: Produced by Shung Ru Wu\n\n\n",
+      "footer": "*** END OF THE PROJECT GUTENBERG EBOOK 沉沦 ***\n\n\n    \n\nUpdated editions will replace the previous one—the old editions will\nbe renamed.\n\nCreating the works from print editions not protected by U.S. copyright\nlaw means that no one owns a United States copyright in these works,\nso the Foundation (and you!) can copy and distribute it in the United\nStates without permission and without paying copyright\nroyalties. Special rules, set forth in the General Terms of Use part\nof this license, apply to copying and distributing Project\nGutenberg™ electronic works to protect the PROJECT GUTENBERG™\nconcept and trademark. Project Gutenberg is a registered trademark,\nand may not be used if you charge for an eBook, except by following\nthe terms of the trademark license, including paying royalties for use\nof the Project Gutenberg trademark. If you do not charge anything for\ncopies of this eBook, complying with the trademark license is very\neasy. You may use this eBook for nearly any purpose such as creation\nof derivative works, reports, performances and research. Project\nGutenberg eBooks may be modified and printed and given away—you may\ndo practically ANYTHING in the United States with eBooks not protected\nby U.S. copyright law. Redistribution is subject to the trademark\nlicense, especially commercial redistribution.\n\n\nSTART: FULL LICENSE\n\nTHE FULL PROJECT GUTENBERG™ LICENSE\n\nPLEASE READ THIS BEFORE YOU DISTRIBUTE OR USE THIS WORK\n\nTo protect the Project Gutenberg™ mission of promoting the free\ndistribution of electronic works, by using or distributing this work\n(or any other work associated in any way with the phrase “Project\nGutenberg”), you agree to comply with all the terms of the Full\nProject Gutenberg License available with this file or online at\nwww.gutenberg.org/license.\n\nSection 1. General Terms of Use and Redistributing Project Gutenberg\nelectronic works\n\n1.A. By reading or using any part of this Project Gutenberg\nelectronic work, you indicate that you have read, understand, agree to\nand accept all the terms of this license and intellectual property\n(trademark/copyright) agreement. If you do not agree to abide by all\nthe terms of this agreement, you must cease using and return or\ndestroy all copies of Project Gutenberg electronic works in your\npossession. If you paid a fee for obtaining a copy of or access to a\nProject Gutenberg electronic work and you do not agree to be bound\nby the terms of this agreement, you may obtain a refund from the person\nor entity to whom you paid the fee as set forth in paragraph 1.E.8.\n\n1.B. “Project Gutenberg” is a registered trademark. It may only be\nused on or associated in any way with an electronic work by people who\nagree to be bound by the terms of this agreement. There are a few\nthings that you can do with most Project Gutenberg electronic works\neven without complying with the full terms of this agreement. See\nparagraph 1.C below. There are a lot of things you can do with Project\nGutenberg electronic works if you follow the terms of this\nagreement and help preserve free future access to Project Gutenberg\nelectronic works. See paragraph 1.E below.\n\n1.C. The Project Gutenberg Literary Archive Foundation (“the\nFoundation” or PGLAF), owns a compilation copyright in the collection\nof Project Gutenberg electronic works. Nearly all the individual\nworks in the collection are in the public domain in the United\nStates. If an individual work is unprotected by copyright law in the\nUnited States and you are located in the United States, we do not\nclaim a right to prevent you from copying, distributing, performing,\ndisplaying or creating derivative works based on the work as long as\nall references to Project Gutenberg are removed. Of course, we hope\nthat you will support the Project Gutenberg mission of promoting\nfree access to electronic works by freely sharing Project Gutenberg\nworks in compliance with the terms of this agreement for keeping the\nProject Gutenberg name associated with the work. You can easily\ncomply with the terms of this agreement by keeping this work in the\nsame format with its attached full Project Gutenberg License when\nyou share it without charge with others.\n\n1.D. The copyright laws of the place where you are located also govern\nwhat you can do with this work. Copyright laws in most countries are\nin a constant state of change. If you are outside the United States,\ncheck the laws of your country in addition to the terms of this\nagreement before downloading, copying, displaying, performing,\ndistributing or creating derivative works based on this work or any\nother Project Gutenberg work. The Foundation makes no\nrepresentations concerning the copyright status of any work in any\ncountry other than the United States.\n\n1.E. Unless you have removed all references to Project Gutenberg:\n\n1.E.1. The following sentence, with active links to, or other\nimmediate access to, the full Project Gutenberg License must appear\nprominently whenever any copy of a Project Gutenberg work (any work\non which the phrase “Project Gutenberg” appears, or with which the\nphrase “Project Gutenberg” is associated) is accessed, displayed,\nperformed, viewed, copied or distributed:\n\n    This eBook is for the use of anyone anywhere in the United States and most\n    other parts of the world at no cost and with almost no restrictions\n    whatsoever. You may copy it, give it away or re-use it under the terms\n    of the Project Gutenberg™ License included with this eBook or online\n    at www.gutenberg.org. If you\n    are not located in the United States, you will have to check the laws\n    of the country where you are located before using this eBook.\n  \n1.E.2. If an individual Project Gutenberg electronic work is\nderived from texts not protected by U.S. copyright law (does not\ncontain a notice indicating that it is posted with permission of the\ncopyright holder), the work can be copied and distributed to anyone in\nthe United States without paying any fees or charges. If you are\nredistributing or providing access to a work with the phrase “Project\nGutenberg” associated with or appearing on the work, you must comply\neither with the requirements of paragraphs 1.E.1 through 1.E.7 or\nobtain permission for the use of the work and the Project Gutenberg\ntrademark as set forth in paragraphs 1.E.8 or 1.E.9.\n\n1.E.3. If an individual Project Gutenberg electronic work is posted\nwith the permission of the copyright holder, your use and distribution\nmust comply with both paragraphs 1.E.1 through 1.E.7 and any\nadditional terms imposed by the copyright holder. Additional terms\nwill be linked to the Project Gutenberg License for all works\nposted with the permission of the copyright holder found at the\nbeginning of this work.\n\n1.E.4. Do not unlink or detach or remove the full Project Gutenberg\nLicense terms from this work, or any files containing a part of this\nwork or any other work associated with Project Gutenberg.\n\n1.E.5. Do not copy, display, perform, distribute or redistribute this\nelectronic work, or any part of this electronic work, without\nprominently displaying the sentence set forth in paragraph 1.E.1 with\nactive links or immediate access to the full terms of the Project\nGutenberg License.\n\n1.E.6. You may convert to and distribute this work in any binary,\ncompressed, marked up, nonproprietary or proprietary form, including\nany word processing or hypertext form. However, if you provide access\nto or distribute copies of a Project Gutenberg work in a format\nother than “Plain Vanilla ASCII” or other format used in the official\nversion posted on the official Project Gutenberg website\n(www.gutenberg.org), you must, at no additional cost, fee or expense\nto the user, provide a copy, a means of exporting a copy, or a means\nof obtaining a copy upon request, of the work in its original “Plain\nVanilla ASCII” or other form. Any alternate format must include the\nfull Project Gutenberg License as specified in paragraph 1.E.1.\n\n1.E.7. Do not charge a fee for access to, viewing, displaying,\nperforming, copying or distributing any Project Gutenberg works\nunless you comply with paragraph 1.E.8 or 1.E.9.\n\n1.E.8. You may charge a reasonable fee for copies of or providing\naccess to or distributing Project Gutenberg electronic works\nprovided that:\n\n    • You pay a royalty fee of 20% of the gross profits you derive from\n        the use of Project Gutenberg works calculated using the method\n        you already use to calculate your applicable taxes. The fee is owed\n        to the owner of the Project Gutenberg trademark, but he has\n        agreed to donate royalties under this paragraph to the Project\n        Gutenberg Literary Archive Foundation. Royalty payments must be paid\n        within 60 days following each date on which you prepare (or are\n        legally required to prepare) your periodic tax returns. Royalty\n        payments should be clearly marked as such and sent to the Project\n        Gutenberg Literary Archive Foundation at the address specified in\n        Section 4, “Information about donations to the Project Gutenberg\n        Literary Archive Foundation.”\n    \n    • You provide a full refund of any money paid by a user who notifies\n        you in writing (or by e-mail) within 30 days of receipt that s/he\n        does not agree to the terms of the full Project Gutenberg™\n        License. You must require such a user to return or destroy all\n        copies of the works possessed in a physical medium and discontinue\n        all use of and all access to other copies of Project Gutenberg™\n        works.\n    \n    • You provide, in accordance with paragraph 1.F.3, a full refund of\n        any money paid for a work or a replacement copy, if a defect in the\n        electronic work is discovered and reported to you within 90 days of\n        receipt of the work.\n    \n    • You comply with all other terms of this agreement for free\n        distribution of Project Gutenberg™ works.\n    \n\n1.E.9. If you wish to charge a fee or distribute a Project\nGutenberg™ electronic work or group of works on different terms than\nare set forth in this agreement, you must obtain permission in writing\nfrom the Project Gutenberg Literary Archive Foundation, the manager of\nthe Project Gutenberg™ trademark. Contact the Foundation as set\nforth in Section 3 below.\n\n1.F.\n\n1.F.1. Project Gutenberg volunteers and employees expend considerable\neffort to identify, do copyright research on, transcribe and proofread\nworks not protected by U.S. copyright law in creating the Project\nGutenberg™ collection. Despite these efforts, Project Gutenberg™\nelectronic works, and the medium on which they may be stored, may\ncontain “Defects,” such as, but not limited to, incomplete, inaccurate\nor corrupt data, transcription errors, a copyright or other\nintellectual property infringement, a defective or damaged disk or\nother medium, a computer virus, or computer codes that damage or\ncannot be read by your equipment.\n\n1.F.2. LIMITED WARRANTY, DISCLAIMER OF DAMAGES - Except for the “Right\nof Replacement or Refund” described in paragraph 1.F.3, the Project\nGutenberg Literary Archive Foundation, the owner of the Project\nGutenberg™ trademark, and any other party distributing a Project\nGutenberg™ electronic work under this agreement, disclaim all\nliability to you for damages, costs and expenses, including legal\nfees. YOU AGREE THAT YOU HAVE NO REMEDIES FOR NEGLIGENCE, STRICT\nLIABILITY, BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE\nPROVIDED IN PARAGRAPH 1.F.3. YOU AGREE THAT THE FOUNDATION, THE\nTRADEMARK OWNER, AND ANY DISTRIBUTOR UNDER THIS AGREEMENT WILL NOT BE\nLIABLE TO YOU FOR ACTUAL, DIRECT, INDIRECT, CONSEQUENTIAL, PUNITIVE OR\nINCIDENTAL DAMAGES EVEN IF YOU GIVE NOTICE OF THE POSSIBILITY OF SUCH\nDAMAGE.\n\n1.F.3. LIMITED RIGHT OF REPLACEMENT OR REFUND - If you discover a\ndefect in this electronic work within 90 days of receiving it, you can\nreceive a refund of the money (if any) you paid for it by sending a\nwritten explanation to the person you received the work from. If you\nreceived the work on a physical medium, you must return the medium\nwith your written explanation. The person or entity that provided you\nwith the defective work may elect to provide a replacement copy in\nlieu of a refund. If you received the work electronically, the person\nor entity providing it to you may choose to give you a second\nopportunity to receive the work electronically in lieu of a refund. If\nthe second copy is also defective, you may demand a refund in writing\nwithout further opportunities to fix the problem.\n\n1.F.4. Except for the limited right of replacement or refund set forth\nin paragraph 1.F.3, this work is provided to you ‘AS-IS’, WITH NO\nOTHER WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT\nLIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PURPOSE.\n\n1.F.5. Some states do not allow disclaimers of certain implied\nwarranties or the exclusion or limitation of certain types of\ndamages. If any disclaimer or limitation set forth in this agreement\nviolates the law of the state applicable to this agreement, the\nagreement shall be interpreted to make the maximum disclaimer or\nlimitation permitted by the applicable state law. The invalidity or\nunenforceability of any provision of this agreement shall not void the\nremaining provisions.\n\n1.F.6. INDEMNITY - You agree to indemnify and hold the Foundation, the\ntrademark owner, any agent or employee of the Foundation, anyone\nproviding copies of Project Gutenberg™ electronic works in\naccordance with this agreement, and any volunteers associated with the\nproduction, promotion and distribution of Project Gutenberg™\nelectronic works, harmless from all liability, costs and expenses,\nincluding legal fees, that arise directly or indirectly from any of\nthe following which you do or cause to occur: (a) distribution of this\nor any Project Gutenberg work, (b) alteration, modification, or\nadditions or deletions to any Project Gutenberg work, and (c) any\nDefect you cause.\n\nSection 2. Information about the Mission of Project Gutenberg\n\nProject Gutenberg is synonymous with the free distribution of\nelectronic works in formats readable by the widest variety of\ncomputers including obsolete, old, middle-aged and new computers. It\nexists because of the efforts of hundreds of volunteers and donations\nfrom people in all walks of life.\n\nVolunteers and financial support to provide volunteers with the\nassistance they need are critical to reaching Project Gutenberg’s\ngoals and ensuring that the Project Gutenberg collection will\nremain freely available for generations to come. In 2001, the Project\nGutenberg Literary Archive Foundation was created to provide a secure\nand permanent future for Project Gutenberg and future\ngenerations. To learn more about the Project Gutenberg Literary\nArchive Foundation and how your efforts and donations can help, see\nSections 3 and 4 and the Foundation information page at www.gutenberg.org.\n\nSection 3. Information about the Project Gutenberg Literary Archive Foundation\n\nThe Project Gutenberg Literary Archive Foundation is a non-profit\n501(c)(3) educational corporation organized under the laws of the\nstate of Mississippi and granted tax exempt status by the Internal\nRevenue Service. The Foundation’s EIN or federal tax identification\nnumber is 64-6221541. Contributions to the Project Gutenberg Literary\nArchive Foundation are tax deductible to the full extent permitted by\nU.S. federal laws and your state’s laws.\n\nThe Foundation’s business office is located at 41 Watchung Plaza #516,\nMontclair NJ 07042, USA, +1 (862) 621-9288. Email contact links and up\nto date contact information can be found at the Foundation’s website\nand official page at www.gutenberg.org/contact\n\nSection 4. Information about Donations to the Project Gutenberg\nLiterary Archive Foundation\n\nProject Gutenberg™ depends upon and cannot survive without widespread\npublic support and donations to carry out its mission of\nincreasing the number of public domain and licensed works that can be\nfreely distributed in machine-readable form accessible by the widest\narray of equipment including outdated equipment. Many small donations\n($1 to $5,000) are particularly important to maintaining tax exempt\nstatus with the IRS.\n\nThe Foundation is committed to complying with the laws regulating\ncharities and charitable donations in all 50 states of the United\nStates. Compliance requirements are not uniform and it takes a\nconsiderable effort, much paperwork and many fees to meet and keep up\nwith these requirements. We do not solicit donations in locations\nwhere we have not received written confirmation of compliance. To SEND\nDONATIONS or determine the status of compliance for any particular state\nvisit www.gutenberg.org/donate.\n\nWhile we cannot and do not solicit contributions from states where we\nhave not met the solicitation requirements, we know of no prohibition\nagainst accepting unsolicited donations from donors in such states who\napproach us with offers to donate.\n\nInternational donations are gratefully accepted, but we cannot make\nany statements concerning tax treatment of donations received from\noutside the United States. U.S. laws alone swamp our small staff.\n\nPlease check the Project Gutenberg web pages for current donation\nmethods and addresses. Donations are accepted in a number of other\nways including checks, online payments and credit card donations. To\ndonate, please visit: www.gutenberg.org/donate.\n\nSection 5. General Information About Project Gutenberg electronic works\n\nProfessor Michael S. Hart was the originator of the Project\nGutenberg concept of a library of electronic works that could be\nfreely shared with anyone. For forty years, he produced and\ndistributed Project Gutenberg eBooks with only a loose network of\nvolunteer support.\n\nProject Gutenberg eBooks are often created from several printed\neditions, all of which are confirmed as not protected by copyright in\nthe U.S. unless a copyright notice is included. Thus, we do not\nnecessarily keep eBooks in compliance with any particular paper\nedition.\n\nMost people start at our website which has the main PG search\nfacility: www.gutenberg.org.\n\nThis website includes information about Project Gutenberg,\nincluding how to make donations to the Project Gutenberg Literary\nArchive Foundation, how to help produce our new eBooks, and how to\nsubscribe to our email newsletter to hear about new eBooks.\n\n\n",
+      "lf_body_start": 788,
+      "lf_body_end": 22400,
+      "lf_body_sha256": "9d949df8a8c8328235d4fcc3bb8022eef5ce9fdd49b08844d4cf91f36d4bb424",
+      "full_body": "\n\n\n\n\nProduced by Shung Ru Wu\n\n\n\n\n\n\n\n书名: 沉沦\n郁達夫 著\n\nTitle: Chen Lun\nAuthor: Yu Dafa\n\n\n\n　　他近來覺得孤冷得可憐。\n\n　　他的早熟的性情，竟把他擠到與世人絕不相容的境地去，世人與他的中間介\n在的那一道屏障，愈築愈高了。\n\n　　天氣一天一天的清涼起來，他的學校開學之後，已經快半個月了。那一天正\n是９月的２２日。\n\n　　晴天一碧，萬里無雲，終古常新的皎日，依舊在她的軌道上，一程一程的在\n那裡行走。從南方吹來的微風，同醒酒的瓊漿一般，帶著一種香氣，一陣陣的拂\n上面來。在黃蒼未熟的稻田中間，在彎曲同白線似的鄉間的官道上面，他一個人\n手裡捧了一本六寸長的Wordsworth的詩集，盡在那裡緩緩的獨步。在這大平原\n內，四面並無人影；不知從何處飛來的一聲兩聲的遠吠聲。悠悠揚揚的傳到他耳\n膜上來。他眼睛離開了書，同做夢似的向有犬吠聲的地方看去，但看見了一叢雜\n樹，幾處人家，同魚鱗似的屋瓦上，有一層薄薄的蜃氣樓，同輕紗似的，在那裡\n飄蕩。\"Oh, you serenegossamer! You beautiful gossamer!\"\n\n　　這樣的叫了一聲，他的眼睛裡就湧出了兩行清淚來，他自己也不知道是什麼\n緣故。\n\n　　呆呆的看了好久，他忽然覺得背上有一陣紫色的氣息吹來，息索的一響，道\n傍的一枝小草，竟把他的夢境打破了，他回轉頭來一看，那枝小草還是顛搖不已，\n一陣帶著紫羅蘭氣息的和風，溫微微的哼到他那蒼白的臉上來。在這清和的早秋\n的世界裡，在這澄清透明的以太中，他的身體覺得同陶醉似的酥軟起來。他好像\n是睡在慈母懷裡的樣子。他好像是夢到了桃花源裡的樣子。他好像是在南歐的海\n岸，躺在情人膝上，在那裡貪午睡的樣子。\n\n　　他看看四邊，覺得周圍的草木，都在那裡對他微笑。看看蒼空，覺得悠久無\n窮的大自然，微微的在那裡點頭。一動也不動的向天看了一會，他覺得天空中，\n有一群小天神，背上插著了翅膀，肩上掛著了弓箭，在那裡跳舞。他覺得樂極了。\n便不知不覺開了口，自言自語的說：\n\n　　「這裡就是你的避難所。世間的一般庸人都在那裡妒忌你，輕笑你，愚弄你；\n只有這大自然，這終古常新的蒼空皎日，這晚夏的微風，這初秋的清氣，還是你\n的朋友，還是你的慈母，還是你的情人，你也不必再到世上去與那些輕薄的男女\n共處去，你就在這大自然的懷裡，這純樸的鄉間終老了罷。」\n\n　　這樣的說了一遍，他覺得自家可憐起來，好像有萬千哀怨，橫亙在胸中，一\n口說不出來的樣子。含了一雙清淚，他的眼睛又看到他手裡的書上去。\n\n 　　Behold her, single in the field,\n 　　You solitary Highland Lass!\n 　　Reaping and singing by herself;\n 　　Stop here, or gently pass!\n 　　Alone she cuts and binds the grain,\n 　　And sings a melancholy strain;\n 　　O, listen! for the vale profound\n 　　Is over flowing with the sound.\n\n　　看了這一節之後，他又忽然翻過一張來，脫頭脫腦的看到那第三節去。\n\n　 　Will no one tell me what she sings?----\n 　　Perhaps the plaintive numbers flow\n 　　For old, unhappy, far-off things, And battle long ago:\n 　　Or is it some more humble lay,\n 　　Familiar matter of today?\n 　　Some natural sorrow, loss, or pain,\n 　　That has been, and may be again?\n\n　　這也是他近來的一種習慣，看書的時候，並沒有次序的。幾百頁的大書，更\n可不必說了，就是幾十頁的小冊子，如愛美生的《自然論》（Emerson's《On Nature》），\n沙羅的《逍遙游》（Thoreau's《Ex-cursion》）之類，也沒有完完全全從頭至尾\n的讀完一篇過。當他起初翻開一冊書來看的時候，讀了四行五行或一頁二頁，他\n每被那一本書感動，恨不得要一口氣把那一本書吞下肚子裡去的樣子，到讀了三\n頁四頁之後，他又生起一種憐惜的心來，他心裡似乎說：\n\n　　「像這樣的奇書，不應該一口氣就把它念完，要留著細細兒的咀嚼才好。一\n下子就念完了之後，我的熱望也就不得不消滅，那時候我就沒有好望，沒有夢想\n了，怎麼使得呢？」\n\n　　他的腦裡雖然有這樣的想頭，其實他的心裡早有一些兒厭倦起來，到了這時\n候，他總把那本書收過一邊，不再看下去。過幾天或者過幾個鐘頭之後，他又用\n了滿腔的熱忱，同初讀那一本書的時候一樣的，去讀另外的書去；幾日前或者幾\n點鐘前那樣的感動他的那一本書，就不得不被他遺忘了。\n\n　　放大了聲音把渭遲渥斯的那兩節詩讀了一遍之後，他忽然想把這一首詩用中\n國文翻譯出來。\n\n　　「孤寂的高原刈稻者」他想想看，《The solitary Highlandreaper》詩題只有如\n此的譯法。\n\n　　「你看那個女孩兒，她只一個人在田裡，\n\n　　你看那邊的那個高原的女孩兒，她只一個人冷清清地！\n\n　　她一邊刈稻，一邊在那兒唱著不已；\n\n　　她忽兒停了，忽而又過去了，輕盈體態，風光細膩！\n\n　　她一個人，刈了，又重把稻兒捆起，\n\n　　她唱的山歌，頗有些兒悲涼的情味；\n\n　　聽呀聽呀！這幽谷深深，\n\n　　全充滿了她的歌唱的清音。\n\n　　有人能說否，她唱的究是什麼？\n\n　　或者她那萬千的癡話\n\n　　是唱著前代的哀歌，\n\n　　或者是前朝的戰事，千兵萬馬；\n\n　　或者是些坊間的俗曲\n\n　　便是目前的家常閒說？\n\n　　或者是些天然的哀怨，必然的喪苦，自然的悲楚。\n\n　　這些事雖是過去的回思，將來想亦必有人指訴。」\n\n　　他一口氣譯了出來之後，忽又覺得無聊起來，便自嘲自罵的說：\n\n　　「這算是什麼東西呀，豈不同教會裡的讚美歌一樣的乏味麼？\n\n　　「英國詩是英國詩，中國詩是中國詩，又何必譯來對去呢！」\n\n　　這樣的說了一句，他不知不覺便微微兒的笑了起來。向四邊一看，太陽已經\n打斜了；大平原的彼岸，西邊的地平線上，有一座高山，浮在那裡，飽受了一天\n殘照，山的周圍醞釀成一層朦朦朧朧的嵐氣，反射出一種紫不紫紅不紅的顏色來。\n\n　　他正在那裡出神呆看的時候，哼的咳嗽了一聲，他的背後忽然來了一個農夫。\n回頭一看，他就把他臉上的笑容裝改了一副憂鬱的面色，好像他的笑容是怕被人\n看見的樣子。\n\n二\n\n\n　　他的憂鬱症愈鬧愈甚了。\n\n　　他覺得學校裡的教科書，味同嚼蠟，毫無半點生趣。天氣清朗的時候，他每\n捧了一本愛讀的文學書，跑到人跡罕至的山腰水畔，去貪那孤寂的深味去。在萬\n籟俱寂的瞬間，在天水相映的地方，他看看草木蟲魚，看看白雲碧落，便覺得自\n家是一個孤高傲世的賢人，一個超然獨立的隱者。有時在山中遇著一個農夫，他\n便把自己當作了Zaratustra，把Zaratustra所說的話，也在心裡對那農夫講了。他\n的Megalo mania也同他的Hypochondria成了正比例，一天一天的增加起來。他\n竟有接連四五天不上學校去聽講的時候。\n\n　　有時候到學校裡去，他每覺得眾人都在那裡凝視他的樣子。他避來避去想避\n他的同學，然而無論到了什麼地方，他的同學的眼光，總好像懷了惡意，射在他\n的背脊上面。\n\n　　上課的時候，他雖然坐在全班學生的中間，然而總覺得孤獨得很；在稠人廣\n眾之中，感得的這種孤獨，倒比一個人在冷清的地方，感得的那種孤獨，還更難\n受。看看他的同學看，一個個都是興高采烈的在那裡聽先生的講義，只有他一個\n人身體雖然坐在講堂裡頭，心思卻同飛雲逝電一般，在那裡作無邊無際的空想。\n\n　　好容易下課的鐘聲響了！先生退去之後，他的同學說笑的說笑，談天的談天，\n個個都同春來的燕雀似的，在那裡作樂；只有他一個人鎖了愁眉，舌根好像被千\n鈞的巨石錘住的樣子，兀的不作一聲。他也很希望他的同學來對他講些閒話，然\n而他的同學卻都自家管自家的去尋歡樂去，一見了他那一副愁容，沒有一個不抱\n頭奔散的，因此他愈加怨他的同學了。\n\n　　「他們都是日本人，他們都是我的仇敵，我總有一天來復仇，我總要復他們\n的仇。\n\n　　一到了悲憤的時候，他總這樣的想的，然而到了安靜之後，他又不得不嘲罵\n自家說：\n\n　　「他們都是日本人，他們對你當然是沒有同情的，因為你想得他們的同情，\n所以你怨他們，這豈不是你自家的錯誤麼？」\n\n　　他的同學中的好事者，有時候也有人來向他說笑的，他心裡雖然非常感激，\n想同那一個人談幾句知心的話，然而口中總說不出什麼話來；所以有幾個解他的\n意的人，也不得不同他疏遠了。\n\n　　他的同學日本人在那裡歡笑的時候，他總疑他們是在那裡笑他，他就一霎時\n的紅起臉來。他們在那裡談天的時候，若有偶然看他一眼的人，他又忽然紅起臉\n來，以為他們是在那裡講他。他同他同學中間的距離，一天一天的遠背起來，他\n的同學都以為他是愛孤獨的人，所以誰也不敢來近他的身。\n\n　　有一天放課之後，他挾了書包，回到他的旅館裡來，有三個日本學生系同他\n同路的。將要到他寄寓的旅館的時候，前面忽然來了兩個穿紅裙的女學生。在這\n一區市外的地方，從沒有女學生看見的，所以他一見了這兩個女子，呼吸就緊縮\n起來。他們四個人同那兩個女子擦過的時候，他的三個日本人的同學都問她們說，\n\n　　「你們上那兒去？」\n\n　　那兩個女學生就作起嬌聲來回答說：\n\n　　「不知道！」\n\n　　「不知道！」\n\n　　那三個日本學生都高笑起來，好像是很得意的樣子；只有他一個人似乎是他\n自家同她們講了話似的，害了羞，匆匆跑回旅館裡來。進了他自家的房，把書包\n用力的向席上一丟，他就在席上躺下了。他的胸前還在那裡亂跳，用了一隻手枕\n著頭，一隻手按著胸口，他便自嘲自罵的說：\n\n　　「你這卑怯者！\n\n　　「你既然怕羞，何以又要後悔？\n\n　　「既要後悔，何以當時你又沒有那樣的膽量？不同她們去講一句話。\n\n　　「Oh, coward, coward！」\n\n　　說到這裡，他忽然想起剛才那兩個女學生的眼波來了。那兩雙活潑潑的眼睛！\n\n　　那兩雙眼睛裡，確有驚喜的意思含在裡頭。然而再仔細想了一想，他又忽然\n叫起來說：\n\n　　呆人呆人！她們雖有意思，與你有什麼相干？她們所送的秋波，不是單送給\n那三個日本人的麼？唉！唉！她們已經知道了，已經知道我是支那人了，否則她\n們何以不來看我一眼呢！復仇復仇，我總要復他們的仇。」\n\n　　說到這裡，他那火熱的頰上忽然滾了幾顆冰冷的眼淚下來。他是傷心到極點\n了。這一天晚上，他記的日記說：\n\n　　「我何苦要到日本來，我何苦要求學問。既然到了日本，那自然不得不被他\n們日本人輕侮的。中國呀中國！你怎麼不富強起來，我不能再隱忍過去了。\n\n　　「故鄉豈不有明媚的山河，故鄉豈不有如花的美女？我何苦要到這東海的島\n國裡來！\n\n　　「到日本來倒也罷了，我何苦又要進這該死的高等學校。他們留了五個月學\n回去的人，豈不在那裡享榮華安樂麼？這五六年的歲月，教我怎麼能挨得過去。\n受盡了千辛萬苦，積了十數年的學識，我回國去，難道定能比他們來胡鬧的留學\n生更強麼？\n\n　　「人生百歲，年少的時候，只有七八年的光景，這最純最美的七八年，我就\n不得不在這無情的島國裡虛度過去，可憐我今年已經是二十一了。\n\n　　「槁木的二十一歲！\n\n　　「死灰的二十一歲！\n\n　　「我真還不如變了礦物質的好，我大約沒有開花的日子了。\n\n　　「知識我也不要，名譽我也不要，我只要一個安慰我體諒我的『心』。一副\n白熱的心腸！從這一副心腸裡生出來的同情！從同情而來的愛情！\n\n　　「我所要求的就是愛情！\n\n　　「若有一個美人，能理解我的苦楚，她要我死，我也肯的。\n\n　　「若有一個婦人，無論她是美是醜，能真心真意的愛我，我也願意為她死的。\n\n　　「我所要求的就是異性的愛情！\n\n　　「蒼天呀蒼天，我並不要知識，我並不要名譽，我也不要那些無用的金錢，\n你若能賜我一個伊甸園內的『伊扶』，使她的肉體與心靈，全歸我有，我就心滿\n意足了。」\n\n三\n\n\n　　他的故鄉，是富春江上的一個小市，去杭州水程不過八九十里。這一條江水，\n發源安徽，貫流全浙，江形曲折，風景常新，唐朝有一個詩人讚這條江水說「一\n川如畫」。他十四歲的時候，請了一位先生寫了這四個字，貼在他的書齋裡，因\n為他的書齋的小窗，是朝著江面的。雖則這書齋結構不大，然而風雨晦明，春秋\n朝夕的風景，也還抵得過滕王高閣。在這小小的書齋裡過了十幾個春秋，他才跟\n了他的哥哥到日本來留學。\n\n　　他三歲的時候就喪了父親，那時候他家裡困苦得不堪。好容易他長兄在日本\nＷ大學卒了業，回到北京，考了一個進士，分發在法部當差，不上兩年，武昌的\n革命起來了。那時候他已在縣立小學堂卒了業，正在那裡換來換去的換中學堂。\n他家裡的人都怪他無恆性，說他的心思太活；然而依他自己講來，他以為他一個\n人同別的學生不同，不能按部就班的同他們同在一處求學的。所以他進了Ｋ府中\n學之後，不上半年又忽然轉了Ｈ府中學來；在Ｈ府中學住了三個月，革命就起來\n了。Ｈ府中學停學之後，他依舊只能回到那小小的書齋裡來。第二年的春天，正\n是他十七歲的時候，他就進了大學的預科。這大學是在杭州城外，本來是美國長\n老會捐錢創辦的，所以學校裡浸潤了一種專制的弊風，學生的自由，幾乎被壓縮\n得同針眼兒一般的小。禮拜三的晚上有什麼祈禱會，禮拜日非但不准出去遊玩，\n並且在家裡看別的書也不准的，除了唱讚美詩祈禱之外，只許看新舊約書。每天\n早晨從九點鐘到九點二十分，定要去做禮拜，不去做禮拜，就要扣分數記過。他\n雖然非常愛那學校近傍的山水景物，然而他的心裡，總有些反抗的意思，因為他\n是一個愛自由的人，對那些迷信的管束，怎麼也不甘心服從。住不上半年，那大\n學裡的廚子，托了校長的勢，竟打起學生來。學生中間有幾個不服的，便去告訴\n校長，校長反說學生不是。他看看這些情形，實在是太無道理了，就立刻去告了\n退，仍復回家，到那小小的書齋裡去，那時候已經是六月初了。\n\n　　在家裡住了三個多月，秋風吹到富春江上，兩岸的綠樹，就快凋落的時候，\n他又坐了帆船，下富春江，上杭州去。卻好那時候石牌樓的Ｗ中學正在那裡招插\n班生，他進去見了校長Ｍ氏，把他的經歷說給了Ｍ氏夫妻聽，Ｍ氏就許他插入最\n高的班裡去。這Ｗ中學原來也是一個教會學校，校長Ｍ氏，也是一個糊塗的美國\n宣教師；他看看這學校的內容倒比Ｈ大學不如了。與一位很卑鄙的教務長——原\n來這一位先生就是Ｈ大學的卒業生——鬧了一場，第二年的春天，他就出來了。\n出了Ｗ中學，他看看杭州的學校，都不能如他的意，所以他就打算不再進別的學\n校去。\n\n　　正是這個時候，他的長兄也在北京被人排斥了。原來他的長兄為人正直得很，\n在部裡辦事，鐵面無私，並且比一般部內的人物又多了一些學識，所以部內上下，\n都忌憚他。有一天某次長的私人，來問他要一個位置，他執意不肯，因此次長就\n同他鬧起意見來，過了幾天他就辭了部裡的職，改到司法界去做司法官去了。他\n的二兄那時候正在紹興軍隊裡作軍官，這一位二兄軍人習氣頗深，揮金如土，專\n喜結交俠少。他們弟兄三人，到這時候都不能如意之所為，所以那一小市鎮裡的\n閒人都說他們的風水破了。\n\n　　他回家之後，便鎮日鎮夜的蟄居在他那小小的書齋裡。他父祖及他長兄所藏\n的書籍，就作了他的良師益友。他的日記上面，一天一天的記起詩來。有時候他\n也用了華麗的文章做起小說來，小說裡就把他自己當作了一個多情的勇士，把他\n鄰近的一家寡婦的兩個女兒，當作了貴族的苗裔，把他故鄉的風物，全編作了田\n園的情景；有興的時候，他還把他自家的小說，用單純的外國文翻釋起來；他的\n幻想，愈演愈大了，他的憂鬱病的根苗，大約也就在這時候培養成功的。在家裡\n住了半年，到了七月中旬，他接到他長兄的來信說：\n\n　　「院內近有派予赴日本考察司法事務之意，予已許院長以東行，大約此事不\n日可見命令。渡日之先，擬返里小住。三弟居家，斷非上策，此次當偕伊赴日本\n也。」他接到了這一封信之後，心中日日盼他長兄南來，到了九月下旬，他的兄\n嫂才自北京到家。住了一月，他就同他的長兄長嫂同到日本去了。\n\n　　到了日本之後，他的 Dreams of the romantic age尚未醒悟，模模糊糊的過了\n半載，他就考入了東京第一高等學校。這正是他１９歲的秋天。\n\n　　第一高等學校將開學的時候，他的長兄接到了院長的命令，要他回去。他的\n長兄就把他寄托在一家日本人的家裡，幾天之後，他的長兄長嫂和他的新生的侄\n女兒就回國去了。東京的第一高等學校裡有一班預備班，是為中國學生特設的。\n在這預科裡預備一年，卒業之後，才能入各地高等學校的正科，與日本學生同學。\n他考入預科的時候，本來填的是文科，後來將在預科卒業的時候，他的長兄定要\n他改到醫科去，他當時亦沒有什麼主見，就聽了他長兄的話把文科改了。\n\n　　預科卒業之後，他聽說Ｎ市的高等學校是最新的，並且Ｎ市是日本產美人的\n地方，所以他就要求到Ｎ市的高等學校去。\n\n四\n\n\n　　他的２０歲的８月２９日的晚上，他一個人從東京的中央車站乘了夜行車到\nＮ市去。\n\n　　那一天大約剛是舊歷的初三四的樣子，同天鵝絨似的又藍又紫的天空裡，灑\n滿了一天星斗。半痕新月，斜掛在西天角上，卻似仙女的蛾眉，未加翠黛的樣子。\n他一個人靠著了三等車的車窗，默默的在那裡數窗外人家的燈火。火車在暗黑的\n夜氣中間，一程一程地進去，那大都市的星星燈火，也一點一點的朦朧起來，他\n的胸中忽然生了萬千哀感，他的眼睛裡就忽然覺得熱起來了。\n\n　　「Sentimental, too sentimental！」這樣的叫一聲，把眼睛揩了一下，他反而\n自家笑起自家來。\n\n　　「你也沒有情人留在東京，你也沒有弟兄知己住在東京，你的眼淚究竟是為\n誰灑的呀！或者是對於你過去的生活的傷感，或者是對你二年間的生活的餘情，\n然而你平時不是說不愛東京的麼？\n\n　　「唉，一年人住豈無情。\n\n　　「黃鶯住久渾相識，欲別頻啼四五聲！」\n\n　　胡思亂想的尋思了一會，他又忽然想到初次赴新大陸去的清教徒的身上去。\n\n　　「那些十字架下的流人，離開他故鄉海岸的時候，大約也是悲壯淋漓，同我\n一樣的。」\n\n　　火車過了橫濱，他的感情方才漸漸兒的平靜起來。呆呆的坐了一忽，他就取\n了一張明信片出來，墊在海涅（Ｈｅｉｎｅ）的詩集上，用鉛筆寫了一首詩寄他\n東京的朋友。\n\n　　峨眉月上柳梢初，又向天涯別故居，\n\n　　四壁旗亭爭賭酒，六街燈火遠隨車，\n\n　　亂離年少無多淚，行李家貧只舊書，\n\n　　後夜蘆根秋水長，憑君南浦覓雙魚。\n\n　　在朦朧的電燈光裡，靜悄悄的坐了一會，他又把海涅的詩集翻開來看了。\n\n　　\"Ledet wohl,ihr glatten Saale,\n 　　Glatte Herren,glatte Frauen!\n 　　Aufdie Berge will ich steigen,\n 　　Lachend auf euch niederschauen!\"\n 　　Heines《Harzreise》\n\n　　「浮薄的塵寰，無情的男女，\n\n　　你看那隱隱的青山，我欲乘風飛去，\n\n　　且住且住，\n\n　　我將從那絕頂的高峰，笑看你終歸何處。」\n\n　　單調的輪聲，一聲聲連連續續的飛到他的耳膜上來，不上三十分鐘他竟被這\n催眠的車輪聲引誘到夢幻的仙境裡去了。\n\n　　早晨五點鐘的時候，天空漸漸兒的明亮起來。在車窗裡向外一望，他只見一\n線青天還被夜色包住在那裡。探頭出去一看，一層薄霧，籠罩著一幅天然的畫圖，\n他心裡想了一想：「原來今天又是清秋的好天氣，我的福分真可算不薄了。」過\n了一個鐘頭，火車就到了Ｎ市的停車場。\n\n　　下了火車，在車站上遇見了個日本學生；他看看那學生的制帽上也有兩條白\n線，便知道他也是高等學校的學生。他走上前去，對那學生脫了一脫帽，問他說：\n\n　　「第Ｘ高等學校是在什麼地方的？」\n\n　　那學生回答說；\n\n　　「我們一路去罷。」\n\n　　他就跟了那學生跑出火車站來，在火車站的前頭，乘了電車。\n\n　　時光還早得很，Ｎ市的店家都還未曾起來。他同那日本學生坐了電車，經過\n了幾條冷清的街巷，就在鶴舞公園前面下了車。他問那日本學生說：\n\n　　「學校還遠得很麼？」\n\n　　「還有二里多路。」\n\n　　穿過了公園，走到稻田中間的細路上的時候，他看看太陽已經起來了，稻上\n的露滴，還同明珠似的掛在那裡。前面有一叢樹林，樹林蔭裡，疏疏落落的看得\n見幾椽農舍。有兩三條煙囪筒子，突出在農舍的上面，隱隱約約的浮在清晨的空\n氣裡。一縷兩縷的青煙，同爐香似的在那裡浮動，他知道農家已在那裡炊早飯了。\n\n　　到學校近邊的一家旅館去一問，他一禮拜前頭寄出的幾件行李，早已經到在\n那裡。原來那一家人家是住過中國留學生的，所以主人待他也很慇勤。在那一家\n旅館裡住下了之後，他覺得前途好像有許多歡樂在那裡等他的樣子。\n\n　　他的前途的希望，在第一天的晚上，就不得不被目前的實情嘲弄了。原來他\n的故里，也是一個小小的市鎮。到了東京之後，在人山人海的中間，他雖然時常\n覺得孤獨，然而東京的都市生活，同他幼時的習慣尚無十分齟齬的地方。如今到\n了這Ｎ市的鄉下之後，他的旅館，是一家孤立的人家，四面並無鄰舍，左首門外\n便是一條如發的大道，前後都是稻田，西面是一方池水，並且因為學校還沒有開\n課，別的學生還沒有到來，這一間寬曠的旅館裡，只住了他一個客人。白天倒還\n可以支吾過去，一到了晚上，他開窗一望，四面都是沉沉的黑影，並且因Ｎ市的\n附近是一大平原，所以望眼連天，四面並無遮障之處，遠遠裡有一點燈火，明滅\n無常，森然有些鬼氣。天花板裡，又有許多蟲鼠，息栗索落的在那裡爭食。窗外\n有幾株梧桐，微風動葉，颯颯的響得不已，因為他住在二層樓上，所以梧桐的葉\n戰聲，近在他的耳邊。他覺得害怕起來，幾乎要哭出來了。他對於都市的懷鄉病\n（Ｎｏｓｔａｌｇｉａ）從未有比那一晚更甚的。\n\n　　學校開了課，他朋友也漸漸兒的多起來。感受性非常強烈的他的性情，也同\n天空大地叢林野水融和了。不上半年，他竟變成了一個大自然的寵兒，一刻也離\n不了那天然的野趣了。他的學校是在Ｎ市外，剛才說過市的附近是一大平原，所\n以四邊的地平線，界限廣大的很。那時候日本的工業還沒有十分發達，人口也還\n沒有增加得同目下一樣，所以他的學校的近邊，還多是叢林空地，小阜低崗。除\n了幾家與學生做買賣的文房具店及菜館之外，附近並沒有居民。荒野的人間，只\n有幾家為學生設的旅館，同曉天的星影似的，散綴在麥田瓜地的中央。晚飯畢後，\n披了黑呢的縵斗（斗篷），拿了愛讀的書，在遲遲不落的夕照中間，散步逍遙，\n是非常快樂的。他的田園趣味，大約也是在這 Idyllic Wanderings的中間養成的。\n\n　　在生活競爭不十分猛烈，逍遙自在，同中古時代一樣的時候，他覺得更加難\n受。學校的教科書，也漸漸的嫌惡起來，法國自然派的小說，和中國那幾本有名\n的誨淫小說，他念了又念，幾乎記熟了。\n\n　　有時候他忽然做出一首好詩來，他自家便喜歡得非常，以為他的腦力還沒有\n破壞。那時候他每對著自家起誓說：「我的腦力還可以使得，還能做得出這樣的\n詩，我以後決不再犯罪了。過去的事實是沒法，我以後總不再犯罪了。若從此自\n新，我的腦力，還是很可以的。」\n\n　　然而一到了緊迫的時候，他的誓言又忘了。\n\n　　每禮拜四五，或每月的二十六七的時候，他索性盡意的貪起歡來。他的心裡\n想，自下禮拜一或下月初一起，我總不犯罪了。有時候正合到禮拜六或月底的晚\n上，去剃頭洗澡去，以為這就是改過自新的記號，然而過幾天他又不得不吃雞子\n和牛乳了。\n\n　　他的自責心同恐懼心，竟一日也不使他安閒，他的憂鬱症也從此厲害起來了。\n這樣的狀態繼續了一二個月，他的學校裡就放了暑假，暑假的兩個月內，他受的\n苦悶，更甚於平時；到了學校開課的時候，他的兩頰的顴骨更高起來，他的青灰\n色的眼窩更大起來，他的一雙靈活的瞳人，變了同死魚眼睛一樣了。\n\n五\n\n\n　　秋天又到了。浩浩的蒼空，一天一天的高起來。他的旅館旁邊的稻田，都帶\n起黃金色來。朝夕的涼風，同刀也似的刺到人的心骨裡去，大約秋冬的佳日，來\n也不遠了。\n\n　　一禮拜前的有一天午後，他拿了一本Wordsworth的詩集，在田塍路上逍遙\n漫步了半天。從那一天以後，他的循環性的憂鬱症，尚未離他的身過。前幾天在\n路上遇著的那兩個女學生，常在他在風氣純良，不與市井小人同處，清閑雅淡的\n地方，過日子正如做夢一樣。他到了Ｎ市之後，轉瞬之間，已經有半年多了。\n\n　　熏風日夜的吹來，草色漸漸兒的綠起來，旅館近旁麥田裡的麥穗，也一寸一\n寸的長起來了。草木蟲魚都化育起來，他的從始祖傳來的苦悶也一日一日的增長\n起來，他每天早晨，在被窩裡犯的罪惡，也一次一次的加起來了。\n\n　　他本來是一個非常愛高尚愛潔淨的人，然而一到了這邪念發生的時候，他的\n智力也無用了，他的良心也麻痺了，他從小服膺的「身體髮膚不敢毀傷」的聖訓，\n也不能顧全了。他犯了罪之後，每深自痛悔，切齒的說，下次總不再犯了，然則\n到了第二天的那個時候，種種幻想，又活潑潑的到他的眼前來。他平時所看見的\n「伊扶」的遺類，都赤裸裸的來引誘他。中年以後的婦人的形體，在他的腦裡，\n比處女更有挑發他情動的地方。他苦悶一場，惡鬥一場，終究不得不做她們的俘\n虜。這樣的一次成了兩次，兩次之後，就成了習慣了。他犯罪之後，每到圖書館\n裡去翻出醫書來看，醫書上都千篇一律的說，於身體最有害的就是這一種犯罪。\n從此之後，他的恐懼心也一天一天地增加起來了。有一天他不知道從什麼地方得\n來的消息，好像是一本書上說，俄國近代文學的創設者Ｇｏｇｏｌ也犯這一宗病，\n他到死竟沒有改過來，他想到了郭歌裡，心裡就寬了一寬，因為這《死了的靈魂》\n的著者，也是同他一樣的。然而這不過自家對自家的寬慰而已，他的胸裡，總有\n一種非常的憂慮存在那裡。\n\n　　因為他是非常愛潔淨的，所以他每天總要去洗澡一次，因為他是非常愛惜身\n體的，所以他每天總要去吃幾個生雞子和牛乳；然而他去洗澡或吃牛乳雞子的時\n候，他總覺得慚愧得很，因為這都是他的犯罪的證據。\n\n　　他覺得身體一天一天的衰弱起來，記憶力也一天一天的減退了，他又漸漸兒\n的生了一種怕見人面的心思，見了婦人女子的時候的腦裡，不使他安靜，想起那\n一天的事情，他還是一個人要紅起臉來。\n\n　　他近來無論上什麼地方去，總覺得有坐立難安的樣子。他上學校去的時候，\n覺得他的日本同學都似在那裡排斥他。他的幾個中國同學，也許久不去尋訪了，\n因為去尋訪了回來，他心裡反覺得空虛。因為他的幾個中國同學，怎麼也不能理\n解他的心理。他去尋訪的時候，總想得些同情回來的，然而到了那裡，談了幾句\n以後，他又不得不自悔尋訪錯了。有時候和朋友講得投機，他就任了一時的熱意，\n把他的內外的生活都對朋友講了出來，然而到了歸途，他又自悔失言，心裡的責\n備，倒反比不去訪友的時候，更加厲害。他的幾個中國朋友，因此都說他是染了\n神經病了。他聽了這話之後，對了那幾個中國同學，也同對日本學生一樣，起了\n一種復仇的心。他同他的幾個中國同學，一日一日的疏遠起來。嗣後雖在路上，\n或在學校裡遇見的時候，他同那幾個中國同學，也不點頭招呼。中國留學生開會\n的時候，他當然是不去出席的。因此他同他的幾個同胞，竟宛然成了兩家仇敵。\n\n　　他的中國同學的裡邊，也有一個很奇怪的人，因為他自家的結婚有些道德上\n的罪惡，所以他專喜講人家的醜事，以掩己之不善，說他是神經病，也是這一位\n同學說的。\n\n　　他交遊離絕之後，孤冷得幾乎到將死的地步，幸而他住的旅館裡，還有一個\n主人的女兒，可以牽引他的心，否則他真只能自殺了。他旅館的主人的女兒，今\n年正是十七歲，長方的臉兒，眼睛大得很，笑起來的時候，面上有兩顆笑靨，嘴\n裡有一顆金牙看得出來，因為她自家覺得她自家的笑容是非常可愛，所以她平時\n常在那裡弄笑。\n\n　　他心裡雖然非常愛她，然而她送飯來或來替他鋪被的時候，他總裝出一種兀\n不可犯的樣子來。他心裡雖想對她講幾句話，然而一見了她，他總不能開口。她\n進他房裡來的時候，他的呼吸意急促到吐氣不出的地步。他在她的面前實在是受\n苦不起了，所以近來她進他的房裡來的時候，他每不得不跑出房外去。然而他思\n慕她的心情，卻一天一天的濃厚起來。有一天禮拜六的晚上，旅館裡的學生，都\n上Ｎ市去行樂去了。他因為經濟困難，所以吃了晚飯，上西面池上去走了一回，\n就回到旅舍裡來枯坐。\n\n　　回家來坐了一會，他覺得那空曠的二層樓上，只有他一個人在家。靜悄悄的\n坐了半晌，坐得不耐煩起來的時候，他又想跑出外面去。然而要跑出外面去，不\n得不由主人的房門口經過，因為主人和他女兒的房，就在大門的邊上。他記得剛\n才進來的時候，主人和他的女兒正在那裡吃飯。他一想到經過她面前的時候的苦\n楚，就把跑出外面去的心思丟了。\n\n　　拿出了一本Ｇ．Ｇｉｓｓｉｎｇ的小說來讀了三四頁之後，靜寂的空氣裡，\n忽然傳了幾聲沙沙的潑水聲音過來。他靜靜兒的聽了一聽，呼吸又一霎時的急了\n起來，面色也漲紅了。遲疑了一會，他就輕輕的開了房門，拖鞋也不拖，幽腳幽\n手的走下扶梯去。輕輕的開了便所的門，他盡兀自的站在便所的玻璃窗口偷看。\n原來他旅館裡的浴室，就在便所的間壁，從便所的玻琉窗看去，浴室裡的動靜了\n了可看。他起初以為看一看就可以走的，然而到了一看之後，他竟同被釘子釘住\n的一樣，動也不能動了。\n\n　　那一雙雪樣的乳峰！\n\n　　那一雙肥白的大腿！\n\n　　這全身的曲線！\n\n　　呼氣也不呼，仔仔細細的看了一會，他面上的筋肉，都發起痙攣來了。愈看\n愈顫得厲害，他那發顫的前額部竟同玻琉窗衝擊了一下。被蒸氣包住的那赤裸裸\n的「伊扶」便發了嬌聲問說：\n\n　　「是誰呀？……」\n\n　　他一聲也不響，急忙跳出了便所，就三腳兩步的跑上樓上去了。\n\n　　他跑到了房裡，面上同火燒的一樣，口也乾渴了。一邊他自家打自家的嘴巴，\n一邊就把他的被窩拿出來睡了。他在被窩裡翻來覆去，總睡不著，便立起了兩耳，\n聽起樓下的動靜來。他聽聽潑水的聲音也息了，浴室的門開了之後，他聽見她的\n腳步聲好像是走上樓來的樣子。用被包著了頭，他心裡的耳朵明明告訴他說：\n\n　　「她已經立在門外了。」\n\n　　他覺得全身的血液，都在往上奔注的樣子。心裡怕得非常，羞得非常，也喜\n歡得非常。然而若有人問他，他無論如何，總不肯承認說，這時候他是喜歡的。\n\n　　他屏住了氣息，尖著了兩耳聽了一會，覺得門外並無動靜，又故意喀嗽了一\n聲，門外亦無聲響。他正在那裡疑惑的時候，忽聽見她的聲音，在樓下同她的父\n親在那裡說話。他手裡捏了一把冷汗，拚命想聽出她的話來，然而無論如何總聽\n不清楚。停了一會，她的父親高聲笑了起來，他把被蒙頭的一罩，咬緊了牙齒說：\n\n　　「她告訴了他了！她告訴了他了！」這一天的晚上他一睡也不曾睡著。第二\n天的早晨，天亮的時候，他就驚心吊膽的走下樓來。洗了手面，刷了牙，趁主人\n和他的女兒還沒有起來之先，他就同逃也似的出了那個旅館，跑到外面來。\n\n　　官道上的沙塵，染了朝露，還未曾幹著。太陽已經起來了。他不問皂白，便\n一直的往東走去，遠遠有一個農夫，拖了一車野菜慢慢的走來。那農夫同他擦過\n的時候，忽然對他說：\n\n　　「你早啊！」\n\n　　他倒驚了一跳，那清瘦的臉上，又起了一層紅潮，胸前又亂跳起來，他心裡\n想：\n\n　　「難道這農夫也知道了麼？」\n\n　　無頭無腦的跑了好久，他回轉頭來看看他的學校，已經遠得很了，舉頭看看，\n太陽也升高了。他摸摸表看，那銀餅大的表，也不在身邊。從太陽的角度看起來，\n大約已經是九點鐘前後的樣子。他雖然覺得飢餓得很，然而無論如何，總不願意\n再回到那旅館裡去，同主人和他的女兒相見。想去買些零食充一充飢，然而他摸\n摸自家的袋看，袋裡只剩了一角二分錢在那裡。他到一家鄉下的雜貨店內，盡那\n一角二分錢，買了些零碎的食物，想去尋一處無人看見的地方去吃。走到了一處\n兩路交叉的十字路口，他朝南的一望，只見與他的去路橫交的那一條自北趨南的\n路上，行人稀少得很。那一條路是向南的斜低下去的，兩面更有高壁在那裡，他\n知道這路是從一條小山中開闢出來的。他剛才走來的那條大道，便是這山的嶺脊，\n十字路當作了中心，與嶺脊上的那條大道相交的橫路，是兩邊低斜下去的。在十\n字路口遲疑了一會，他就取了那一條向南斜下的路走去。走盡了兩面的高壁，他\n的去路就穿入大平原去，直通到彼岸的市內。平原的彼岸有一簇深林，劃在碧空\n的心裡，他心裡想：\n\n　　「這大約就是Ａ神宮了。」\n\n　　他走盡了兩面的高壁，向左手斜面上一望，見沿高壁的那山面上有一道女牆，\n圍住著幾間茅舍，茅舍的門上懸著了「香雪海」三字的一方匾額。他離開了正路，\n走上幾步，到那女牆的門前，順手的向門一推，那兩扇柴門竟自開了。他就隨隨\n便便的踏了進去。門內有一條曲徑，自門口通過了斜面，直達到山上去的。曲徑\n的兩旁，有許多老蒼的梅樹種在那裡，他知道這就是梅林了。順了那一條曲徑，\n往北的從斜面上走到山頂的時候，一片同圖畫似的平地，展開在他的眼前。這園\n自從山腳上起，跨有朝南的半山斜面，同頂上的一塊平地，佈置得非常幽雅。\n\n　　山頂平地的西面是千仞的絕壁，與隔岸的絕壁相對峙，兩壁的中間，便是他\n剛走過的那一條自北趨南的通路。背臨著了那絕壁，有一間樓屋，幾間平屋造在\n那裡。因為這幾間屋，門窗都閉在那裡，他所以知道這定是為梅花開日，賣酒食\n用的。樓屋的前面，有一塊草地，草地中間，有幾方白石，圍成了一個花園，圈\n子裡，臥著一枝老梅，那草地的南盡頭，山頂的平正要向南斜下去的地方，有一\n塊石碑立在那裡，系記這梅林的歷史的。他在碑前的草地上坐下之後，就把買來\n的零食拿出來吃了。\n\n　　吃了之後，他兀兀的在草地上坐了一會。四面並無人聲，遠遠的樹枝上，時\n有一聲兩聲的鳥鳴聲飛來。他仰起頭來看看澄清的碧落，同那皎潔的日輪，覺得\n四面的樹枝房屋，小草飛禽，都一樣的在和平的太陽光裡，受大自然的化育。他\n那昨天晚上的犯罪的記憶，正同遠海的帆影一般，不知消失到那裡去了。\n\n　　這梅林的平地上和斜面上，叉來叉去的曲徑很多。他站起來走來走去的走了\n一會，方曉得斜面上梅樹的中間，更有一間平屋造在那裡。從這一間房屋往東的\n走去幾步，有眼古井，埋在松葉堆中。他搖搖井上的唧筒看，呷呷的響了幾聲，\n卻抽不起水來。他心裡想：\n\n　　「這園大約只有梅花開的時候，開放一下，平時總沒有人住的。」\n\n　　到這時他又自言自語的說：\n\n　　「既然空在這裡，我何妨去向園主人去借住借住。」想定了主意，他就跑下\n山來，打算去尋園主人去。他將走到門口的時候，卻好遇見了一個五十來歲的農\n夫走進園來。他對那農夫道歉之後，就問他說：\n\n　　「這園是誰的，你可知道？」\n\n　　「這園是我經管的。」「你住在什麼地方的？」「我住在路的那面。」\n\n　　一邊這樣的說，一邊那農民指著通路西邊的一間小屋給他看。他向西一看，\n果然在西邊的高壁盡頭的地方，有一間小屋在那裡。他點了點頭，又問說：\n\n　　「你可以把園內的那間樓屋租給我住住麼？」\n\n　　「可是可以的，你只一個人麼？」\n\n　　「我只一個人。」\n\n　　「那你可不必搬來的。」\n\n　　「這是什麼緣故呢？」\n\n　　「你們學校裡的學生，已經有幾次搬來過了，大約都因為冷靜不過，住不上\n十天，就搬走的。」\n\n　　「我可同別人不同，你但能租給我，我是不怕冷靜的。」\n\n　　「這樣那裡有不租的道理，你想什麼時候搬來？」\n\n　　「就是今天午後罷。」\n\n　　「可以的，可以的。」\n\n　　「請你就替我掃一掃乾淨，免得搬來之後著忙。」\n\n　　「可以可以。再會！」\n\n　　「再會！」\n\n六\n\n\n　　搬進了山上梅園之後，他的憂鬱症又變起形狀來了。\n\n　　他同他的北京的長兄，為了一些兒細事，竟生起齟齬來。他發了一封長長的\n信，寄到北京，同他的長兄絕了交。\n\n　　那一封信發出之後，他呆呆的在樓前草地上想了許多時候。他自家想想看，\n他便是世界上最不幸的人了。其實這一次的決裂，是發始於他的。同室操戈，事\n更甚於他姓之相爭，自此之後，他恨他的長兄竟同蛇蠍一樣，他被他人欺侮的時\n候，每把他長兄拿出來作比：\n\n　　「自家的弟兄，尚且如此，何況他人呢！」\n\n　　他每達到這一個結論的時候，必盡把他長兄待他苛刻的事情，細細回想出來。\n把各種過去的事跡，列舉出來之後，就把他長兄判決是一個惡人，他自家是一個\n善人。他又把自家的好處列舉出來，把他所受的苦處，誇大的細數起來。他證明\n得自家是一個世界上最苦的人的時候，他的眼淚就同瀑布似的流下來。他在那裡\n哭的時候，空中好像有一種柔和的聲音在對他說：\n\n　　「啊呀，哭的是你麼？那真是冤屈了你了。像你這樣的善人，受世人的那樣\n的虐待，這可真是冤屈了你了。罷了罷了，這也是天命，你別再哭了，怕傷害了\n你的身體！」\n\n　　他心裡一聽到這一種聲音，就舒暢起來。他覺得悲苦的中間，也有無窮的甘\n味在那裡。\n\n　　他因為想復他長兄的仇，所以就把所學的醫科丟棄了，改入文科裡去，他的\n意思，以為醫科是他長兄要他改的，仍舊改回文科，就是對他長兄宣戰的一種明\n示。並且他由醫科改入文科，在高等學校須遲卒業一年。他心裡想，遲卒業一年，\n就是早死一歲，你若因此遲了一年，就到死可以對你長兄含一種敵意。因為他恐\n怕一二年之後，他們兄弟兩人的感情，仍舊要和好起來；所以這一次的轉科，便\n是幫他永久敵視他長兄的一個手段。\n\n　　氣候漸漸兒的寒冷起來，他搬上山來之後，已經有一個月了，幾日來天氣陰\n鬱，灰色的層雲，天天掛在空中。寒冷的北風吹來的時候，梅林的樹葉，每息索\n息索的飛掉下來。初搬來的時候，他賣了些舊書，買了許多燴飯的器具，自家燒\n了一個月飯，因為天冷了，他也懶得燒了。他每天的伙食，就一切包給了山腳下\n的園丁家包辦，所以他近來只同退院的閒僧一樣，除了怨人罵己之外，更沒有別\n的事情了。\n\n　　有一天早晨，他侵早的起來，把朝東的窗門開了之後，他看見前面的地平線\n上有幾縷紅雲，在那裡浮蕩。東天半角，反照出一種銀紅的灰色。因為昨天下了\n一天微雨，所以他看了這清新的旭日，比平日更添了幾分歡喜。他走到山的斜面\n上，從那古井裡汲了水，洗了手面之後，覺得滿身的氣力，一霎時都回復了轉來\n的樣子。他便跑上樓去，拿了一本黃仲則的詩集下來，一邊高聲朗讀，一邊盡在\n那梅林的曲徑裡，跑來跑去的跑圈子。不多一會，太陽起來了。\n\n　　從他住的山頂向南方看去，眼下看得出一大平原。平原裡的稻田，都尚未收\n割起。金黃的谷色，以紺碧的天空作了背景，反映著一天太陽的晨光，那風景正\n同看密來（Ｍｉｌｌｅｔ）的田園清畫一般。他覺得自家好像已經變了幾千年前\n的原始基督教徒的樣子，對了這自然的默示，他不覺笑起自家的氣量狹小起來。\n\n　　「赦饒了！赦饒了！你們世人得罪於我的地方，我都饒赦了你們罷，來，你\n們來，都來同我講和罷！」手裡拿著了那一本詩集，眼裡浮著了兩泓清淚，正對\n了那平原的秋色，呆呆的立在那裡想這些事情的時候，他忽聽見他的近邊，有兩\n人在那裡低聲的說：\n\n　　「今晚上你一定要來的哩！」\n\n　　這分明是男子的聲音。\n\n　　「我是非常想來的，但是恐怕……」\n\n　　他聽了這嬌滴滴的女子的聲音之後，好像是被電氣貫穿了的樣子，覺得自家\n的血液循環都停止了。原來他的身邊有一叢長大的葦草生在那裡，他立在葦草的\n右面，那一對男女，大約是在葦草的左面，所以他們兩個還不曉得隔著葦草，有\n人站在那裡。那男人又說：\n\n　　「你心真好，請你今晚上來罷，我們到如今還沒在被窩裡睡過覺。」\n\n　　「………」\n\n　　他忽然聽見兩人的嘴唇，灼灼的好像在那裡吮吸的樣子。\n\n　　他同偷了食的野狗一樣，就驚心吊膽的把身子屈倒去聽了。「你去死罷，你\n去死罷，你怎麼會下流到這樣的地步！」\n\n　　他心裡雖然如此的在那裡痛罵自己，然而他那一雙尖著的耳朵，卻一言半語\n也不願意遺漏，用了全副精神在那裡聽著。\n\n　　地上的落葉索息索息的響了一下。\n\n　　解衣帶的聲音。\n\n　　男人嘶嘶的吐了幾口氣。\n\n　　舌尖吮吸的聲音。\n\n　　女人半輕半重，斷斷續續的說：\n\n　　「你！……你！……你快……快○○罷。……別……別……別被人……被人\n看見了。」\n\n　　他的面色，一霎時的變了灰色了。他的眼睛同火也似的紅了起來。他的上顎\n骨同下顎骨呷呷的發起顫來。他再也站不住了。他想跑開去，但是他的兩隻腳，\n總不聽他的話。他苦悶了一場，聽聽兩人出去了之後，就同落水的貓狗一樣，回\n到樓上房裡去，拿出被窩來睡了。\n\n七\n\n\n　　他飯也不吃，一直在被窩裡睡到午後四點鐘的時候才起來。那時候夕陽灑滿\n了遠近。平原的彼岸的樹林裡，有一帶蒼煙，悠悠揚揚的籠罩在那裡。他踉踉蹌\n蹌的走下了山，上了那一條自北趨南的大道，穿過了那平原，無頭無緒的儘是向\n南的走去。走盡了平原，他已經到了神宮前的電車停留處了。那時候卻好從南面\n有一乘電車到來，他不知不覺就跳了上去，既不知道他究章為什麼要乘電車，也\n不知道這電車是往什麼地方去的。\n\n　　走了十五六分鐘，電車停了，運車的教他換車，他就換了一乘車。走了二三\n十分鐘，電車又停了，他聽見說是終點了，他就走了下來。他的前面就是築港了。\n\n　　前面一片汪洋的大海，橫在午後的太陽光裡，在那裡微笑。超海而南有一條\n青山，隱隱的浮在透明的空氣裡，西邊是一脈長堤，直馳到海灣的心裡去。堤外\n有一處燈台，同巨人似的，立在那裡。幾艘空船和幾隻舢板，輕輕的在繫著的地\n方浮蕩。海中近岸的地方，有許多浮標，飽受了斜陽，紅紅的浮在那裡。遠處風\n來，帶著幾句單調的話聲，既聽不清楚是什麼話，也不知道是從那裡來的。\n\n　　他在岸邊上走來走去走了一會，忽聽見那一邊傳過了一陣擊磬的聲來。他跑\n過去一看，原來是為喚渡船而發的。他立了一會，看有一隻小火輪從對岸過來了。\n跟著了一個四五十歲的工人，他也進了那隻小火輪去坐下了。\n\n　　渡到東岸之後，上前走了幾步，他看見靠岸有一家大莊子在那裡。大門開得\n很大，庭內的假山花草，佈置得楚楚可愛。他不問是非，就踱了進去。走不上幾\n步，他忽聽得前面家中有女人的嬌聲叫他說：\n\n　　「請進來呀！」\n\n　　他不覺驚了一下，就呆呆的站住了。他心裡想：\n\n　　「這大約就是賣酒食的人家，但是我聽見說，這樣的地方，總有妓女在那裡\n的。」\n\n　　一想到這裡，他的精神就抖擻起來，好像是一桶冷水澆上身來的樣子。他的\n面色立時變了。要想進去又不能進去，要想出來又不得出來；可憐他那同兔兒似\n的小膽，同猿猴似的淫心，竟把他陷到一個大大的難境裡去了。\n\n　　「進來嚇！請進來嚇！」\n\n　　裡面又嬌滴滴的叫了起來，帶著笑聲。\n\n　　「可惡東西，你們竟敢欺我膽小麼？」\n\n　　這樣的怒了一下，他的面色更同火也似的燒了起來。咬緊了牙齒，把腳在地\n上輕輕的蹬了一蹬，他就捏了兩個拳頭，向前進去，好像是對了那幾個年輕的侍\n女宣戰的樣子。但是他那青一陣紅一陣的面色，和他的面上的微微兒在那裡震動\n的筋肉，總隱藏不過。他走到那幾個侍女的面前的時候，幾乎要同小孩似的哭出\n來了。\n\n　　「請上來！」\n\n　　「請上來！」\n\n　　他硬了頭皮，跟了一個十七八歲的侍女走上樓去，那時候他的精神已經有些\n鎮靜下來了。走了幾步，經過一條暗暗的夾道的時候，一陣惱人的花粉香氣，同\n日本女人特有的一種肉的香味，和頭髮上的香油氣息合作了一處，哼的撲上他的\n鼻孔來。他立刻覺得頭暈起來，眼睛裡看見了幾顆火星，向後邊跌也似的退了一\n步。他再定睛一看，只見他的前面黑暗暗的中間，有一長圓形的女人的粉面，堆\n著了微笑，在那裡問他說：「\n\n　　你！你還是上靠海的地方呢？還是怎樣？」\n\n　　他覺得女人口裡吐出來的氣息，也熱和和的哼上他的面來。他不知不覺把這\n氣息深深的吸了一口。他的意識，感覺到他這行為的時候，他的面色又立刻紅了\n起來。他不得已只能含含糊糊的答應她說：\n\n　　「上靠海的房間裡去。」\n\n　　進了一間靠海的小房間，那侍女便問他要什麼菜。他就回答說：\n\n　　「隨便拿幾樣來罷。」\n\n　　「酒要不要？」\n\n　　「要的。」\n\n　　那侍女出去之後，他就站起來推開了紙窗，從外邊放了一陣空氣進來。因為\n房裡的空氣，沉濁得很，他剛才在夾道中聞過的那一陣女人的香味，還剩在那裡，\n他實在是被這一陣氣味壓迫不過了。\n\n　　一灣大海，靜靜的浮在他的面前。外邊好像是起了微風的樣子，一片一片地\n海浪，受了陽光的返照，同金魚的魚鱗似的，在那裡微動。他立在窗前看了一會，\n低聲的吟了一句詩出來：\n\n　　「夕陽紅上海邊樓。」\n\n　　他向西的一望，見太陽離西南的地平線只有一丈多高了。呆呆的看了一會，\n他的心想怎麼也離不開剛才的那個侍女。她的口裡的頭上的面上的和身體上的那\n一種香味，怎麼也不容他的心思去想別的東西。他才知道他想吟詩的心是假的，\n想女人的肉體的心是真的了。\n\n　　停了一會，那侍女把酒菜搬了進來，跪坐在他的面前，親親熱熱的替他上酒。\n他心裡想仔仔細細的看她一看，把他的心裡的苦悶都告訴了她，然而他的眼睛怎\n麼也不敢平視她一眼，他的舌根怎麼也不能搖動一搖動。他不過同啞子一樣，偷\n看看她那擱在膝上一雙纖嫩的白手，同衣縫裡露出來的一條粉紅的圍裙角。\n\n　　原來日本的婦人都不穿褲子，身上貼肉只圍著一條短短的圍裙。外邊就是一\n件長袖的衣服，衣服上也沒有鈕扣，腰裡只縛著一條一尺多寬的帶子，後面結著\n一個方結。她們走路的時候，前面的衣服每一步一步的掀開來，所以紅色的圍裙，\n同肥白的腿肉，每能偷看。這是日本女子特別的美處；他在路上遇見女子的時候，\n注意的就是這些地方。他切齒的痛罵自己，畜生！狗賊！卑怯的人！也便是這個\n時候。\n\n　　他看了那侍女的圍裙角，心頭便亂跳起來。愈想同她說話，但愈覺得講不出\n話來。大約那侍女是看得不耐煩起來了，便輕輕的問他說：\n\n　　「你府上是什麼地方？」\n\n　　一聽了這一句話，他那清瘦蒼白的面上，又起了一層紅色；含含糊糊的回答\n了一聲，他吶吶的總說不出清晰的回話來。可憐他又站在斷頭台上了。\n\n　　原來日本人輕視中國人，同我們輕視豬狗一樣。日本人都叫中國人作「支那\n人」，這「支那人」三字，在日本，比我們罵人的「賤賊」還更難聽，如今在一\n個如花的少女前頭，他不得不自認說：「我是支那人」了。\n\n　　「中國呀中國，你怎麼不強大起來！」\n\n　　他全身發起抖來，他的眼淚又快滾下來了。\n\n　　那侍女看他發顫發得厲害，就想讓他一個人在那裡喝酒，好教他把精神安鎮\n安鎮，所以對他說：\n\n　　「酒就快沒有了，我再去拿一瓶來罷？」\n\n　　停了一會他聽得那侍女的腳步聲又走上樓來。他以為她是上他這裡來的，所\n以就把衣服整了一整，姿勢改了一改。但是他被她欺騙了。她原來是領了兩三個\n另外的客人，上間壁的那一間房間裡去的。那兩三個客人都在那裡對那侍女取笑，\n那侍女也嬌滴滴的說：\n\n　　「別胡鬧了，間壁還有客人在那裡。」\n\n　　他聽了就立刻發起怒來。他心裡罵他們說：\n\n　　「狗才！俗物！你們都敢來欺侮我麼？復仇復仇，我總要復你們的仇。世間\n那裡有真心的女子！那侍女的負心東西，你竟敢把我丟了麼？罷了罷了，我再也\n不愛女人了，我再也不愛女人了。我就愛我的祖國，我就把我的祖國當作了情人\n罷。」\n\n　　他馬上就想跑回去發憤用功。但是他的心裡，卻很羨慕那間壁的幾個俗物。\n他的心裡，還有一處地方在那裡盼望那個侍女再回到他這裡來。\n\n　　他按住了怒，默默的喝乾了幾杯酒，覺得身上熱起來。打開了窗門，他看太\n陽就快要下山去了。又連飲了幾杯，他覺得他面前的海景都朦朧起來。西面堤外\n的燈台的黑影，長大了許多。一層茫茫的薄霧，把海天融混作了一處。在這一層\n渾沌不明的薄紗影裡，西方的將落不落的太陽，好像在那裡惜別的樣子。他看了\n一會，不知道是什麼緣故，只覺得好笑。呵呵的笑了一回，他用手擦擦自家那火\n熱的雙頰，便自言自語的說：\n\n　　「醉了醉了！」\n\n　　那侍女果然進來了。見他紅了臉，立在窗口在那裡癡笑，便問他說：\n\n　　「窗開了這樣大，你不冷的麼？」\n\n　　「不冷不冷，這樣好的落照，誰捨得不看呢？」\n\n　　「你真是一個詩人呀！酒拿來了。」\n\n　　「詩人！我本來是一個詩人。你去把紙筆拿了來，我馬上寫首詩給你看看。」\n\n　　那侍女出去了之後，他自家覺得奇怪起來。他心裡想：「我怎麼會變了這樣\n大膽的？」\n\n　　痛飲了幾杯新拿來的熱酒，他更覺得快活起來，又禁不得呵呵笑了一陣。他\n聽見間壁房間裡的那幾個俗物，高聲的唱起日本歌來，他也放大了嗓子唱著說：\n\n　　「醉拍闌干酒意寒，江湖寥落又冬殘，\n\n　　劇憐鸚鵡中州骨，未拜長沙太傅宮，\n\n　　一飯千金圖報易，幾人五噫出關難，\n\n　　茫茫煙水回頭望，也為神州淚暗彈。」\n\n　　高聲的念了幾遍，他就在席上醉倒了。\n\n八\n\n\n　　一醉醒來，他看看自家睡在一條紅綢的被裡，被上有一種奇怪的香氣。這一\n間房間也不很大，但已不是白天的那一間房間了。房中掛著一盞十燭光的電燈，\n枕頭邊上擺著了一壺茶，兩隻杯子。他倒了二三杯茶，喝了之後，就踉踉蹌蹌的\n走到房外去。他開了門，卻好白天的那侍女也跑過來了。她問他說：\n\n　　「你！你醒了麼？」\n\n　　他點了一點頭，笑微微的回答說：\n\n　　「醒了。便所是在什麼地方的？」\n\n　　「我領你去罷。」\n\n　　他就跟了她去。他走過日間的那條夾道的時間，電燈點得明亮得很。遠近有\n許多歌唱的聲音，三弦的聲音，大笑的聲音傳到他耳朵裡來。白天的情節，他都\n想出來了。一想到酒醉之後，他對那侍女說的那些話的時候，他覺得面上又發起\n燒來。\n\n　　從廁所回到房裡之後，他問那侍女說：\n\n　　「這被是你的麼？」\n\n　　侍女笑著說：\n\n　　「是的。」\n\n　　「現在是什麼時候了？」\n\n　　「大約是八點四五十分的樣子。」\n\n　　「你去開了賬來罷！」\n\n　　「是。」\n\n　　他付清了賬，又拿了一張紙幣給那侍女，他的手不覺微顫起來。那侍女說：\n「我是不要的。」\n\n　　他知道她是嫌少了。他的面色又漲紅了，袋裡摸來摸去，只有一張紙幣了，\n他就拿了出來給她說：「你別嫌少了，請你收了罷。」\n\n　　他的手震動得更加厲害，他的話聲也顫動起來了。那侍女對他看了一眼，就\n低聲的說：\n\n　　「謝謝！」\n\n　　他直的跑下了樓，套上了皮鞋，就走到外面來。\n\n　　外面冷得非常，這一天大約是舊歷的初八九的樣子。半輪寒月，高掛在天空\n的左半邊。淡青的圓形蓋裡，也有幾點疏星，散在那裡。\n\n　　他在海邊上走了一回，看看遠岸的漁燈，同鬼火似的在那裡招引他。細浪中\n間，映著了銀色的月光，好像是山鬼的眼波，在那裡開閉的樣子。不知是什麼道\n理，他忽想跳入海裡去死了。\n\n　　他摸摸身邊看，乘電車的錢也沒有了。想想白天的事情看，他又不得不痛罵\n自己。\n\n　　「我怎麼會走上那樣的地方去的？我已經變了一個最下等的人了。悔也無及，\n悔也無及。我就在這裡死了罷。我所求的愛情，大約是求不到的了。沒有愛情的\n生涯，豈不同死灰一樣麼？唉，這乾燥的生涯，這乾燥的生涯，世上的人又都在\n那裡仇視我，欺侮我，連我自家的親弟兄，自家的手足，都在那裡排擠我到這世\n界外去。我將何以為生，我又何必生存在這多苦的世界裡呢！」\n\n　　想到這裡，他的眼淚就連連續續的滴了下來。他那灰白的面色，竟同死人沒\n有分別了。他也不舉起手來揩揩眼淚，月光射到他的面上，兩條淚線，倒變了葉\n上的朝露一樣放起光來。他回轉頭來看看他自家的又瘦又長的影子，就覺得心痛\n起來。\n\n　　「可憐你這清影，跟了我二十一年，如今這大海就是你的葬身地了，我的身\n子，雖然被人家欺辱，我可不該累你也瘦弱到這步田地的。影子呀影子，你饒了\n我罷！」\n\n　　他向西面一看，那燈台的光，一霎變了紅一霎變了綠的在那裡盡它的本職。\n那綠的光射到海面上的時候，海面就現出一條淡青的路來。再向西天一看，他只\n見西方青蒼蒼的天底下，有一顆明星，在那裡搖動。\n\n　　「那一顆搖搖不定的明星的底下，就是我的故國。也就是我的生地。我在那\n一顆星的底下，也曾送過十八個秋冬，我的鄉土啊，我如今再也不能見你的面了。」\n\n　　他一邊走著，一邊盡在那裡自傷自悼的想這些傷心的哀話。\n\n　　走了一會，再向那西方的明星看了一眼，他的眼淚便同驟雨似的落下來了。\n他覺得四邊的景物，都模糊起來。把眼淚揩了一下，立住了腳，長歎了一聲，他\n便斷斷續續的說：\n\n　　「祖國呀祖國！我的死是你害我的！\n\n　　「你快富起來！強起來罷！\n\n　　「你還有許多兒女在那裡受苦呢！」\n\n　　一九二一年五月九日改作\n\n\n\n\n\n\n\n\n\n\n",
+      "normalized_body_sha256": "c2dd507b36cf5ba5145feaa2f3cf7057af3e4003098b7ec686e72c7eb56090cc",
+      "reviewed_category": "prose_fiction",
+      "review": {
+        "genre": "Chinese original fictional narrative following an isolated Chinese student in Japan, his school and family history, sexual anxiety and estrangement, ending with a seaside lament; prose_fiction.",
+        "boundary": "Unnumbered opening followed by numbered sections 二 through 八, ending with 一九二一年五月九日改作. No invented first-section heading; scan-backed completeness remains unresolved.",
+        "reasons": [
+          "post_start_producer_credit_in_body",
+          "post_start_english_title_author_metadata_in_body",
+          "scan_backed_numbering_and_edition_collation_unresolved"
+        ]
+      },
+      "completeness_review": "Opening and closing, section sequence 二 through 八, embedded foreign poetry, and 400-character samples every 1500 LF-body characters reviewed. First section has no numbered heading. No scan-backed print collation; no complete-edition certification.",
+      "rights_review": "Full PG US license and attribution preserved. Original print edition, transcription contributions and jurisdiction unresolved. No release approval.",
+      "existing_state": "complete",
+      "existing_valid_segment_links": 11,
+      "historical_first_contribution": 11,
+      "private_use_characters": [],
+      "stored_private_use_links": 0,
+      "stored_credit_links": 1,
+      "stored_bibliographic_links": 1,
+      "stored_question_mark_phrase_links": 1,
+      "chapter_headings": [
+        {
+          "lf_body_offset": 2822,
+          "text": "二"
+        },
+        {
+          "lf_body_offset": 5102,
+          "text": "三"
+        },
+        {
+          "lf_body_offset": 7129,
+          "text": "四"
+        },
+        {
+          "lf_body_offset": 9971,
+          "text": "五"
+        },
+        {
+          "lf_body_offset": 14735,
+          "text": "六"
+        },
+        {
+          "lf_body_offset": 16719,
+          "text": "七"
+        },
+        {
+          "lf_body_offset": 20077,
+          "text": "八"
+        }
+      ],
+      "stored_any_identified_defect_links": 1,
+      "body_samples": [
+        {
+          "lf_body_offset": 0,
+          "text": "\n\n\n\n\nProduced by Shung Ru Wu\n\n\n\n\n\n\n\n书名: 沉沦\n郁達夫 著\n\nTitle: Chen Lun\nAuthor: Yu Dafa\n\n\n\n　　他近來覺得孤冷得可憐。\n\n　　他的早熟的性情，竟把他擠到與世人絕不相容的境地去，世人與他的中間介\n在的那一道屏障，愈築愈高了。\n\n　　天氣一天一天的清涼起來，他的學校開學之後，已經快半個月了。那一天正\n是９月的２２日。\n\n　　晴天一碧，萬里無雲，終古常新的皎日，依舊在她的軌道上，一程一程的在\n那裡行走。從南方吹來的微風，同醒酒的瓊漿一般，帶著一種香氣，一陣陣的拂\n上面來。在黃蒼未熟的稻田中間，在彎曲同白線似的鄉間的官道上面，他一個人\n手裡捧了一本六寸長的Wordsworth的詩集，盡在那裡緩緩的獨步。在這大平原\n內，四面並無人影；不知從何處飛來的一聲兩聲的遠吠聲。悠悠揚揚的傳到他耳\n膜上來。他眼睛離開了書，同做夢似的向"
+        },
+        {
+          "lf_body_offset": 1500,
+          "text": "ar-off things, And battle long ago:\n 　　Or is it some more humble lay,\n 　　Familiar matter of today?\n 　　Some natural sorrow, loss, or pain,\n 　　That has been, and may be again?\n\n　　這也是他近來的一種習慣，看書的時候，並沒有次序的。幾百頁的大書，更\n可不必說了，就是幾十頁的小冊子，如愛美生的《自然論》（Emerson's《On Nature》），\n沙羅的《逍遙游》（Thoreau's《Ex-cursion》）之類，也沒有完完全全從頭至尾\n的讀完一篇過。當他起初翻開一冊書來看的時候，讀了四行五行或一頁二頁，他\n每被那一本書感動，恨不得要一口氣把那一本書吞下肚子裡去的樣子，到讀了三\n頁四頁之後，他又生起一種憐惜的心來，他心裡"
+        },
+        {
+          "lf_body_offset": 3000,
+          "text": "ra，把Zaratustra所說的話，也在心裡對那農夫講了。他\n的Megalo mania也同他的Hypochondria成了正比例，一天一天的增加起來。他\n竟有接連四五天不上學校去聽講的時候。\n\n　　有時候到學校裡去，他每覺得眾人都在那裡凝視他的樣子。他避來避去想避\n他的同學，然而無論到了什麼地方，他的同學的眼光，總好像懷了惡意，射在他\n的背脊上面。\n\n　　上課的時候，他雖然坐在全班學生的中間，然而總覺得孤獨得很；在稠人廣\n眾之中，感得的這種孤獨，倒比一個人在冷清的地方，感得的那種孤獨，還更難\n受。看看他的同學看，一個個都是興高采烈的在那裡聽先生的講義，只有他一個\n人身體雖然坐在講堂裡頭，心思卻同飛雲逝電一般，在那裡作無邊無際的空想。\n\n　　好容易下課的鐘聲響了！先生退去之後，他的同學說笑的說笑，談天的談天，\n個個都同春來的燕雀似的，在那裡作樂；只有他一個人鎖了愁眉，舌根好像被千\n鈞的巨"
+        },
+        {
+          "lf_body_offset": 4500,
+          "text": "說：\n\n　　「我何苦要到日本來，我何苦要求學問。既然到了日本，那自然不得不被他\n們日本人輕侮的。中國呀中國！你怎麼不富強起來，我不能再隱忍過去了。\n\n　　「故鄉豈不有明媚的山河，故鄉豈不有如花的美女？我何苦要到這東海的島\n國裡來！\n\n　　「到日本來倒也罷了，我何苦又要進這該死的高等學校。他們留了五個月學\n回去的人，豈不在那裡享榮華安樂麼？這五六年的歲月，教我怎麼能挨得過去。\n受盡了千辛萬苦，積了十數年的學識，我回國去，難道定能比他們來胡鬧的留學\n生更強麼？\n\n　　「人生百歲，年少的時候，只有七八年的光景，這最純最美的七八年，我就\n不得不在這無情的島國裡虛度過去，可憐我今年已經是二十一了。\n\n　　「槁木的二十一歲！\n\n　　「死灰的二十一歲！\n\n　　「我真還不如變了礦物質的好，我大約沒有開花的日子了。\n\n　　「知識我也不要，名譽我也不要，我只要一個安慰我體諒我的『心』。一副\n白熱的心腸！從這一"
+        },
+        {
+          "lf_body_offset": 6000,
+          "text": "Ｍ氏夫妻聽，Ｍ氏就許他插入最\n高的班裡去。這Ｗ中學原來也是一個教會學校，校長Ｍ氏，也是一個糊塗的美國\n宣教師；他看看這學校的內容倒比Ｈ大學不如了。與一位很卑鄙的教務長——原\n來這一位先生就是Ｈ大學的卒業生——鬧了一場，第二年的春天，他就出來了。\n出了Ｗ中學，他看看杭州的學校，都不能如他的意，所以他就打算不再進別的學\n校去。\n\n　　正是這個時候，他的長兄也在北京被人排斥了。原來他的長兄為人正直得很，\n在部裡辦事，鐵面無私，並且比一般部內的人物又多了一些學識，所以部內上下，\n都忌憚他。有一天某次長的私人，來問他要一個位置，他執意不肯，因此次長就\n同他鬧起意見來，過了幾天他就辭了部裡的職，改到司法界去做司法官去了。他\n的二兄那時候正在紹興軍隊裡作軍官，這一位二兄軍人習氣頗深，揮金如土，專\n喜結交俠少。他們弟兄三人，到這時候都不能如意之所為，所以那一小市鎮裡的\n閒人都說他們的風水破了。\n\n　　他回"
+        },
+        {
+          "lf_body_offset": 7500,
+          "text": "　　「唉，一年人住豈無情。\n\n　　「黃鶯住久渾相識，欲別頻啼四五聲！」\n\n　　胡思亂想的尋思了一會，他又忽然想到初次赴新大陸去的清教徒的身上去。\n\n　　「那些十字架下的流人，離開他故鄉海岸的時候，大約也是悲壯淋漓，同我\n一樣的。」\n\n　　火車過了橫濱，他的感情方才漸漸兒的平靜起來。呆呆的坐了一忽，他就取\n了一張明信片出來，墊在海涅（Ｈｅｉｎｅ）的詩集上，用鉛筆寫了一首詩寄他\n東京的朋友。\n\n　　峨眉月上柳梢初，又向天涯別故居，\n\n　　四壁旗亭爭賭酒，六街燈火遠隨車，\n\n　　亂離年少無多淚，行李家貧只舊書，\n\n　　後夜蘆根秋水長，憑君南浦覓雙魚。\n\n　　在朦朧的電燈光裡，靜悄悄的坐了一會，他又把海涅的詩集翻開來看了。\n\n　　\"Ledet wohl,ihr glatten Saale,\n 　　Glatte Herren,glatte Frauen!\n 　　Aufdie Berge will i"
+        },
+        {
+          "lf_body_offset": 9000,
+          "text": "燈火，明滅\n無常，森然有些鬼氣。天花板裡，又有許多蟲鼠，息栗索落的在那裡爭食。窗外\n有幾株梧桐，微風動葉，颯颯的響得不已，因為他住在二層樓上，所以梧桐的葉\n戰聲，近在他的耳邊。他覺得害怕起來，幾乎要哭出來了。他對於都市的懷鄉病\n（Ｎｏｓｔａｌｇｉａ）從未有比那一晚更甚的。\n\n　　學校開了課，他朋友也漸漸兒的多起來。感受性非常強烈的他的性情，也同\n天空大地叢林野水融和了。不上半年，他竟變成了一個大自然的寵兒，一刻也離\n不了那天然的野趣了。他的學校是在Ｎ市外，剛才說過市的附近是一大平原，所\n以四邊的地平線，界限廣大的很。那時候日本的工業還沒有十分發達，人口也還\n沒有增加得同目下一樣，所以他的學校的近邊，還多是叢林空地，小阜低崗。除\n了幾家與學生做買賣的文房具店及菜館之外，附近並沒有居民。荒野的人間，只\n有幾家為學生設的旅館，同曉天的星影似的，散綴在麥田瓜地的中央。晚飯畢後，\n披了黑呢的縵斗（斗"
+        },
+        {
+          "lf_body_offset": 10500,
+          "text": "他苦悶一場，惡鬥一場，終究不得不做她們的俘\n虜。這樣的一次成了兩次，兩次之後，就成了習慣了。他犯罪之後，每到圖書館\n裡去翻出醫書來看，醫書上都千篇一律的說，於身體最有害的就是這一種犯罪。\n從此之後，他的恐懼心也一天一天地增加起來了。有一天他不知道從什麼地方得\n來的消息，好像是一本書上說，俄國近代文學的創設者Ｇｏｇｏｌ也犯這一宗病，\n他到死竟沒有改過來，他想到了郭歌裡，心裡就寬了一寬，因為這《死了的靈魂》\n的著者，也是同他一樣的。然而這不過自家對自家的寬慰而已，他的胸裡，總有\n一種非常的憂慮存在那裡。\n\n　　因為他是非常愛潔淨的，所以他每天總要去洗澡一次，因為他是非常愛惜身\n體的，所以他每天總要去吃幾個生雞子和牛乳；然而他去洗澡或吃牛乳雞子的時\n候，他總覺得慚愧得很，因為這都是他的犯罪的證據。\n\n　　他覺得身體一天一天的衰弱起來，記憶力也一天一天的減退了，他又漸漸兒\n的生了一種怕見人面的心思"
+        },
+        {
+          "lf_body_offset": 12000,
+          "text": "然傳了幾聲沙沙的潑水聲音過來。他靜靜兒的聽了一聽，呼吸又一霎時的急了\n起來，面色也漲紅了。遲疑了一會，他就輕輕的開了房門，拖鞋也不拖，幽腳幽\n手的走下扶梯去。輕輕的開了便所的門，他盡兀自的站在便所的玻璃窗口偷看。\n原來他旅館裡的浴室，就在便所的間壁，從便所的玻琉窗看去，浴室裡的動靜了\n了可看。他起初以為看一看就可以走的，然而到了一看之後，他竟同被釘子釘住\n的一樣，動也不能動了。\n\n　　那一雙雪樣的乳峰！\n\n　　那一雙肥白的大腿！\n\n　　這全身的曲線！\n\n　　呼氣也不呼，仔仔細細的看了一會，他面上的筋肉，都發起痙攣來了。愈看\n愈顫得厲害，他那發顫的前額部竟同玻琉窗衝擊了一下。被蒸氣包住的那赤裸裸\n的「伊扶」便發了嬌聲問說：\n\n　　「是誰呀？……」\n\n　　他一聲也不響，急忙跳出了便所，就三腳兩步的跑上樓上去了。\n\n　　他跑到了房裡，面上同火燒的一樣，口也乾渴了。一邊他自家打自家的嘴巴，\n一邊就"
+        },
+        {
+          "lf_body_offset": 13500,
+          "text": "幾間茅舍，茅舍的門上懸著了「香雪海」三字的一方匾額。他離開了正路，\n走上幾步，到那女牆的門前，順手的向門一推，那兩扇柴門竟自開了。他就隨隨\n便便的踏了進去。門內有一條曲徑，自門口通過了斜面，直達到山上去的。曲徑\n的兩旁，有許多老蒼的梅樹種在那裡，他知道這就是梅林了。順了那一條曲徑，\n往北的從斜面上走到山頂的時候，一片同圖畫似的平地，展開在他的眼前。這園\n自從山腳上起，跨有朝南的半山斜面，同頂上的一塊平地，佈置得非常幽雅。\n\n　　山頂平地的西面是千仞的絕壁，與隔岸的絕壁相對峙，兩壁的中間，便是他\n剛走過的那一條自北趨南的通路。背臨著了那絕壁，有一間樓屋，幾間平屋造在\n那裡。因為這幾間屋，門窗都閉在那裡，他所以知道這定是為梅花開日，賣酒食\n用的。樓屋的前面，有一塊草地，草地中間，有幾方白石，圍成了一個花園，圈\n子裡，臥著一枝老梅，那草地的南盡頭，山頂的平正要向南斜下去的地方，有一\n塊石碑立在那"
+        },
+        {
+          "lf_body_offset": 15000,
+          "text": "來。\n把各種過去的事跡，列舉出來之後，就把他長兄判決是一個惡人，他自家是一個\n善人。他又把自家的好處列舉出來，把他所受的苦處，誇大的細數起來。他證明\n得自家是一個世界上最苦的人的時候，他的眼淚就同瀑布似的流下來。他在那裡\n哭的時候，空中好像有一種柔和的聲音在對他說：\n\n　　「啊呀，哭的是你麼？那真是冤屈了你了。像你這樣的善人，受世人的那樣\n的虐待，這可真是冤屈了你了。罷了罷了，這也是天命，你別再哭了，怕傷害了\n你的身體！」\n\n　　他心裡一聽到這一種聲音，就舒暢起來。他覺得悲苦的中間，也有無窮的甘\n味在那裡。\n\n　　他因為想復他長兄的仇，所以就把所學的醫科丟棄了，改入文科裡去，他的\n意思，以為醫科是他長兄要他改的，仍舊改回文科，就是對他長兄宣戰的一種明\n示。並且他由醫科改入文科，在高等學校須遲卒業一年。他心裡想，遲卒業一年，\n就是早死一歲，你若因此遲了一年，就到死可以對你長兄含一種敵意。因為"
+        },
+        {
+          "lf_body_offset": 16500,
+          "text": "的聲音。\n\n　　男人嘶嘶的吐了幾口氣。\n\n　　舌尖吮吸的聲音。\n\n　　女人半輕半重，斷斷續續的說：\n\n　　「你！……你！……你快……快○○罷。……別……別……別被人……被人\n看見了。」\n\n　　他的面色，一霎時的變了灰色了。他的眼睛同火也似的紅了起來。他的上顎\n骨同下顎骨呷呷的發起顫來。他再也站不住了。他想跑開去，但是他的兩隻腳，\n總不聽他的話。他苦悶了一場，聽聽兩人出去了之後，就同落水的貓狗一樣，回\n到樓上房裡去，拿出被窩來睡了。\n\n七\n\n\n　　他飯也不吃，一直在被窩裡睡到午後四點鐘的時候才起來。那時候夕陽灑滿\n了遠近。平原的彼岸的樹林裡，有一帶蒼煙，悠悠揚揚的籠罩在那裡。他踉踉蹌\n蹌的走下了山，上了那一條自北趨南的大道，穿過了那平原，無頭無緒的儘是向\n南的走去。走盡了平原，他已經到了神宮前的電車停留處了。那時候卻好從南面\n有一乘電車到來，他不知不覺就跳了上去，既不知道他究章為什麼要乘電車"
+        },
+        {
+          "lf_body_offset": 18000,
+          "text": "裡吐出來的氣息，也熱和和的哼上他的面來。他不知不覺把這\n氣息深深的吸了一口。他的意識，感覺到他這行為的時候，他的面色又立刻紅了\n起來。他不得已只能含含糊糊的答應她說：\n\n　　「上靠海的房間裡去。」\n\n　　進了一間靠海的小房間，那侍女便問他要什麼菜。他就回答說：\n\n　　「隨便拿幾樣來罷。」\n\n　　「酒要不要？」\n\n　　「要的。」\n\n　　那侍女出去之後，他就站起來推開了紙窗，從外邊放了一陣空氣進來。因為\n房裡的空氣，沉濁得很，他剛才在夾道中聞過的那一陣女人的香味，還剩在那裡，\n他實在是被這一陣氣味壓迫不過了。\n\n　　一灣大海，靜靜的浮在他的面前。外邊好像是起了微風的樣子，一片一片地\n海浪，受了陽光的返照，同金魚的魚鱗似的，在那裡微動。他立在窗前看了一會，\n低聲的吟了一句詩出來：\n\n　　「夕陽紅上海邊樓。」\n\n　　他向西的一望，見太陽離西南的地平線只有一丈多高了。呆呆的看了一會，\n他的心想怎麼也"
+        },
+        {
+          "lf_body_offset": 19500,
+          "text": "盼望那個侍女再回到他這裡來。\n\n　　他按住了怒，默默的喝乾了幾杯酒，覺得身上熱起來。打開了窗門，他看太\n陽就快要下山去了。又連飲了幾杯，他覺得他面前的海景都朦朧起來。西面堤外\n的燈台的黑影，長大了許多。一層茫茫的薄霧，把海天融混作了一處。在這一層\n渾沌不明的薄紗影裡，西方的將落不落的太陽，好像在那裡惜別的樣子。他看了\n一會，不知道是什麼緣故，只覺得好笑。呵呵的笑了一回，他用手擦擦自家那火\n熱的雙頰，便自言自語的說：\n\n　　「醉了醉了！」\n\n　　那侍女果然進來了。見他紅了臉，立在窗口在那裡癡笑，便問他說：\n\n　　「窗開了這樣大，你不冷的麼？」\n\n　　「不冷不冷，這樣好的落照，誰捨得不看呢？」\n\n　　「你真是一個詩人呀！酒拿來了。」\n\n　　「詩人！我本來是一個詩人。你去把紙筆拿了來，我馬上寫首詩給你看看。」\n\n　　那侍女出去了之後，他自家覺得奇怪起來。他心裡想：「我怎麼會變了這樣\n大膽的？」\n"
+        },
+        {
+          "lf_body_offset": 21000,
+          "text": "，連我自家的親弟兄，自家的手足，都在那裡排擠我到這世\n界外去。我將何以為生，我又何必生存在這多苦的世界裡呢！」\n\n　　想到這裡，他的眼淚就連連續續的滴了下來。他那灰白的面色，竟同死人沒\n有分別了。他也不舉起手來揩揩眼淚，月光射到他的面上，兩條淚線，倒變了葉\n上的朝露一樣放起光來。他回轉頭來看看他自家的又瘦又長的影子，就覺得心痛\n起來。\n\n　　「可憐你這清影，跟了我二十一年，如今這大海就是你的葬身地了，我的身\n子，雖然被人家欺辱，我可不該累你也瘦弱到這步田地的。影子呀影子，你饒了\n我罷！」\n\n　　他向西面一看，那燈台的光，一霎變了紅一霎變了綠的在那裡盡它的本職。\n那綠的光射到海面上的時候，海面就現出一條淡青的路來。再向西天一看，他只\n見西方青蒼蒼的天底下，有一顆明星，在那裡搖動。\n\n　　「那一顆搖搖不定的明星的底下，就是我的故國。也就是我的生地。我在那\n一顆星的底下，也曾送過十八個秋冬，我的"
+        }
+      ],
+      "question_mark_contexts": [
+        "。\n\n　 　Will no one tell me what she sings?----\n 　　Perhaps the plaintive numbers fl",
+        " humble lay,\n 　　Familiar matter of today?\n 　　Some natural sorrow, loss, or pain,\n",
+        "pain,\n 　　That has been, and may be again?\n\n　　這也是他近來的一種習慣，看書的時候，並沒有次序的。幾百頁的大書，更\n可不"
+      ],
+      "route": "review",
+      "release_ready": false,
+      "decision": "refuse_new_admission_or_duplicate_version",
+      "reasons": [
+        "already_ingested_fixed_version",
+        "scan_backed_completeness_and_item_rights_unresolved",
+        "post_start_producer_credit_in_body",
+        "post_start_english_title_author_metadata_in_body",
+        "scan_backed_numbering_and_edition_collation_unresolved"
+      ],
+      "stored_defect_associations_exact": [
+        {
+          "ordinal": 0,
+          "reasons": [
+            "producer_credit",
+            "english_bibliographic_metadata"
+          ],
+          "source_locators": [
+            {
+              "block": "body/paragraph[1]",
+              "start": 0,
+              "end": 23
+            },
+            {
+              "block": "body/paragraph[2]",
+              "start": 0,
+              "end": 12
+            },
+            {
+              "block": "body/paragraph[3]",
+              "start": 0,
+              "end": 31
+            },
+            {
+              "block": "body/paragraph[4]",
+              "start": 0,
+              "end": 11
+            },
+            {
+              "block": "body/paragraph[5]",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block": "body/paragraph[6]",
+              "start": 0,
+              "end": 42
+            },
+            {
+              "block": "body/paragraph[7]",
+              "start": 0,
+              "end": 306
+            },
+            {
+              "block": "body/paragraph[8]",
+              "start": 0,
+              "end": 37
+            },
+            {
+              "block": "body/paragraph[9]",
+              "start": 0,
+              "end": 198
+            },
+            {
+              "block": "body/paragraph[10]",
+              "start": 0,
+              "end": 123
+            },
+            {
+              "block": "body/paragraph[11]",
+              "start": 0,
+              "end": 134
+            },
+            {
+              "block": "body/paragraph[12]",
+              "start": 0,
+              "end": 65
+            },
+            {
+              "block": "body/paragraph[13]",
+              "start": 0,
+              "end": 251
+            },
+            {
+              "block": "body/paragraph[14]",
+              "start": 0,
+              "end": 31
+            },
+            {
+              "block": "body/paragraph[15]",
+              "start": 0,
+              "end": 255
+            },
+            {
+              "block": "body/paragraph[16]",
+              "start": 0,
+              "end": 227
+            },
+            {
+              "block": "body/paragraph[17]",
+              "start": 0,
+              "end": 79
+            },
+            {
+              "block": "body/paragraph[18]",
+              "start": 0,
+              "end": 131
+            }
+          ]
+        }
+      ],
+      "embedded_poetry_review": "Foreign-language poetry is quoted within the fictional narrative and retained, not split into extra works or variants. ASCII questions occur in quoted English; no missing-character claim inferred."
+    }
+  ],
+  "isolated_replay": [
+    {
+      "record_id": "gutenberg:27636",
+      "state": "complete",
+      "valid_segments": 11,
+      "new_segments": 11,
+      "release_ready": 0
+    }
+  ],
+  "actual_net_new_segments": 0,
+  "concurrent_counter_delta": 0,
+  "production_queue_modified": false,
+  "production_code_modified": false,
+  "worker_restart_required": false,
+  "catalog_refresh": [
+    {
+      "checked_at": "2026-11-23T17:06:55.899690+00:00",
+      "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+      "new_candidate_count": null,
+      "status": "failed",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+    }
+  ],
+  "official_web_checks": {
+    "checked_at": "2026-11-23T17:06:57.028110+00:00",
+    "urls": [
+      "https://www.gutenberg.org/ebooks/offline_catalogs.html",
+      "https://www.gutenberg.org/help/mirroring.html",
+      "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
+    ],
+    "result": "All three official URLs returned HTTP503 in web.open; direct urllib result saved separately. Catalog delta unknown; no alternate mirror used."
+  },
+  "per_language_verified": true,
+  "language_count": 42,
+  "language_note": "Versions and associations, not independent works; multilingual associations cannot be added as globally unique segments.",
+  "benchmark_ready_segments": 0,
+  "verification": {
+    "source_hashes": true,
+    "source_span_exact_nonoverlap_complete_blocks": true,
+    "isolated_idempotent": true,
+    "isolated_integrity_check": "ok",
+    "length_500_2400": true,
+    "tests": {
+      "runs": {
+        "full": {
+          "count": 89,
+          "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261124-chenlun/full-tests.log",
+          "sha256": "1f3dce8537ab87449d32689c2d085d0720d193364e6eba6fb2e9686fe3d0778b",
+          "passed": true
+        },
+        "catalog": {
+          "count": 9,
+          "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261124-chenlun/catalog-tests.log",
+          "sha256": "766fe6de1ffcc13289d243d9005677ef9fc185526bae762deaa5ab9178931fc8",
+          "passed": true
+        },
+        "relevant": {
+          "count": 9,
+          "path": "/Users/niuniuniu/AutoResearch/Submission/CML-Bench/repository/dataset_sources/work/chinese-audit-20261124-chenlun/relevant-tests.log",
+          "sha256": "50cf01d57684785ea4c24667460ce1fa1d63f3746143b2421e3308dbd72eb358",
+          "passed": true
+        }
+      },
+      "distinct_total": 98,
+      "relevant_overlaps_full": true,
+      "mock_note": "IncompleteRead is expected mocked test output, not production acquisition."
+    }
+  },
+  "refusal_scope": "Replay reproduces existing defects only; no production deletion, resegmentation or re-enqueue.",
+  "next_action": "Next route other. Obtain scan-backed rights and edition evidence; versioned extraction fixes require real regressions and safe worker restart. Initial Wikisource three remain unsupported and unadmitted.",
+  "final_readonly_counters": {
+    "validated_research_segments": 6122294,
+    "benchmark_ready_segments": 0
+  },
+  "final_free_bytes": 444896067584,
+  "remaining_to_target": 3877706,
+  "worker_observation": {
+    "pid_from_status": 31515,
+    "phase": "waiting_for_candidates",
+    "status_updated_at": "2026-11-23T17:06:43.634647+00:00",
+    "no_restart_required": true,
+    "liveness": "Status observation only; no independent process inspection."
+  },
+  "script_sha256": {
+    "audit.py": "03088d084e533767331aa8e306f62d40f59b3220205aa459c0b4f6e9a77e9514",
+    "finalize.py": "6090dae937b0ffb664962f28238e0ffc409afc9be3cc72063c237f21ca345746"
+  },
+  "historical_refusals_preserved": "25559 already audited 2026-11-20: not re-audited/count advanced. Initial Wikisource 狂人日记/孔乙己/故乡 remain unsupported and not admitted."
+}

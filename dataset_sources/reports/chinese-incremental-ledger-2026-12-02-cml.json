@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "checked_at": "2026-12-01T19:24:17.194606+00:00",
+  "automation_id": "cml",
+  "baseline": 6147386,
+  "after": 6147388,
+  "run_owned_net_new_global_segments": 0,
+  "concurrent_external_net_new_global_segments": 2,
+  "concurrent_events": [
+    {
+      "at": "2026-12-01T19:22:29.239558+00:00",
+      "kind": "record_complete",
+      "details": {
+        "record_id": "wikimedia_facsimile:NCL-08528-selected",
+        "valid_segments": 0,
+        "new_unique_segments": 0,
+        "quality_rejections": {
+          "short_segment": 6
+        },
+        "rights_identity_review_complete": false,
+        "release_ready": false
+      }
+    },
+    {
+      "at": "2026-12-01T19:22:29.240247+00:00",
+      "kind": "record_complete",
+      "details": {
+        "record_id": "wikimedia_facsimile:NLC892-GBZX0301014160-265527-selected",
+        "valid_segments": 0,
+        "new_unique_segments": 0,
+        "quality_rejections": {
+          "short_segment": 6
+        },
+        "rights_identity_review_complete": false,
+        "release_ready": false
+      }
+    },
+    {
+      "at": "2026-12-01T19:22:29.242893+00:00",
+      "kind": "record_complete",
+      "details": {
+        "record_id": "wikimedia_facsimile:SSID-12330796-selected",
+        "valid_segments": 2,
+        "new_unique_segments": 2,
+        "quality_rejections": {
+          "short_segment": 2
+        },
+        "rights_identity_review_complete": false,
+        "release_ready": false
+      }
+    }
+  ],
+  "target": 10000000,
+  "remaining": 3852612,
+  "benchmark_ready_segments": 0,
+  "non_chinese_increment_this_run": 0,
+  "reconciliation": {
+    "count_segments": 6147388,
+    "sum_record_first_seen": 6147388,
+    "counters": {
+      "validated_research_segments": 6147388,
+      "benchmark_ready_segments": 0
+    },
+    "status": 6147388,
+    "production_db_inode": 52246959,
+    "primary_zh": {
+      "worker_versions": 740,
+      "complete": 733,
+      "links": 41095,
+      "first_seen": 40276,
+      "catalog_versions": 1495
+    }
+  },
+  "manifest_coverage": [
+    {
+      "source": "kanripo",
+      "manifest": "dataset_sources/work/corpus/manifests/kanripo-fiction.jsonl",
+      "sha256": "d7ffd5b1987418e4314e7772ee4a1c2018a4b58dfc9949ac06ccb837a492ff83",
+      "records": 17,
+      "already_registered": 17
+    },
+    {
+      "source": "kanripo",
+      "manifest": "dataset_sources/work/corpus/manifests/kanripo-literary-reviewed-fiction.jsonl",
+      "sha256": "8e93d3c584c4640fce2851f9853862f5b34c7ea652eb3fb45706b6c44e4a3b03",
+      "records": 6,
+      "already_registered": 6
+    },
+    {
+      "source": "kanripo",
+      "manifest": "dataset_sources/work/corpus/manifests/kanripo-miscellany-reviewed-fiction.jsonl",
+      "sha256": "a2c736397c5cf8af14f71f09f7703081d464b896092f7568d794c2dfc85e6214",
+      "records": 2,
+      "already_registered": 2
+    },
+    {
+      "source": "shiqu",
+      "manifest": "dataset_sources/work/corpus/manifests/shiqu-fiction.jsonl",
+      "sha256": "220de06ff2b40c906f6dcbd73c4e9a199aefd0f22fc3f8167d1165a4ec39bb0d",
+      "records": 16,
+      "already_registered": 16
+    },
+    {
+      "source": "openguji",
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-fiction.jsonl",
+      "sha256": "dd2c9557416f82a50496deef8a518497f42831681d2b3ee02261455075f5291f",
+      "records": 151,
+      "already_registered": 151
+    },
+    {
+      "source": "openguji",
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-bibliography-fiction.jsonl",
+      "sha256": "22b146c447031e33e4d8d1ad64fc4a650dccb7c48c7ad841b5650af5c6c0b8c9",
+      "records": 44,
+      "already_registered": 44
+    },
+    {
+      "source": "openguji",
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-edition-reviewed-fiction.jsonl",
+      "sha256": "3a83384a7dd2c3c4485fe3994585ce97919841cfdfee2fba6f27a7e0c84e05fb",
+      "records": 11,
+      "already_registered": 11
+    },
+    {
+      "source": "openguji",
+      "manifest": "dataset_sources/work/corpus/manifests/openguji-dataverse-final-fiction.jsonl",
+      "sha256": "e99f4098fa2d98d6a6b66a361919c9c6ba172c4b665aeaeeec2ac2699a47ea39",
+      "records": 2,
+      "already_registered": 2
+    },
+    {
+      "source": "textcourt",
+      "manifest": "dataset_sources/work/corpus/manifests/textcourt-drama.jsonl",
+      "sha256": "4b026e2c5b85e6aaaafa2605dc3192373aacdd33c59d5045ace1ffc6347fca55",
+      "records": 538,
+      "already_registered": 538
+    }
+  ],
+  "upstream": {
+    "openguji": "Latest API head equals existing fixed commit 5ae404c08d7bee37ee6f3629633b99419dd99106; skip unchanged snapshot",
+    "shiqu": "Latest catalog-path commit dd049ce521179a837fd4b7ad85abd9d5dc449588; raw catalog IncompleteRead; delta unknown, not zero",
+    "kanripo": "KR3l0126 beb48ea0a1ec1135fbc7a75a76428bad1809df00 already present in kanripo-literary-reviewed-fiction.jsonl; no production retry"
+  },
+  "oxford": {
+    "requested_delivery_report_present": false,
+    "freeze": "538 originals; no refetch",
+    "latest_batch": "ff0bcd4cb254e3f8fa34",
+    "latest_verified_at": "2026-12-01T18:51:16.105596+00:00",
+    "registered_manifest_records": 538
+  },
+  "harvard": {
+    "receipt": "dataset_sources/reports/harvard-498-receipt-2026-12-02.json",
+    "freeze": "v1.1 498 originals fully verified per receipt; no refetch or rights promotion"
+  },
+  "candidate": {
+    "edition": "kanripo:KR3l0126@beb48ea0a1ec",
+    "already_complete_links": 9,
+    "already_first_seen": 9,
+    "temporary_eligible_tales": 11,
+    "temporary_segments": 11,
+    "production_admitted": 0,
+    "reason": "Same fixed original already admitted. Alternative piece boundaries are not new source growth.",
+    "temporary_first_offset_check": "failed on ideographic whitespace; corrected explicit whitespace normalization in v2 isolated replay; production unaffected",
+    "script": "dataset_sources/work/incremental-20261202/intake.py",
+    "publish_guard": "--publish refuses unconditionally"
+  },
+  "tests": {
+    "existing_suite": 97,
+    "result": "pass",
+    "isolated_offset_hash_length_nonoverlap_and_idempotency": "pass",
+    "log": "dataset_sources/work/incremental-20261202/tests.log"
+  },
+  "publication": {
+    "action": "no export, build or deploy by this run",
+    "anonymous_access_both": true,
+    "manifest_sha256": "b371febd4b6935512e343f2513eea8d0ec1fe41db14994657e2cc481e27e1dae",
+    "both_match_local": false,
+    "catalog_records": 220795,
+    "reason": "No run-owned catalog/body/correction change. Two concurrent facsimile spans are recorded separately; do not race the ongoing independent intake/publication.",
+    "observed_anonymous_manifest_sha256": {
+      "mirror_manifest": "c8d2cce1a691fde84e7cf5281b17a55630b1dafd37461270c7853b81ca300e5d",
+      "atlas_manifest": "c8d2cce1a691fde84e7cf5281b17a55630b1dafd37461270c7853b81ca300e5d"
+    },
+    "anonymous_entries_matched_each_other_at_observation": true,
+    "current_local_snapshot_changed_during_concurrent_intake": true
+  },
+  "disk_free_bytes": 440397746176,
+  "production_changes_by_this_run": {
+    "worker_code": false,
+    "config": false,
+    "registry": false,
+    "queue": false,
+    "database": false,
+    "restart": false
+  },
+  "next_actions": [
+    "Read all LITERARY_EDITION_MANIFESTS plus after-textcourt-intake before any source fetch; baseline reports alone are incomplete.",
+    "Shiqu directory delta requires complete fixed catalog or Git tree evidence; do not equate truncated download with zero delta.",
+    "Frozen Oxford and Harvard require new upstream revision, independent rights evidence or new witness.",
+    "Oxford named consolidated delivery report absent; latest accepted batch receipts are available."
+  ]
+}
